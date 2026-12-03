@@ -1,0 +1,77 @@
+WEBVTT
+
+00:00:09.267 --> 00:00:10.600
+Keys you will use
+You never need to learn these, because the command palette finds everything.
+
+00:00:10.600 --> 00:00:11.933
+These are the ones people use all day.
+1. File: Ctrl+N new, Ctrl+O open, Ctrl+S save, Ctrl+Shift+S save as.
+
+00:00:11.933 --> 00:00:13.267
+2. History: Ctrl+Z undo, Ctrl+Y redo. Solving: F5.
+3. Places: Ctrl+1, Ctrl+2 and Ctrl+3 switch the three top tabs, and Ctrl+E folds
+
+00:00:13.267 --> 00:00:14.600
+and unfolds the side panel of the Design place.
+4. Picture: 1, 2, 3, 4 and 5 switch the view mode, and S toggles Slice.
+
+00:00:14.600 --> 00:00:15.933
+5. Search: Ctrl+F searches the library, and Ctrl+Shift+F filters the tier list.
+6. Everywhere: Ctrl+K opens the palette, Ctrl+, Preferences, F1 help for the
+
+00:00:15.933 --> 00:00:26.033
+screen, Esc backs out, and ? shows every shortcut.
+
+00:00:26.033 --> 00:00:28.700
+Switch the view with a key
+The number keys choose the picture's view mode.
+
+00:00:28.700 --> 00:00:31.367
+1. Click an empty part of the window so that no text box has the keyboard.
+2. Press 4 for the Diagram view.
+
+00:00:31.367 --> 00:00:39.667
+Look for: The Diagram view shows three flat panels.
+
+00:00:39.667 --> 00:00:42.333
+And back
+The keys 1 to 5 select Solid, Path-Traced, Solid with Path-Traced, Diagram and
+
+00:00:42.333 --> 00:00:45.000
+Ray-Traced.
+1. Press 1 for the Solid view.
+
+00:00:45.000 --> 00:00:51.100
+Look for: The Solid view shows the stone.
+
+00:00:51.100 --> 00:00:53.767
+Fold the side panel
+Ctrl+E folds the side panel of the Design place away to its rail, so the picture
+
+00:00:53.767 --> 00:00:56.433
+takes the room, and unfolds it again.
+1. Press Ctrl+E.
+
+00:00:56.433 --> 00:01:02.800
+2. Press Ctrl+E again to bring the panel back.
+Look for: The panel folds to a narrow rail, and the second press shows it again.
+
+00:01:02.800 --> 00:01:05.467
+Every key in one list
+The shortcuts window lists every key, grouped by where it works.
+
+00:01:05.467 --> 00:01:08.133
+1. Click an empty part of the window, then press ? (or choose Help, then
+Keyboard Shortcuts).
+
+00:01:08.133 --> 00:01:15.367
+2. Press Esc to close the list.
+Look for: A list of shortcuts opens over the window.
+
+00:01:15.367 --> 00:01:18.700
+Done
+The palette's rows show the key of each command, so it teaches you the shortcuts
+
+00:01:18.700 --> 00:01:23.433
+as you use it.

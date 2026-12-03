@@ -1,0 +1,54 @@
+WEBVTT
+
+00:00:13.767 --> 00:00:16.433
+Choose the lighting
+A design can remember the lighting you see on it, so it always opens under the
+
+00:00:16.433 --> 00:00:19.100
+light you chose.
+1. Open the Lighting tab in the tab row of the side panel (or press Ctrl+Alt+2).
+
+00:00:19.100 --> 00:00:34.700
+2. Click Change on the rig card and choose the rig you want this design to keep.
+Look for: A toast names the rig.
+
+00:00:34.700 --> 00:00:36.700
+Save it for this design
+Saving is one button in the Lighting tab, beside the picture.
+
+00:00:36.700 --> 00:00:38.700
+1. Keep the Lighting tab open (Ctrl+Alt+2 brings it back).
+2. Scroll to SAVED LIGHTINGS and look for the group called Lighting This Design
+
+00:00:38.700 --> 00:00:40.700
+Opens With under the chips.
+3. Click Use This Lighting for This Design.
+
+00:00:40.700 --> 00:00:49.533
+Look for: A toast says Saved. This design will open with this lighting.
+
+00:00:49.533 --> 00:00:51.533
+Forget it again
+The same group holds the way back.
+
+00:00:51.533 --> 00:00:53.533
+1. Keep the Lighting tab open.
+2. Under Lighting This Design Opens With, click Forget for This Design (it
+
+00:00:53.533 --> 00:00:55.533
+appears once lighting is saved). The design's own saved lighting wears a star
+among the saved chips.
+
+00:00:55.533 --> 00:01:04.467
+Look for: A toast says This design now uses your normal lighting.
+
+00:01:04.467 --> 00:01:07.133
+Where a design's lighting applies
+A remembered lighting comes back when you open the design for editing.
+
+00:01:07.133 --> 00:01:09.800
+1. Opening a design that has no saved lighting brings your normal lighting back.
+2. A library design shown view-only is previewed under your normal lighting, not
+
+00:01:09.800 --> 00:01:14.033
+its saved one.

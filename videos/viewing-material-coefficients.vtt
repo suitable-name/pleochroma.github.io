@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:11.033 --> 00:00:13.033
+Sliders or coefficients
+Two sliders describe a curve with two numbers: the index at the yellow sodium
+
+00:00:13.033 --> 00:00:15.033
+line and the spread between blue and red. A published fit describes it exactly.
+1. Sellmeier, 3 terms: n squared is 1 plus three terms; fields B1, B2, B3, C1,
+
+00:00:15.033 --> 00:00:17.033
+C2, C3. Glass catalogs print this form.
+2. Sellmeier, 1 term: the same with one term; fields B1 and C1.
+
+00:00:17.033 --> 00:00:29.333
+3. Cauchy: n = A + B/λ² + C/λ^4; fields A, B and C.
+4. The wavelength λ is always in micrometers, so 589 nm is 0.589.
+
+00:00:29.333 --> 00:00:30.500
+Type a curve
+The Material Editor opens over the window, so this step carries everything you
+
+00:00:30.500 --> 00:00:31.633
+need.
+1. Open the Stone tab of the side panel (View > Stone Properties, or
+
+00:00:31.633 --> 00:00:32.767
+Ctrl+Alt+1), open the Material Menu (the … button on the material card) and
+click New/Edit Material... to open the Material Editor.
+
+00:00:32.767 --> 00:00:33.900
+2. Switch Refractive Index Curve from Simple to Coefficients.
+3. Choose the Sellmeier, 3 terms model, then pick Glass (N-BK7) in Copy From to
+
+00:00:33.900 --> 00:00:35.067
+fill the six fields.
+4. Change one number a little and watch the readout under the fields: nd, nF,
+
+00:00:35.067 --> 00:00:36.200
+nC, the spread and the Abbe number.
+5. Type a Material Name that no built-in material uses, for example Tutorial
+
+00:00:36.200 --> 00:00:53.867
+coefficients, and click Save.
+Look for: A toast says Saved custom material with the name you typed.
+
+00:00:53.867 --> 00:00:55.467
+Errors and warnings
+The editor checks the whole curve, not only each field.
+
+00:00:55.467 --> 00:00:57.067
+1. A red message means the curve cannot be traced: a resonance (a Sellmeier C)
+inside 300 to 800 nm, an index at or below 1, or a calculation that divides by
+
+00:00:57.067 --> 00:00:58.667
+zero.
+2. A C is the resonance wavelength squared in µm², so a resonance at 100 nm is C
+
+00:00:58.667 --> 00:01:00.267
+= 0.01. A resonance in the visible range is nearly always a unit slip.
+3. An amber message is a warning and Save still works: an index that rises with
+
+00:01:00.267 --> 00:01:03.500
+wavelength, an Abbe number outside 5 to 120, or no fire at all.

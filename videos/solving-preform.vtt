@@ -1,0 +1,65 @@
+WEBVTT
+
+00:00:10.467 --> 00:00:14.467
+Open the Preform tab
+The Preform tab describes the whole design, not one tier.
+
+00:00:14.467 --> 00:00:28.567
+1. Click Preform in the inspector below the tier list.
+Look for: the tab shows Preform, Proportions and Yield.
+
+00:00:28.567 --> 00:00:30.567
+Read the proportions
+These are the figures a cutter quotes, worked out from the last solve.
+
+00:00:30.567 --> 00:00:32.567
+1. Table and L/W are on one line, then Crown Height, Pavilion Depth, Total Depth
+and Girdle Thickness.
+
+00:00:32.567 --> 00:00:34.567
+2. Table %, Crown Angle, Pavilion Angle, Total Depth % and Girdle % carry a
+chip: Within, Near or Outside a reference window.
+
+00:00:34.567 --> 00:00:39.600
+3. A dash means the design does not solve now, or has no girdle to measure from.
+
+00:00:39.600 --> 00:00:41.600
+Make the rough wider
+The preform is the rough the stone is cut from.
+
+00:00:41.600 --> 00:00:43.600
+1. In the Preform group, change Half-Width from 1.5 to 1.8. The slider under it
+works too.
+
+00:00:43.600 --> 00:00:45.600
+2. Click Apply Preform. While changes wait, the button shows an asterisk.
+Look for: Half-Width reads 1.8 and the Apply Preform button no longer has an
+
+00:00:45.600 --> 00:00:56.833
+asterisk.
+
+00:00:56.833 --> 00:00:59.500
+Solve and read again
+The proportions describe the finished stone, so they come from a solve.
+
+00:00:59.500 --> 00:01:02.167
+1. Click Solve, or wait for auto-solve.
+2. Read the Proportions group again.
+
+00:01:02.167 --> 00:01:09.433
+Look for: the proportions show numbers again after the solve.
+
+00:01:09.433 --> 00:01:11.433
+Block, Cylinder and the Simple interface
+A few more things the tab offers.
+
+00:01:11.433 --> 00:01:13.433
+1. The rough's shape is Block or Cylinder. Both ranges are the same, because
+both have to enclose the same stone.
+
+00:01:13.433 --> 00:01:15.433
+2. The Simple interface keeps the shape, Half-Width, Length / Width, Depth, the
+proportions and the Girdle Diameter. The Girdle Y-Offset and the Specific
+
+00:01:15.433 --> 00:01:19.100
+Gravity Override are Advanced; they keep their values.

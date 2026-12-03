@@ -1,0 +1,84 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:15.167
+Deep Solve needs a catalog design: load one from the library and adopt a tier.
+
+00:00:23.800 --> 00:00:24.800
+What Deep Solve checks
+Deep Solve is a slow, separate check: does this design's geometry reproduce the
+
+00:00:24.800 --> 00:00:25.800
+proportions printed in the catalog?
+1. It compares the solved stone with the design's own printed Vol/W^3, L/W, C/W,
+
+00:00:25.800 --> 00:00:26.800
+P/W and H/W.
+2. It never changes the design. It reports, and suggests, and nothing is written
+
+00:00:26.800 --> 00:00:27.800
+back unless you Pin a tier it names.
+3. It needs a design with printed proportions: one loaded from the library. A
+
+00:00:27.800 --> 00:00:28.800
+new design or a template has none, and the button is dim. Hover the button to
+see why.
+
+00:00:28.800 --> 00:00:29.800
+4. It also has nothing to repair while every tier is still pinned to its
+recorded mast: Adopt a tier first (Adopt in the row's ... menu, Actions for Tier
+
+00:00:29.800 --> 00:00:30.800
+N).
+5. A row offers Adopt only while another tier of its block is still pinned:
+
+00:00:30.800 --> 00:00:35.000
+every block keeps one fixed depth as its anchor, so adopting never leaves the
+design without a solve.
+
+00:00:35.000 --> 00:00:37.667
+Run Deep Solve
+Start the check.
+
+00:00:37.667 --> 00:00:40.333
+1. Click Deep Solve on the command bar, next to Solve.
+2. The button turns into Cancel Deep Solve, and the status strip shows that Deep
+
+00:00:40.333 --> 00:00:47.067
+Solve is running.
+Look for: the button reads Cancel Deep Solve.
+
+00:00:47.067 --> 00:00:49.733
+Wait for the verdict
+Let it finish.
+
+00:00:49.733 --> 00:00:52.400
+1. Wait until the button reads Deep Solve again.
+2. Keep working elsewhere meanwhile if you like, but do not edit the design: a
+
+00:00:52.400 --> 00:00:56.600
+result for an edited design is out of date.
+Look for: the full list of messages shows Deep Solve's verdict.
+
+00:00:56.600 --> 00:00:57.933
+Read the verdict
+The verdict says whether the stone matches the printed figures, and what the
+
+00:00:57.933 --> 00:00:59.267
+search had to change.
+1. ACCEPTED means the stone reproduces the printed figures to verification
+
+00:00:59.267 --> 00:01:00.600
+accuracy: a strong outside signal, not a proof. Not accepted means it still
+deviates.
+
+00:01:00.600 --> 00:01:01.933
+2. The report lists the initial score, the score after calibration, the final
+score, whether it was accepted, how many overrides and anchor moves it applied,
+
+00:01:01.933 --> 00:01:03.267
+and how many full solves it tried.
+3. Click the link at the right end of the status strip to open the full list of
+
+00:01:03.267 --> 00:01:08.800
+messages. A tier whose mast Deep Solve adjusted has its own Pin button: it makes
+that tier an exact scale value at the verified mast, as one undo step.

@@ -1,0 +1,96 @@
+WEBVTT
+
+00:00:11.000 --> 00:00:13.667
+Solve the design
+Start from a solved, sound stone.
+
+00:00:13.667 --> 00:00:16.333
+1. Click Solve on the command bar, or press F5.
+Look for: the status strip shows Solved with the tier and facet count. It may
+
+00:00:16.333 --> 00:00:23.467
+also report a manufacturability warning instead of Closed solid.
+
+00:00:23.467 --> 00:00:26.133
+Take the table away
+A crown with no table is a reason the verdict can fix.
+
+00:00:26.133 --> 00:00:28.800
+1. Click the Table row in the tier list.
+2. Open the ... menu (Actions for Tier N) at the end of the Table row and click
+
+00:00:28.800 --> 00:00:49.533
+Delete (or press Delete).
+Look for: the Table row is gone from the tier list.
+
+00:00:49.533 --> 00:00:52.200
+Solve again
+The verdict is worked out again from each solve.
+
+00:00:52.200 --> 00:00:54.867
+1. Click Solve, or wait for auto-solve.
+Look for: the status strip shows Solved and the verdict badge is no longer
+
+00:00:54.867 --> 00:01:08.033
+dimmed.
+
+00:01:08.033 --> 00:01:10.033
+Add a table with a Fix
+Open the verdict and let it put the table back.
+
+00:01:10.033 --> 00:01:12.033
+1. Click the verdict badge.
+2. Find the reason that says the crown has no table and click Add a Table beside
+
+00:01:12.033 --> 00:01:14.033
+it.
+Look for: a Table row is back at the end of the tier list, and a message says
+
+00:01:14.033 --> 00:01:21.967
+what was added.
+
+00:01:21.967 --> 00:01:24.633
+Type an index between two teeth
+Make a second reason for the verdict to fix.
+
+00:01:24.633 --> 00:01:27.267
+1. Click the Crown Main row in the tier list.
+2. In the Indices box of the Tier tab, change 12 to 12.5 and press Enter.
+
+00:01:27.267 --> 00:01:47.867
+Look for: the Crown Main indices now include 12.5.
+
+00:01:47.867 --> 00:01:49.867
+Snap it to the teeth
+Let the verdict round the position for you.
+
+00:01:49.867 --> 00:01:51.867
+1. Click Solve, or wait for auto-solve, so the verdict is current.
+2. Click the verdict badge and find the reason that an index position sits
+
+00:01:51.867 --> 00:01:53.867
+between gear teeth.
+3. Click Snap to Teeth beside it.
+
+00:01:53.867 --> 00:02:04.833
+Look for: the Crown Main indices are whole numbers again.
+
+00:02:04.833 --> 00:02:06.433
+The other three Fix buttons
+Three more fixes exist, for reasons this stone does not have.
+
+00:02:06.433 --> 00:02:08.033
+1. Remove: after a confirmation, takes out the facets of a tier that do not
+reach the stone's surface (the whole tier when none is left), once it has
+
+00:02:08.033 --> 00:02:09.633
+checked that the finished stone is unchanged.
+2. Move Later: moves a tier to just after the last tier it meets, so the
+
+00:02:09.633 --> 00:02:11.233
+schedule is cut in a workable order.
+3. Steepen: turns a pavilion facet that is below the critical angle to the
+
+00:02:11.233 --> 00:02:16.233
+critical angle plus 2 degrees about its girdle corners, so the girdle outline
+stays where it is.

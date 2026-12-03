@@ -1,0 +1,31 @@
+WEBVTT
+
+00:00:10.500 --> 00:00:13.167
+Duplicate a tier
+Duplicate copies a whole tier: its angle, indices and Meets.
+
+00:00:13.167 --> 00:00:15.833
+1. Open the … menu (Actions for Tier N) at the end of the Crown Main row and
+click Duplicate, or pick the row and press Ctrl+D.
+
+00:00:15.833 --> 00:00:29.133
+Look for: a new row called Crown Main (2) right below Crown Main.
+
+00:00:29.133 --> 00:00:31.800
+Change the copy
+A copy is only useful once it differs from the original.
+
+00:00:31.800 --> 00:00:34.467
+1. Double-click the ANGLE cell of Crown Main (2).
+2. Type 30 and press Enter.
+
+00:00:34.467 --> 00:00:45.633
+Look for: Crown Main (2) reads 30.00; Crown Main still reads 34.50.
+
+00:00:45.633 --> 00:00:49.633
+Take a copy back
+A duplicate is one Undo step.
+
+00:00:49.633 --> 00:01:07.000
+1. Press Ctrl+Z twice to take back the angle and then the copy.
+2. Press Ctrl+Y twice to put them back.

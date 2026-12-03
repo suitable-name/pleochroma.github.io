@@ -1016,3 +1016,342 @@ table.downloads td:first-child {
   color: var(--ink-2);
   overflow-wrap: anywhere;
 }
+
+/* -----------------------------------------------------------------------
+ * User manual (manual/*.html): chapter pages with an "All chapters" switcher,
+ * numbered sections, note boxes, figures, previous/next cards, and the index
+ * with a picture card per chapter plus search. Tokens only.
+ * --------------------------------------------------------------------- */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+.crumbs {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--ink-2);
+  margin: 0 0 0.6rem 0;
+}
+
+.manual-chapters {
+  margin: 1.25rem 0 0 0;
+  border: 1px solid var(--rule);
+  background: var(--paper-2);
+}
+.manual-chapters > summary {
+  cursor: pointer;
+  padding: 0.55rem 0.9rem;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.ch-parts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+  gap: 1rem 1.5rem;
+  padding: 0.25rem 0.9rem 1rem 0.9rem;
+}
+.ch-part-name {
+  margin: 0 0 0.3rem 0;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+.ch-part ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.ch-part li {
+  margin: 0;
+  padding: 0.15rem 0;
+  font-size: 0.9rem;
+  line-height: 1.35;
+}
+.ch-part a {
+  text-decoration: none;
+}
+.ch-part a[aria-current="page"] {
+  color: var(--accent);
+  font-weight: 600;
+}
+.ch-num {
+  display: inline-block;
+  min-width: 1.8rem;
+  font-family: var(--font-mono);
+  color: var(--ink-2);
+}
+
+.manual-main section > h3,
+.manual-main section > h4 {
+  scroll-margin-top: 1rem;
+}
+.manual-main h2 {
+  scroll-margin-top: 1rem;
+}
+.manual-main h4 {
+  font-size: 1rem;
+  margin: 1.4rem 0 0.5rem 0;
+  color: var(--ink);
+}
+a.anchor {
+  margin-left: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  color: var(--ink-2);
+  text-decoration: none;
+  opacity: 0;
+}
+h3:hover > a.anchor,
+h4:hover > a.anchor,
+a.anchor:focus-visible {
+  opacity: 1;
+}
+.manual-main .chapter-intro {
+  margin-top: 0.5rem;
+}
+.manual-main table.fit {
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+.manual-main table.fit th,
+.manual-main table.fit td {
+  vertical-align: top;
+}
+.manual-main li > p {
+  margin-bottom: 0.5rem;
+}
+.manual-main kbd {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  border-bottom-width: 2px;
+  padding: 0.05em 0.4em;
+  border-radius: 2px;
+}
+
+/* A blockquote in the manual is a note box. */
+aside.note {
+  margin: 1.4rem 0;
+  padding: 0.85rem 1.1rem 0.15rem 1.1rem;
+  background: var(--paper-2);
+  border-left: 3px solid var(--accent);
+}
+aside.note p {
+  font-size: 0.97rem;
+}
+
+.manual-gallery .fig a {
+  padding: 8px;
+}
+
+/* Previous / next chapter. */
+.manual-pn {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin: 3.5rem 0 0 0;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+.manual-pn a.card.pn-next {
+  text-align: right;
+  grid-column: 2;
+}
+.manual-pn .pn-kind {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 0.3rem;
+}
+.manual-pn a.card h3 {
+  margin: 0;
+}
+
+/* Index: picture cards. */
+.chapter-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr));
+  gap: 1.1rem;
+  margin: 1.25rem 0 0 0;
+}
+a.chapter-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  color: var(--ink);
+  text-decoration: none;
+  overflow: hidden;
+}
+a.chapter-card:hover {
+  border-color: var(--accent);
+}
+a.chapter-card img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: var(--figure-frame);
+  border-bottom: 1px solid var(--rule);
+}
+.cc-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0.8rem 0.95rem 1rem 0.95rem;
+}
+.cc-num {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.cc-title {
+  font-size: 1.02rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.cc-sum {
+  font-size: 0.88rem;
+  color: var(--ink-2);
+  line-height: 1.45;
+}
+
+/* Index: search. */
+.manual-search {
+  margin: 1.5rem 0 0 0;
+}
+.manual-search input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font: inherit;
+  color: var(--ink);
+  background: var(--paper-2);
+  border: 1px solid var(--rule);
+  border-radius: 0;
+}
+.manual-search input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: 0;
+}
+.manual-results {
+  list-style: none;
+  margin: 0.5rem 0 0 0;
+  padding: 0;
+  border: 1px solid var(--rule);
+  background: var(--paper-2);
+}
+.manual-results li {
+  margin: 0;
+  border-bottom: 1px solid var(--rule);
+}
+.manual-results li:last-child {
+  border-bottom: none;
+}
+.manual-results a {
+  display: block;
+  padding: 0.6rem 1rem;
+  text-decoration: none;
+}
+.manual-results a:hover {
+  background: var(--paper);
+}
+.manual-results .r-where {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+.manual-results .r-title {
+  font-weight: 600;
+}
+.manual-results .r-snip {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--ink-2);
+}
+.manual-results mark {
+  background: none;
+  color: var(--accent);
+}
+
+@media (max-width: 720px) {
+  .manual-pn {
+    grid-template-columns: 1fr;
+  }
+  .manual-pn a.card.pn-next {
+    grid-column: 1;
+  }
+  .manual-gallery {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* -----------------------------------------------------------------------
+ * Video tutorials: the video block at the end of a manual section and the
+ * page of every video (videos/index.html). Both are written by
+ * scripts/build_manual.py. Tokens only.
+ * --------------------------------------------------------------------- */
+.manual-videos {
+  margin: 1.5rem 0;
+  padding: 1rem;
+  border: 1px solid var(--rule);
+  background: var(--paper-2);
+}
+.manual-videos-head {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+  margin: 0 0 0.75rem 0;
+}
+.video-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.25rem;
+}
+/* In a manual section a single video takes the whole column. */
+.manual-videos .video-grid {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+.video-card {
+  margin: 0;
+  min-width: 0;
+}
+.video-card .video-frame {
+  padding: 8px;
+}
+.video-card figcaption,
+.video-card .video-meta {
+  font-size: 0.9rem;
+  line-height: 1.45;
+  color: var(--ink-2);
+  margin: 0.5rem 0 0 0;
+}
+.video-card figcaption strong {
+  color: var(--ink);
+}
+.video-card h3 {
+  font-size: 1rem;
+  margin: 0.6rem 0 0.1rem 0;
+}
+.video-index .video-card {
+  scroll-margin-top: 5rem;
+}

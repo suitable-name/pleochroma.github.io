@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 9: Rendering and Export — Pleochroma user manual</title>
+<meta name="description" content="Still images, lighting, stone effects and how local and remote computation hand off.">
+<!-- seo:start -->
+<link rel="canonical" href="https://pleochroma.com/manual/09-rendering-and-export.html">
+<meta name="theme-color" content="#16171a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pleochroma">
+<meta property="og:title" content="Chapter 9: Rendering and Export — Pleochroma user manual">
+<meta property="og:description" content="Still images, lighting, stone effects and how local and remote computation hand off.">
+<meta property="og:url" content="https://pleochroma.com/manual/09-rendering-and-export.html">
+<meta property="og:image" content="https://pleochroma.com/assets/images/fig_fvs_hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="manual">
+<header class="masthead">
+  <div class="container">
+    <a href="../" class="brand"><img src="../assets/images/icon.png" width="256" height="256" alt="">Pleochroma</a>
+    <nav>
+      <a href="../">Overview</a>
+      <a href="../physics.html">Physics</a>
+      <a href="../editor.html">Studio &amp; CAD</a>
+      <a href="../web.html">Web app</a>
+      <a href="../mobile.html">Mobile app</a>
+      <a href="../materials.html">Materials</a>
+      <a href="../designs.html">Designs</a>
+      <a href="../comparison.html">Comparison</a>
+      <a href="../distributed.html">Distributed</a>
+      <a href="../gallery.html">Figures</a>
+      <a href="../project.html">Project</a>
+    </nav>
+    <a href="https://github.com/suitable-name/pleochroma" class="gh-link">GitHub</a>
+  </div>
+</header>
+
+<main class="container manual-main">
+  <div class="page-head">
+    <p class="crumbs"><a href="index.html">User manual</a> › Render and look</p>
+    <span class="tag">Chapter 9</span>
+    <h1>Rendering and Export</h1>
+    <p class="subtitle">Still images, lighting, stone effects and how local and remote computation hand off.</p>
+    <details class="manual-chapters"><summary>All chapters</summary><div class="ch-parts"><div class="ch-part"><p class="ch-part-name">Start here</p><ul><li><a href="01-getting-started.html"><span class="ch-num">1</span>Getting Started</a></li><li><a href="02-catalogue-and-viewing.html"><span class="ch-num">2</span>Browsing the Catalog and Viewing a Design</a></li><li><a href="22-tutorials.html"><span class="ch-num">22</span>Tutorials and the Welcome Tour</a></li><li><a href="17-preferences-and-accessibility.html"><span class="ch-num">17</span>Preferences and Accessibility</a></li><li><a href="19-command-palette-and-keyboard.html"><span class="ch-num">19</span>The Command Palette and the Keyboard</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Design</p><ul><li><a href="03-loading-and-tier-list.html"><span class="ch-num">3</span>Loading a Design and the Tier List</a></li><li><a href="04-editing-tiers.html"><span class="ch-num">4</span>Editing Tiers</a></li><li><a href="07-new-design-worked-example.html"><span class="ch-num">7</span>A New Design from Scratch: A Worked Example</a></li><li><a href="16-concave-tiers.html"><span class="ch-num">16</span>Concave Tiers</a></li><li><a href="13-solid-inspection-view.html"><span class="ch-num">13</span>The Solid Inspection View</a></li><li><a href="18-history-and-variants.html"><span class="ch-num">18</span>History and Variants</a></li><li><a href="20-cutting-mode.html"><span class="ch-num">20</span>Cutting Mode</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Solve and improve</p><ul><li><a href="05-solving.html"><span class="ch-num">5</span>Solving</a></li><li><a href="08-deep-solve-optimize-adopt.html"><span class="ch-num">8</span>Deep Solve, Optimize, Adopt and Apply</a></li><li><a href="31-design-paths.html"><span class="ch-num">31</span>Design Paths</a></li><li><a href="06-materials-and-refractive-index.html"><span class="ch-num">6</span>Adapting a Design for Another Material</a></li><li><a href="14-retarget-snapshot-compare-tilt-curves.html"><span class="ch-num">14</span>Retarget, Baseline, Compare and Tilt Curves</a></li><li><a href="21-angle-sweeps.html"><span class="ch-num">21</span>Angle Sweeps</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Render and look</p><ul><li><a href="09-rendering-and-export.html" aria-current="page"><span class="ch-num">9</span>Rendering and Export</a></li><li><a href="23-render-jobs.html"><span class="ch-num">23</span>Render Jobs</a></li><li><a href="10-remote-worker-setup.html"><span class="ch-num">10</span>Remote Worker Setup</a></li><li><a href="30-the-coordinator-window.html"><span class="ch-num">30</span>The Coordinator Window</a></li><li><a href="25-crystal-axis.html"><span class="ch-num">25</span>Crystal Axis</a></li><li><a href="26-surface-finish.html"><span class="ch-num">26</span>Surface Finish</a></li><li><a href="27-inclusions-and-silk.html"><span class="ch-num">27</span>Inclusions and Silk</a></li><li><a href="28-play-of-color-and-schiller.html"><span class="ch-num">28</span>Play-of-Color and Schiller</a></li><li><a href="29-custom-materials-and-color-patterns.html"><span class="ch-num">29</span>Custom Materials and Color Patterns</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Plan the rough</p><ul><li><a href="15-planning-a-rough.html"><span class="ch-num">15</span>Planning a Rough</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Files and help</p><ul><li><a href="11-saving-and-file-formats.html"><span class="ch-num">11</span>Saving and File Formats</a></li><li><a href="12-troubleshooting-and-limitations.html"><span class="ch-num">12</span>Troubleshooting and Limitations</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Appendices</p><ul><li><a href="appendix-a-glossary.html"><span class="ch-num">A</span>Appendix A: Glossary</a></li><li><a href="appendix-b-keyboard-shortcuts.html"><span class="ch-num">B</span>Appendix B: Keyboard Shortcuts</a></li><li><a href="appendix-c-render-materials.html"><span class="ch-num">C</span>Appendix C: Built-in Render Materials</a></li></ul></div></div></details>
+  </div>
+  <section id="what-you-will-do">
+    <h2><span class="sec-num">9.1</span> What You Will Do</h2>
+<p>This chapter covers exporting a still image of the rendered stone: sizes,
+sample counts, filename templates, choosing local or remote computation,
+and what the app's &quot;preview then handoff&quot; behaviour means while you work.</p>
+
+  </section>
+  <section id="opening-the-export-dialog">
+    <h2><span class="sec-num">9.2</span> Opening the Export Dialog</h2>
+<h3 id="choose-the-renderer">Choose The Renderer<a class="anchor" href="#choose-the-renderer" aria-label="Link to this section">#</a></h3>
+<p>The picture of the Design place offers <strong>Path-Traced</strong> and <strong>Ray-Traced</strong> (and the flat
+<strong>Solid</strong> view). Path-Traced is the
+spectral model and accumulates samples. Ray-Traced is a deterministic RGB approximation:
+one d-line refractive index, or three indices with <strong>Fire</strong>, with <strong>Anti-Aliasing</strong> set to
+Off, 4×, 8× or 16×. The first tap is visible before the remaining taps finish. No denoiser
+is used for Ray-Traced.</p>
+<p>The export dialog has its own <strong>Renderer</strong> choice. Ray-Traced exports use AA taps and
+Fire in place of the Path-Traced sample count. Local CPU, supported GPU and protocol-44
+remote computation honor that choice; the engine and options are frozen in queued jobs.
+Changing engines starts a new accumulation, so spectral samples never mix with AA taps.</p>
+<p>Ray-Traced approximates frost, omits polarization, birefringent doubling,
+inclusion haze, zoning, edge rounding, oriented inclusions, surface finish, abraded edges and play-of-color, and drops paths beyond the bounce
+cap. Its body color follows the material's absorption spectrum in 10 nm bands over each
+light path's full length inside the stone, so a colored stone deepens with depth as it
+does in Path-Traced; the ordinary and extraordinary rays share the light evenly instead of
+being traced as two polarized rays. Optical metrics, tilt curves and diagnostics
+keep their own analytic model; choosing Ray-Traced does not change their calculation.
+The sampling, convergence and denoise descriptions below refer to Path-Traced.</p>
+<p><strong>Color Patterns</strong> (Chapter 29), the zones of different colors in a custom material,
+render in the Path-Traced views only: Path-Traced, Solid + Path-Traced (Solid selected over the
+Path-Traced view), render jobs and remote workers that support zoning. Ray-Traced
+shows the material's base color.</p>
+<p>From the picture (Chapter 2), choose <strong>Export</strong>, then <strong>Picture…</strong>; the dialog
+<strong>Export High-Resolution Render</strong> opens. (The <strong>Export</strong> menu of the picture
+also holds <strong>Tilt Video…</strong>, <strong>Cutting Sheet (PDF)…</strong> and <strong>Render Jobs…</strong>, which
+start what <strong>Files &amp; Downloads</strong> and the File menu start; the Cutting Sheet entry
+works while the editor's design is on the picture. While an export runs, the button
+reads &quot;Exporting...&quot; and shows the export's progress window again.) The dialog has these sections.</p>
+<figure class="fig fig-portrait" style="--fig-max: 452px">
+  <a href="../assets/images/fig_export_dialog.png"><img src="../assets/images/fig_export_dialog.png" width="840" height="1902" loading="lazy" alt="The Export dialog set to 4K, Rec.2020, Emerald, Local Only."></a>
+  <figcaption>Fig. 9.1 — The Export dialog set to 4K, Rec.2020, Emerald, Local Only.</figcaption>
+</figure>
+<p><strong>Remembered settings.</strong> The dialog opens with the settings of your last export: the
+output size, sample count, bounces, color space, compute choice and transfer. Starting
+an export, adding it to the queue or just closing the dialog remembers the values, so the
+next dialog starts there, also after the program was closed. These are the <em>output defaults</em> of the side panel's <strong>Render &amp;
+Output</strong> tab, which lists them (Chapter 2); the dialog's own controls are per-export
+overrides on top of them. The Tilt Video export keeps its own set the same way, including
+the angles, step, frame rate, axes and its other switches (Chapter 14).</p>
+<p><strong>Which material.</strong> A line near the top of the dialog names the material the export
+will use. It is the design's material, unless you are previewing another one (Chapter 6,
+&quot;Preview As...&quot;), in which case the amber <strong>Previewing</strong> badge appears there too and the
+export uses the preview material. Press <strong>Back to Design</strong> in the badge to export the
+design's own.</p>
+<h3 id="stone-shadow">Stone Shadow<a class="anchor" href="#stone-shadow" aria-label="Link to this section">#</a></h3>
+<p>&quot;Stone Shadow&quot; follows the scene's lighting into still exports and saved-lighting
+fan-outs. Before tracing, &quot;Computing the stone shadow…&quot; reports the Final quality
+precompute, which can be canceled. The remote worker builds the same map locally;
+no map bytes cross the connection. The path cache reports in every build that it
+cannot serve the stone shadow and uses ordinary tracing; beam tracing does the same,
+but only in a build with the <code>beam</code> feature. Spectral GPU rendering uses
+the megakernel when supported and otherwise falls back to CPU. Tilt views never show
+the stone shadow; a tilt video draws it only when its <strong>Stone Shadow</strong> switch is on
+(Chapter 14).</p>
+<h3 id="tray-reflection">Tray Reflection<a class="anchor" href="#tray-reflection" aria-label="Link to this section">#</a></h3>
+<p>&quot;Tray Reflection&quot; turns the tray under the stone into a glossy surface. Its slider runs from
+0 % (off, the default) to 100 %, and the value is the surface's reflectance looking straight
+at it. About 4 % looks like black acrylic or glass: with the Black backdrop it gives the
+classic jewelry-photo look. 100 % is a mirror. The more glancing the view, the more the
+surface reflects, as a real glossy surface does. What it does not reflect is the ordinary
+tray, the matte paper, including the Stone Shadow when that is on.</p>
+<p>The reflection is traced for real. The stone appears mirrored in the surface, and light
+reaches the pavilion from below. The surface is perfectly smooth, unpolarized and endless,
+like the tray itself, and it lies where the Stone Shadow's tray lies, at the culet. The
+shadow map does not include the mirror's own reflected light, and Ray-Traced facets with a
+frosted finish do not see it.</p>
+<p>It has the Stone Shadow's scope: a studio light with a backdrop. With an HDR map, As Lit or
+&quot;Contrast view (ASET-style)&quot; the row is dimmed and shows the Stone Shadow row's notes
+(&quot;(not used with an HDR map)&quot;, &quot;(needs a backdrop)&quot;, &quot;(not used with this light)&quot;); a stone
+that is not closed gives &quot;Tray reflection needs a closed, nondegenerate stone.&quot; It works together with the Stone Shadow, and both can be on.
+It follows the scene's lighting into still exports and saved-lighting fan-outs, and the
+remote worker builds the mirror itself from one number. Because the reflected paths
+cannot be kept, the path cache reports &quot;Path cache off: the tray reflection needs paths
+the cache does not keep.&quot; and beam tracing (in a build with the <code>beam</code> feature) reports
+&quot;Beam tracing off: the tray reflection is traced without beams.&quot;; both use ordinary tracing.
+Spectral GPU rendering uses the graphics card when it can run the reflection and otherwise
+says &quot;Tray reflection is traced on the CPU on this graphics card.&quot;; Ray-Traced GPU rendering
+always shows it. Tilt views
+do not show the reflection (&quot;Tilt views don't show the tray reflection.&quot;); a tilt video draws
+it only when its <strong>Tray Reflection</strong> switch is on (Chapter 14). A still with the
+reflection on is saved as a format 4 render job (format 5 when the stone has color zones, format 6 with a
+turned HDR map, format 7 with the stone moved within the picture, format 8 with a Stone Pose; Chapter 23).</p>
+<h3 id="stone-pose">Stone Pose<a class="anchor" href="#stone-pose" aria-label="Link to this section">#</a></h3>
+<p>An export, an extra preset image and a queued job draw the stone in the <strong>Stone Pose</strong> the
+picture shows (Chapter 2): the same tilt, turn and spin, with the shadow and the
+mirror image that go with it. This holds when the export is started from the picture's
+Export menu or the Tiers tab, so a posed export matches the picture beside it. When the stone is posed, the dialog
+shows the line &quot;Stone Pose: tilt 75°, turn 20°, spin 0°&quot; (with the actual angles), and a queued
+job's row in the render queue carries the same line. A job keeps its pose as <code>stone_pose</code> and is
+saved as a format 8 render job, so an older program refuses it instead of drawing the stone as
+designed (Chapter 23). A remote worker draws the same pose. Tilt videos always show the stone as
+designed, and an export with <strong>Include Optical Diagnostics</strong> is refused while the stone is
+posed (below).</p>
+<h3 id="output-location">Output Location<a class="anchor" href="#output-location" aria-label="Link to this section">#</a></h3>
+<p>A read-only field shows the folder your image will be saved to (or
+&quot;Chosen on first export...&quot; if you have never exported before), with a
+<strong>Change...</strong> button that opens a normal folder picker. The app only asks
+once; after that it remembers your choice.</p>
+<p>Below it, a <strong>Filename Template</strong> field lets you build the exported file's
+name out of placeholders. Typing any of the following into the field
+inserts that piece of information at that spot:</p>
+<div class="code-block">
+  <div class="code-block-head"><span>text</span><button class="copy-btn">Copy</button></div>
+  <pre><code>{design} {designer} {shape} {material} {ri} {width} {height} {spp}
+{bounces} {colorspace} {preset} {lighting} {yaw} {pitch} {distance}
+{exposure} {date} {time} {timestamp}</code></pre>
+</div>
+<p>The default template is <code>gem_export_{material}_{width}x{height}_{spp}spp_{timestamp}</code>.
+<code>.png</code> is added automatically if you don't type it yourself, and if a file
+of that name already exists, the app adds <code>(2)</code>, <code>(3)</code>, and so on rather
+than overwriting anything.</p>
+<h3 id="output-size">Output Size<a class="anchor" href="#output-size" aria-label="Link to this section">#</a></h3>
+<p>Choose <strong>1080p</strong>, <strong>4K</strong>, or <strong>Custom</strong> (16–8192 pixels per side, entered
+directly).</p>
+<h3 id="color-space">Color Space<a class="anchor" href="#color-space" aria-label="Link to this section">#</a></h3>
+<p>Choose <strong>sRGB</strong> (the default, and what almost every viewer expects),
+<strong>Display P3</strong>, or <strong>Rec.2020</strong>. The latter two are wider-gamut options and
+carry an embedded color profile, so a viewer that understands it displays
+the extra color range correctly rather than looking washed out or overly
+saturated.</p>
+<h3 id="compute">Compute<a class="anchor" href="#compute" aria-label="Link to this section">#</a></h3>
+<p>Choose <strong>Local Only</strong>, <strong>Remote Only</strong>, or <strong>Local + Remote</strong>. If a usable
+remote (coordinator) is already configured and reachable, <strong>Local + Remote</strong>
+is selected for you by default; otherwise the remote options are shown
+grayed out with the reason underneath (see Chapter 10 for what those
+reasons mean and how to fix them).</p>
+<h3 id="transfer">Transfer<a class="anchor" href="#transfer" aria-label="Link to this section">#</a></h3>
+<p>Shown once the remote is available and Compute includes it: <strong>Full Data</strong>
+(the remote's raw samples are merged with your own) or <strong>Final Picture
+Only</strong> (the remote renders and tone-maps the whole image and sends one
+finished PNG — much less data than Full Data). With <strong>Compute: Local +
+Remote</strong>, your own CPU/GPU is not left idle even on Final Picture Only: a
+toggle in the Render &amp; Output tab's Compute section, &quot;Final-Picture Exports: This Machine Renders a Share Too&quot;
+(on by default), traces a share of the samples locally and uploads it for
+the coordinator to fold in before tone-mapping — turn it off if you'd
+rather this machine sit out the export. The starting choice for Transfer
+itself is the remote's own default (&quot;Export Transfer (Default)&quot; in the
+Remote Coordinator form); see Chapter 10, &quot;Transfer: Full Data or Final
+Picture&quot;. The tilt video's export section has the same row.</p>
+<p>With <strong>Full Data</strong>, the export does not hand the remote its whole share in one
+go. It cuts the samples into requests and sizes each from the speed the
+remote has shown so far: about 22 seconds of work per request for a single
+worker, and up to about 90 seconds for a coordinator, which splits every
+request across its own renderer and its joined workers and keeps them all
+busy (one request never carries more than 65,536 samples, so a very fast
+remote simply gets full-size requests back to back). The first request is a
+short timing probe. For a coordinator the speed is measured over the whole
+request, connection, upload and result transfer included, so the probe reads
+low and the sizes settle on what the link and the remote really deliver
+within a few requests.</p>
+<h3 id="max-ray-bounces">Max Ray Bounces<a class="anchor" href="#max-ray-bounces" aria-label="Link to this section">#</a></h3>
+<p>The same rung ladder as the live view (4/8/12/24/64/128), for this export only — it
+starts at your last export's choice and is independent of the viewport's bounce
+count. At 64 or 128, a note reminds
+you this is noticeably slower on GPU hardware than on CPU.</p>
+<h3 id="sample-count">Sample Count<a class="anchor" href="#sample-count" aria-label="Link to this section">#</a></h3>
+<p>The <strong>Sample Count (Higher = Slower, Smoother)</strong> slider runs from 8 up to 32768 samples
+per pixel; each step doubles the count (and the time). Higher counts mean a
+smoother, less noisy image at the cost of render time. At the very top of
+the range (16384/32768), the app warns this &quot;can take hours, especially at
+large output sizes.&quot;</p>
+<h3 id="adaptive-sampling">Adaptive Sampling<a class="anchor" href="#adaptive-sampling" aria-label="Link to this section">#</a></h3>
+<p>Adaptive sampling is an optional build feature (<code>adaptive-sampling</code>) and is not in the
+standard build. To get it, build the app with <code>cargo build -p pleochroma-cut --features adaptive-sampling</code>; the command line and the worker have the same feature (<code>-p pleochroma-cli --features adaptive-sampling</code>, <code>-p pleochroma-worker --features adaptive-sampling</code>), and the
+<code>beam</code> feature includes it. In the standard build the Adaptive Sampling box is not shown, in
+the export dialog and in the tilt video section, and neither is the <strong>Adaptive Sampling in the
+Viewport</strong> switch in Preferences (Chapter 17). Saved choices are kept and written back
+unchanged. A render job that asks for adaptive sampling still loads and renders in the
+standard build, at its own samples per pixel. Its progress note says &quot;Adaptive sampling off:
+this build has no adaptive sampling.&quot; On the command line, <code>--adaptive</code>, <code>--target-noise</code>,
+<code>--min-spp</code>, <code>--noise-metric</code> and <code>--gpu-convergence</code> are unknown flags without the feature.
+A worker or coordinator of the standard build refuses an adaptive pass as an unsupported
+request (Chapter 10). The rest of this section describes a build with the <code>adaptive-sampling</code>
+feature.</p>
+<p>Under the slider, the <strong>Adaptive Sampling</strong> check box saves time on a picture where some
+parts are clean long before others. Adaptive sampling stops each part of the picture once
+it is clean enough; the samples setting becomes the most any part gets. A flat background
+or a calm facet stops early, while a sparkling facet keeps going up to the full count. The
+dialog's hint says it in one line: &quot;The samples setting becomes the maximum.&quot;</p>
+<p>With the box ticked, a <strong>Target Noise</strong> list appears with three choices:</p>
+<ul>
+<li><strong>Fine</strong> stops a part only when it is very clean. It saves the least time.</li>
+<li><strong>Standard</strong> is the choice for most pictures, and the one the dialog starts with.</li>
+<li><strong>Draft</strong> stops sooner. It is quick, and a little grainier.</li>
+</ul>
+<p>Some parts always get a minimum number of samples before they may stop, so a small sample
+count leaves little to save. The box and the list are remembered like the other export
+settings: the dialog opens with your last choice, and <strong>Add to Queue</strong> saves the choice in
+the job.</p>
+<p>Adaptive sampling is for the Path-Traced renderer. With Ray-Traced selected the box is
+grayed out and says &quot;Adaptive sampling is for the path tracer.&quot; A picture drawn with it
+renders on this computer only for now, so choose <strong>Local Only</strong> under Compute.
+When it finishes, a short message tells how many samples it saved.</p>
+<h3 id="exit-collection">Exit Collection<a class="anchor" href="#exit-collection" aria-label="Link to this section">#</a></h3>
+<p>The app renders a stone with exit collection. Instead of following each sample down one
+randomly chosen branch at every surface, it gathers the light of the paths that leave the
+stone, so the same number of samples gives a cleaner picture. With a fixed number of samples
+a render takes somewhat longer per sample, and the picture is much cleaner. There is nothing
+to switch on or off, and the remote workers use it too (Chapter 10).</p>
+<p>Some frames fall back to the classic estimator, which picks one branch at random at each
+surface. The app does this by itself, for that frame only, where exit collection does not
+apply: with an HDR map as the light, with Daylight + Sun, for a stone with tools, for a
+rough or ground surface, and with Tray Reflection. These frames look as they did before and
+are noisier at the same samples.</p>
+<h3 id="path-cache">Path Cache<a class="anchor" href="#path-cache" aria-label="Link to this section">#</a></h3>
+<p>The path cache and beam tracing are off while the app renders with exit collection, because
+exit collection does not use them. The <strong>Path Cache</strong> controls (and, in a build with the
+<code>beam</code> feature, the export's <strong>Beam Tracing</strong> controls) are shown only when the path cache can
+be used; otherwise they are not shown. A job that asks for the cache, for example a queued job
+or a command-line run, is drawn without it and says &quot;Path cache off: exit
+collection, the default estimator, does not use it.&quot; (in a build with the <code>beam</code> feature,
+beams say the same). The rest of this section describes the cache with the classic (branching)
+estimator.</p>
+<p>Below Adaptive Sampling, the <strong>Path Cache</strong> check box is a quick preview for trying lights
+on a view you keep. Every ray that enters the stone follows the same path of reflections and
+refractions however the room is lit, so the app can work that path out once, keep it, and
+shade the stone from it. The dialog's hint says it in one line: &quot;A preview for re-lighting a
+kept view: facet edges are approximate. Used only when the cache is kept; uses memory and
+disk space.&quot; Working the paths out takes longer than drawing the picture once without them,
+so the cache pays only when the same view is drawn again. It stores the paths at a few fixed
+points in each pixel, so facet edges and small glints come out a little too sharp. Use it to
+compare lightings, and draw the picture you keep without it.</p>
+<p>The cache is used only together with <strong>Keep for Re-Renders</strong>. With <strong>Path Cache</strong> ticked and
+<strong>Keep for Re-Renders</strong> off, the picture is drawn as without the cache, and a line under the
+progress bar says &quot;Path cache: not used, it only pays when the cache is kept and the view is
+rendered again (tick the keep box under Path Cache, or pass --persist-cache)&quot;.</p>
+<p>Before it starts, the app estimates how large the cache will be and tells you under the
+progress bar, for example &quot;Path cache: about 11 GB, in system RAM&quot;. When part of
+the stone's light takes paths the cache does not keep, the line also says how often a sample
+traces such a path again, for example &quot;Path cache: about 1.2 GB, 31.0 % of samples traced
+again, in video memory&quot;. It keeps the cache in
+video memory when it fits, else in system memory, and if it fits in neither, the picture
+is drawn without it and the same line says why. The cache is used only where it can be
+right: it is left off, with a message that names the reason, for a stone that scatters
+light (opal, moonstone, a hazy body, oriented inclusions), for frosted facets and for a
+stone with a concave tier.</p>
+<p>With the box ticked, <strong>Keep for Re-Renders</strong> writes the cache to disk when the picture
+is done. Rendering the same stone again, at the same size and from the same side, then
+starts from the kept cache, and you can change the lighting and the exposure freely, as
+they are not part of it. Changing the design, the material, the crystal axis, the
+view or the size makes a new cache. Kept caches live in the cache folder that
+<strong>Preferences</strong> shows (Chapter 17), which is also where you clear them. The box and
+<strong>Keep for Re-Renders</strong> are remembered like the other export settings, and <strong>Add to
+Queue</strong> saves them in the job.</p>
+<p>The path cache is for the Path-Traced renderer. With Ray-Traced selected the box is
+grayed out and says &quot;The path cache is for the path tracer.&quot; It combines with Adaptive
+Sampling.</p>
+<h3 id="beam-tracing-faceted-stones">Beam Tracing (Faceted Stones)<a class="anchor" href="#beam-tracing-faceted-stones" aria-label="Link to this section">#</a></h3>
+<p>Beam tracing is retired. It stays in the code as an optional build feature and is not in
+the standard build. To get it, build the app with <code>cargo build -p pleochroma-cut --features beam</code>; the command line and the worker have the same feature (<code>-p pleochroma-cli --features beam</code>, <code>-p pleochroma-worker --features beam</code>). Every beam setting is off by
+default. In the standard build the Beam Tracing boxes are not shown, in the export dialog
+and in the tilt video section, and neither are the two beam switches in Preferences
+(Chapter 17). A render job that asks for beams still loads and renders in
+the standard build, without beams. Its progress note says &quot;Beam tracing off: this build has
+no beam tracer.&quot; A job that also asks for the path cache and keeps it uses the cache. The rest
+of this section describes a build with the <code>beam</code> feature.</p>
+<p>Next to the Path Cache, the <strong>Beam Tracing (Faceted Stones)</strong> check box draws the stone
+in a different way. Instead of firing many single rays, the app follows the light
+through the stone as whole beams: a beam enters a facet, splits where it meets the
+next facets, and carries on until it leaves the stone. Everything a beam covers is
+worked out in one go, so a faceted stone settles much faster than ray by ray. The dialog's
+hint says it in one line: &quot;Follows the light through a faceted stone as beams, so the
+stone settles much faster. The picture matches the path-traced one.&quot; It does match: the
+result equals the path-traced picture within its noise, only with far less noise on the
+stone for the same time. The rest of the picture, the background and anything the beams
+leave out, is finished with the usual samples, so the <strong>Samples per Pixel</strong> setting still
+applies.</p>
+<p>Beams apply where the stone is a plain faceted solid: a convex stone with flat, polished
+facets and sharp edges. The app leaves them off, and draws the stone as it would without
+the box, when the material rounds its edges, when the stone has tools or concave tiers,
+when it scatters light (opal, moonstone, a hazy body) or has oriented inclusions, when its
+facets are frosted or its polish is rough, or when the camera has depth of field. When
+that happens a line under the progress bar names the reason, for example &quot;Beam tracing
+off: the material rounds its edges&quot;. When beams are used, the same line reports them, for
+example &quot;Beams: 142318 leaves, 0.8 % residual&quot;, which says how many pieces of the stone were
+drawn from beams and how small a share was left to ordinary samples. Every built-in
+material has sharp edges, so beams are available with all of them.</p>
+<p>The reasons the line can give, word for word: &quot;Beam tracing off: the material scatters
+light&quot;, &quot;...the stone has oriented inclusions&quot;, &quot;...the material has a play-of-color look&quot;,
+&quot;...the stone has frosted facets&quot;, &quot;...the polish has roughness&quot;, &quot;...the stone has abraded
+edges&quot;, &quot;...the stone has concave tiers&quot;, &quot;...the stone is concave&quot;, &quot;...the camera has
+depth of field&quot;, &quot;...the material rounds its edges&quot;, &quot;...the facets do not close the stone&quot;
+and, for a build without the beam tracer, &quot;...this build has no beam tracer&quot;. Some lightings
+and effects make the stone fall back with no note at all. With Ray-Traced selected the line
+reads &quot;Beam tracing needs the Path-Traced engine&quot;. In every case the picture is the one you
+would get with the box unticked.</p>
+<p>With both <strong>Beam Tracing</strong> and <strong>Path Cache</strong> ticked, the beams draw the stone where they
+apply, a line tells you &quot;Beam tracing renders this stone; the path cache is not used for it&quot;, and a kept path cache still serves
+any stone the beams cannot. If you also asked for the GPU-resident convergence check, the
+line says &quot;Beam tracing checks convergence on the host; GPU-resident convergence is not
+used&quot;. Beam tracing combines with Adaptive Sampling.</p>
+<p>With a remote worker chosen (Chapter 10), the beam tiles of the stone are drawn on the
+workers as well: this computer and each worker render whole tiles, beams and the samples that
+finish them, and the finished tiles are put together in tile order. If a worker is lost, its
+tiles are drawn by the others and a note says so (&quot;The remote worker stopped&quot;). <strong>Final
+Picture Only</strong> transfer is not used for a beam picture: the tiles come back as finished data,
+as they do for Adaptive Sampling. With no worker set up the stone is drawn on this computer
+and the line says &quot;Beam tracing renders on this computer&quot;. Every worker must run the same
+version as the app (Chapter 10).</p>
+<p>Beam tracing is for the Path-Traced renderer. With Ray-Traced selected the box is grayed
+out and says &quot;Beam tracing needs the Path-Traced renderer.&quot; The box is remembered like the
+other export settings, and <strong>Add to Queue</strong> saves it in the job.</p>
+<h4 id="keep-beams-for-re-renders">Keep Beams for Re-Renders<a class="anchor" href="#keep-beams-for-re-renders" aria-label="Link to this section">#</a></h4>
+<p>This box exists only in a build with the <code>beam</code> feature (see the start of this section),
+and it is not shown in the standard build. The standard build never reads kept beams. Kept
+beams share the path cache folder (<code>render_cache</code>, Chapter 11) and its disk limit with the
+kept path caches, so the standard build's limit and <strong>Clear Path Cache</strong> can delete them.</p>
+<p>Once <strong>Beam Tracing</strong> is ticked, a second box appears under it, <strong>Keep Beams for
+Re-Renders</strong>. The beams of a stone do not depend on the lighting, only on the stone, its
+material and its pose. With the box ticked, the app saves them to the path cache folder
+(Chapter 11) when the picture is done. Drawing the same view again, even with other
+lighting, another exposure or another saved lighting from <strong>Also Render With Saved
+Lighting</strong>, then starts from the saved beams instead of working them out again, and the
+picture is the same as a fresh one. Moving the stone, changing the design or the material,
+or changing the beam settings makes a new set of beams. Saved beams share the folder and the
+<strong>Path Cache Disk Limit</strong> of Preferences (Chapter 17) with the kept path caches, and the
+oldest are deleted first when the limit is reached; a damaged file is simply drawn again.
+When a picture starts from saved beams, the line under the progress bar ends with &quot;Loaded from
+the kept beams.&quot; Saved beams are kept and used on this computer: with a remote worker chosen,
+the line says &quot;Keeping the beams renders on this computer.&quot; A stone that cannot use beams saves nothing. If a build of the app cannot store beams, the
+box is grayed out with a note, and the beams stay in memory for the one picture. The box is
+remembered, and <strong>Add to Queue</strong> saves it in the job.</p>
+<p>For a tilt video (Chapter 14) there is no extra box: <strong>Keep Path Cache for This Video</strong>
+also keeps the beams of every frame. Every frame is a new pose, so the frames share no beams.</p>
+<p>The live Ray-Traced view can use the same stored light paths in one other way. With
+<strong>Instant Lighting Changes in the Ray-Traced View</strong> ticked in Preferences (Chapter 17), a
+Ray-Traced view that has stood still and finished keeps the stone's light paths in memory,
+and changing the lighting preset, the light direction or the exposure then re-lights the
+stone at once instead of tracing it again. This is also what makes flicking through the
+lighting presets of one stone instant. The re-lit stone follows the path tracer's
+physics, so it can differ slightly from the Ray-Traced look, and the background is still
+drawn by the Ray-Traced renderer. Exports are not affected: a Ray-Traced export is drawn
+as always, and a path-traced export keeps its own cache as described above.</p>
+<p>The live Ray-Traced view can also draw the stone from beams, but only in a build with the
+<code>beam</code> feature; the two Preferences it needs are not shown in the standard build. With
+<strong>Beam Tracing in Still Views</strong> and <strong>Instant Lighting Changes With Beams</strong> both ticked in
+Preferences (Chapter 17), a
+Ray-Traced view that has stood still and
+finished builds the beams of the stone in the background and then shows the stone from
+them. Changing the lighting preset, the light direction, the exposure, the glare or the head
+shadow keeps the beams and draws the stone again from them under the new lighting as soon as
+the Ray-Traced picture of that lighting is finished. This view mode is a defined image of
+its own: the stone comes from the beams and has no noise, and the background and the stone's
+outline come from the Ray-Traced renderer. The very small share of light the beams leave out
+is left out here too, as the Ray-Traced renderer leaves out what is too faint to count. It is
+not a path-traced picture, so it can differ slightly from the Ray-Traced look and from the
+Path-Traced view. Moving the stone, changing the design, the material or the window size, or
+switching the renderer drops the beams. A stone that cannot use beams (Chapter 9, above) is
+drawn as always, and with the Preference off nothing changes. The beams are kept in memory
+only (up to 4 GB) and never saved. Exports are not affected.</p>
+<p>The Path-Traced view has its own pair of Preferences for the same purpose: <strong>Beam Tracing in
+Still Views</strong> and <strong>Instant Lighting Changes With Beams</strong> (Chapter 17). They too exist only
+in a build with the <code>beam</code> feature.</p>
+<h3 id="also-render-with-saved-lighting">Also Render With Saved Lighting<a class="anchor" href="#also-render-with-saved-lighting" aria-label="Link to this section">#</a></h3>
+<p>If you have saved lighting marked as usable for export (Chapter 2, the Lighting &amp;
+Environment tab's <strong>Saved Lighting</strong> section of the Lighting tab), you can tick any number of them here to render one
+extra image per ticked lighting alongside your current view. Each extra image uses
+that saved lighting's whole look: rig, light direction, exposure, surface glare,
+backdrop (the lit tray under the stone), head shadow and HDR map (a lighting saved without a map renders without one).
+Export time multiplies with how many you select. A lighting that uses an HDR
+environment map is marked &quot;HDR&quot;.</p>
+<h3 id="while-it-renders">While It Renders<a class="anchor" href="#while-it-renders" aria-label="Link to this section">#</a></h3>
+<p>A live thumbnail updates roughly twice a second so you can judge
+composition and how far along the image is — this preview is always shown
+in ordinary sRGB regardless of which color space you chose for the final
+file, so do not judge final color from it. A progress bar and percentage
+track completion; <strong>Cancel Export</strong> stops the job early (files already finished are
+kept). <strong>Run in Background</strong> closes the dialog and leaves the export running: the
+header's export indicator shows its progress, and clicking it opens the dialog again.
+When no export is running the footer offers <strong>Close</strong>, <strong>Add to Queue</strong> and
+<strong>Start Export</strong>.</p>
+<h3 id="add-to-queue">Add to Queue<a class="anchor" href="#add-to-queue" aria-label="Link to this section">#</a></h3>
+<p>Next to <strong>Start Export</strong> sits <strong>Add to Queue</strong>. It does not render anything now.
+It saves your settings and a frozen copy of the stone as a render job, to be
+rendered later, one job at a time, from <strong>File → Render Jobs...</strong>. <strong>Start Export</strong>
+works as before and renders at once.</p>
+<p>With presets ticked, each picture becomes its own job. Jobs are kept in your
+library and can be paused, resumed and exported as a script. See Chapter 23.</p>
+<p>A job you have queued is not final. Change its compute, size, samples, material, file
+name and more later with <strong>Edit...</strong> in the Render Jobs window (Chapter 23), and load
+its view back onto the picture with <strong>Load Job View</strong>. The picture then shows the job's
+view, and the Tiers tab a read-only list with <strong>Back to my view</strong>. The export dialog itself
+never changes a queued job.</p>
+<h3 id="which-stone-is-drawn">Which Stone Is Drawn<a class="anchor" href="#which-stone-is-drawn" aria-label="Link to this section">#</a></h3>
+<p>An export always draws the <strong>finished</strong> gem. The picture's Cut To slider (Chapter 13)
+can show the stone part-way through the cutting, and the traced picture follows it
+(a badge over the picture says so and has a <strong>Show Finished</strong> button), but that is only
+for looking. The high-resolution export, the extra preset images, the tilt video, the
+tilt curves and their hover pictures, and every render done by a remote worker for an
+export all draw the whole design, even while the slider is on an earlier step. The live
+picture, including the part a remote worker traces for it, keeps following the slider.</p>
+<p>An export draws the stone from the live view's camera, framing included: a stone you moved
+within the picture (Chapter 2) keeps its place there, in the tilt video and in a queued job
+too. A picture of another shape keeps the stone's distance from the center, measured in
+picture heights, so in a narrower picture a stone moved far to one side can reach the edge.</p>
+
+  </section>
+  <section id="the-stones-color-in-a-render">
+    <h2><span class="sec-num">9.3</span> The Stone's Color in a Render</h2>
+<p>You can show a stone in another color without making a custom material. The design's own
+color is set in the <strong>Stone</strong> tab's <strong>COLOR</strong> tiles, announced as Body Color (Chapter 6): <strong>Default</strong> (the
+material's own color, Material Default), the color variants of the material and your own saved variants
+(Chapter 6, &quot;Color Variants and Pleochroism&quot;), nine ready-made colors (Clear, Blue, Red,
+Green, Violet, Yellow, Pink, Teal and Amber) for a material that has one color in every
+direction, and the <strong>Custom</strong> tile, which opens the color editor (Chapter 6, Color) so you
+can choose any color, one for each direction of a birefringent crystal. That is always the
+design's own color: one undo step, and the design counts as changed.</p>
+<p>The <strong>Color</strong> control (a pill with a color dot, in the Stone tab) offers the same list. For the design open in the editor, a pick becomes the design's own color; the control
+then shows the variant's own name and swatch (&quot;Rubellite&quot;, &quot;Custom Color&quot;) instead of
+&quot;Material Default&quot;. A pleochroic material lists no generic presets there either, and a stone
+with an old single color on such a material shows a <strong>Legacy</strong> row with the note &quot;Legacy Color:
+No Pleochroism. Pick a variant or a Custom Color to set a color for each direction.&quot; The
+Custom Color row opens the same per-direction editor as the Stone tab, for the design and
+for a view-only color.</p>
+<p>Two situations let you try a color without touching a design. In both, the color is a
+view-only choice:</p>
+<ul>
+<li><strong>While previewing another material</strong> (Chapter 6, &quot;Preview As...&quot;), the <strong>Preview Color</strong>
+control in the Stone tab changes only the picture. <strong>Back to Design</strong> clears it.</li>
+<li><strong>A catalog row you are only browsing.</strong> The Stone tab's <strong>Color</strong> changes this view
+only. The catalog entry is never changed, and the app remembers the choice the next
+time it starts. Pick <strong>Material Default</strong> to clear it.</li>
+</ul>
+<p>Whatever color the view shows is the color everything rendered from it uses: the live
+picture, the metrics beside it, the tilt curves, high-resolution exports (including the
+extra saved-lighting images), the tilt video, and renders done by remote workers. So an
+export always matches the picture you were looking at.</p>
+<p>A few details:</p>
+<ul>
+<li>The control is grayed out for a material that defines its own color (a custom material
+whose color comes from a physical recipe). Its hover note says so. The color is never
+replaced.</li>
+<li>A custom color is matched to the closest color the material model can show, so the
+result can differ a little from the exact color you picked. The button reads
+&quot;Matching...&quot; for a moment while that happens.</li>
+<li>A color is a what-if: the stone keeps its material's refractive index and dispersion,
+and a variant or a per-direction Custom Color keeps the material's pleochroism, one color
+for each direction of the crystal. Only a one-color material (and an old single color, shown
+as &quot;Legacy Color: No Pleochroism&quot; on a pleochroic material) absorbs evenly in every direction.</li>
+<li>A custom color shows as the <strong>Custom</strong> tile of the Stone tab's COLOR section, and choosing the <strong>Default</strong> tile (Material
+Default) puts the material's own color back. Undo brings the custom color back.</li>
+</ul>
+<div class="fig-grid manual-gallery" style="--fig-cols: repeat(2, minmax(0, 1fr))">
+<figure class="fig">
+  <a href="../assets/images/fig_fvs_diamond.jpg"><img src="../assets/images/fig_fvs_diamond.jpg" width="900" height="600" loading="lazy" alt="Diamond."></a>
+  <figcaption>Fig. 9.2 — Diamond.</figcaption>
+</figure>
+<figure class="fig">
+  <a href="../assets/images/fig_fvs_sapphire.jpg"><img src="../assets/images/fig_fvs_sapphire.jpg" width="900" height="600" loading="lazy" alt="Sapphire."></a>
+  <figcaption>Fig. 9.3 — Sapphire.</figcaption>
+</figure>
+</div>
+<div class="fig-grid manual-gallery" style="--fig-cols: repeat(2, minmax(0, 1fr))">
+<figure class="fig">
+  <a href="../assets/images/fig_fvs_emerald.jpg"><img src="../assets/images/fig_fvs_emerald.jpg" width="900" height="600" loading="lazy" alt="Emerald."></a>
+  <figcaption>Fig. 9.4 — Emerald.</figcaption>
+</figure>
+<figure class="fig">
+  <a href="../assets/images/fig_fvs_tanzanite.jpg"><img src="../assets/images/fig_fvs_tanzanite.jpg" width="900" height="600" loading="lazy" alt="Tanzanite."></a>
+  <figcaption>Fig. 9.5 — Tanzanite.</figcaption>
+</figure>
+</div>
+  </section>
+  <section id="stone-effects-and-width-in-a-render">
+    <h2><span class="sec-num">9.4</span> Stone Effects and Width in a Render</h2>
+<p>The stone's width and its four material effects (Inclusion Haze, Crystal Axis,
+Frosted Girdle, Edge Rounding) belong to the design (Chapter 2, the Stone tab). Every
+render uses the open design's values: the live picture, exports, saved-lighting images,
+the tilt video and render jobs. A render job freezes them with the stone, so a queued
+job renders the way the stone looked when you queued it, whatever you change afterwards. The newer effects (Inclusions, Surface Finish, Abraded Edges and Play-of-Color, Chapters 26 to 28) belong to the design in the same way. Your Faceting Machine preference, which gives the scratch direction of a polish (Chapter 17), is frozen into a queued job with the stone.
+A catalog row you are only browsing is drawn with the girdle diameter its design file
+sets (the default width of 7 mm when it sets none) and no effects, unless you set
+view-only effects in the Stone tab. The library's preview thumbnails and tilt curves use
+that same width, and the material the design file names, so a design looks the same in
+its thumbnail, its tilt curves, the detail view and an export (Chapter 2).</p>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/viewing-stone-effects.jpg"><source src="../videos/viewing-stone-effects.mp4" type="video/mp4"><track kind="subtitles" src="../videos/viewing-stone-effects.vtt" srclang="en" label="Lesson steps" default><a href="../videos/viewing-stone-effects.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Stone Effects</strong> · 2:30</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="lighting-that-a-design-remembers">
+    <h2><span class="sec-num">9.5</span> Lighting That a Design Remembers</h2>
+<p>A design can remember the lighting you like for it. The lighting is kept in your
+library on this computer, never in the design file, so copying the file does not
+copy it and saving never changes it.</p>
+<p>To save it, set the lighting up the way you want in the live view, then open the
+<strong>Lighting</strong> tab of the side panel and look under <strong>This Design</strong>
+(<strong>Lighting This Design Opens With</strong>). Press <strong>Use This Lighting for This Design</strong>. This
+saves the lighting rig, the light's position and height, the exposure, the surface
+glare, the head shadow, the backdrop (a lit tray) and, if one is loaded, the HDR environment map. It
+does not save the camera. (Lighting saved by an older version has no head shadow; it
+opens with the default 16° one.) The button is
+grayed out until a design is open (a new design, a file you opened, or a design you
+loaded from the catalog), and the line above it says so.</p>
+<p>Press the button again at any time to replace what is saved. <strong>Forget for This
+Design</strong> removes it and brings your normal lighting back.</p>
+<p>When you open a design that has saved lighting in the editor (Open, Open Recent,
+a click on a catalog design, Load Selected or New), the live view uses it and a note says &quot;Using this design's
+saved lighting.&quot; When you then open a design that has none, the note says &quot;Back to
+your normal lighting.&quot; and the lighting you had before comes back. The saved
+lighting never changes your normal lighting. A catalog row shown view-only
+(Chapter 3) does not apply it.</p>
+<p><strong>Why a view-only row does not apply it.</strong> A row that is on the picture without being
+opened for editing is only a preview. It is drawn under the lighting you have set, not
+under that design's saved lighting, so you can compare designs under one lighting. The
+saved lighting comes back when the design is opened for editing, because that is when
+you are working on it, and it is keyed by that design's id.</p>
+<p>A few details:</p>
+<ul>
+<li>While a design's own lighting is showing, you can still move the light, change
+the exposure or pick another lighting. Those changes last until you open another
+design. Press <strong>Use This Lighting for This Design</strong> to keep them.</li>
+<li>Applying one of your <strong>Saved Lighting</strong> entries counts as choosing your normal
+lighting, so it stays when you open other designs. The design keeps the lighting
+it saved.</li>
+<li>If the saved lighting uses a lighting rig this version of the app does not have,
+the app tells you once and uses your normal lighting. If the saved HDR
+environment map file has moved or cannot be read, the rest of the lighting is
+used, the current environment is kept, and the app tells you why.</li>
+<li>A large HDR map takes a moment to load when the design opens, and when the library
+is busy (an import is running, say) the saved lighting itself can take a moment to
+be read. If you load or clear an HDR map yourself in either moment, your choice
+wins: the saved map does not replace it, and <strong>Use This Lighting for This Design</strong>
+saves the map you chose. The rest of the saved lighting is still applied.</li>
+<li>The saved lighting belongs to the design's id, which Chapter 11 explains. A file
+that has never been saved gets the same id each time you open it, so it finds its
+lighting again.</li>
+</ul>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/viewing-design-lighting.jpg"><source src="../videos/viewing-design-lighting.mp4" type="video/mp4"><track kind="subtitles" src="../videos/viewing-design-lighting.vtt" srclang="en" label="Lesson steps" default><a href="../videos/viewing-design-lighting.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Lighting for This Design</strong> · 1:16</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="custom-materials-on-a-remote-worker">
+    <h2><span class="sec-num">9.6</span> Custom Materials on a Remote Worker</h2>
+<p>A remote worker receives the whole material with every request, not just its name. For
+a custom material that includes its <strong>dispersion</strong>: the Sellmeier or Cauchy
+coefficients you typed in the Material Editor (Chapter 6). The worker therefore traces
+the same color play you see on your own computer, and nothing has to be installed or
+configured on the worker for it.</p>
+
+  </section>
+  <section id="what-preview-then-handoff-means-while-you-work">
+    <h2><span class="sec-num">9.7</span> What &quot;Preview Then Handoff&quot; Means While You Work</h2>
+<p>While you are dragging the camera or the light, the app is not trying to
+produce a polished picture — it draws a cheap, rough local preview so
+movement stays responsive. The moment you stop moving (about six-tenths of
+a second of no input), if a remote coordinator is set up, the app starts a
+fresh settled image and brings the remote in — nothing from the rough local
+sketch is mixed into it. With <strong>Live Compute: Local + Remote</strong> your own
+computer and the remote both keep adding samples to that one image until
+together they reach <strong>Target Samples</strong>; with <strong>Remote Only</strong> the remote does
+all of it. The remote sends back updates every &quot;cadence&quot; interval (half a
+second by default), always sending at least a small update at least once
+every two seconds even if there's nothing new worth showing. With <strong>Live
+Transfer: Final Picture</strong> (set per remote, Chapter 10) it instead sends finished, denoised pictures of the
+whole image and your own computer pauses (Chapter 10). If you grab the camera
+again before it finishes, the app throws away the in-progress settled image
+and drops straight back to the cheap local preview — the moving preview and
+the settled image never blend.</p>
+<p>An <strong>HDR environment map</strong> goes to the remote only if the remote reports that
+it can render HDR scenes (Chapter 10); otherwise the live view and exports
+render that scene on your own computer, with a one-time note.</p>
+<p><strong>Motion Preview Resolution</strong> (Off / Half / Quarter, in the Render &amp; Output tab) controls how
+coarse that moving-camera preview is: a smaller fraction renders faster but
+looks blockier while you are actively orbiting or panning.</p>
+
+  </section>
+  <section id="what-the-worker-silent-messages-mean">
+    <h2><span class="sec-num">9.8</span> What the &quot;Worker Silent&quot; Messages Mean</h2>
+<p>If you see a message like &quot;Remote render failed: worker silent for 8s,&quot; it
+means the app sent your remote worker something to compute and heard
+nothing back — not even a routine status update — for the stated number of
+seconds. For an ordinary render this limit is 8 seconds; for the very
+first response after starting a fresh job it is more generous, 30 seconds,
+to allow for a slow warm-up on a busy or cold machine. While a large finished
+picture is crossing a slow link, the limit is extended by the time that picture
+needs at a slow-link speed of about 4 MiB per second, so a big 4K frame in flight
+is not mistaken for silence.</p>
+<p>This is not necessarily a sign of anything broken. With <strong>Local + Remote</strong>
+selected, the app automatically falls back to finishing the work locally
+and tells you it happened — you do not lose the samples the remote worker
+had already completed. With <strong>Remote Only</strong> selected, there is no local
+fallback, and the export or preview simply fails; switch to <strong>Local +
+Remote</strong> or <strong>Local Only</strong> and try again.</p>
+<p>If this keeps happening, check that the worker machine is turned on,
+reachable on your network, and that its render-serving program is still
+running — see Chapter 10.</p>
+
+  </section>
+  <section id="next-steps">
+    <h2><span class="sec-num">9.9</span> Next Steps</h2>
+<p>Continue to Chapter 10 to set up and troubleshoot a remote coordinator, or
+Chapter 11 to understand the app's save formats. Chapter 23 shows how to
+collect exports as render jobs and render them one after another.</p>
+
+  </section>
+  <section id="optical-diagnostics">
+    <h2><span class="sec-num">9.10</span> Optical diagnostics</h2>
+<p>With the Path-Traced view on, choose <strong>Diagnostics</strong> on the picture's toolbar, then <strong>Enable Optical Diagnostics</strong>. This adds a separate camera-aligned analytical layer. It works over local CPU, GPU, combined and remote beauty images. It follows the currently displayed Cut-slider geometry. It is off initially and does not change radiance, beauty sampling, denoising, standard HUD scores or saved catalog thumbnails.</p>
+<p>Start with one layer. Cyan diagonal lines show <strong>Windowing (/)</strong>, magenta crosses show <strong>Extinction (X)</strong>, and green dots show <strong>Brilliance (Dots)</strong>. Select several to mix their hit-ray fractions. Gold stipple is <strong>Fire (Dispersion Potential)</strong>, independent of the three base fractions. Opacity starts at 45%; <strong>Reset to 45%</strong> restores it. <strong>Diagnostic Map on Neutral Stone</strong> replaces unselected stone regions with neutral gray. The interface high-contrast preference also selects brighter diagnostic colors. Patterns and text identify effects without relying on hue.</p>
+<p>The legend reports <strong>visible-area diagnostic shares</strong>: count divided by samples that hit the stone. Unknown/entry-blocked observations remain in that denominator. Silhouette alpha follows hit coverage; misses stay transparent. The ordinary metrics HUD samples a girdle-scaled disc with an angular aperture, so its percentages can differ. These are ray counts, not radiance percentages or brightness in nits.</p>
+<p>Windowing means a refracted exit at a surface whose outward normal has vertical component below -0.05. It can follow internal reflections. Brilliance means an upward d-line exit that passes the existing illumination threshold and observer-shadow test. Extinction includes shadow, insufficient illumination, side exits, missing subsequent intersections and the ten-bounce budget. Budget exhaustion is an estimate, not proof of physical absorption or permanent darkness.</p>
+<p>Fire replays qualifying returns at 486.1 and 656.3 nm, alongside the 589.3 nm d-line. Both companions must leave through the same facet after the same reflection count. The local value is angular separation times Fresnel-transmittance product and exit-cosine weights, divided by all hit samples. The fixed model-1 display range is <strong>0 to 0.1 weighted degrees</strong>. It has no per-image normalization or aggregate metric floor. Zero dispersion remains zero. Uncomputed and rejected Fire paths are distinct from qualifying zero contributions. Fire is dispersion potential, not a measurement of every colored flash in the spectral picture.</p>
+<p>Scintillation is a fifth, separate checkbox. Violet diamonds mark pixels where the stone sparkles: the pixel's center ray is traced again at five views, the view itself and the view rocked by plus and minus 3 degrees about the camera's horizontal axis and about its vertical axis (a rock in two tilt directions), and the more often its return flips between them, the higher the flicker; that is blended 60/40 with the local contrast of the brilliance share over a 5 by 5 pixel neighborhood. The result is a fixed 0 to 100 scale (no per-image normalization) drawn as the diamonds' opacity, and it is traced only while the checkbox is on. The summary line then adds <strong>Visible-Area Scintillation (Map)</strong>, which is not the HUD's Scintillation value: the HUD samples a parallel ray fan against the camera axis, this map samples the visible area judged from each pixel's own viewing direction. Hovering a pixel reads its index and how many of the five poses returned light. Exported stills, videos and job files carry the choice, and the companion legend gains a line naming it.</p>
+<p>Two more layers show the pattern of the face, the same ones Design Paths reads (Chapter 31, &quot;What the App Sees&quot;). They are rated, not traced from your view: the stone is traced table up and rocked by up to 6° in two directions, on points fixed to the stone, under the Grading tray, and each pixel of the picture looks up the point its ray enters through. The panel has one row with two toggles: <strong>Static When Rocked (Hatched)</strong>, where the stone looks the same in every pose of the rock (magenta hatching: &quot;the same lit or dark state in every pose of the rock&quot;), and <strong>Viewer's Reflection</strong>, where the stone shows the viewer's own reflection table up (cyan fill). Under the row a caption reads &quot;Rated table up under the grading tray, rocked by up to 6°. Not this view's light.&quot; Both layers need a look at the design: until one is made the row shows the button <strong>Look at This Design</strong> (with &quot;Takes a few seconds. Rated under the grading tray.&quot;) in place of the toggles, and a design edit switches the layers off and brings the button back. Nothing looks at the design in the background, and the button needs Optical Diagnostics to be enabled. The layers are drawn from above the girdle only; with the camera below it the panel says &quot;Shown from above the girdle only.&quot; and the picture carries the line &quot;Rock layers: shown from above the girdle only.&quot; The same two maps, table up and without hatching, are in the detail page of a path and in Compare.</p>
+<p>Orbiting and incompatible frames hide the old layer. A 128-pixel-long-edge one-sample draft appears after settling; a 320-pixel, four-sample map refines it. The status records the actual grid and samples. Coarse maps use nearest-neighbor display. Opacity/layer changes reuse compatible data; enabling uncomputed Fire or Scintillation requests its extra traces. <strong>Refresh Diagnostic Map</strong> can recompute a matching paused view without restarting beauty accumulation. A changed scene while paused waits for a matching beauty frame. The Solid view alone suspends diagnostics; its existing hatching is a critical-angle risk indication. ASET already has a false-color legend, so this additional layer is unavailable there.</p>
+<p>Hover a stone region with the panel open to read fractions, Fire qualification, the center-ray entry surface and exit surface, reflection count and termination reason. Border pixels can contain mixed subpixel surfaces. Entry and leakage-exit facets are different roles. Tier labels are shown only when a generation-bound mapping matches the captured geometry; otherwise the surface is explicitly labelled with its numeric ID and unavailable tier label. Concave tool IDs are resolved independently of planar IDs.</p>
+<p>These are geometric diagnostics. Persistent notices identify body absorption/zoning, polarization/birefringence, scattering and frosted/rounded interfaces that the analytical model does not reproduce. Studio/HDR use the standard analytical observer cone. Surface glare is outside the internal path classes. Material-resolution errors, unsolved/stale geometry and invalid numerical inputs are unavailable states; no substitute Diamond or valid zero map is produced.</p>
+<h3 id="diagnostic-exports">Diagnostic exports<a class="anchor" href="#diagnostic-exports" aria-label="Link to this section">#</a></h3>
+<p>Still exports stay clean unless <strong>Include Optical Diagnostics (4 Samples/Pixel)</strong> is checked. The selection, opacity, palette and mode freeze with the export scene, including preset fan-out and queued jobs. Each diagnostic still traces four deterministic samples at its actual output dimensions in bounded row tiles, then composites after beauty processing. The tiles are traced on all available processor cores; the picture is identical whatever the number of cores. While it runs, the progress bar fills a second time (the first half is the beauty render) and a note says &quot;Tracing Optical Diagnostics&quot;. The PNG's <code>.optical.txt</code> companion records model version, pose, material, lighting policy, selected effects, units, sampling and limitations without source/profile paths. It is written after the PNG, so a failed picture leaves no orphan legend. Target RGB profile conversion applies to the palette too. Transparent beauty alpha is preserved.</p>
+<p>An export that cannot produce a diagnostic pass is refused before anything renders: ASET lighting without an HDR map, a stone without facets, or no layer (Scintillation counts as one) and no <strong>Diagnostic Map on Neutral Stone</strong> selected. A posed stone is refused too, with &quot;Optical Diagnostics cannot be combined with a Stone Pose&quot;: reset the pose or leave <strong>Include Optical Diagnostics</strong> off. The same check covers every preset of a fan-out, queued jobs and job files run from the command line (which fail as an input problem).</p>
+<p>The built-in <strong>Optical Diagnostics at a Viewing Angle</strong> tutorial demonstrates enabling, choosing effects, orbiting, reading a region and explicitly exporting with the legend.</p>
+<div class="fig-grid manual-gallery" style="--fig-cols: repeat(2, minmax(0, 1fr))">
+<figure class="fig">
+  <a href="../assets/images/fig_optical_windowing.jpg"><img src="../assets/images/fig_optical_windowing.jpg" width="1800" height="1143" loading="lazy" alt="Windowing: hatching where light leaves through the pavilion."></a>
+  <figcaption>Fig. 9.6 — Windowing: hatching where light leaves through the pavilion.</figcaption>
+</figure>
+<figure class="fig">
+  <a href="../assets/images/fig_optical_fire.jpg"><img src="../assets/images/fig_optical_fire.jpg" width="1800" height="1130" loading="lazy" alt="Fire: where the dispersion potential is high."></a>
+  <figcaption>Fig. 9.7 — Fire: where the dispersion potential is high.</figcaption>
+</figure>
+</div><div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/viewing-optical-diagnostics.jpg"><source src="../videos/viewing-optical-diagnostics.mp4" type="video/mp4"><track kind="subtitles" src="../videos/viewing-optical-diagnostics.vtt" srclang="en" label="Lesson steps" default><a href="../videos/viewing-optical-diagnostics.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Optical Diagnostics at a Viewing Angle</strong> · 1:54</figcaption></figure></div>
+</div>
+
+  </section>
+  <nav class="manual-pn" aria-label="Chapter navigation"><a class="card pn-prev" href="08-deep-solve-optimize-adopt.html"><p class="pn-kind">← Previous</p><h3>Chapter 8: Deep Solve, Optimize, Adopt and Apply</h3></a><a class="card pn-next" href="10-remote-worker-setup.html"><p class="pn-kind">Next →</p><h3>Chapter 10: Remote Worker Setup</h3></a></nav>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Pleochroma Gem Design Suite · &copy; 2026 suitable-name · <a href="https://github.com/suitable-name/pleochroma/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/suitable-name/pleochroma">Source on GitHub</a> · <a href="https://crates.io/crates/pleochroma">crates.io</a> · <a href="https://docs.rs/pleochroma">docs.rs</a> · <a href="https://www.youtube.com/@Pleochroma">YouTube</a> · <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a></p>
+    <p><a href="../">Overview</a> · <a href="../physics.html">Physics</a> · <a href="../web.html">Web app</a> · <a href="../mobile.html">Mobile app</a> · <a href="../materials.html">Materials</a> · <a href="../designs.html">Designs</a> · <a href="../comparison.html">Comparison</a> · <a href="../distributed.html">Distributed</a> · <a href="../gallery.html">Figures</a> · <a href="../project.html">Project</a> · <a href="../privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

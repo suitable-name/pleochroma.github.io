@@ -1,0 +1,103 @@
+WEBVTT
+
+00:00:10.667 --> 00:00:14.667
+Solve the design
+The verdict is worked out from a solve, so press Solve first.
+
+00:00:14.667 --> 00:00:23.133
+1. Click Solve on the command bar, or press F5.
+Look for: the strip reads Closed solid.
+
+00:00:23.133 --> 00:00:25.133
+Find the verdict badge
+One small badge sums up the whole design.
+
+00:00:25.133 --> 00:00:27.133
+1. Look at the left end of the status strip, beside the solver state.
+2. The badge shows one word: Good, Check or Problem. This stone reads Check, not
+
+00:00:27.133 --> 00:00:29.133
+Good: the template's culet is a pin-prick on purpose, too small to polish.
+3. Hover over it for the verdict as a plain sentence. Here it counts the things
+
+00:00:29.133 --> 00:00:34.600
+to look at, as in: Check 3 things. A stone with nothing to report reads: Looks
+good: closes, no warnings.
+
+00:00:34.600 --> 00:00:37.267
+Open the reasons
+The word is a summary; the list behind it says what to look at.
+
+00:00:37.267 --> 00:00:39.933
+1. Click the badge, or Tab to it and press Enter.
+Look for: a list of reasons, worst first, each with a Show button and, where a
+
+00:00:39.933 --> 00:00:46.800
+safe tool exists, a Fix button. One reason is about the Culet being too small to
+polish: it has Show but no Fix.
+
+00:00:46.800 --> 00:00:48.800
+Read the reasons
+Every reason is one plain sentence, worst first.
+
+00:00:48.800 --> 00:00:50.800
+1. Show selects the tier the sentence is about, exactly as clicking its row
+would.
+
+00:00:50.800 --> 00:00:52.800
+2. Fix appears only where a safe tool exists. The next lesson uses it.
+3. A reason with no Fix, such as a proportion outside its usual range or an
+
+00:00:52.800 --> 00:00:58.867
+unsafe meet name, is yours to change: edit the design, then look at the verdict
+again.
+
+00:00:58.867 --> 00:01:00.467
+Make the verdict worse
+Cut the same stone in a material with a lower refractive index and watch it
+
+00:01:00.467 --> 00:01:02.067
+start to leak light.
+1. Open the Stone tab of the side panel (View > Stone Properties, or
+
+00:01:02.067 --> 00:01:03.667
+Ctrl+Alt+1).
+2. Set Material to Opal. It applies at once. Its refractive index, 1.45, is
+
+00:01:03.667 --> 00:01:05.267
+lower than most gems.
+Look for: the Stone tab shows Opal, with its RI and critical angle (Critical)
+
+00:01:05.267 --> 00:01:11.567
+chips beside it.
+
+00:01:11.567 --> 00:01:13.567
+Look again
+Solve the design in its new material and read the verdict again.
+
+00:01:13.567 --> 00:01:15.567
+1. Click Solve, or wait for auto-solve.
+2. Click the verdict badge.
+
+00:01:15.567 --> 00:01:17.567
+Look for: the badge still says Check (or Problem, if the measured windowing is
+above 30 %), and a new reason, besides the culet's, names the pavilion facets
+
+00:01:17.567 --> 00:01:28.433
+that let light out.
+
+00:01:28.433 --> 00:01:30.433
+Where the limits come from
+The optical limits are named constants, and some are only starting points.
+
+00:01:30.433 --> 00:01:32.433
+1. Windowing, light straight out of the bottom: Check above 15 %, Problem above
+30 %.
+
+00:01:32.433 --> 00:01:34.433
+2. Extinction, light lost inside: Check above 40 %, Problem above 60 %.
+3. Brilliance, light back to the eye with the table up: Check below 25 %,
+
+00:01:34.433 --> 00:01:38.567
+Problem below 10 %.
+4. They are measured only when the stone closes and the design names a material.

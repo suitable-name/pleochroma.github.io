@@ -114,7 +114,7 @@
       <dd>The Render view, the Solid view (facet picking and selection linked to the tier table, with the cuts of concave tools drawn) and the Diagram view (crown, pavilion and profile panels).</dd>
 
       <dt>Optical figures</dt>
-      <dd>The metrics readout (brilliance, fire, scintillation, windowing, extinction) and the Tilt Performance dialog: brilliance, windowing and extinction against tilt, four azimuths of 181 points each. Both run in their own worker, so they never wait behind a solve. As on the desktop, the readout is scored under the light the view is lit with: with an HDR environment map loaded it is scored under that map and says so. The tilt sweep is scored under the lighting preset at the current light, as the desktop's dialog is, and the dialog notes this while a map is loaded. For a design with concave tiers, both are scored on the stone with its tools cut out, as on the desktop. The tilt sweep also scores a design's frosted facets as frosted; the metrics readout scores every facet as polished.</dd>
+      <dd>The metrics readout (brilliance, fire, scintillation, windowing, extinction) and the Tilt Performance dialog: brilliance, windowing and extinction against tilt, four azimuths of 181 points each. Both run in their own worker, so they never wait behind a solve. As on the desktop, the readout is scored under the light the view is lit with: with an HDR environment map loaded it is scored under that map and says so. The tilt sweep is always scored under the Grading tray at a fixed light position with a 16&deg; head shadow, as on the desktop, so the lighting you pick never changes the curves. For a design with concave tiers, both are scored on the stone with its tools cut out, as on the desktop. The tilt sweep also scores a design's frosted facets as frosted; the metrics readout scores every facet as polished.</dd>
 
       <dt>Design library</dt>
       <dd>Design Library... (Alt+L, or File &rarr; Save to Library) lists the designs kept in the browser's IndexedDB, with thumbnails, a search bar and filters, a detail pane (open, edit, export, delete) and Import Designs. It is local to this browser and is not the desktop's SQLite catalogue.</dd>
@@ -212,7 +212,7 @@
         <tr>
           <td>Tutorials, welcome tour and Build This Design</td>
           <td>Partly. The Tutorials browser (Help &rarr; Tutorials...) lists lessons by section, each started as a guide, beside the ten-step guided walkthrough. There is no welcome tour and no Build This Design.</td>
-          <td>96 short tutorials, one for each CAD function, a welcome tour on first run, and Build This Design, which turns a library design into a lesson. Video tutorials are on the <a href="https://www.youtube.com/@Pleochroma">Pleochroma YouTube channel</a>.</td>
+          <td>97 short tutorials, one for each CAD function, a welcome tour on first run, and Build This Design, which turns a library design into a lesson. Video tutorials are on the <a href="https://www.youtube.com/@Pleochroma">Pleochroma YouTube channel</a>.</td>
         </tr>
         <tr>
           <td>Cutting mode</td>
@@ -343,7 +343,7 @@
     <h2><span class="sec-num">7</span>Get the desktop app</h2>
     <p>
       For the desktop's catalogue, the Rough planner, Path-Traced GPU rendering of anisotropic stones, remote rendering, tilt
-      video export, full-size master stills, variants, the 96 short tutorials and the command-line tool, use the desktop application. On
+      video export, full-size master stills, variants, the 97 short tutorials and the command-line tool, use the desktop application. On
       Windows the easiest way to install it is the
       <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a>,
       which keeps it updated. It is also a ready-built download for Windows, macOS and Linux (see the

@@ -1,0 +1,51 @@
+WEBVTT
+
+00:00:10.567 --> 00:00:12.167
+A sheet to print
+The cutting sheet is one self-contained HTML file meant to be opened in a
+
+00:00:12.167 --> 00:00:13.767
+browser and printed.
+1. A header with the title, designer and date, then Facet Data, Size Data and
+
+00:00:13.767 --> 00:00:15.367
+Design Data, then four small drawings of the stone: from above, the side, the
+end and from below.
+
+00:00:15.367 --> 00:00:16.967
+2. Two tables of every tier in cutting order, Pavilion first and Crown second
+with the table last: number, code (P1, G1, C1, T), angle, indices, the
+
+00:00:16.967 --> 00:00:29.200
+instruction, which starts with the tier's name and says what it meets, the
+solved mast, and any cheater offset.
+
+00:00:29.200 --> 00:00:31.867
+Export it
+The sheet is in the File menu of the command bar.
+
+00:00:31.867 --> 00:00:34.533
+1. Click File in the command bar, then Export Cutting Sheet (HTML)...
+2. In the Save dialog choose a folder and a name, then click Save.
+
+00:00:34.533 --> 00:00:42.933
+Look for: A toast says Wrote cutting sheet to the path you chose.
+
+00:00:42.933 --> 00:00:45.600
+Open and print
+The file is plain HTML.
+
+00:00:45.600 --> 00:00:48.267
+1. Open it in any browser and print from there, or keep it as a record of the
+cut.
+
+00:00:48.267 --> 00:00:50.933
+2. For the standard template alone, as a PDF ready to print, choose Export
+Cutting Sheet (PDF)... in the same File menu.
+
+00:00:50.933 --> 00:00:58.933
+Next: open and print outside this recording
+Next, open the exported HTML in a browser and print it, or keep it as a record
+
+00:00:58.933 --> 00:01:04.467
+of the cut. That browser step is outside this recording.

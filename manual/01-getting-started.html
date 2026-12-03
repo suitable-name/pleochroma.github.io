@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 1: Getting Started — Pleochroma user manual</title>
+<meta name="description" content="The main window, where your library and settings live, and what a first session looks like.">
+<!-- seo:start -->
+<link rel="canonical" href="https://pleochroma.com/manual/01-getting-started.html">
+<meta name="theme-color" content="#16171a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pleochroma">
+<meta property="og:title" content="Chapter 1: Getting Started — Pleochroma user manual">
+<meta property="og:description" content="The main window, where your library and settings live, and what a first session looks like.">
+<meta property="og:url" content="https://pleochroma.com/manual/01-getting-started.html">
+<meta property="og:image" content="https://pleochroma.com/assets/images/fig_studio_main.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="manual">
+<header class="masthead">
+  <div class="container">
+    <a href="../" class="brand"><img src="../assets/images/icon.png" width="256" height="256" alt="">Pleochroma</a>
+    <nav>
+      <a href="../">Overview</a>
+      <a href="../physics.html">Physics</a>
+      <a href="../editor.html">Studio &amp; CAD</a>
+      <a href="../web.html">Web app</a>
+      <a href="../mobile.html">Mobile app</a>
+      <a href="../materials.html">Materials</a>
+      <a href="../designs.html">Designs</a>
+      <a href="../comparison.html">Comparison</a>
+      <a href="../distributed.html">Distributed</a>
+      <a href="../gallery.html">Figures</a>
+      <a href="../project.html">Project</a>
+    </nav>
+    <a href="https://github.com/suitable-name/pleochroma" class="gh-link">GitHub</a>
+  </div>
+</header>
+
+<main class="container manual-main">
+  <div class="page-head">
+    <p class="crumbs"><a href="index.html">User manual</a> › Start here</p>
+    <span class="tag">Chapter 1</span>
+    <h1>Getting Started</h1>
+    <p class="subtitle">The main window, where your library and settings live, and what a first session looks like.</p>
+    <details class="manual-chapters"><summary>All chapters</summary><div class="ch-parts"><div class="ch-part"><p class="ch-part-name">Start here</p><ul><li><a href="01-getting-started.html" aria-current="page"><span class="ch-num">1</span>Getting Started</a></li><li><a href="02-catalogue-and-viewing.html"><span class="ch-num">2</span>Browsing the Catalog and Viewing a Design</a></li><li><a href="22-tutorials.html"><span class="ch-num">22</span>Tutorials and the Welcome Tour</a></li><li><a href="17-preferences-and-accessibility.html"><span class="ch-num">17</span>Preferences and Accessibility</a></li><li><a href="19-command-palette-and-keyboard.html"><span class="ch-num">19</span>The Command Palette and the Keyboard</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Design</p><ul><li><a href="03-loading-and-tier-list.html"><span class="ch-num">3</span>Loading a Design and the Tier List</a></li><li><a href="04-editing-tiers.html"><span class="ch-num">4</span>Editing Tiers</a></li><li><a href="07-new-design-worked-example.html"><span class="ch-num">7</span>A New Design from Scratch: A Worked Example</a></li><li><a href="16-concave-tiers.html"><span class="ch-num">16</span>Concave Tiers</a></li><li><a href="13-solid-inspection-view.html"><span class="ch-num">13</span>The Solid Inspection View</a></li><li><a href="18-history-and-variants.html"><span class="ch-num">18</span>History and Variants</a></li><li><a href="20-cutting-mode.html"><span class="ch-num">20</span>Cutting Mode</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Solve and improve</p><ul><li><a href="05-solving.html"><span class="ch-num">5</span>Solving</a></li><li><a href="08-deep-solve-optimize-adopt.html"><span class="ch-num">8</span>Deep Solve, Optimize, Adopt and Apply</a></li><li><a href="31-design-paths.html"><span class="ch-num">31</span>Design Paths</a></li><li><a href="06-materials-and-refractive-index.html"><span class="ch-num">6</span>Adapting a Design for Another Material</a></li><li><a href="14-retarget-snapshot-compare-tilt-curves.html"><span class="ch-num">14</span>Retarget, Baseline, Compare and Tilt Curves</a></li><li><a href="21-angle-sweeps.html"><span class="ch-num">21</span>Angle Sweeps</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Render and look</p><ul><li><a href="09-rendering-and-export.html"><span class="ch-num">9</span>Rendering and Export</a></li><li><a href="23-render-jobs.html"><span class="ch-num">23</span>Render Jobs</a></li><li><a href="10-remote-worker-setup.html"><span class="ch-num">10</span>Remote Worker Setup</a></li><li><a href="30-the-coordinator-window.html"><span class="ch-num">30</span>The Coordinator Window</a></li><li><a href="25-crystal-axis.html"><span class="ch-num">25</span>Crystal Axis</a></li><li><a href="26-surface-finish.html"><span class="ch-num">26</span>Surface Finish</a></li><li><a href="27-inclusions-and-silk.html"><span class="ch-num">27</span>Inclusions and Silk</a></li><li><a href="28-play-of-color-and-schiller.html"><span class="ch-num">28</span>Play-of-Color and Schiller</a></li><li><a href="29-custom-materials-and-color-patterns.html"><span class="ch-num">29</span>Custom Materials and Color Patterns</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Plan the rough</p><ul><li><a href="15-planning-a-rough.html"><span class="ch-num">15</span>Planning a Rough</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Files and help</p><ul><li><a href="11-saving-and-file-formats.html"><span class="ch-num">11</span>Saving and File Formats</a></li><li><a href="12-troubleshooting-and-limitations.html"><span class="ch-num">12</span>Troubleshooting and Limitations</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Appendices</p><ul><li><a href="appendix-a-glossary.html"><span class="ch-num">A</span>Appendix A: Glossary</a></li><li><a href="appendix-b-keyboard-shortcuts.html"><span class="ch-num">B</span>Appendix B: Keyboard Shortcuts</a></li><li><a href="appendix-c-render-materials.html"><span class="ch-num">C</span>Appendix C: Built-in Render Materials</a></li></ul></div></div></details>
+  </div>
+  <section id="what-you-will-do">
+    <h2><span class="sec-num">1.1</span> What You Will Do</h2>
+<p>This chapter introduces the application, its main window, and where it keeps
+your files and settings, so you know your way around before you load your
+first design.</p>
+
+  </section>
+  <section id="what-the-application-is">
+    <h2><span class="sec-num">1.2</span> What the Application Is</h2>
+<p>Pleochroma Cut (this manual calls it &quot;the diagram editor&quot; or &quot;the
+app&quot;) is a desktop program for lapidaries — gem cutters — that does three
+things:</p>
+<ol>
+<li>It is a <strong>catalog browser</strong>: it stores a library of faceting designs
+(cutting diagrams) and lets you search, filter, and inspect them.</li>
+<li>It is a <strong>spectral renderer</strong>: it can show a physically based 3D render of
+any design in the library, in a chosen gem material and lighting, and
+report optical performance figures such as brilliance and fire.</li>
+<li>It is a <strong>cutting-design editor</strong>: it
+also lets you build a new design from scratch, edit an existing one facet
+tier by facet tier, solve it (work out the actual cutting depths), and
+check or improve its optical performance before you ever touch a lap.</li>
+</ol>
+<p>The window title bar reads &quot;Pleochroma Cut&quot;, plus the currently loaded
+design's name once one is open, and the top-left corner of the window
+carries the same &quot;Pleochroma Cut&quot; name next to a small gem icon.</p>
+
+  </section>
+  <section id="the-main-window">
+    <h2><span class="sec-num">1.3</span> The Main Window</h2>
+<p>A <strong>menu bar</strong> (File / Edit / View / Library / Help) runs above everything else. File
+mirrors the editor's New Design... / Open... / Save / Save As... / Export Edited .asc,
+plus an <strong>Open Recent</strong> submenu of design files you have saved or opened
+(Chapters 3 and 11; grayed out while the list is empty), <strong>Render Jobs...</strong>
+(Chapter 23) and <strong>Remote Rendering...</strong> (Chapter 10); Edit mirrors Undo/Redo, each says what it
+will actually do once there is something to act on, and also opens
+<strong>Edit as Text...</strong> and <strong>Angle Sweep...</strong> (Advanced interface only),
+<strong>Cutting Mode...</strong> (Chapter 20), <strong>Preferences...</strong> (Chapter 17) and the
+<strong>Command Palette...</strong> (Chapter 19); View opens the side panel on its
+<strong>Stone Properties...</strong>, <strong>Lighting &amp; Environment...</strong> and <strong>Render &amp; Output...</strong>
+tabs (Ctrl+Alt+1, 2 and 3) and shows or folds the panel away; Library runs the whole-catalog
+batches (regenerate preview images and tilt curves; Advanced interface only),
+has a <strong>Selected Design</strong> submenu with the card actions for the design you
+selected (Chapter 2), and opens the Rough
+Planner (Chapter 15); and Help → User Manual
+opens this manual in a help window of its own, with a chapter list, search, Back and
+Forward (see &quot;Help Inside the App&quot; in the manual's <code>README.md</code>). Help → <strong>Help for
+This Screen</strong> (F1) opens the manual at the page for whatever is on screen.
+Appendix B lists the keyboard shortcuts that work alongside it. While the
+open design has unsaved changes, the window title carries a leading &quot;* &quot; so
+you always know at a glance whether the file on disk matches what's on
+screen (Chapter 11).</p>
+<figure class="fig">
+  <a href="../assets/images/fig_studio_main.jpg"><img src="../assets/images/fig_studio_main.jpg" width="1800" height="1080" loading="lazy" alt="The main window with the design library on the left and the path-traced picture of the selected design."></a>
+  <figcaption>Fig. 1.1 — The main window with the design library on the left and the path-traced picture of the selected design.</figcaption>
+</figure>
+<p>Below the menu bar, the window is divided into three areas:</p>
+<ul>
+<li>A <strong>top toolbar</strong> running the full width of the window: the app name, a
+status line, the library badge and a small <strong>Simple | Advanced</strong> pill on the
+left, then a search box, a Shape filter, a Gear filter,
+a Filters button (for the advanced range filters) and an Import button on the
+right. Remote rendering is set up from <strong>File &gt; Remote Rendering...</strong>
+(Chapter 10).</li>
+<li>A <strong>catalog panel</strong> on the left, listing every design that matches your
+current search and filters. You can collapse this panel to a thin rail to
+give the render viewport more room, using the collapse control at its edge;
+click the rail to bring the panel back.</li>
+<li>A <strong>detail area</strong> on the right, which shows the design you have selected.
+This area has its own header (title, designer, shape, and a menu of
+per-design actions) and, at its right end, the <strong>places segment</strong> with three
+places:
+<ul>
+<li><strong>Design</strong> — the stone and its design in one place: the picture of the
+stone (Chapter 2) with a side panel of four tabs, <strong>Tiers</strong> (the cutting-design
+editor covered in Chapters 3–8), <strong>Stone</strong>, <strong>Lighting</strong> and <strong>Render</strong>.
+The app always starts on Design in its Solid view; choose <strong>Path-Traced</strong> on the
+picture's view switch to see the traced picture.</li>
+<li><strong>Cutting Instructions</strong> — the step cards of every facet's angle, index and
+notes, filterable to All Steps / Pavilion / Crown, with <strong>Copy as Text</strong>,
+<strong>Print / PDF...</strong> and <strong>Start Cut Mode</strong> (Chapters 2 and 20).</li>
+<li><strong>Files &amp; Downloads</strong> — any original file(s) attached to the design in
+the catalog (typically the source <code>.asc</code>), as cards with a &quot;Save a Copy...&quot;
+button and a &quot;Copy URL&quot; button, and an <strong>Open Exports Folder</strong> button.</li>
+</ul>
+</li>
+</ul>
+<p><strong>Simple or Advanced.</strong> The <strong>Simple | Advanced</strong> pill in the top toolbar chooses
+how many controls the app shows: Simple shows the controls most designs need,
+Advanced shows every control. Change it any time; it only hides or shows
+controls and never touches your designs. A brand-new installation starts in
+Simple, and an installation that was used before the switch existed stays in
+Advanced. The same switch is in Edit → Preferences... (Chapter 17), together
+with the interface scale, high contrast and larger drag handles.</p>
+<p>If a design has no cutting instructions recorded, the Cutting Instructions tab shows
+&quot;No cutting instructions recorded for this diagram.&quot; If it has no attached
+files, Files &amp; Downloads shows &quot;No files or GemCAD data attached to this
+diagram,&quot; and notes that anything you do export lands in <code>./exports/</code>
+relative to wherever you launched the program.</p>
+
+  </section>
+  <section id="starting-from-nothing-the-empty-state">
+    <h2><span class="sec-num">1.4</span> Starting from Nothing: The Empty State</h2>
+<p>The Design place (Chapter 3) before any design has been created,
+loaded or opened shows over its picture a card grid titled &quot;Nothing to Show Yet&quot; instead of a
+blank viewport, with five ways in and a link to the tutorials. Once a design exists the grid is gone for good -- a brand-new design with
+no tiers yet shows its preform with a small &quot;no tiers yet&quot; hint and a
+<strong>+ Add Tier</strong> button instead. Every card can be reached with Tab and pressed
+with Space or Enter, and the <strong>?</strong> in the corner opens this section:</p>
+<ul>
+<li><strong>New Design...</strong> opens the New Design dialog (Chapter 3), with a template
+gallery in three sections: <strong>Shapes</strong> (the five everyday outlines: round
+brilliant, oval, cushion, emerald step cut and princess), <strong>Round Variants
+and Teaching Designs</strong> (a shallow and a deep round brilliant and two
+teaching designs) and <strong>Blank</strong> (the Empty design). Every card with a stone
+shows a small solid picture of it, drawn in the background the first time
+you open the dialog (the picture tile stays empty for a moment until it is
+ready). Picking a stone lets you choose the material, the index gear and
+the stone's width in millimeters before you create it; Chapter 7 describes
+the options. Every card is selectable.</li>
+<li><strong>Start from a Library Design</strong> takes you to the library list and puts the
+cursor in the search box; a hint line under the cards tells you to type a name
+and click a design in the list, which opens it for editing (Chapter 3). It is grayed out while a guide step has file actions locked.</li>
+<li><strong>Open the Worked Example</strong> opens the in-app guide panel at its first step,
+which walks you through building Chapter 7's stone yourself: an Empty design
+from the New Design dialog, then the girdle, pavilion, crown and table tier
+by tier. (For the finished stone in one click, pick the dialog's &quot;Standard
+Round Brilliant&quot; template instead.)</li>
+<li><strong>Open Recent</strong> shows your four most-recently-used design files -- the top
+of the list File &gt; Open Recent keeps, which holds up to ten.</li>
+<li><strong>Import a Folder</strong> opens the folder picker straight away: choose a folder
+and every <code>.psdd</code>, <code>.asc</code>, <code>.gem</code> and <code>.gcs</code> file directly inside it is imported into
+your library, with the same progress and summary as an import started from the
+Import button in the top toolbar (see &quot;Bringing Your Own Designs In&quot; below).
+Subfolders are not included from this card; use the Import button's panel and
+turn on &quot;Include Subfolders&quot; first if you want them. It is grayed out while a
+guide step has file actions locked.</li>
+</ul>
+<p>Under the cards, <strong>Browse All Tutorials...</strong> opens the tutorial browser (Chapter 22).</p>
+<p>A design that arrives in the editor (a new one, one you open or reopen, or a
+library design you open with Load Selected) brings up the <strong>Design</strong> place on its
+<strong>Tiers</strong> tab, whichever page you were on, because that is where you work on it.
+A click on a library design opens it where you are. Chapter 3 has the
+details.</p>
+
+  </section>
+  <section id="the-worked-example-guide-and-the-keyboard-shortcuts-overlay">
+    <h2><span class="sec-num">1.5</span> The Worked-Example Guide and the Keyboard-Shortcuts Overlay</h2>
+<p>Help &gt; <strong>Guide: New Design Walkthrough</strong> (or the empty state's &quot;Open the
+Worked Example&quot; card) opens a step panel beside the tier table of the Tiers tab
+(floating near the window's bottom-right corner on a narrow window, another tab of
+the side panel or the other places -- drag it by its header to move it), walking
+through Chapter 7's worked example one step at a time. Each step lists
+numbered actions, outlines the control it is about, moves on by itself once
+its goal is reached, and locks the controls it does not need. The ▾ button
+collapses it to a small &quot;Guide · Step N of M&quot; pill. Close it any time with the
+× in its corner -- that unlocks everything -- and reopen it from the Help menu.</p>
+<p>Help &gt; <strong>Keyboard Shortcuts</strong> (or press <strong>?</strong> with no text field focused)
+opens an in-app list of every shortcut in Appendix B -- both are generated
+from the same table, so they cannot drift apart from each other.</p>
+<p>Every template in the gallery creates a design that solves and closes as a
+solid; the gallery is deliberately small (nine templates) because each one is
+verified to close, on every gear the dialog offers for it, before it ships. The
+oval, cushion, emerald step cut and princess templates sit beside the round
+brilliant in the Shapes section; a trillion (triangular) outline needs facet
+topology the templates do not model yet. A design created from a template
+starts as that template: undoing does not take it back to an empty schedule.</p>
+
+  </section>
+  <section id="whether-the-editor-is-available-to-you">
+    <h2><span class="sec-num">1.6</span> Whether the Editor Is Available to You</h2>
+<p>The cutting-design editor (the Tiers tab of the Design place, and everything in Chapters
+3–8 of this manual) is always available.</p>
+<p>GPU-accelerated rendering (Chapter 2) is <strong>off in an ordinary build</strong> and
+only present in a build compiled with GPU support. If your copy has it, an extra &quot;Local
+Compute&quot; choice appears in the Render &amp; Output tab; if not, rendering always uses the CPU.</p>
+
+  </section>
+  <section id="the-design-library-and-where-it-lives">
+    <h2><span class="sec-num">1.7</span> The Design Library and Where It Lives</h2>
+<p>The catalog you browse and search is a local database file,
+<code>facet_diagrams.sqlite</code>. The program looks for it in this order:</p>
+<ol>
+<li>the file named by the <code>PLEOCHROMA_LIBRARY</code> environment variable, if set;</li>
+<li><code>facet_diagrams.sqlite</code> in the folder the program is started from, if a
+library already exists there;</li>
+<li>otherwise your per-user application folder, next to the settings file
+(<code>%APPDATA%\pleochroma-cut</code> on Windows, <code>~/Library/Application Support/pleochroma-cut</code>
+on macOS, <code>~/.config/pleochroma-cut</code> on Linux). On the first start the
+library is created there.</li>
+</ol>
+<p>Exporting is not affected by this: every export asks you where to save through
+a normal file-save window, and <code>./exports/</code> is only ever offered as a suggested
+starting folder.</p>
+<p>You can also point the app at a <strong>remote</strong> library (the design library of
+the remote coordinator you have set up) instead of your local one — see
+Chapter 10. A small badge next to the status line always shows which library
+you are currently browsing (&quot;Local library&quot; or the remote's name), so you can
+tell at a glance.</p>
+
+  </section>
+  <section id="bringing-your-own-designs-in">
+    <h2><span class="sec-num">1.8</span> Bringing Your Own Designs In</h2>
+<p>Click <strong>Import</strong> in the top toolbar to open the import panel. From there you
+can:</p>
+<ul>
+<li>Click <strong>Choose File...</strong> to import one <code>.psdd</code>, <code>.asc</code>, <code>.gem</code> or <code>.gcs</code>
+file, or</li>
+<li>Click <strong>Choose Folder...</strong> to import every <code>.psdd</code>, <code>.asc</code>, <code>.gem</code> and <code>.gcs</code>
+file in a folder.</li>
+</ul>
+<p>A <code>.psdd</code> design file with a <code>.asc</code>, <code>.gem</code> or <code>.gcs</code> of the same name beside
+it is attached to that design instead of becoming a design of its own.</p>
+<p><strong>GemCAD <code>.gem</code> files.</strong> A <code>.gem</code> is GemCAD's own binary save file. Import
+decodes its facet geometry (every facet plane, tier, name and cutting note,
+plus the gear, symmetry, refractive index, headings and footnotes) and turns
+it into <code>.asc</code> cutting instructions, exactly as if you had exported a <code>.asc</code>
+from GemCAD. The design is stored with that generated <code>.asc</code> (named after the
+file, e.g. <code>round.asc</code> for <code>round.gem</code>) <em>and</em> the original <code>.gem</code>, both
+visible on the
+Files &amp; Downloads tab. A <code>.gem</code> that also carries a CAM preform
+imports without the preform; the summary says so.</p>
+<p><strong>Gem Cut Studio <code>.gcs</code> files.</strong> A <code>.gcs</code> is converted the same way: one
+tier per Gem Cut Studio tier, with the index gear, refractive index, title,
+author and footers carried over, and the original <code>.gcs</code> kept as an
+attachment. Gem Cut Studio stores its designs rescaled to fill its
+workspace, so the mast values in the converted cutting instructions are about
+0.9 of what GemCAD would write for the same design; the shape is identical.
+A hidden or guide tier, a missing refractive index, or anything in the file
+the reader does not recognise is listed in the summary.</p>
+<p>A file that cannot be read (a damaged <code>.gem</code>, a <code>.gcs</code> that is not valid
+XML) is skipped with the reader's own explanation, and the rest of the folder
+still imports.</p>
+<p>If you want subfolders included in a folder import, turn on <strong>Include
+Subfolders (Set This First)</strong> <em>before</em> clicking &quot;Choose Folder...&quot; — the
+setting is read at the moment you click, not afterwards, so switching it
+on and then choosing the folder is the only order that works. Cancelling
+either file/folder picker does nothing; the panel just stays open with
+nothing imported.</p>
+<p>An import runs in the background, so the rest of the app stays usable. For
+a folder import, the panel shows &quot;file N / M&quot; and a progress bar as each
+file is picked up. When a design's geometry is measured during import (its
+proportions, and a best-guess shape classification), that information fills
+in automatically rather than being left blank.</p>
+<p>When the import finishes, a summary popup reports how many files were
+imported, plus any that were skipped (e.g. a read error), any that replaced an
+existing catalog entry with the same file name, and any <code>.gem</code>/<code>.gcs</code> file
+that was converted with notes (&quot;Converted with notes: ...&quot;). The popup names at
+most 8 files in each of those lists before switching to &quot;and N more&quot; — the
+complete list always goes to the app's own log, this is only about keeping the
+popup itself from turning into a wall of file names on a large folder import.</p>
+<p>When designs were imported, the library list is unfolded if it was folded, so
+you see the new rows. The exception is the Design place with a design open in the editor: the
+list stays as it is there, so the editor keeps its layout while you work, and
+the summary tells you what arrived.</p>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/library-import.jpg"><source src="../videos/library-import.mp4" type="video/mp4"><track kind="subtitles" src="../videos/library-import.vtt" srclang="en" label="Lesson steps" default><a href="../videos/library-import.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Import Designs into the Library</strong> · 0:56</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="settings-and-where-they-are-stored">
+    <h2><span class="sec-num">1.9</span> Settings and Where They Are Stored</h2>
+<p>Your rendering and remote preferences (sample count, bounce cap,
+exposure, lighting, the remote coordinator, saved lighting, and more — Chapters
+2, 9, and 10 cover what each one does) are saved automatically to a settings
+file, so they come back the next time you start the app. (The stone's width and
+material effects are not among them: they are saved in each design, Chapter 2. The
+open tab of the side panel, whether it is folded, and the Export and Tilt Video dialogs' last-used settings
+are.) Its location
+depends on your operating system:</p>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Platform</th>
+<th>Settings file</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Windows</td>
+<td><code>%APPDATA%\pleochroma-cut\settings.toml</code></td>
+</tr>
+<tr>
+<td>macOS</td>
+<td><code>~/Library/Application Support/pleochroma-cut/settings.toml</code></td>
+</tr>
+<tr>
+<td>Linux/Unix</td>
+<td><code>$XDG_CONFIG_HOME/pleochroma-cut/settings.toml</code>, or <code>~/.config/pleochroma-cut/settings.toml</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>You do not need to edit this file by hand — every control that changes it
+has an on-screen equivalent — but if the file is ever missing, unreadable,
+or damaged, the app quietly falls back to its defaults rather than failing
+to start; nothing you do in the app can corrupt your settings file, since
+writes are saved safely (to a temporary file first, then swapped in). A
+damaged (unparseable) file specifically is not just discarded: it is
+renamed aside next to itself first, so it stays on disk to recover by hand
+if you ever need to, instead of being silently overwritten by the next
+save (see <a href="#">settings.md</a> for the exact renamed name).</p>
+
+  </section>
+  <section id="next-steps">
+    <h2><span class="sec-num">1.10</span> Next Steps</h2>
+<p>Continue to Chapter 2 to search the catalog and view a design in 3D, or
+jump to Chapter 3 if you already have a design open and want to start
+editing it.</p>
+
+  </section>
+  <nav class="manual-pn" aria-label="Chapter navigation"><span></span><a class="card pn-next" href="02-catalogue-and-viewing.html"><p class="pn-kind">Next →</p><h3>Chapter 2: Browsing the Catalog and Viewing a Design</h3></a></nav>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Pleochroma Gem Design Suite · &copy; 2026 suitable-name · <a href="https://github.com/suitable-name/pleochroma/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/suitable-name/pleochroma">Source on GitHub</a> · <a href="https://crates.io/crates/pleochroma">crates.io</a> · <a href="https://docs.rs/pleochroma">docs.rs</a> · <a href="https://www.youtube.com/@Pleochroma">YouTube</a> · <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a></p>
+    <p><a href="../">Overview</a> · <a href="../physics.html">Physics</a> · <a href="../web.html">Web app</a> · <a href="../mobile.html">Mobile app</a> · <a href="../materials.html">Materials</a> · <a href="../designs.html">Designs</a> · <a href="../comparison.html">Comparison</a> · <a href="../distributed.html">Distributed</a> · <a href="../gallery.html">Figures</a> · <a href="../project.html">Project</a> · <a href="../privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

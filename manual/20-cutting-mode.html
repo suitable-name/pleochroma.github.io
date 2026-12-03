@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 20: Cutting Mode — Pleochroma user manual</title>
+<meta name="description" content="The cutting steps one page at a time, with the angle and indices in large type and progress that stays.">
+<!-- seo:start -->
+<link rel="canonical" href="https://pleochroma.com/manual/20-cutting-mode.html">
+<meta name="theme-color" content="#16171a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pleochroma">
+<meta property="og:title" content="Chapter 20: Cutting Mode — Pleochroma user manual">
+<meta property="og:description" content="The cutting steps one page at a time, with the angle and indices in large type and progress that stays.">
+<meta property="og:url" content="https://pleochroma.com/manual/20-cutting-mode.html">
+<meta property="og:image" content="https://pleochroma.com/assets/images/fig_cutting_mode.png">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="manual">
+<header class="masthead">
+  <div class="container">
+    <a href="../" class="brand"><img src="../assets/images/icon.png" width="256" height="256" alt="">Pleochroma</a>
+    <nav>
+      <a href="../">Overview</a>
+      <a href="../physics.html">Physics</a>
+      <a href="../editor.html">Studio &amp; CAD</a>
+      <a href="../web.html">Web app</a>
+      <a href="../mobile.html">Mobile app</a>
+      <a href="../materials.html">Materials</a>
+      <a href="../designs.html">Designs</a>
+      <a href="../comparison.html">Comparison</a>
+      <a href="../distributed.html">Distributed</a>
+      <a href="../gallery.html">Figures</a>
+      <a href="../project.html">Project</a>
+    </nav>
+    <a href="https://github.com/suitable-name/pleochroma" class="gh-link">GitHub</a>
+  </div>
+</header>
+
+<main class="container manual-main">
+  <div class="page-head">
+    <p class="crumbs"><a href="index.html">User manual</a> › Design</p>
+    <span class="tag">Chapter 20</span>
+    <h1>Cutting Mode</h1>
+    <p class="subtitle">The cutting steps one page at a time, with the angle and indices in large type and progress that stays.</p>
+    <details class="manual-chapters"><summary>All chapters</summary><div class="ch-parts"><div class="ch-part"><p class="ch-part-name">Start here</p><ul><li><a href="01-getting-started.html"><span class="ch-num">1</span>Getting Started</a></li><li><a href="02-catalogue-and-viewing.html"><span class="ch-num">2</span>Browsing the Catalog and Viewing a Design</a></li><li><a href="22-tutorials.html"><span class="ch-num">22</span>Tutorials and the Welcome Tour</a></li><li><a href="17-preferences-and-accessibility.html"><span class="ch-num">17</span>Preferences and Accessibility</a></li><li><a href="19-command-palette-and-keyboard.html"><span class="ch-num">19</span>The Command Palette and the Keyboard</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Design</p><ul><li><a href="03-loading-and-tier-list.html"><span class="ch-num">3</span>Loading a Design and the Tier List</a></li><li><a href="04-editing-tiers.html"><span class="ch-num">4</span>Editing Tiers</a></li><li><a href="07-new-design-worked-example.html"><span class="ch-num">7</span>A New Design from Scratch: A Worked Example</a></li><li><a href="16-concave-tiers.html"><span class="ch-num">16</span>Concave Tiers</a></li><li><a href="13-solid-inspection-view.html"><span class="ch-num">13</span>The Solid Inspection View</a></li><li><a href="18-history-and-variants.html"><span class="ch-num">18</span>History and Variants</a></li><li><a href="20-cutting-mode.html" aria-current="page"><span class="ch-num">20</span>Cutting Mode</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Solve and improve</p><ul><li><a href="05-solving.html"><span class="ch-num">5</span>Solving</a></li><li><a href="08-deep-solve-optimize-adopt.html"><span class="ch-num">8</span>Deep Solve, Optimize, Adopt and Apply</a></li><li><a href="31-design-paths.html"><span class="ch-num">31</span>Design Paths</a></li><li><a href="06-materials-and-refractive-index.html"><span class="ch-num">6</span>Adapting a Design for Another Material</a></li><li><a href="14-retarget-snapshot-compare-tilt-curves.html"><span class="ch-num">14</span>Retarget, Baseline, Compare and Tilt Curves</a></li><li><a href="21-angle-sweeps.html"><span class="ch-num">21</span>Angle Sweeps</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Render and look</p><ul><li><a href="09-rendering-and-export.html"><span class="ch-num">9</span>Rendering and Export</a></li><li><a href="23-render-jobs.html"><span class="ch-num">23</span>Render Jobs</a></li><li><a href="10-remote-worker-setup.html"><span class="ch-num">10</span>Remote Worker Setup</a></li><li><a href="30-the-coordinator-window.html"><span class="ch-num">30</span>The Coordinator Window</a></li><li><a href="25-crystal-axis.html"><span class="ch-num">25</span>Crystal Axis</a></li><li><a href="26-surface-finish.html"><span class="ch-num">26</span>Surface Finish</a></li><li><a href="27-inclusions-and-silk.html"><span class="ch-num">27</span>Inclusions and Silk</a></li><li><a href="28-play-of-color-and-schiller.html"><span class="ch-num">28</span>Play-of-Color and Schiller</a></li><li><a href="29-custom-materials-and-color-patterns.html"><span class="ch-num">29</span>Custom Materials and Color Patterns</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Plan the rough</p><ul><li><a href="15-planning-a-rough.html"><span class="ch-num">15</span>Planning a Rough</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Files and help</p><ul><li><a href="11-saving-and-file-formats.html"><span class="ch-num">11</span>Saving and File Formats</a></li><li><a href="12-troubleshooting-and-limitations.html"><span class="ch-num">12</span>Troubleshooting and Limitations</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Appendices</p><ul><li><a href="appendix-a-glossary.html"><span class="ch-num">A</span>Appendix A: Glossary</a></li><li><a href="appendix-b-keyboard-shortcuts.html"><span class="ch-num">B</span>Appendix B: Keyboard Shortcuts</a></li><li><a href="appendix-c-render-materials.html"><span class="ch-num">C</span>Appendix C: Built-in Render Materials</a></li></ul></div></div></details>
+  </div>
+  <section id="what-you-will-do">
+    <h2><span class="sec-num">20.1</span> What You Will Do</h2>
+<p><strong>Cutting mode</strong> is the cutting instructions made for the bench. It takes the design's
+steps in the order you cut them and shows <strong>one step per page</strong>, large enough to read
+from the lap: the tier, the angle, the indices to cut and what the stone looks like
+afterwards. You tick off what you have cut, and the program remembers where you got to,
+so you can stop for the day and come back to the same step.</p>
+<p>The cutting sheet of Chapter 11 and the Cutting Instructions page of Chapter 3 hold the same
+numbers in one long list. Cutting mode is for the moment you are actually cutting and
+want one step at a time, the next one always in front of you.</p>
+<p>This chapter covers opening cutting mode, reading a step, the keys, the done marks and
+index ticks, what happens when the design changes under your marks, where the marks are
+kept, and how to start over.</p>
+
+  </section>
+  <section id="opening-cutting-mode">
+    <h2><span class="sec-num">20.2</span> Opening Cutting Mode</h2>
+<p>Open a design in the editor and solve it (Chapter 5), then start cutting mode in any of
+three ways:</p>
+<ul>
+<li>Click <strong>Cut Mode</strong> in the editor's command bar.</li>
+<li>Choose <strong>Edit menu, Cutting Mode...</strong> in the menu bar.</li>
+<li>Press <strong>Ctrl+K</strong> and type <code>cutting</code> to run <strong>Cutting Mode...</strong> (Chapter 19).</li>
+</ul>
+<p>Cutting mode covers the whole window. It builds the steps first (a moment on a large
+design: &quot;Getting the cutting steps ready...&quot;) and then opens on the first step you have
+not marked done. A design you have never marked opens on step 1, and a design with
+every step done opens on the last step.</p>
+<p>The button and the menu item are dim, with the reason in their hint, while there is
+nothing to cut: no design is open, the design has no tiers, or it does not solve
+yet. The palette command is dim while no design is open; for a design that has no
+tiers or does not solve it opens the screen with the same reason written on it
+instead of failing silently. Cutting mode is also one of the advanced tools, so it is
+dim while the guided walkthrough (Help menu, Guide: New Design Walkthrough) has them
+locked.</p>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/output-cutting-mode.jpg"><source src="../videos/output-cutting-mode.mp4" type="video/mp4"><track kind="subtitles" src="../videos/output-cutting-mode.vtt" srclang="en" label="Lesson steps" default><a href="../videos/output-cutting-mode.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Cutting Mode</strong> · 1:09</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="reading-a-step">
+    <h2><span class="sec-num">20.3</span> Reading a Step</h2>
+<p>On a desktop window (1100 pixels wide or more) the page has a header, a body in two
+columns and a bar of buttons at the bottom. The header holds the design's name, the
+<strong>Done</strong> badge of a finished step, the help button and <strong>Close</strong>. Under it runs the
+<strong>step strip</strong>: the progress line (&quot;4 of 12 steps done&quot;) and one named cell for each
+step (windowed to the steps around the current one when a design has more than 20),
+green when done, amber when changed since it was marked, gray when still to cut;
+the current step is outlined in cyan, and each cell carries a color stripe for the
+stage it belongs to (pavilion, girdle or crown). Click a cell to jump to that step.
+A <strong>Cut To</strong> card and a <strong>Next preview</strong> show where the stone stands and what comes next.</p>
+<figure class="fig">
+  <a href="../assets/images/fig_cutting_mode.png"><img src="../assets/images/fig_cutting_mode.png" width="1800" height="1080" loading="lazy" alt="Cutting Mode on the third step of a design."></a>
+  <figcaption>Fig. 20.1 — Cutting Mode on the third step of a design.</figcaption>
+</figure>
+<p>On the left is the step itself:</p>
+<ul>
+<li><strong>Step k of N</strong> at the top, then the <strong>side</strong> of the stone the step is on (Crown,
+Pavilion or Girdle) and the tier's code (P1, G1, C2, T), the label the cutting
+sheet gives it.</li>
+<li><strong>The angle</strong>, in very large figures beside the code, in degrees as the cutting
+sheet gives it: the number you set on the machine. The figures shrink with the
+window so they always fit. A tier with a cheater offset shows the offset
+separately under <strong>Cheater</strong>.</li>
+<li><strong>Indices.</strong> One chip for each index the step cuts, in the order the cutting sheet
+lists them. A step with no index list is cut at index 0 and shows that one chip.
+The chips wrap onto as many rows as the width needs.</li>
+<li><strong>Instruction</strong> gives the tier's own name and then what its facets meet, in the
+words the cutting sheet uses (Chapter 11): &quot;Crown Main: Meet P1, P2&quot;. A step whose
+facets reach no corner of the stone cut so far reads only its depth, &quot;Cut to depth
+2.81 mm.&quot;: cut it to the depth by measurement, as Chapter 11 explains under &quot;Meet
+Points on the Sheet&quot;.</li>
+<li><strong>Depth</strong> appears when the step has a depth to cut to: the depth in millimeters and
+the mast reading, or the mast reading alone when the design has no size yet.</li>
+<li><strong>Cheater</strong> shows the cheater offset in degrees, in amber so you do not miss it.</li>
+<li><strong>Tool</strong> appears for a concave tier (Chapter 16): the tool code, the azimuth, the
+displacement and the details of the cut.</li>
+<li><strong>Your note</strong> is the note you wrote on the tier, in amber.</li>
+</ul>
+<p>On the first step, when the stone's Crystal Axis is set (by the design or by its
+material's default), the note starts with how to hold the rough: &quot;Orient the rough so the
+crystal axis (c-axis) ...&quot;, then the orientation rule check and the Reason of an
+override. A small picture under the facts shows the stone <strong>From Above (Index 0 at the
+Right)</strong> and <strong>From the Side (Table Up)</strong>, with the axis drawn in amber. The later steps
+have neither. Chapter 25 explains the words and the figures.</p>
+<p>The facts are set in two columns. Below the step, filling the rest of the column, is the
+<strong>schedule</strong>: every step in cutting order with its code, angle, indices and a green tick
+once done. The current row is highlighted, done rows are dimmed, the list scrolls to keep
+the current row in view, and a click on a row shows that step.</p>
+<p>On the right are two pictures that change with the step. The stone fills the free
+height; the index wheel stands beside it (below it in a narrower window):</p>
+<ul>
+<li><strong>The stone after this step.</strong> This is the Solid view's picture with the Cut slider
+set to the step (Chapter 13): the rough as it is cut by every step up to and
+including this one, with this tier's facets highlighted. The line under it says so.
+While cutting mode is open the viewport is in the Solid view, even if you had the
+Diagram view on.</li>
+<li><strong>The index wheel.</strong> A ring numbered like the faceting machine's index gear, with
+the indices of this step marked as dots. The line under it names the gear. A
+small tick is drawn for every tooth and the numbers are written at the major
+divisions only, so a gear with many teeth stays readable. In a small wheel
+the scale numbers thin out; the marked indices are always numbered.</li>
+</ul>
+<p>At the bottom are <strong>Previous</strong>, <strong>Mark Step Done</strong> (it reads like &quot;P3 Done · Next&quot;,
+because it also goes on) and <strong>Next</strong> grouped in the middle,
+<strong>Reset Progress</strong> at the right, and the key reminder under them.</p>
+<p>In a window narrower than 1100 pixels the blocks are stacked in one column that
+scrolls: the step, the stone, the index wheel and the schedule.</p>
+<p>The stone is drawn at the size it is shown, so it stays sharp when the window is big.
+When you leave cutting mode the editor's viewport gets its own size back.</p>
+<figure class="fig fig-portrait" style="--fig-max: 452px">
+  <a href="../assets/images/fig_mobile_phone_cutting_mode.png"><img src="../assets/images/fig_mobile_phone_cutting_mode.png" width="780" height="1600" loading="lazy" alt="The same steps on the phone app."></a>
+  <figcaption>Fig. 20.2 — The same steps on the phone app.</figcaption>
+</figure>
+  </section>
+  <section id="moving-between-steps">
+    <h2><span class="sec-num">20.4</span> Moving Between Steps</h2>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Button</th>
+<th>Key</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Previous</strong></td>
+<td>Left arrow, Page Up</td>
+</tr>
+<tr>
+<td><strong>Next</strong></td>
+<td>Right arrow, Page Down</td>
+</tr>
+<tr>
+<td><strong>Mark Step Done</strong></td>
+<td>Space or D (also goes on to the next step)</td>
+</tr>
+<tr>
+<td>Close</td>
+<td>Esc</td>
+</tr>
+</tbody>
+</table></div>
+<p>Previous and Next only look. They do not mark anything, and you can go back to any
+step to read it again. The keys are also listed in Appendix B.</p>
+<p>The <strong>Mark Step Done</strong> button marks the step and goes on to the next one (it keeps its
+name &quot;Mark Step Done&quot; for screen readers); on a step that is already done it reads
+<strong>Mark Not Done</strong> and takes the mark back. Space and D do the same for the
+rhythm of cutting: they mark the step done and go on to the next one in one press. On
+a step that is already done they just go on, and they never take a mark back. On the
+last step they mark it and stay, because there is no step after it; the progress line
+then reads &quot;12 of 12 steps done&quot;.</p>
+<p>A key pressed together with Ctrl, Alt or the Windows key does nothing in cutting mode.
+Cutting mode keeps the keyboard while it is open, and the tier list and the other
+panels are covered, so Esc is the way out.</p>
+
+  </section>
+  <section id="done-marks-and-index-ticks">
+    <h2><span class="sec-num">20.5</span> Done Marks and Index Ticks</h2>
+<p>There are two kinds of mark, and both are kept for the design:</p>
+<ul>
+<li>A <strong>step done</strong> mark means you have cut the whole step. <strong>Mark Step Done</strong> sets it,
+and the same button then reads <strong>Mark Not Done</strong>, which takes the mark back. A
+finished step shows a <strong>Done</strong> badge in the header of the screen.</li>
+<li>An <strong>index tick</strong> means you have cut that one index. Click a chip to tick it; click
+it again to take the tick back. Ticks are for a step with many indices that you cut
+over several sittings: you can see which ones are left.</li>
+</ul>
+<p>The two follow each other. All the chips of a step that is done show ticked. Ticking
+the last index of a step marks the step done. Taking a tick back from a step that is
+done takes the step's done mark away and leaves the other indices ticked, so no work
+is lost. Taking the done mark back from a step clears its ticks.</p>
+<p>The <strong>step strip</strong> and the progress line count the steps marked done.</p>
+
+  </section>
+  <section id="when-the-design-changes">
+    <h2><span class="sec-num">20.6</span> When the Design Changes</h2>
+<p>A mark belongs to the step as you cut it. If you change the step afterwards, the
+mark no longer says anything true, so cutting mode does not trust it. Every mark
+stores a <strong>fingerprint</strong> of the step's cutting values: its side, angle, indices,
+depth or mast, cheater offset, and for a concave tier its tool values. When the
+fingerprint no longer matches:</p>
+<ul>
+<li>The page shows an amber badge, <strong>Changed since you marked it</strong>, and the notice
+explains what to do: cut the step as it reads now, then mark it done again.</li>
+<li>The step does <strong>not</strong> count as done in the progress bar. The progress line adds
+&quot;1 step changed since you marked it&quot; so you can see how many are affected.</li>
+</ul>
+<p>Changing the <strong>name</strong>, the <strong>notes</strong> or the <strong>Meets</strong> wording of a tier does not change
+its fingerprint, since none of them changes the cut. Changing a tier's angle, its
+indices, its depth or its cheater offset does. Renumbering the schedule does not
+either: the mark follows the tier, not its row number.</p>
+<p>Cutting mode watches the design while it is open. If you undo or redo, or open another
+design, the steps are built again, and the page stays on the same tier if it is still
+there.</p>
+
+  </section>
+  <section id="starting-again">
+    <h2><span class="sec-num">20.7</span> Starting Again</h2>
+<p><strong>Reset Progress</strong>, at the bottom of the screen, removes every mark of the design you are
+cutting: all the done marks and all the ticks. It asks first (&quot;Remove every mark for
+this design?&quot;); <strong>Reset</strong> goes ahead and <strong>Keep My Marks</strong> cancels. Esc also cancels
+the question. After a reset the page goes back to step 1.</p>
+<p>Reset Progress touches only the design shown at the top of the screen. Other designs
+keep their marks.</p>
+
+  </section>
+  <section id="where-your-marks-are-kept">
+    <h2><span class="sec-num">20.8</span> Where Your Marks Are Kept</h2>
+<p>Marks are kept in <strong>your library on this computer</strong>, filed under the design's
+identity. They are <strong>not</strong> written into the design file. That has three effects:</p>
+<ul>
+<li>Saving, copying or sending a design file never carries the marks, so you can pass
+a design to someone else and they start with a clean slate.</li>
+<li>Opening the same design again later, from the library or from its file, finds your
+marks again, as long as it is the same design and this computer's library is the
+one you used.</li>
+</ul>
+<p>A mark is written as soon as you make it, so there is nothing to save. Closing the
+program in the middle of a design loses nothing.</p>
+<p>If a design has never been saved and so has no library identity yet, cutting mode asks
+you to save it once; its marks could not be filed anywhere before that.</p>
+
+  </section>
+  <section id="limitations">
+    <h2><span class="sec-num">20.9</span> Limitations</h2>
+<ul>
+<li>Cutting mode follows the order of the cutting sheet (pavilion and girdle first,
+then the crown, the table last; Chapter 11). It does not reorder steps, and
+it does not check that you cut them in order.</li>
+<li>The picture of the stone is the viewport's own and is drawn after a short wait on a
+large design; the page says &quot;The picture of the stone is still being drawn...&quot; until
+it arrives.</li>
+<li>Marks live on this computer only. On another computer the same design starts with no
+marks.</li>
+<li>A design that does not solve cannot be stepped through; solve it first (Chapter 5).</li>
+<li>The selection in the tier list and the Cut slider are moved while cutting mode is
+open, and put back when you leave it.</li>
+</ul>
+
+  </section>
+  <nav class="manual-pn" aria-label="Chapter navigation"><a class="card pn-prev" href="19-command-palette-and-keyboard.html"><p class="pn-kind">← Previous</p><h3>Chapter 19: The Command Palette and the Keyboard</h3></a><a class="card pn-next" href="21-angle-sweeps.html"><p class="pn-kind">Next →</p><h3>Chapter 21: Angle Sweeps</h3></a></nav>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Pleochroma Gem Design Suite · &copy; 2026 suitable-name · <a href="https://github.com/suitable-name/pleochroma/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/suitable-name/pleochroma">Source on GitHub</a> · <a href="https://crates.io/crates/pleochroma">crates.io</a> · <a href="https://docs.rs/pleochroma">docs.rs</a> · <a href="https://www.youtube.com/@Pleochroma">YouTube</a> · <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a></p>
+    <p><a href="../">Overview</a> · <a href="../physics.html">Physics</a> · <a href="../web.html">Web app</a> · <a href="../mobile.html">Mobile app</a> · <a href="../materials.html">Materials</a> · <a href="../designs.html">Designs</a> · <a href="../comparison.html">Comparison</a> · <a href="../distributed.html">Distributed</a> · <a href="../gallery.html">Figures</a> · <a href="../project.html">Project</a> · <a href="../privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

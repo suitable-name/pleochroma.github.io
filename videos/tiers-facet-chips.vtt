@@ -1,0 +1,69 @@
+WEBVTT
+
+00:00:10.233 --> 00:00:12.233
+Add a facet
+Each facet of a tier is a chip under Facets in the Tier tab. + Add puts in a new
+
+00:00:12.233 --> 00:00:14.233
+facet together with the facets the symmetry says belong with it.
+1. Click the Crown Main row.
+
+00:00:14.233 --> 00:00:16.233
+2. Under Facets, type 6 in the position box.
+3. Click + Add.
+
+00:00:16.233 --> 00:00:32.633
+Look for: Crown Main now has 16 chips: 0, 6, 12 and so on up to 90.
+
+00:00:32.633 --> 00:00:35.300
+Remove a facet
+Removing a facet from a complete ring takes the whole ring with it, so the
+
+00:00:35.300 --> 00:00:37.967
+symmetry stays true.
+1. On the chip for position 6, click the x.
+
+00:00:37.967 --> 00:00:46.833
+Look for: the chips are back to 0, 12, 24 and so on up to 84.
+
+00:00:46.833 --> 00:00:49.500
+Detach one facet
+A detached facet is hand-managed: the symmetry no longer carries it along, so it
+
+00:00:49.500 --> 00:00:52.167
+can be changed on its own.
+1. On the chip for position 84, click the detach icon.
+
+00:00:52.167 --> 00:01:01.100
+Look for: the chip for 84 looks dimmer than the others.
+
+00:01:01.100 --> 00:01:03.767
+Remove only that facet
+The detached facet leaves its ring behind, so removing it takes out just that
+
+00:01:03.767 --> 00:01:06.433
+one.
+1. On the chip for position 84, click the x.
+
+00:01:06.433 --> 00:01:15.367
+Look for: Crown Main has seven chips: 0, 12 and so on up to 72.
+
+00:01:15.367 --> 00:01:18.033
+Rotate the tier
+Rotate moves every facet of the tier up or down by a number of teeth.
+
+00:01:18.033 --> 00:01:20.700
+1. Type 6 in the teeth box below the chips.
+2. Click the first Rotate button, the one that moves facets up to higher index
+
+00:01:20.700 --> 00:01:32.833
+numbers.
+Look for: the chips read 6, 18, 30 and so on up to 78.
+
+00:01:32.833 --> 00:01:36.833
+Mirror the tier
+Mirror reflects every facet of the tier to the other side of the stone.
+
+00:01:36.833 --> 00:01:46.733
+1. Click Mirror.
+Look for: the chips read 18, 30, 42 and so on up to 90.

@@ -70,7 +70,7 @@
         <tr>
           <td>Dispersion</td>
           <td>Sellmeier / Cauchy dispersion per material</td>
-          <td>39 built-in materials, each with a cited or derived fit (<code>crates/pleochroma/src/optics/materials/</code>, see the <a href="materials.html">materials page</a>). A custom material can carry its own Sellmeier or Cauchy coefficients, which are validated before use (<code>optics/dispersion.rs</code>)</td>
+          <td>40 built-in materials, each with a cited or derived fit (<code>crates/pleochroma/src/optics/materials/</code>, see the <a href="materials.html">materials page</a>). A custom material can carry its own Sellmeier or Cauchy coefficients, which are validated before use (<code>optics/dispersion.rs</code>)</td>
         </tr>
         <tr>
           <td>Polarization</td>
@@ -457,7 +457,7 @@ delta = delta_p - delta_s</code></pre></div>
     </p>
     <ul>
       <li><strong>Studio</strong> (<code>Daylight</code>, <code>Incandescent</code>, <code>IlluminantA</code> at 2856&nbsp;K, <code>RingLights</code>, <code>DarkSpotlight</code>) — a charcoal backdrop, one key softbox, one fill, and sixteen ring pinpoints. Its arithmetic is pinned bit for bit by tables in <code>crates/pleochroma/tests/raytracer_tests/golden_regression.rs</code> (which are re-pinned whenever a deliberate physics change moves them).</li>
-      <li><strong>Grading tray</strong> (<code>IsoHemisphere</code>, formerly &ldquo;ISO hemisphere&rdquo;; the preset is labelled D65 hemisphere + head shadow) — the whole upper hemisphere at radiance 1 and nothing below the girdle plane: the reference case, with no directional structure to flatter a cut. It is the scoring light: Optimize and Retarget score every design under it, and it is flat by design, so a tilt video under it shows no sparkle.</li>
+      <li><strong>Grading tray</strong> (<code>IsoHemisphere</code>, formerly &ldquo;ISO hemisphere&rdquo;; the preset is labelled D65 hemisphere + head shadow) — the whole upper hemisphere at radiance 1 and nothing below the girdle plane: the reference case, with no directional structure to flatter a cut. It is the scoring light: Optimize and Retarget score every design under it, and every tilt curve is scored under it with a 16&deg; head shadow, and it is flat by design, so a tilt video under it shows no sparkle.</li>
       <li><strong>Light tent</strong>, the default preset &mdash; dim tent walls, one broad overhead softbox, three black cards on the ring positions away from the key, one small hard spark light, black velvet below the girdle. The black cards are the contrast a jewellery photographer adds so a bright stone reads as a facet pattern instead of a white blur.</li>
       <li><strong>Light-tent variants</strong> (<code>WhiteTray</code>, <code>ShopLights</code>, <code>WindowDaylight</code>) — the same model with other parameters, all lit by a D65 spectrum: a white tray lit from below with bright, perfectly even walls and no cards or spark; a bright diffuse jewellery-shop ceiling with small pinpoint spots; and a dim room lit by one broad window, a single soft key with no cards or spark. The built-in <em>Window daylight</em> view places that key at 30&deg; elevation.</li>
       <li><strong>Daylight sky (no sun)</strong> (<code>DaylightDome</code>) — a clear sky only, brighter at the horizon than at the zenith, with dark ground and no sun disc.</li>
@@ -591,7 +591,7 @@ delta = delta_p - delta_s</code></pre></div>
         </tr>
         <tr>
           <td>Tier 3</td>
-          <td>Full rendered images, CPU vs. GPU, for a representative subset of the built-in materials, about 9 of the 39 (Spinel, Zircon, Tourmaline, Quartz, Rutile, Synthetic Moissanite, Alexandrite, Topaz, Tanzanite; <code>renderer/gpu/estimator_check/image_comparison.rs</code>), plus one concave stone, a round brilliant with a ball dimple and a cylinder groove (<code>renderer/gpu/estimator_check/image_comparison_concave.rs</code>), and further scenes for a frosted girdle, inclusion scattering, edge rounding, color zones, each lighting model, surface glare and HDR environment light</td>
+          <td>Full rendered images, CPU vs. GPU, for a representative subset of the built-in materials, about 9 of the 40 (Spinel, Zircon, Tourmaline, Quartz, Rutile, Synthetic Moissanite, Alexandrite, Topaz, Tanzanite; <code>renderer/gpu/estimator_check/image_comparison.rs</code>), plus one concave stone, a round brilliant with a ball dimple and a cylinder groove (<code>renderer/gpu/estimator_check/image_comparison_concave.rs</code>), and further scenes for a frosted girdle, inclusion scattering, edge rounding, color zones, each lighting model, surface glare and HDR environment light</td>
           <td>Statistical (Welford mean/variance) equivalence</td>
         </tr>
         <tr>

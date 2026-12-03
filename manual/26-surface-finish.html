@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 26: Surface Finish — Pleochroma user manual</title>
+<meta name="description" content="How well a tier is polished, polishing scratches and the faceting-machine preference.">
+<!-- seo:start -->
+<link rel="canonical" href="https://pleochroma.com/manual/26-surface-finish.html">
+<meta name="theme-color" content="#16171a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pleochroma">
+<meta property="og:title" content="Chapter 26: Surface Finish — Pleochroma user manual">
+<meta property="og:description" content="How well a tier is polished, polishing scratches and the faceting-machine preference.">
+<meta property="og:url" content="https://pleochroma.com/manual/26-surface-finish.html">
+<meta property="og:image" content="https://pleochroma.com/assets/images/fig_fvs_hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="manual">
+<header class="masthead">
+  <div class="container">
+    <a href="../" class="brand"><img src="../assets/images/icon.png" width="256" height="256" alt="">Pleochroma</a>
+    <nav>
+      <a href="../">Overview</a>
+      <a href="../physics.html">Physics</a>
+      <a href="../editor.html">Studio &amp; CAD</a>
+      <a href="../web.html">Web app</a>
+      <a href="../mobile.html">Mobile app</a>
+      <a href="../materials.html">Materials</a>
+      <a href="../designs.html">Designs</a>
+      <a href="../comparison.html">Comparison</a>
+      <a href="../distributed.html">Distributed</a>
+      <a href="../gallery.html">Figures</a>
+      <a href="../project.html">Project</a>
+    </nav>
+    <a href="https://github.com/suitable-name/pleochroma" class="gh-link">GitHub</a>
+  </div>
+</header>
+
+<main class="container manual-main">
+  <div class="page-head">
+    <p class="crumbs"><a href="index.html">User manual</a> › Render and look</p>
+    <span class="tag">Chapter 26</span>
+    <h1>Surface Finish</h1>
+    <p class="subtitle">How well a tier is polished, polishing scratches and the faceting-machine preference.</p>
+    <details class="manual-chapters"><summary>All chapters</summary><div class="ch-parts"><div class="ch-part"><p class="ch-part-name">Start here</p><ul><li><a href="01-getting-started.html"><span class="ch-num">1</span>Getting Started</a></li><li><a href="02-catalogue-and-viewing.html"><span class="ch-num">2</span>Browsing the Catalog and Viewing a Design</a></li><li><a href="22-tutorials.html"><span class="ch-num">22</span>Tutorials and the Welcome Tour</a></li><li><a href="17-preferences-and-accessibility.html"><span class="ch-num">17</span>Preferences and Accessibility</a></li><li><a href="19-command-palette-and-keyboard.html"><span class="ch-num">19</span>The Command Palette and the Keyboard</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Design</p><ul><li><a href="03-loading-and-tier-list.html"><span class="ch-num">3</span>Loading a Design and the Tier List</a></li><li><a href="04-editing-tiers.html"><span class="ch-num">4</span>Editing Tiers</a></li><li><a href="07-new-design-worked-example.html"><span class="ch-num">7</span>A New Design from Scratch: A Worked Example</a></li><li><a href="16-concave-tiers.html"><span class="ch-num">16</span>Concave Tiers</a></li><li><a href="13-solid-inspection-view.html"><span class="ch-num">13</span>The Solid Inspection View</a></li><li><a href="18-history-and-variants.html"><span class="ch-num">18</span>History and Variants</a></li><li><a href="20-cutting-mode.html"><span class="ch-num">20</span>Cutting Mode</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Solve and improve</p><ul><li><a href="05-solving.html"><span class="ch-num">5</span>Solving</a></li><li><a href="08-deep-solve-optimize-adopt.html"><span class="ch-num">8</span>Deep Solve, Optimize, Adopt and Apply</a></li><li><a href="31-design-paths.html"><span class="ch-num">31</span>Design Paths</a></li><li><a href="06-materials-and-refractive-index.html"><span class="ch-num">6</span>Adapting a Design for Another Material</a></li><li><a href="14-retarget-snapshot-compare-tilt-curves.html"><span class="ch-num">14</span>Retarget, Baseline, Compare and Tilt Curves</a></li><li><a href="21-angle-sweeps.html"><span class="ch-num">21</span>Angle Sweeps</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Render and look</p><ul><li><a href="09-rendering-and-export.html"><span class="ch-num">9</span>Rendering and Export</a></li><li><a href="23-render-jobs.html"><span class="ch-num">23</span>Render Jobs</a></li><li><a href="10-remote-worker-setup.html"><span class="ch-num">10</span>Remote Worker Setup</a></li><li><a href="30-the-coordinator-window.html"><span class="ch-num">30</span>The Coordinator Window</a></li><li><a href="25-crystal-axis.html"><span class="ch-num">25</span>Crystal Axis</a></li><li><a href="26-surface-finish.html" aria-current="page"><span class="ch-num">26</span>Surface Finish</a></li><li><a href="27-inclusions-and-silk.html"><span class="ch-num">27</span>Inclusions and Silk</a></li><li><a href="28-play-of-color-and-schiller.html"><span class="ch-num">28</span>Play-of-Color and Schiller</a></li><li><a href="29-custom-materials-and-color-patterns.html"><span class="ch-num">29</span>Custom Materials and Color Patterns</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Plan the rough</p><ul><li><a href="15-planning-a-rough.html"><span class="ch-num">15</span>Planning a Rough</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Files and help</p><ul><li><a href="11-saving-and-file-formats.html"><span class="ch-num">11</span>Saving and File Formats</a></li><li><a href="12-troubleshooting-and-limitations.html"><span class="ch-num">12</span>Troubleshooting and Limitations</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Appendices</p><ul><li><a href="appendix-a-glossary.html"><span class="ch-num">A</span>Appendix A: Glossary</a></li><li><a href="appendix-b-keyboard-shortcuts.html"><span class="ch-num">B</span>Appendix B: Keyboard Shortcuts</a></li><li><a href="appendix-c-render-materials.html"><span class="ch-num">C</span>Appendix C: Built-in Render Materials</a></li></ul></div></div></details>
+  </div>
+  <div class="chapter-intro">
+<p>Everything in this chapter is part of every build of the program. A design that sets no Surface Finish renders, scores and saves exactly as it did before: the default is <strong>Ideal</strong>, a perfect polish.</p>
+
+  </div>
+  <section id="what-you-will-do">
+    <h2><span class="sec-num">26.1</span> What You Will Do</h2>
+<p>A real facet is never a perfect mirror. A good polish still scatters a little light into a soft halo around the bright reflections, a poor polish scatters a lot of it and looks hazy, and a ground facet scatters light like frost. This chapter shows how to:</p>
+<ul>
+<li>give a whole tier, or a single facet, a polish grade or a ground finish, and read what the grades mean;</li>
+<li>tell the program how your faceting machine moves the stone over the lap, because that decides which way the scratches of a polish point;</li>
+<li>fix the scratch direction of one tier by hand, or switch the sweep off;</li>
+<li>see the finish on the stone with <strong>Show Surface Finish</strong>;</li>
+<li>wear the edges of the stone with <strong>Abraded Edges</strong>.</li>
+</ul>
+<p>Chapter 4 describes the tier form, Chapter 17 the Preferences dialog, Chapter 2 the Stone tab and Chapter 9 the renders.</p>
+
+  </section>
+  <section id="the-idea">
+    <h2><span class="sec-num">26.2</span> The Idea</h2>
+<h3 id="polish-quality">Polish Quality<a class="anchor" href="#polish-quality" aria-label="Link to this section">#</a></h3>
+<p>A polished facet has tiny scratches and unevenness. The size of the unevenness is its <strong>RMS roughness</strong>, written <strong>Rq</strong> and measured in nanometers (a nanometer is a millionth of a millimeter). A mirror polish has an Rq near 1 nm, a rough pre-polish tens of nanometers. Light has a wavelength of 380 to 780 nm, so even a rough polish is smooth compared with light, and the sharp reflection of the facet stays sharp. Only a small share of the light is sent into a halo around it. That share is the <strong>Total Integrated Scatter (TIS)</strong>: the fraction of the light a surface scatters instead of reflecting or refracting it cleanly.</p>
+<p>Two things about the halo are worth knowing:</p>
+<ul>
+<li><strong>It is bluish.</strong> The scatter is stronger for short wavelengths (it falls with the square of the wavelength), so a poor polish gives a bluish haze around the highlight. That is real; cutters see it on a pre-polished table.</li>
+<li><strong>It follows the scratches.</strong> The scratches are grooves in one direction, so the halo is stretched across them, perpendicular to the scratches. This is the streaked highlight cutters know from a facet that was polished in one direction.</li>
+</ul>
+<h3 id="the-grades">The Grades<a class="anchor" href="#the-grades" aria-label="Link to this section">#</a></h3>
+<p>A grade is a named finish. The tier table's right-click menu offers them in a <strong>Surface Finish</strong> submenu, and the Tier tab's inspector offers them in a combo.</p>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Grade</th>
+<th>Typical lap</th>
+<th>Roughness</th>
+<th>What it shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ideal</strong></td>
+<td>none</td>
+<td>0</td>
+<td>A perfect polish: no halo. The default.</td>
+</tr>
+<tr>
+<td><strong>Mirror</strong></td>
+<td>50k to 100k diamond or alumina</td>
+<td>Rq 1 nm</td>
+<td>About 0.05 % of the light in the halo at normal incidence; a faint halo, round.</td>
+</tr>
+<tr>
+<td><strong>Fine</strong></td>
+<td>14k diamond</td>
+<td>Rq 2.5 nm</td>
+<td>About 0.3 %; a faint halo, slightly stretched.</td>
+</tr>
+<tr>
+<td><strong>Commercial</strong></td>
+<td>8k diamond</td>
+<td>Rq 6 nm</td>
+<td>About 2 %; a visible halo, clearly stretched.</td>
+</tr>
+<tr>
+<td><strong>Prepolish</strong></td>
+<td>3k diamond</td>
+<td>Rq 25 nm</td>
+<td>About 28 %; a strong bluish halo around highlights, the look of an unfinished facet.</td>
+</tr>
+<tr>
+<td><strong>Ground (Fine)</strong></td>
+<td>1200 grit</td>
+<td>roughness 0.30</td>
+<td>A frosted facet with a fine grain.</td>
+</tr>
+<tr>
+<td><strong>Ground (Coarse)</strong></td>
+<td>600 grit</td>
+<td>roughness 0.50</td>
+<td>A frosted facet with a coarse grain.</td>
+</tr>
+<tr>
+<td><strong>Custom</strong></td>
+<td>any</td>
+<td>your numbers</td>
+<td><strong>Roughness (nm)</strong> from 0 to 100 and <strong>Anisotropy</strong> from 1 to 15.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The percentages are for light arriving straight on, at a wavelength of 550 nm, from air. Inside the stone the figure is larger, because the formula grows with the refractive index of the medium the light comes from, and it falls toward grazing incidence. The lap and roughness columns are typical values, chosen to look right: they are starting points that you can retune with <strong>Custom</strong>, not measurements of a particular lap.</p>
+<p><strong>Anisotropy</strong> says how much rougher the surface is across the scratches than along them. 1 is round, with no preferred direction. The presets carry 1 (Mirror), 2 (Fine), 3 (Commercial) and 4 (Prepolish) at full strength. Cutters sweep the stone over the lap, so the program scales those values by a <strong>Scratch Strength</strong> of 0.3: Fine is stretched by 1.3, Commercial by 1.6 and Prepolish by 1.9. A <strong>Custom</strong> finish uses the anisotropy you type, unscaled.</p>
+<h3 id="frosting-is-ground">Frosting Is Ground<a class="anchor" href="#frosting-is-ground" aria-label="Link to this section">#</a></h3>
+<p>The <strong>Frosted</strong> tick box of the Tier tab (Chapter 4, &quot;Frosting a Tier&quot;) and the snowflake button of a facet chip make a <strong>Ground</strong> tier of roughness 0.45. That roughness is a glass-like rough surface, not a flat gray: a ground girdle shows the soft forward glow of the light that passes through it. <strong>Ground (Fine)</strong> and <strong>Ground (Coarse)</strong> are the same finish with a finer and a coarser grain. The program restores the energy a rough surface would otherwise lose, so a ground facet does not render darker than a polished one for that reason alone.</p>
+<p>A frosted tier is drawn with the ground finish described here, not with the matte, flat Lambertian look of plain frosting.</p>
+
+  </section>
+  <section id="setting-a-finish">
+    <h2><span class="sec-num">26.3</span> Setting a Finish</h2>
+<h3 id="on-a-tier">On a Tier<a class="anchor" href="#on-a-tier" aria-label="Link to this section">#</a></h3>
+<p>Right-click a tier row in the tier table, choose <strong>Surface Finish</strong> and pick a grade. <strong>Custom...</strong> opens the tier in the inspector with its Custom values. Below the grades the same menu has <strong>No Sweep</strong>, <strong>Follow the Sweep</strong> and <strong>Show Surface Finish</strong> (or <strong>Hide Surface Finish</strong>). The menu is offered for a flat tier only, a tier built from a concave tool has no finish of its own (Chapter 16), and it is not offered while a tutorial locks the tier table.</p>
+<p>In the inspector, the Tier tab (Advanced interface) has a <strong>Surface Finish</strong> section:</p>
+<ul>
+<li>the grade combo and, under it, a one-line summary of what the grade means;</li>
+<li><strong>Roughness (nm)</strong> and <strong>Anisotropy</strong> sliders when the grade is <strong>Custom</strong>;</li>
+<li><strong>Custom Angle</strong> and <strong>No Sweep</strong> for a polished or Custom finish (a ground finish is round and has no direction);</li>
+<li><strong>Finish of One Facet</strong>, described next;</li>
+<li>the <strong>Show Surface Finish</strong> tick box.</li>
+</ul>
+<p>The sliders apply when you let go of them. Each change is one undoable edit, and choosing the grade the tier already has changes nothing and records no step.</p>
+<h3 id="on-one-facet">On One Facet<a class="anchor" href="#on-one-facet" aria-label="Link to this section">#</a></h3>
+<p><strong>Finish of One Facet</strong> picks a facet of the loaded tier by its index position and gives it a finish of its own: <strong>Follow Tier</strong> (no override) or one of the grades. A facet with an override keeps it when the gear changes, the same way a frosted facet does.</p>
+<h3 id="the-direction-of-the-scratches">The Direction of the Scratches<a class="anchor" href="#the-direction-of-the-scratches" aria-label="Link to this section">#</a></h3>
+<p>The scratches are the grooves of the last strokes on the lap. Which way they point on a facet depends on your machine, so the program does not fix one default for everyone. Three things set it, in this order of precedence:</p>
+<ol>
+<li><strong>Custom Angle</strong> on the tier. The scratches run at the angle you type, in degrees from the line parallel to the girdle, measured around the facet's normal. The machine is ignored.</li>
+<li>The <strong>Faceting Machine</strong> preference, described next, which gives each facet its scratch direction from its own tilt and index.</li>
+<li><strong>No Sweep</strong> on the tier, which does not choose a direction but removes the fan (see below): the scratches take the one nominal direction of the middle of the sweep.</li>
+</ol>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/materials-polish-quality.jpg"><source src="../videos/materials-polish-quality.mp4" type="video/mp4"><track kind="subtitles" src="../videos/materials-polish-quality.vtt" srclang="en" label="Lesson steps" default><a href="../videos/materials-polish-quality.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Polish Quality and Haze</strong> · 2:17</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="the-faceting-machine">
+    <h2><span class="sec-num">26.4</span> The Faceting Machine</h2>
+<p>Open <strong>Edit → Preferences...</strong> and find the <strong>Faceting Machine</strong> section (Chapter 17). It is a setting of you and your machine. It is remembered for you and is never saved in a design: the same design renders with each cutter's own scratch directions, and a design you send to someone else does not carry your machine.</p>
+<h3 id="why-the-direction-depends-on-the-machine">Why the Direction Depends on the Machine<a class="anchor" href="#why-the-direction-depends-on-the-machine" aria-label="Link to this section">#</a></h3>
+<p>While you polish, the lap turns under the stone. At the spot where the stone touches the lap, the lap moves along the tangent of the circle through that spot. The scratches therefore run along that tangent, and the part of it that lies in the facet gives the scratch direction on the facet. The turning direction of the lap does not matter: a scratch is a line, not an arrow.</p>
+<p>Two things change that tangent from machine to machine:</p>
+<ul>
+<li>how the arm that carries the stone is lined up with the lap;</li>
+<li>where on the lap the stone touches, because the tangent turns as the contact point moves in and out.</li>
+</ul>
+<h3 id="a-machine-with-a-centered-arm">A Machine With a Centered Arm<a class="anchor" href="#a-machine-with-a-centered-arm" aria-label="Link to this section">#</a></h3>
+<p>Picture the lap seen from above, a circle with the stone's dop arm lying along a radius, pointing at the lap center. At the contact point the lap moves at right angles to that radius, which is at right angles to the arm. Whatever radius the stone is at, the angle between the arm and the tangent stays the same. The scratches run parallel to the girdle of the facet, at every radius. The fan of directions has no width. This is the plain machine, and it is the default (<strong>Arm Points at the Lap Center</strong>, offset 0 degrees).</p>
+<h3 id="a-mast-machine">A Mast Machine<a class="anchor" href="#a-mast-machine" aria-label="Link to this section">#</a></h3>
+<p>Picture the same lap with the mast standing to one side, as on a mast machine on a side slide with a quadrant and an index gear. The dop arm still reaches out over the lap, but the line of the arm no longer passes through the lap center. It runs at some distance from the center, the <strong>Mast Position</strong>. As the stone moves in and out along that line, the radial line through the contact point turns relative to the arm, and with it the tangent, so the scratches fan out. At the radius <code>r</code> the scratches are turned from the girdle-parallel direction by</p>
+<aside class="note">
+<p>Arm Offset + arcsin(Mast Position / r)</p>
+</aside>
+<p>degrees. An example: with the mast 30 mm to the side and a stroke between 40 and 80 mm of the lap radius, the scratches fan over about 22 to 49 degrees. With the stroke narrowed to 55 to 65 mm the fan shrinks to about 27 to 33 degrees. The farther the mast stands to the side, the more the fan widens.</p>
+<h3 id="the-settings">The Settings<a class="anchor" href="#the-settings" aria-label="Link to this section">#</a></h3>
+<ul>
+<li><strong>Arm Points at the Lap Center</strong> and <strong>Mast to the Side</strong> choose between the two machines above. <strong>Mast to the Side</strong> shows the <strong>Mast Position</strong> slider (from minus 150 to plus 150 mm; a negative value puts the mast on the other side of the center).</li>
+<li><strong>Arm Offset</strong> (minus 45 to plus 45 degrees) is the angle between the dop arm and the radial line through the contact point, added to everything else. 0 gives scratches parallel to the girdle.</li>
+<li><strong>Lap Radius</strong> (50 to 200 mm).</li>
+<li><strong>Sweep Range</strong>: <strong>Narrow</strong> (55 to 65 percent of the lap radius), <strong>Typical</strong> (40 to 80 percent), <strong>Wide</strong> (20 to 95 percent) or <strong>Custom</strong>, which shows the <strong>Inner Radius</strong> and <strong>Outer Radius</strong> sliders in millimeters.</li>
+<li><strong>Reset to the Plain Machine</strong> puts the arm back at the lap center with no offset, a 100 mm lap and the Typical sweep.</li>
+</ul>
+<p>A small figure shows the lap from above: the gray circle is the lap, the blue band is where the stone travels, the amber line is the dop arm and the white ticks are the scratches at three radii. A sentence under it states the range of scratch angles of your settings, for example &quot;The scratches fan out from 22 to 49 degrees from the line parallel to the girdle.&quot; (A plain machine reads &quot;The scratches run 0 degrees from the line parallel to the girdle.&quot;)</p>
+<h3 id="how-to-measure-your-machine">How to Measure Your Machine<a class="anchor" href="#how-to-measure-your-machine" aria-label="Link to this section">#</a></h3>
+<p>Put a straightedge along the dop arm and look down on the lap. The <strong>Arm Offset</strong> is the angle between the arm and the line from the lap center to the spot where the stone touches the lap. For a plain machine the two lines coincide and the offset is 0. For a mast machine measure the <strong>Mast Position</strong> as the shortest distance from the lap center to the line along the arm, and the <strong>Lap Radius</strong> from the center to the rim.</p>
+<h3 id="the-sweep-is-the-last-pass">The Sweep Is the Last Pass<a class="anchor" href="#the-sweep-is-the-last-pass" aria-label="Link to this section">#</a></h3>
+<p>The final strokes decide the scratches, because each pass erases those before it. So the <strong>Sweep Range</strong> is the range of your last polishing pass: how far in and out on the lap you moved the stone then. If you finish with short strokes near the middle, choose <strong>Narrow</strong>.</p>
+<h3 id="how-the-fan-looks-in-the-render">How the Fan Looks in the Render<a class="anchor" href="#how-the-fan-looks-in-the-render" aria-label="Link to this section">#</a></h3>
+<p>The renderer does not take one angle. For every light path it draws a contact radius uniformly over the sweep and turns it into the scratch angle with the formula above, so the picture shows the true mix of directions. The visible effect is a softer, fan-shaped halo instead of one sharp streak. <strong>No Sweep</strong> on a tier collapses the fan to the one angle of the middle of the sweep, as for a cutter who holds the stone still. <strong>Custom Angle</strong> fixes the angle outright.</p>
+<figure class="fig fig-portrait" style="--fig-max: 592px">
+  <a href="../assets/images/manual_physics_faceting_machine.png"><img src="../assets/images/manual_physics_faceting_machine.png" width="960" height="1200" loading="lazy" alt="The Faceting Machine preference: arm, mast and sweep range."></a>
+  <figcaption>Fig. 26.1 — The Faceting Machine preference: arm, mast and sweep range.</figcaption>
+</figure><div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/materials-scratch-direction.jpg"><source src="../videos/materials-scratch-direction.mp4" type="video/mp4"><track kind="subtitles" src="../videos/materials-scratch-direction.vtt" srclang="en" label="Lesson steps" default><a href="../videos/materials-scratch-direction.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Scratch Direction</strong> · 2:19</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="show-surface-finish">
+    <h2><span class="sec-num">26.5</span> Show Surface Finish</h2>
+<p><strong>Show Surface Finish</strong> is a view aid for the picture (not in the Diagram view or while a cut is only partly shown). It tints every facet by its grade and draws short ticks along the direction of its scratches where the polish is directional. Switch it on from the <strong>Surface Finish</strong> toggle in the picture's <strong>Show</strong> group, the tier menu or the inspector tick box. It is for you only: it is not saved and does not change a render.</p>
+<figure class="fig">
+  <a href="../assets/images/manual_physics_surface_inspector.png"><img src="../assets/images/manual_physics_surface_inspector.png" width="1192" height="360" loading="lazy" alt="The surface-finish controls of a facet."></a>
+  <figcaption>Fig. 26.2 — The surface-finish controls of a facet.</figcaption>
+</figure>
+<figure class="fig">
+  <a href="../assets/images/manual_physics_surface_overlay.png"><img src="../assets/images/manual_physics_surface_overlay.png" width="1748" height="1924" loading="lazy" alt="Show Surface Finish colors each facet by its finish."></a>
+  <figcaption>Fig. 26.3 — Show Surface Finish colors each facet by its finish.</figcaption>
+</figure>
+  </section>
+  <section id="abraded-edges">
+    <h2><span class="sec-num">26.6</span> Abraded Edges</h2>
+<p>Wear takes the edges of a stone first. In the Stone tab, the <strong>Abraded Edges</strong> group has two sliders:</p>
+<ul>
+<li><strong>Width</strong>: how wide the worn band along every facet edge is (up to 0.1 in model units, where the stone is about 1 across). 0 is off: sharp, clean edges.</li>
+<li><strong>Wear</strong>: how rough the band is. A low value is a lightly dulled edge, a high one a rough, frosted edge. Setting a width from 0 starts the wear at 0.3.</li>
+</ul>
+<p>The band is a ground finish along every edge, found in the same way as <strong>Edge Rounding</strong>, and it combines with it. Each change is one undoable step. The worn edges show in Path-Traced pictures only.</p>
+
+  </section>
+  <section id="where-the-finish-shows-and-where-it-does-not">
+    <h2><span class="sec-num">26.7</span> Where the Finish Shows and Where It Does Not</h2>
+<ul>
+<li><strong>Path-Traced, Solid + Path-Traced, exports, render jobs, remote workers, the web viewer and the command-line tool</strong> draw the finish. A scene with a finish goes to the graphics card when there is one, as any other scene does.</li>
+<li><strong>Ray-Traced</strong> ignores Surface Finish and Abraded Edges, because that view has no scatter model. The Stone tab says so next to the group.</li>
+<li><strong>The figures ignore it.</strong> The Checks numbers, the Verdict, Compare, Optimize, the sweeps, Tune and the tilt curves still treat every facet as perfectly polished. When a finish is on, the Checks tooltip, the Verdict and the Compare header add the line &quot;Figures ignore Surface Finish&quot; (or &quot;Inclusions&quot;, &quot;Play-of-Color&quot; and so on, naming only what is on).- The catalog thumbnails and the tilt-curve staleness check include the finish, so changing it redraws the thumbnail of the design.</li>
+</ul>
+
+  </section>
+  <section id="files">
+    <h2><span class="sec-num">26.8</span> Files</h2>
+<p>A tier's finish is stored with the tier, in these optional keys of a <code>[[tiers]]</code> entry: <code>surface</code> (the grade name), <code>surface_rq_nm</code>, <code>surface_lap_deg</code> and <code>surface_aniso</code> (only for <strong>Custom</strong>), <code>surface_no_sweep</code>, <code>ground_alpha</code> (a ground tier whose roughness is not the default), and <code>surface_facets</code> with the per-facet overrides by index-wheel position. The Abraded Edges settings are <code>edge_abrasion_width</code>, <code>edge_abrasion_alpha</code> and, for a file that sets one, <code>edge_abrasion_halo_rq_nm</code> (a roughness that dulls the polish next to the band; the Stone tab has no control for it) in <code>[render_effects]</code>. Each is written only when used, and none changes the file's version, so a design without a finish is byte for byte what an older build wrote and an older build opens such a design and ignores the keys (Chapter 11). Your <strong>Faceting Machine</strong> is in the settings file (the <code>faceting_machine</code> key), not in the design.</p>
+<p>The <code>.gcs</code> and <code>.asc</code> formats have no notation for a finish, so nothing is exported to them and nothing is read from them.</p>
+
+  </section>
+  <section id="limitations">
+    <h2><span class="sec-num">26.9</span> Limitations</h2>
+<ul>
+<li>The scratch direction comes from a model of the machine, not from a measurement of your lap. Check the figure against a real facet and tune the <strong>Arm Offset</strong> and the sweep.</li>
+<li>The grades are typical values for the roughness. The correlation length of a real lap is not published, so the width of the halo is a free choice: use <strong>Custom</strong> to match a stone you know.</li>
+<li>Only the last polishing pass is modeled. Earlier, coarser scratches are not drawn.</li>
+<li><strong>Scratch Strength</strong> is fixed at 0.3 for the grades; only <strong>Custom</strong> sets the stretch directly.</li>
+<li>A concave tool tier has no finish, and a finish on a facet next to a tool is treated like any other facet.</li>
+<li>Chips (small flaws knocked out of an edge) are not modeled, only the worn band.</li>
+<li>A ground facet scatters the light once per bounce with the energy put back; the extra direction a real rough surface gives to repeated scattering is not modeled.</li>
+</ul>
+
+  </section>
+  <section id="troubleshooting">
+    <h2><span class="sec-num">26.10</span> Troubleshooting</h2>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Cause</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The tier menu has no <strong>Surface Finish</strong></td>
+<td>The tier is a concave tool tier, or a tutorial has the table locked.</td>
+<td>Use a flat tier; finish the tutorial step.</td>
+</tr>
+<tr>
+<td>The <strong>Surface Finish</strong> section is missing from the inspector</td>
+<td>The interface is <strong>Simple</strong>, or no saved tier is loaded.</td>
+<td>Switch to Advanced (Chapter 17) and load a tier.</td>
+</tr>
+<tr>
+<td><strong>Custom Angle</strong> and <strong>No Sweep</strong> are missing</td>
+<td>The grade is <strong>Ideal</strong> or a <strong>Ground</strong> one.</td>
+<td>Pick a polish grade or <strong>Custom</strong>; a ground finish is round.</td>
+</tr>
+<tr>
+<td>The renders show no halo</td>
+<td>The grade is <strong>Ideal</strong>, or the view is Ray-Traced.</td>
+<td>Pick a grade; switch to Path-Traced.</td>
+</tr>
+<tr>
+<td>Every grade looks the same</td>
+<td>The roughness is small compared with the light's wavelength.</td>
+<td>Compare <strong>Prepolish</strong> with <strong>Mirror</strong>, or try <strong>Custom</strong> at 50 nm.</td>
+</tr>
+<tr>
+<td>The scratches point the wrong way</td>
+<td>The Faceting Machine preference does not describe your machine.</td>
+<td>Measure the arm offset and mast position (above), or give the tier a <strong>Custom Angle</strong>.</td>
+</tr>
+<tr>
+<td>The halo is one sharp streak, not a fan</td>
+<td><strong>Arm Points at the Lap Center</strong>, or <strong>No Sweep</strong> on the tier, or a <strong>Narrow</strong> sweep.</td>
+<td>Choose <strong>Mast to the Side</strong> or a wider sweep if that matches your machine.</td>
+</tr>
+<tr>
+<td>My stones look different from a colleague's</td>
+<td>The machine setting is yours, not the design's.</td>
+<td>This is intended; compare machine settings.</td>
+</tr>
+</tbody>
+</table></div>
+
+  </section>
+  <section id="next-steps">
+    <h2><span class="sec-num">26.11</span> Next Steps</h2>
+<p>Chapter 4 covers the tier form and the older <strong>Frosted</strong> tick box, Chapter 17 the Preferences dialog, Chapter 25 the Crystal Axis, Chapter 27 the inclusions that scatter light inside the stone, and Chapter 22 the tutorials: Polish Quality and Haze, and Scratch Direction.</p>
+
+  </section>
+  <nav class="manual-pn" aria-label="Chapter navigation"><a class="card pn-prev" href="25-crystal-axis.html"><p class="pn-kind">← Previous</p><h3>Chapter 25: Crystal Axis</h3></a><a class="card pn-next" href="27-inclusions-and-silk.html"><p class="pn-kind">Next →</p><h3>Chapter 27: Inclusions and Silk</h3></a></nav>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Pleochroma Gem Design Suite · &copy; 2026 suitable-name · <a href="https://github.com/suitable-name/pleochroma/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/suitable-name/pleochroma">Source on GitHub</a> · <a href="https://crates.io/crates/pleochroma">crates.io</a> · <a href="https://docs.rs/pleochroma">docs.rs</a> · <a href="https://www.youtube.com/@Pleochroma">YouTube</a> · <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a></p>
+    <p><a href="../">Overview</a> · <a href="../physics.html">Physics</a> · <a href="../web.html">Web app</a> · <a href="../mobile.html">Mobile app</a> · <a href="../materials.html">Materials</a> · <a href="../designs.html">Designs</a> · <a href="../comparison.html">Comparison</a> · <a href="../distributed.html">Distributed</a> · <a href="../gallery.html">Figures</a> · <a href="../project.html">Project</a> · <a href="../privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

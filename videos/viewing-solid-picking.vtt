@@ -1,0 +1,83 @@
+WEBVTT
+
+00:00:11.400 --> 00:00:14.067
+The Solid view
+The Solid view shows your design as a flat-shaded stone you can point at.
+
+00:00:14.067 --> 00:00:16.733
+1. Choose Solid, Path-Traced, Ray-Traced or Diagram. Solid can stay selected
+together with either tracer.
+
+00:00:16.733 --> 00:00:29.867
+2. In every 3D view, drag to turn the stone and scroll to zoom.
+
+00:00:29.867 --> 00:00:32.533
+Hover over a facet
+Pointing at a facet, without clicking, tells you what it is.
+
+00:00:32.533 --> 00:00:35.200
+1. Move the pointer over the stone.
+2. A small panel in the lower-left corner names the tier, its angle, its index,
+
+00:00:35.200 --> 00:01:05.367
+its block (Crown, Pavilion or Girdle) and its margin over the critical angle.
+
+00:01:05.367 --> 00:01:08.033
+Click a facet
+Clicking a facet selects the tier it belongs to.
+
+00:01:08.033 --> 00:01:10.700
+1. Click one of the facets in the ring around the table.
+Look for: The tier's row is highlighted in the tier list and every facet of that
+
+00:01:10.700 --> 00:01:33.033
+tier is tinted on the stone.
+
+00:01:33.033 --> 00:01:35.700
+Pick in another view
+Picking works in every view that shows the stone, not only in Solid.
+
+00:01:35.700 --> 00:01:38.367
+1. Keep Solid selected and click Path-Traced above the stone.
+Look for: Solid and Path-Traced are both lit, and facet edges are drawn over the
+
+00:01:38.367 --> 00:01:46.100
+traced picture.
+
+00:01:46.100 --> 00:01:50.100
+Click a different tier
+Selecting another tier moves the tint to its facets.
+
+00:01:50.100 --> 00:02:14.200
+1. Click a facet that belongs to a different tier.
+Look for: A different row is highlighted in the tier list.
+
+00:02:14.200 --> 00:02:16.867
+Pick from the list instead
+Picking also works the other way round: choose the tier first and see where it
+
+00:02:16.867 --> 00:02:19.533
+is.
+1. Click a row in the tier list.
+
+00:02:19.533 --> 00:02:28.467
+Look for: The facets of that tier are tinted on the stone.
+
+00:02:28.467 --> 00:02:31.133
+A Ray-Traced picture
+Ray-Traced gives a quick, noise-free picture of the same solved stone.
+
+00:02:31.133 --> 00:02:33.800
+1. Click Ray-Traced above the stone.
+Look for: Ray-Traced is lit, alone or with Solid still chosen, and the picture
+
+00:02:33.800 --> 00:02:42.367
+shows the stone without waiting for noisy samples to converge.
+
+00:02:42.367 --> 00:02:46.367
+Done
+You can read any facet by hovering and select its tier by clicking, in the
+
+00:02:46.367 --> 00:02:52.167
+picture or in the list.
+1. The drag handles tutorial shows how to change the selected tier by dragging.

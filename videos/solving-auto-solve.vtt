@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:10.167 --> 00:00:12.167
+What auto-solve does
+After an edit, a small design can solve itself, so you skip the click on Solve.
+
+00:00:12.167 --> 00:00:14.167
+1. Find the chevron on the right of the Solve button (the Auto-Solve menu):
+Auto-Solve Off, 150 ms, 300 ms, 1 s and 3 s.
+
+00:00:14.167 --> 00:00:16.167
+2. After an edit, if this design's last solve took less than the time you chose,
+a new solve starts by itself after a short pause.
+
+00:00:16.167 --> 00:00:21.700
+3. The pause lets you finish typing, so a burst of keystrokes causes one solve,
+not one for every key.
+
+00:00:21.700 --> 00:00:24.367
+Choose Off
+Start with auto-solve off to see what it replaces.
+
+00:00:24.367 --> 00:00:27.033
+1. Open the Auto-Solve menu (the chevron on the Solve button) and choose
+Auto-Solve Off.
+
+00:00:27.033 --> 00:00:34.700
+2. If it already says Off, choose Auto-Solve 1 s and then Auto-Solve Off again.
+Look for: the Auto-Solve menu marks Off.
+
+00:00:34.700 --> 00:00:37.367
+Edit while it is off
+With auto-solve off, an edit only marks the design as not solved.
+
+00:00:37.367 --> 00:00:40.033
+1. Click the Crown Main row in the tier list.
+2. In the Tier tab, change Angle (deg) to 36 and press Enter.
+
+00:00:40.033 --> 00:00:58.900
+Look for: the status strip reads Not solved and stays that way until you press
+Solve.
+
+00:00:58.900 --> 00:01:01.567
+Choose 300 ms
+Now let the design solve itself.
+
+00:01:01.567 --> 00:01:04.233
+1. Open the Auto-Solve menu (the chevron on the Solve button) and choose
+Auto-Solve 300 ms.
+
+00:01:04.233 --> 00:01:19.467
+Look for: the Auto-Solve menu marks 300 ms.
+
+00:01:19.467 --> 00:01:22.133
+Edit and watch it solve itself
+Put the angle back and do not press Solve.
+
+00:01:22.133 --> 00:01:24.800
+1. Click the Crown Main row, change Angle (deg) to 34.5 and press Enter.
+2. Wait a moment without pressing anything.
+
+00:01:24.800 --> 00:01:43.833
+Look for: the strip goes from Not solved to Closed solid on its own.
+
+00:01:43.833 --> 00:01:45.833
+When auto-solve gives up
+A slow design is not solved after every edit.
+
+00:01:45.833 --> 00:01:47.833
+1. Once a design's own solves take longer than the time you chose, auto-solve
+switches itself off for that design.
+
+00:01:47.833 --> 00:01:49.833
+2. On a slow design the strip says so, for example: Auto-solve off for this
+design: last solve took 5.9s. This small design solves in a moment, so you will
+
+00:01:49.833 --> 00:02:02.400
+not see that line here.
+3. Solve still works by hand; only the automatic trigger stops.

@@ -1,0 +1,91 @@
+WEBVTT
+
+00:00:09.533 --> 00:00:11.133
+Two kinds of softness
+A real stone is never a perfect mirror. This lesson tells apart two things that
+
+00:00:11.133 --> 00:00:12.733
+soften a picture: how well the facets are polished, and haze inside the stone.
+1. Polish quality belongs to the facets. Every tier has a Surface Finish grade.
+
+00:00:12.733 --> 00:00:14.333
+Ideal is a perfect mirror. Mirror, Fine, Commercial and Prepolish are real
+polishes, from a roughness of 1 nm for Mirror up to 25 nm for Prepolish.
+
+00:00:14.333 --> 00:00:15.933
+2. Ground (Fine) and Ground (Coarse) are frosted finishes. A ground facet
+scatters light like frost.
+
+00:00:15.933 --> 00:00:27.533
+3. Haze belongs to the whole stone. The Inclusion Haze slider in the Stone tab
+scatters light inside the stone, like fine inclusions.
+
+00:00:27.533 --> 00:00:29.533
+Look at it in Path-Traced
+A polish scatters a little light as a soft halo, and the Path-Traced view is
+
+00:00:29.533 --> 00:00:31.533
+where light shows it.
+1. Click Path-Traced in the row of view pills above the picture (it reads Path
+
+00:00:31.533 --> 00:00:33.533
+in a narrow window), and give the picture a moment to settle.
+Look for: The picture shows the stone lit with traced light, and the pills show
+
+00:00:33.533 --> 00:00:42.533
+Path-Traced as chosen, with Solid chosen as well or on its own.
+
+00:00:42.533 --> 00:00:44.533
+Polish the crown
+A grade is chosen for a whole tier at once.
+
+00:00:44.533 --> 00:00:46.533
+1. Click the Crown Main row in the tier table.
+2. In the inspector's Tier tab, find Surface Finish and open its list. Choose
+
+00:00:46.533 --> 00:00:48.533
+Commercial.
+3. You can also right-click the row and choose Surface Finish, then Commercial.
+
+00:00:48.533 --> 00:01:09.033
+Look for: The picture gains a soft halo around the crown facets, and the summary
+under the list reads Commercial.
+
+00:01:09.033 --> 00:01:11.700
+Make it rougher
+A rougher polish spreads the halo wider.
+
+00:01:11.700 --> 00:01:14.367
+1. With Crown Main still selected, open the Surface Finish list again and choose
+Prepolish.
+
+00:01:14.367 --> 00:01:28.067
+Look for: The halo around the crown facets is wider and the summary reads
+Prepolish.
+
+00:01:28.067 --> 00:01:30.067
+Add haze inside
+Haze is another kind of softness, and it comes from inside the stone.
+
+00:01:30.067 --> 00:01:32.067
+1. Open the Stone tab of the side panel (View > Stone Properties, or
+Ctrl+Alt+1).
+
+00:01:32.067 --> 00:01:34.067
+2. Drag Inclusion Haze a little to the right.
+Look for: The whole stone turns a little milky, not only the crown. The facets
+
+00:01:34.067 --> 00:01:55.867
+keep their own halo.
+
+00:01:55.867 --> 00:01:58.533
+Back to a perfect polish
+Ideal is the grade of a tier that states no finish.
+
+00:01:58.533 --> 00:02:01.200
+1. Click the Crown Main row, then open the Surface Finish list in the inspector
+and choose Ideal.
+
+00:02:01.200 --> 00:02:15.100
+Look for: The halo around the crown goes away, and the summary under the list is
+empty.

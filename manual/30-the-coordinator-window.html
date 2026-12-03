@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 30: The Coordinator Window — Pleochroma user manual</title>
+<meta name="description" content="The coordinator&#x27;s own window: first-run wizard, pairing a phone, remote administration.">
+<!-- seo:start -->
+<link rel="canonical" href="https://pleochroma.com/manual/30-the-coordinator-window.html">
+<meta name="theme-color" content="#16171a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pleochroma">
+<meta property="og:title" content="Chapter 30: The Coordinator Window — Pleochroma user manual">
+<meta property="og:description" content="The coordinator&#x27;s own window: first-run wizard, pairing a phone, remote administration.">
+<meta property="og:url" content="https://pleochroma.com/manual/30-the-coordinator-window.html">
+<meta property="og:image" content="https://pleochroma.com/assets/images/fig_connect_overview.png">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="manual">
+<header class="masthead">
+  <div class="container">
+    <a href="../" class="brand"><img src="../assets/images/icon.png" width="256" height="256" alt="">Pleochroma</a>
+    <nav>
+      <a href="../">Overview</a>
+      <a href="../physics.html">Physics</a>
+      <a href="../editor.html">Studio &amp; CAD</a>
+      <a href="../web.html">Web app</a>
+      <a href="../mobile.html">Mobile app</a>
+      <a href="../materials.html">Materials</a>
+      <a href="../designs.html">Designs</a>
+      <a href="../comparison.html">Comparison</a>
+      <a href="../distributed.html">Distributed</a>
+      <a href="../gallery.html">Figures</a>
+      <a href="../project.html">Project</a>
+    </nav>
+    <a href="https://github.com/suitable-name/pleochroma" class="gh-link">GitHub</a>
+  </div>
+</header>
+
+<main class="container manual-main">
+  <div class="page-head">
+    <p class="crumbs"><a href="index.html">User manual</a> › Render and look</p>
+    <span class="tag">Chapter 30</span>
+    <h1>The Coordinator Window</h1>
+    <p class="subtitle">The coordinator&#x27;s own window: first-run wizard, pairing a phone, remote administration.</p>
+    <details class="manual-chapters"><summary>All chapters</summary><div class="ch-parts"><div class="ch-part"><p class="ch-part-name">Start here</p><ul><li><a href="01-getting-started.html"><span class="ch-num">1</span>Getting Started</a></li><li><a href="02-catalogue-and-viewing.html"><span class="ch-num">2</span>Browsing the Catalog and Viewing a Design</a></li><li><a href="22-tutorials.html"><span class="ch-num">22</span>Tutorials and the Welcome Tour</a></li><li><a href="17-preferences-and-accessibility.html"><span class="ch-num">17</span>Preferences and Accessibility</a></li><li><a href="19-command-palette-and-keyboard.html"><span class="ch-num">19</span>The Command Palette and the Keyboard</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Design</p><ul><li><a href="03-loading-and-tier-list.html"><span class="ch-num">3</span>Loading a Design and the Tier List</a></li><li><a href="04-editing-tiers.html"><span class="ch-num">4</span>Editing Tiers</a></li><li><a href="07-new-design-worked-example.html"><span class="ch-num">7</span>A New Design from Scratch: A Worked Example</a></li><li><a href="16-concave-tiers.html"><span class="ch-num">16</span>Concave Tiers</a></li><li><a href="13-solid-inspection-view.html"><span class="ch-num">13</span>The Solid Inspection View</a></li><li><a href="18-history-and-variants.html"><span class="ch-num">18</span>History and Variants</a></li><li><a href="20-cutting-mode.html"><span class="ch-num">20</span>Cutting Mode</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Solve and improve</p><ul><li><a href="05-solving.html"><span class="ch-num">5</span>Solving</a></li><li><a href="08-deep-solve-optimize-adopt.html"><span class="ch-num">8</span>Deep Solve, Optimize, Adopt and Apply</a></li><li><a href="31-design-paths.html"><span class="ch-num">31</span>Design Paths</a></li><li><a href="06-materials-and-refractive-index.html"><span class="ch-num">6</span>Adapting a Design for Another Material</a></li><li><a href="14-retarget-snapshot-compare-tilt-curves.html"><span class="ch-num">14</span>Retarget, Baseline, Compare and Tilt Curves</a></li><li><a href="21-angle-sweeps.html"><span class="ch-num">21</span>Angle Sweeps</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Render and look</p><ul><li><a href="09-rendering-and-export.html"><span class="ch-num">9</span>Rendering and Export</a></li><li><a href="23-render-jobs.html"><span class="ch-num">23</span>Render Jobs</a></li><li><a href="10-remote-worker-setup.html"><span class="ch-num">10</span>Remote Worker Setup</a></li><li><a href="30-the-coordinator-window.html" aria-current="page"><span class="ch-num">30</span>The Coordinator Window</a></li><li><a href="25-crystal-axis.html"><span class="ch-num">25</span>Crystal Axis</a></li><li><a href="26-surface-finish.html"><span class="ch-num">26</span>Surface Finish</a></li><li><a href="27-inclusions-and-silk.html"><span class="ch-num">27</span>Inclusions and Silk</a></li><li><a href="28-play-of-color-and-schiller.html"><span class="ch-num">28</span>Play-of-Color and Schiller</a></li><li><a href="29-custom-materials-and-color-patterns.html"><span class="ch-num">29</span>Custom Materials and Color Patterns</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Plan the rough</p><ul><li><a href="15-planning-a-rough.html"><span class="ch-num">15</span>Planning a Rough</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Files and help</p><ul><li><a href="11-saving-and-file-formats.html"><span class="ch-num">11</span>Saving and File Formats</a></li><li><a href="12-troubleshooting-and-limitations.html"><span class="ch-num">12</span>Troubleshooting and Limitations</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Appendices</p><ul><li><a href="appendix-a-glossary.html"><span class="ch-num">A</span>Appendix A: Glossary</a></li><li><a href="appendix-b-keyboard-shortcuts.html"><span class="ch-num">B</span>Appendix B: Keyboard Shortcuts</a></li><li><a href="appendix-c-render-materials.html"><span class="ch-num">C</span>Appendix C: Built-in Render Materials</a></li></ul></div></div></details>
+  </div>
+  <section id="what-you-will-do">
+    <h2><span class="sec-num">30.1</span> What You Will Do</h2>
+<p>The coordinator, the program that renders for your phones and other
+computers and keeps your design library available to them, has a window of its own.
+This chapter shows how to start it, what its pages hold, how to pair a phone (by QR code
+or by link) and another computer, how it runs in the tray, how to monitor or manage a
+coordinator on another computer, and how the old command line still works.</p>
+<p>The coordinator is the program <code>pleochroma-worker</code>. Chapter 10 explains what a
+coordinator is, how this app connects to one and how to run one as a Linux service. This
+chapter is about the window. Its command reference, with every flag, is the worker's own
+README (<code>apps/pleochroma-worker/README.md</code>), and the trust model behind pairing is in
+<code>apps/pleochroma-worker/docs/security.md</code>.</p>
+
+  </section>
+  <section id="starting-the-coordinator">
+    <h2><span class="sec-num">30.2</span> Starting the Coordinator</h2>
+<p>Start <code>pleochroma-worker</code> with no arguments, or double-click it, and the window opens. Its title is
+<strong>Pleochroma Coordinator</strong>. Two options change how it starts:</p>
+<div class="code-block">
+  <div class="code-block-head"><span>text</span><button class="copy-btn">Copy</button></div>
+  <pre><code>pleochroma-worker
+pleochroma-worker --minimized      # start hidden in the tray or the menu bar
+pleochroma-worker --config &lt;file&gt;  # use another settings file</code></pre>
+</div>
+<p>The window needs a build with the window (the default build has it). On a computer with
+no display the program says so and tells you to use <code>--headless</code> (see &quot;Running Without a
+Window&quot; below).</p>
+<p>Only one coordinator window runs for each user and data folder. Starting a second one
+brings the first to the front and exits.</p>
+<p>The window is at least 640 by 480 pixels. Below a certain width the sidebar folds to its
+icons.</p>
+
+  </section>
+  <section id="the-first-run-wizard">
+    <h2><span class="sec-num">30.3</span> The First-Run Wizard</h2>
+<p>The first time, a wizard asks what this computer is for. A line of numbered stops along the
+top shows where you are, and <strong>Back</strong> and <strong>Next</strong> move between them.</p>
+<ol>
+<li><strong>Start.</strong> &quot;What would you like to do?&quot; Choose <strong>Run a coordinator on this computer</strong>
+(&quot;Phones and render computers connect here.&quot;) or <strong>Monitor or manage a coordinator on
+another computer</strong> (&quot;No server runs here. You connect with a code.&quot;). The second choice
+skips to the last step. You can add or switch coordinators later from the name at the
+top of the sidebar.</li>
+<li><strong>Name.</strong> &quot;Name this coordinator.&quot; Phones and other computers show this name. It starts
+as the name of this computer and you can change it later in Settings.</li>
+<li><strong>Library.</strong> &quot;Where are your designs?&quot; Your phones browse designs from one library
+file on this computer. Choose <strong>Choose a library file</strong> (the <code>facet_diagrams.sqlite</code> file of
+Pleochroma), <strong>Rendering only (no library)</strong> (phones can render here but cannot browse
+designs), or <strong>Use an existing coordinator folder</strong> (it takes over a setup that ran
+headless and keeps every paired device).</li>
+<li><strong>Network.</strong> &quot;Who can connect?&quot; Choose <strong>Devices on my network</strong> or <strong>Only this
+computer</strong> (phones and other computers cannot connect). Your system may ask to allow
+Pleochroma on the network: choose Allow for private networks.</li>
+<li><strong>Rendering.</strong> &quot;Render on this computer.&quot; Choose <strong>Graphics card and processor</strong>,
+<strong>Graphics card only</strong> (it keeps the processor free for other work) or <strong>Processor
+only</strong> (slower, but it works on every computer).</li>
+<li><strong>Done.</strong> &quot;Ready to start&quot;, with a summary of Name, Library, Network and Rendering and two last choices:
+<strong>Start with Windows (in the tray)</strong> (on Linux and macOS it reads <strong>Start at login (in
+the tray)</strong>; it runs only while you are logged in) and <strong>Keep this computer awake while
+devices are connected or jobs run</strong> (it can still sleep when nothing is going on). The
+button reads <strong>Start the coordinator</strong>, or <strong>Add a coordinator</strong> if this computer only
+monitors.</li>
+</ol>
+<p>When the wizard finishes it creates the certificate authority and the server certificate,
+starts the coordinator and opens the pairing dialog, so the first device can connect at
+once.</p>
+<div class="fig-grid manual-gallery" style="--fig-cols: repeat(2, minmax(0, 1fr))">
+<figure class="fig">
+  <a href="../assets/images/fig_connect_wizard_start.png"><img src="../assets/images/fig_connect_wizard_start.png" width="690" height="600" loading="lazy" alt="Step 1: Start."></a>
+  <figcaption>Fig. 30.1 — Step 1: Start.</figcaption>
+</figure>
+<figure class="fig">
+  <a href="../assets/images/fig_connect_wizard_name.png"><img src="../assets/images/fig_connect_wizard_name.png" width="690" height="600" loading="lazy" alt="Step 2: Name."></a>
+  <figcaption>Fig. 30.2 — Step 2: Name.</figcaption>
+</figure>
+</div>
+<div class="fig-grid manual-gallery" style="--fig-cols: repeat(2, minmax(0, 1fr))">
+<figure class="fig">
+  <a href="../assets/images/fig_connect_wizard_library.png"><img src="../assets/images/fig_connect_wizard_library.png" width="690" height="600" loading="lazy" alt="Step 3: Library."></a>
+  <figcaption>Fig. 30.3 — Step 3: Library.</figcaption>
+</figure>
+<figure class="fig">
+  <a href="../assets/images/fig_connect_wizard_network.png"><img src="../assets/images/fig_connect_wizard_network.png" width="690" height="600" loading="lazy" alt="Step 4: Network."></a>
+  <figcaption>Fig. 30.4 — Step 4: Network.</figcaption>
+</figure>
+</div>
+<div class="fig-grid manual-gallery" style="--fig-cols: repeat(2, minmax(0, 1fr))">
+<figure class="fig">
+  <a href="../assets/images/fig_connect_wizard_rendering.png"><img src="../assets/images/fig_connect_wizard_rendering.png" width="690" height="600" loading="lazy" alt="Step 5: Rendering."></a>
+  <figcaption>Fig. 30.5 — Step 5: Rendering.</figcaption>
+</figure>
+<figure class="fig">
+  <a href="../assets/images/fig_connect_wizard_done.png"><img src="../assets/images/fig_connect_wizard_done.png" width="690" height="600" loading="lazy" alt="Step 6: Done."></a>
+  <figcaption>Fig. 30.6 — Step 6: Done.</figcaption>
+</figure>
+</div>
+  </section>
+  <section id="the-pages">
+    <h2><span class="sec-num">30.4</span> The Pages</h2>
+<p>The sidebar lists the pages. Its top shows the coordinator you are looking at (see &quot;Managing
+Another Coordinator&quot; below). A badge on <strong>Devices</strong> and <strong>Jobs</strong> shows a count, and the bar at the top of the window
+shows the status (&quot;Running&quot;). A message banner under the top bar says what just happened and has a
+<strong>Dismiss message</strong> button.</p>
+<ul>
+<li><strong>Overview.</strong> The address and the uptime, three counters (<strong>Devices online</strong>, <strong>Render
+computers</strong>, <strong>Jobs</strong>), what is rendering right now (&quot;Nothing is rendering.&quot; when idle), and
+<strong>RECENT ACTIVITY</strong> since the window opened. Two buttons start pairing: <strong>Connect a phone</strong>
+and <strong>Connect a computer</strong>.</li>
+<li><strong>Devices.</strong> The phones and computers paired to this coordinator, with their status and
+connection. <strong>Connect a device</strong> pairs another. The menu on a row (<strong>More</strong>) holds <strong>Rename</strong>,
+<strong>Copy fingerprint</strong> and <strong>Remove access</strong>; removing access disconnects the device at once
+and it can pair again with a new code. If <strong>Accept any client certificate</strong> is on in
+Settings, Remove access has no effect, and the page says so in a warning.</li>
+<li><strong>Render computers.</strong> Other computers that lend their graphics card and processor.
+<strong>THIS COMPUTER</strong> has a switch <strong>Render on this computer</strong> and a <strong>CPU threads</strong> stepper. <strong>CONNECTED
+RENDER COMPUTERS</strong> lists the others, with a <strong>Disconnect</strong> button each, and <strong>ALLOWED
+RENDER COMPUTERS</strong> the ones that may join; <strong>TOTAL CAPACITY</strong> adds them up. <strong>Add a render
+computer</strong> pairs one (see &quot;Pairing Another Computer&quot;).</li>
+<li><strong>Jobs.</strong> The renders the coordinator keeps, under <strong>RENDERING NOW</strong> and <strong>SAVED JOBS</strong>, with a filter (<strong>All</strong>,
+<strong>Running</strong>, <strong>Queued</strong>, <strong>Done</strong>, <strong>Failed</strong>) and the columns owner, label, size, samples, state, progress,
+created and route. <strong>Cancel job</strong> stops a running job. <strong>Delete job</strong> asks first (&quot;The job and its picture
+are removed from this coordinator. This cannot be undone.&quot;). <strong>Open jobs folder</strong> shows the files.</li>
+<li><strong>Library.</strong> The design library your devices can search and open: its file, the number of
+designs and the note &quot;Read only. The coordinator never changes your library.&quot; <strong>Change...</strong>
+picks another file and <strong>Open folder</strong> shows it. A change that needs a restart shows <strong>Restart now</strong>.
+See &quot;A Coordinator With No Library&quot; below.</li>
+<li><strong>Help another coordinator.</strong> The other way round: this computer lends its render power to a
+coordinator elsewhere (see &quot;Lending This Computer to Another Coordinator&quot;). Only on this computer's
+own coordinator.</li>
+<li><strong>Tools.</strong> Two small tools, only on this computer: <strong>Render a scene file</strong> and <strong>Run without the window</strong>
+(see &quot;Tools&quot;).</li>
+<li><strong>Log.</strong> The coordinator's log. The choice <strong>Problems</strong> (errors and warnings only), <strong>Info</strong>
+(normal operation and problems) or <strong>Details</strong> (everything, for diagnosing) sets how much shows. <strong>Search the log</strong> filters the lines,
+<strong>Copy visible lines</strong> copies them and <strong>Open log folder</strong> shows the files. Actions from a remote
+administrator are recorded here: who, what and when.</li>
+<li><strong>Settings.</strong> Sections <strong>General</strong>, <strong>Network</strong>, <strong>Security</strong>, <strong>Performance</strong>, <strong>Storage</strong> and
+<strong>Advanced</strong> (see &quot;Settings&quot;).</li>
+</ul>
+<div class="fig-grid manual-gallery" style="--fig-cols: repeat(2, minmax(0, 1fr))">
+<figure class="fig">
+  <a href="../assets/images/fig_connect_overview.png"><img src="../assets/images/fig_connect_overview.png" width="1180" height="760" loading="lazy" alt="The Overview page right after setup."></a>
+  <figcaption>Fig. 30.7 — The Overview page right after setup.</figcaption>
+</figure>
+<figure class="fig">
+  <a href="../assets/images/fig_connect_devices.png"><img src="../assets/images/fig_connect_devices.png" width="1180" height="760" loading="lazy" alt="The Devices page with a phone online."></a>
+  <figcaption>Fig. 30.8 — The Devices page with a phone online.</figcaption>
+</figure>
+</div>
+  </section>
+  <section id="pairing-a-phone">
+    <h2><span class="sec-num">30.5</span> Pairing a Phone</h2>
+<p>Choose <strong>Connect a phone</strong> (on Overview, in the sidebar, or in the tray menu). The dialog makes a
+one-time code that works for three minutes; a countdown shows the time left. It shows:</p>
+<ul>
+<li>the code as a <strong>QR code</strong> and, under <strong>Pairing link</strong>, as a link with the secret part
+hidden on screen;</li>
+<li><strong>HOW TO PAIR</strong>: &quot;On your phone, open More → Remote&quot;, tap the scan button and &quot;Point the
+camera at this code, then tap Pair&quot;;</li>
+<li><strong>IN THIS CODE</strong>: the address and the certificate the phone will trust, and the access it gets.</li>
+</ul>
+<p>The phone must be on the same Wi-Fi as this computer. &quot;Closing this window cancels the
+code.&quot; If the code runs out the dialog says <strong>Code expired</strong> and <strong>Show a new code</strong> makes
+another; <strong>Code paused</strong> and <strong>Can't make a pairing code</strong> say what is wrong.</p>
+<p>When the phone has paired, the dialog says &quot;Paired from&quot; and the phone's address, and asks you
+to <strong>Name this device</strong> (&quot;Shown in Devices. You can rename it later.&quot;) and <strong>Confirm</strong>. Then
+<strong>Done</strong> closes it and <strong>Connect another</strong> shows a new code. If your phone says the code was
+already used, someone else paired first: choose <strong>Not my device — remove access</strong>.</p>
+<h3 id="on-the-phone">On the phone<a class="anchor" href="#on-the-phone" aria-label="Link to this section">#</a></h3>
+<p>On the phone open <strong>More</strong>, then <strong>Remote</strong>. The section <strong>PAIR WITH A COMPUTER</strong> reads &quot;On the
+computer, choose Connect a phone, then scan its code or paste its pairing link here. A link
+from another app always asks you first.&quot;</p>
+<ul>
+<li><strong>Scan QR code</strong> opens the camera. Point it at the code in the coordinator window.</li>
+<li><strong>Paste pairing link</strong> shows a <strong>Pairing link</strong> field (its text is hidden as you type) and a
+<strong>Continue</strong> button. Use this when you copied the link from the coordinator on a
+computer.</li>
+</ul>
+<p>Neither connects at once. A sheet comes up from the bottom, <strong>Pair with <em>name</em>?</strong>, with the
+coordinator's <strong>Address</strong>. Choose <strong>Pair</strong> to connect or <strong>Cancel</strong> to forget the link.
+When this phone is already paired with another coordinator, the sheet adds &quot;This replaces
+<em>name</em>&quot; and &quot;This phone forgets that pairing.&quot;, and the button reads <strong>Replace and pair</strong>. The
+sheet says <strong>Cannot pair</strong> with the reason when the link has expired or cannot be used.</p>
+<p>A phone paired this way finds the coordinator again if its address changes, because the
+coordinator announces itself on the network (Settings → Network → Discovery). The older way
+still works: <strong>Enter details by hand</strong> under the pairing buttons, with a one-time token.</p>
+<div class="fig-grid manual-gallery" style="--fig-cols: repeat(2, minmax(0, 1fr))">
+<figure class="fig">
+  <a href="../assets/images/fig_connect_pair_phone.png"><img src="../assets/images/fig_connect_pair_phone.png" width="1180" height="760" loading="lazy" alt="Connect a phone: scan the QR code or use the link."></a>
+  <figcaption>Fig. 30.9 — Connect a phone: scan the QR code or use the link.</figcaption>
+</figure>
+<figure class="fig">
+  <a href="../assets/images/fig_connect_pair_paired.png"><img src="../assets/images/fig_connect_pair_paired.png" width="1180" height="760" loading="lazy" alt="After pairing, name the device."></a>
+  <figcaption>Fig. 30.10 — After pairing, name the device.</figcaption>
+</figure>
+</div>
+<div class="fig-grid manual-gallery" style="--fig-cols: repeat(2, minmax(0, 1fr)); max-width: 600px; margin-left: auto; margin-right: auto">
+<figure class="fig">
+  <a href="../assets/images/fig_connect_phone_remote.png"><img src="../assets/images/fig_connect_phone_remote.png" width="824" height="1784" loading="lazy" alt="On the phone: the Remote page."></a>
+  <figcaption>Fig. 30.11 — On the phone: the Remote page.</figcaption>
+</figure>
+<figure class="fig">
+  <a href="../assets/images/fig_connect_phone_library.png"><img src="../assets/images/fig_connect_phone_library.png" width="824" height="1784" loading="lazy" alt="On the phone: the library switched to the computer."></a>
+  <figcaption>Fig. 30.12 — On the phone: the library switched to the computer.</figcaption>
+</figure>
+</div>
+  </section>
+  <section id="pairing-another-computer">
+    <h2><span class="sec-num">30.6</span> Pairing Another Computer</h2>
+<p>Choose <strong>Connect a computer</strong>. The dialog is the same, but it shows the link instead of a code
+to scan:</p>
+<ol>
+<li>Under <strong>Pairing link</strong> copy the link (the secret part is hidden on screen, and the copy stays out of the
+clipboard history; the clipboard is cleared when the code expires).</li>
+<li><strong>ON THE OTHER COMPUTER</strong>: open Pleochroma on the other computer, choose <strong>Remote
+Coordinator → Paste pairing link</strong> and paste. In the Pleochroma app that is <strong>File &gt;
+Remote Rendering...</strong> and the section <strong>Connect with a Pairing Link</strong> (Chapter 10).</li>
+</ol>
+<p>A computer that is to <strong>lend its render power</strong> instead uses <strong>Add a render computer</strong> on the
+<strong>Render computers</strong> page: &quot;Another computer lends its graphics card and processor to this
+coordinator.&quot; The steps shown are: open Pleochroma and choose <strong>Help another coordinator</strong>,
+paste the pairing link, choose <strong>Connect</strong>. Afterwards the dialog says &quot;A render computer
+connected from&quot; the address, and &quot;It shows under Allowed render computers and joins when it starts.
+Rename or remove it in Devices.&quot; <strong>Add another</strong> shows a new code.</p>
+
+  </section>
+  <section id="lending-this-computer-to-another-coordinator">
+    <h2><span class="sec-num">30.7</span> Lending This Computer to Another Coordinator</h2>
+<p>The page <strong>Help another coordinator</strong> (&quot;Lend this computer to another coordinator&quot;) turns this
+computer into a render computer for a coordinator elsewhere: &quot;It sends render work here. Your own
+library and devices are not shared.&quot; Paste the link from that coordinator into <strong>Pairing
+link</strong>; when it is valid the page shows the <strong>Coordinator</strong>'s name (&quot;link valid&quot;) and a
+<strong>Start</strong> button. <strong>Stop</strong> ends the help. The page also has <strong>Slots</strong> (tiles rendered at the same time;
+one slot per 8 threads is a good start), <strong>CPU threads</strong> (Automatic uses every thread), <strong>Use</strong> (what
+renders) and <strong>Certificate folder</strong> with <strong>Choose folder...</strong> and <strong>Use the default</strong>. A
+<strong>SAVED CONNECTION</strong> is kept, so the next start reconnects.</p>
+
+  </section>
+  <section id="a-coordinator-with-no-library">
+    <h2><span class="sec-num">30.8</span> A Coordinator With No Library</h2>
+<p>A coordinator started with <strong>Rendering only (no library)</strong> has no design library. The <strong>Library</strong> page says
+&quot;No design library&quot;, with the badge <strong>Rendering only</strong>: &quot;Devices can send renders here, but they cannot search or open designs on this computer. Choose a
+library to change that.&quot; <strong>Choose a library...</strong> adds one later. Phones can still render,
+and the Pleochroma app can send renders to it, but cannot browse its designs.</p>
+
+  </section>
+  <section id="tools">
+    <h2><span class="sec-num">30.9</span> Tools</h2>
+<ul>
+<li><strong>Render a scene file</strong> renders a scene file on this computer, without a phone: pick the
+<strong>Scene file</strong>, the <strong>Size</strong> in pixels, the <strong>Samples</strong> per pixel, the <strong>Engine</strong>
+(<strong>Path-Traced</strong> or <strong>Ray-Traced</strong>), the <strong>Device</strong> (<strong>GPU</strong> or <strong>CPU</strong>) and the <strong>Output
+file</strong>, and start it. When it finishes the page says &quot;Saved&quot; with the file and offers <strong>Open the
+picture</strong> and <strong>Show in folder</strong>.</li>
+<li><strong>Run without the window</strong> shows the command that starts the coordinator in the background
+with the same settings (it holds file paths and no secrets) and a <strong>Copy</strong> button. Choices
+with no command-line option, such as where jobs are stored, stay with the window.</li>
+</ul>
+
+  </section>
+  <section id="settings">
+    <h2><span class="sec-num">30.10</span> Settings</h2>
+<p>Settings are saved in <code>coordinator.toml</code> (Windows: <code>%APPDATA%\Pleochroma</code>; Linux:
+<code>~/.config/pleochroma/</code>; macOS: <code>~/Library/Application Support/Pleochroma/</code>). A change
+that needs a restart shows &quot;Restart the coordinator to apply the changes. Devices are
+disconnected for a moment.&quot; The <strong>Restart</strong> card of the settings page, or <strong>Restart now</strong>, does it.</p>
+<ul>
+<li><strong>General.</strong> The coordinator's <strong>Name</strong>; <strong>Closing the window keeps the coordinator running in the
+tray</strong>; <strong>Keep this computer awake while devices are connected or jobs run</strong>; <strong>Start at login (in
+the tray)</strong>; <strong>Check for a newer version in the background</strong>; and <strong>Appearance</strong> with <strong>High contrast</strong>.</li>
+<li><strong>Network.</strong> <strong>Who can connect</strong> (the <strong>Address</strong> to listen on and the <strong>Port</strong>; three more ports
+follow it), <strong>Limits</strong> (<strong>Connections</strong> and <strong>Per address</strong>), <strong>Can phones reach this computer?</strong>
+(the network profile, the firewall and the last contact from a device: a test from this computer to itself cannot
+pass through the firewall, so only a real device proves the connection), <strong>Pairing</strong> (<strong>Allow pairing new
+devices</strong>; off closes the pairing ports and paired devices keep working), <strong>Discovery</strong>
+(<strong>Announce this coordinator on the network</strong>; paired devices find it again after an address change) and
+<strong>Extra names for the certificate</strong> (a VPN address or a DNS name, separated by commas).</li>
+<li><strong>Security.</strong> <strong>Remote administration</strong> (below), <strong>Backup and restore</strong> and <strong>Accept any client certificate</strong>.</li>
+<li><strong>Performance.</strong> <strong>Jobs</strong> (memory per job, jobs per device and the small-picture rule),
+<strong>Render computers</strong> (<strong>Accept render computers</strong>, <strong>Live preview uses</strong> this computer only or all,
+<strong>Preferred computer</strong>, <strong>Network traffic</strong>) and <strong>Processor</strong> (<strong>CPU threads</strong>).</li>
+<li><strong>Storage.</strong> <strong>Kept results</strong> (<strong>Keep finished jobs</strong>, <strong>Days to keep finished jobs</strong>, the cache sizes) and
+<strong>Data folder</strong> (certificates, jobs, cache and logs; <strong>Open data folder</strong>, <strong>Use an existing coordinator folder...</strong> and <strong>Back to the default folder</strong>).</li>
+<li><strong>Advanced.</strong> <strong>Port overrides</strong> for viewers, viewer pairing, render computers and render computer
+pairing, and the red setting <strong>Accept any client certificate</strong>.</li>
+</ul>
+<p><strong>Backup and restore</strong> writes one file with the keys, the paired devices and the settings, sealed with a
+password you choose (<strong>Back up...</strong>, <strong>Restore...</strong>). Keep it safe: it can pair devices.</p>
+<p><strong>Accept any client certificate</strong> skips the list of paired devices. Anything with a certificate from this
+coordinator's authority can connect, and <strong>Remove access</strong> stops working. Turn it on only to recover from
+a problem, and turn it off again afterwards; the switch asks &quot;Accept any client certificate?&quot; first.</p>
+
+  </section>
+  <section id="the-tray-and-starting-at-login">
+    <h2><span class="sec-num">30.11</span> The Tray and Starting at Login</h2>
+<p>Closing the window does not stop the coordinator if <strong>Closing the window keeps the coordinator running
+in the tray</strong> is on: it keeps running in the Windows or Linux tray, or the macOS menu bar. Where a Linux
+desktop has no tray, closing minimizes the window instead. The tray menu has <strong>Open</strong>, the status, <strong>Connect a phone</strong>
+and <strong>Quit</strong>. <strong>Quit</strong> in the window's <strong>More</strong> menu stops the coordinator; <strong>Open data folder</strong> is in the same menu.</p>
+<p><strong>Start with Windows (in the tray)</strong> (<strong>Start at login (in the tray)</strong> on Linux and macOS) in the wizard and in Settings
+registers the coordinator to start when you log in. A start at login opens <strong>in the tray only</strong>: the program starts with <code>--minimized</code>,
+so no window appears. Open it from the tray when you need it. The coordinator runs only while
+you are logged in. A coordinator that must run all the time without anyone logged in is a service
+(Chapter 10, &quot;Running the Coordinator or a Render Computer as a Linux Service&quot;).</p>
+
+  </section>
+  <section id="managing-another-coordinator">
+    <h2><span class="sec-num">30.12</span> Managing Another Coordinator</h2>
+<p>The same window monitors or manages other coordinators, headless or with a window. The
+<strong>coordinator switcher</strong> at the top of the sidebar lists <strong>COORDINATORS</strong>: <strong>This computer</strong>, every
+coordinator you added, and <strong>Add a coordinator...</strong>. Choose one and every page shows that
+coordinator; a banner and a different icon say that you are looking at a remote one. The top bar's
+<strong>Disconnect</strong> goes back to this computer and keeps the pairing saved. The menu of a coordinator in the
+list has <strong>Disconnect</strong>, which forgets it (&quot;This computer forgets the pairing with <em>name</em>.&quot;; the
+button reads <strong>Disconnect and forget</strong>). <strong>Help another coordinator</strong> and <strong>Tools</strong> exist only for this
+computer.</p>
+<h3 id="allowing-remote-administration">Allowing remote administration<a class="anchor" href="#allowing-remote-administration" aria-label="Link to this section">#</a></h3>
+<p>It is <strong>off by default</strong>. To allow it, open <strong>Settings → Security → Remote administration</strong> and switch on
+<strong>Allow other computers to monitor or manage this coordinator</strong>. Restart the coordinator
+when the page asks (&quot;Restart the coordinator to start accepting remote administration.&quot;). Codes for
+remote administration are made here only, never remotely. A headless coordinator takes the flag
+<code>--allow-remote-admin</code> on <code>serve</code>.</p>
+<p>Then <strong>Create an access code</strong>: pick the <strong>Access level</strong>, enter the <strong>Name</strong> of the computer
+that will use it (for example &quot;Laptop 2&quot;) and choose <strong>Create code</strong>. The code works once and
+expires after 3 minutes. It shows as a link, a QR code and a code. The two levels are:</p>
+<ul>
+<li><strong>Monitor only</strong> sees everything and changes nothing. Its actions that would change something are
+grayed out with the reason &quot;You have monitor access.&quot;</li>
+<li><strong>Full administration</strong> can pair devices, remove access, cancel jobs and change settings on this coordinator.
+Give it only to a computer you trust.</li>
+</ul>
+<p><strong>People and computers with access</strong> lists who has a level, and <strong>Remove</strong> takes it away at
+once. <strong>Activity</strong> says &quot;Remote actions are recorded in the Log (who, what, when).&quot; with an <strong>Open Log</strong> button.</p>
+<h3 id="what-a-remote-administrator-can-never-do">What a remote administrator can never do<a class="anchor" href="#what-a-remote-administrator-can-never-do" aria-label="Link to this section">#</a></h3>
+<p>Some actions can only be done in the window of the coordinator itself, whatever the level:
+network, port and address changes, the remote-administration switch, resetting the certificate
+authority, rotating secrets, exporting a backup, stopping the coordinator and making new Monitor or
+Admin codes. A remote administrator asking for one is refused in plain words, and
+nothing changes. Settings of the other kinds, and restarting, are open to <strong>Full administration</strong>.</p>
+<h3 id="adding-a-coordinator">Adding a coordinator<a class="anchor" href="#adding-a-coordinator" aria-label="Link to this section">#</a></h3>
+<p>Choose <strong>Add a coordinator...</strong> in the switcher. There are two ways:</p>
+<ul>
+<li><strong>Pairing link.</strong> Paste the link into <strong>Pairing link</strong> (<strong>Paste</strong> takes it from the clipboard). The dialog
+shows <strong>THIS LINK CONTAINS</strong> the coordinator's name, the <strong>ACCESS</strong> level and when it <strong>EXPIRES</strong>
+(&quot;Access: Monitor only&quot; or &quot;Full administration&quot;), then <strong>Connect</strong>.</li>
+<li><strong>Code and address.</strong> Enter the <strong>Address (host:port)</strong> (for example <code>192.168.178.40:7878</code>) and the <strong>Code</strong>. The code decides the
+access: monitor only or full administration, set when the code is made.</li>
+</ul>
+<p>&quot;Where do I get a code?&quot; On a coordinator with a window: <strong>Settings → Security → Remote administration →
+Create code</strong>. On a server without a window, run <code>pleochroma-worker --headless cert issue-token --role admin --name &lt;name&gt;</code>
+(or <code>--role monitor</code>); it prints a code, a link and a QR code in the terminal. Add <code>--address</code> to name the address
+that goes into the link and <code>--no-qr</code> to leave the QR code out. After a first connection the window reconnects by itself,
+and finds the coordinator again if its address changes.</p>
+
+  </section>
+  <section id="running-without-a-window">
+    <h2><span class="sec-num">30.13</span> Running Without a Window</h2>
+<p><code>--headless</code> runs the program as before, without ever opening a window: <code>pleochroma-worker --headless serve ...</code>,
+<code>--headless render ...</code>, <code>--headless join ...</code>, <code>--headless cert ...</code>. Use it in every service and script.</p>
+<ul>
+<li><strong>Deprecation.</strong> A command given without <code>--headless</code> still runs, but prints one warning on
+standard error: <code>warning: &quot;serve&quot; without --headless is deprecated; add --headless</code>. Change scripts, service
+files and shortcuts now. A line with no command, or only <code>--minimized</code>, <code>--config &lt;file&gt;</code> or the other global flags, opens
+the window.</li>
+<li><strong>The Windows pair.</strong> The Windows program with a window has no console, so a terminal would get its prompt back
+at once and lose the output and the exit code. <code>pleochroma-worker.com</code> sits next to <code>pleochroma-worker.exe</code>: <code>cmd</code>
+and PowerShell start a <code>.com</code> before an <code>.exe</code>, so typing <code>pleochroma-worker --headless serve ...</code> in a
+terminal runs through it, with the output, Ctrl-C and the exit code of the real program. Keep both files in
+the same folder. A build without the window keeps its console and needs no twin.</li>
+</ul>
+
+  </section>
+  <section id="notes-for-the-android-app">
+    <h2><span class="sec-num">30.14</span> Notes for the Android App</h2>
+<ul>
+<li><strong>Back.</strong> The Back button (or gesture) steps out of whatever is open, one layer at a time: a sheet,
+a dialog, a page of More. When nothing is open it goes to the Library, and on the Library the first Back says
+&quot;Press Back again to exit&quot;; a second Back within two seconds closes the app.</li>
+<li><strong>Local renders.</strong> A Path-Traced render on the phone itself has three quality choices, <strong>16 samples</strong>,
+<strong>32 samples</strong> (the default) and <strong>64 samples</strong>. 64 must be picked; it takes longer and heats the phone more.
+A Remote render uses the coordinator instead and is not limited by these.</li>
+</ul>
+
+  </section>
+  <section id="troubleshooting">
+    <h2><span class="sec-num">30.15</span> Troubleshooting</h2>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Cause and fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The window does not open and the program talks about <code>--headless</code></td>
+<td>The computer has no display. Run it with <code>--headless</code>.</td>
+</tr>
+<tr>
+<td>A second start shows the window that is already running</td>
+<td>One coordinator window runs for each user and data folder.</td>
+</tr>
+<tr>
+<td>A phone cannot scan or connect</td>
+<td>It must be on the same Wi-Fi. Check Settings → Network → &quot;Can phones reach this computer?&quot;, and choose Allow when the system asks about the private network.</td>
+</tr>
+<tr>
+<td>&quot;Code expired&quot;</td>
+<td>A code lives three minutes. Choose <strong>Show a new code</strong>.</td>
+</tr>
+<tr>
+<td>A removed device still connects</td>
+<td><strong>Accept any client certificate</strong> is on. Turn it off.</td>
+</tr>
+<tr>
+<td>A paired phone cannot find the coordinator after an address change</td>
+<td>Check that <strong>Announce this coordinator on the network</strong> (Settings → Network → Discovery) is on.</td>
+</tr>
+<tr>
+<td>After a restart the coordinator is not running</td>
+<td>A start at login opens only in the tray; look for its icon. A coordinator that must always run is a service (Chapter 10).</td>
+</tr>
+<tr>
+<td>An older app or worker is refused</td>
+<td>Every computer must run the same release (protocol 46): update the apps, the coordinator and all workers together.</td>
+</tr>
+</tbody>
+</table></div>
+
+  </section>
+  <section id="next-steps">
+    <h2><span class="sec-num">30.16</span> Next Steps</h2>
+<p>Chapter 10 explains how this app connects to a coordinator, transfers and library mirroring.
+Chapter 23 collects renders as jobs, which run on a coordinator too.</p>
+
+  </section>
+  <nav class="manual-pn" aria-label="Chapter navigation"><a class="card pn-prev" href="29-custom-materials-and-color-patterns.html"><p class="pn-kind">← Previous</p><h3>Chapter 29: Custom Materials and Color Patterns</h3></a><a class="card pn-next" href="31-design-paths.html"><p class="pn-kind">Next →</p><h3>Chapter 31: Design Paths</h3></a></nav>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Pleochroma Gem Design Suite · &copy; 2026 suitable-name · <a href="https://github.com/suitable-name/pleochroma/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/suitable-name/pleochroma">Source on GitHub</a> · <a href="https://crates.io/crates/pleochroma">crates.io</a> · <a href="https://docs.rs/pleochroma">docs.rs</a> · <a href="https://www.youtube.com/@Pleochroma">YouTube</a> · <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a></p>
+    <p><a href="../">Overview</a> · <a href="../physics.html">Physics</a> · <a href="../web.html">Web app</a> · <a href="../mobile.html">Mobile app</a> · <a href="../materials.html">Materials</a> · <a href="../designs.html">Designs</a> · <a href="../comparison.html">Comparison</a> · <a href="../distributed.html">Distributed</a> · <a href="../gallery.html">Figures</a> · <a href="../project.html">Project</a> · <a href="../privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

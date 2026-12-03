@@ -1,0 +1,114 @@
+WEBVTT
+
+00:00:10.800 --> 00:00:12.800
+Choose the material
+Start the design in sapphire.
+
+00:00:12.800 --> 00:00:14.800
+1. Open the Stone tab of the side panel (View > Stone Properties, or
+Ctrl+Alt+1).
+
+00:00:14.800 --> 00:00:16.800
+2. Set Material to Sapphire. It applies at once.
+Look for: the Stone tab shows Sapphire, with its RI and critical angle
+
+00:00:16.800 --> 00:00:30.667
+(Critical) chips beside it.
+
+00:00:30.667 --> 00:00:31.667
+Shift or Optimize
+Shift is a formula. Optimize starts from it and then searches.
+
+00:00:31.667 --> 00:00:32.667
+1. Shift makes the pavilion just steep enough to stay safe in the new material.
+Optimize starts from the Shift result and moves every crown and pavilion angle
+
+00:00:32.667 --> 00:00:33.667
+on its own, inside a range you choose, looking for the best score in the new
+material.
+
+00:00:33.667 --> 00:00:34.667
+2. It can find a valid stone when the formula's result is not valid, and a more
+brilliant one than the formula gives, because it looks at what the angles do to
+
+00:00:34.667 --> 00:00:35.667
+the light. No pavilion facet ends with less than the margin Shift guards: 2
+degrees, or what the facet had before if that was less.
+
+00:00:35.667 --> 00:00:36.667
+3. It never tilts the table or culet, moves the girdle or a tier whose angle
+follows a relation; it keeps at least half the girdle thickness, and refits the
+
+00:00:36.667 --> 00:00:37.667
+table and culet heights so they keep their size. With Keep the Design's Look (on
+by default) every facet row also keeps its share of the crown or pavilion within
+
+00:00:37.667 --> 00:00:45.567
+a fifth, and the rows keep their order.
+
+00:00:45.567 --> 00:00:46.467
+Search and apply
+Search for options in quartz, pick one and apply it.
+
+00:00:46.467 --> 00:00:47.333
+1. Click Retarget... on the command bar.
+2. Set Target Material to Quartz, inspect 1. Shift, then select 2. Optimize. The
+
+00:00:47.333 --> 00:00:48.233
+shifted stone stays on the left; the right waits for an option.
+3. Leave Objective on Balanced and Range on 6 degrees either side, and set
+
+00:00:48.233 --> 00:00:49.100
+Effort to Quick (100 steps). These three show in the Advanced interface; the
+lesson shows them for now.
+
+00:00:49.100 --> 00:00:50.000
+4. Click Search for Better Angles. A line names the stage and how far it has
+got; Cancel stops the search without closing the dialog.
+
+00:00:50.000 --> 00:00:50.900
+5. Under Options (click one to see it) up to three options are listed, the ones
+that keep the design's look first, each group best score first; one that changes
+
+00:00:50.900 --> 00:00:51.767
+the look is marked Look changed. Click one: the table, the verdict and the
+comparison switch to it. Only valid options are listed.
+
+00:00:51.767 --> 00:00:52.667
+6. Click Apply. It stays dim until an option is picked. This lesson goes on when
+the design has changed, and the dialog closes itself.
+
+00:00:52.667 --> 00:01:05.733
+Look for: the tier table shows the option's angles and the Stone tab shows
+Quartz.
+
+00:01:05.733 --> 00:01:08.400
+Undo the retarget
+One undo takes everything back, however the angles were found.
+
+00:01:08.400 --> 00:01:11.067
+1. Press Ctrl+Z, or click Undo on the command bar.
+Look for: the pavilion main is back at its angle and the material is Sapphire
+
+00:01:11.067 --> 00:01:18.567
+again.
+
+00:01:18.567 --> 00:01:20.167
+Reading the options
+Each option shows the figures that decided its place.
+
+00:01:20.167 --> 00:01:21.767
+1. Each option shows its score (higher is better), windowing, brilliance,
+extinction, the share of the rough the finished stone gives up (yield loss) and
+
+00:01:21.767 --> 00:01:23.367
+Valid.
+2. A note under the summary says how many results were dropped by the validity
+
+00:01:23.367 --> 00:01:24.967
+check, and why. If the search found nothing better than where it started, the
+note says what to try: a wider range, another objective, more steps.
+
+00:01:24.967 --> 00:01:29.267
+3. Before you press Search the dialog times one step and tells you how long the
+search will take.

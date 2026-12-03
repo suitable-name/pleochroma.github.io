@@ -199,7 +199,7 @@
         <tr>
           <td>Tutorials, manual and help</td>
           <td>No. More &rarr; Help is a placeholder page for a later version.</td>
-          <td>96 short tutorials, Build This Design, the manual built into the program, and a command palette. Video tutorials are on the <a href="https://www.youtube.com/@Pleochroma">Pleochroma YouTube channel</a>.</td>
+          <td>97 short tutorials, Build This Design, the manual built into the program, and a command palette. Video tutorials are on the <a href="https://www.youtube.com/@Pleochroma">Pleochroma YouTube channel</a>.</td>
         </tr>
         <tr>
           <td>Tilt video, a local render-job queue and large stills</td>
@@ -489,7 +489,7 @@ adb install -r app\build\outputs\apk\debug\app-debug.apk</code></pre>
 
   <section id="ray-traced-update">
     <h2>Ray-Traced and Path-Traced</h2>
-    <p>The Render page selects Path-Traced or Ray-Traced. A fresh install starts on Ray-Traced, which finishes in a moment; Path-Traced is one choice away in the Render settings. Draft, Normal and Fine use 1, 4 and 8 Ray-Traced AA taps; export uses 16. Ray-Traced device GPU pictures allow up to 1,048,576 pixels, versus 262,144 for Path-Traced, with CPU fallback for device limits. Remote mode carries the selected engine using protocol 45. The mobile app has no Stone Shadow or Tray Reflection setting, so its remote renders go without them.</p>
+    <p>The Render page selects Path-Traced or Ray-Traced. A fresh install starts on Ray-Traced, which finishes in a moment; Path-Traced is one choice away in the Render settings. Draft, Normal and Fine use 1, 4 and 8 Ray-Traced AA taps; export uses 16. Ray-Traced device GPU pictures allow up to 1,048,576 pixels, versus 262,144 for Path-Traced, with CPU fallback for device limits. Remote mode carries the selected engine using protocol 46. The mobile app has no Stone Shadow or Tray Reflection setting, so its remote renders go without them.</p>
     <p>Ray-Traced is a deterministic approximation: one d-line index, or three fixed indices with Fire, a spectral absorption tint in 10 nm bands and 1/4/8/16 AA taps. It finishes at the tap count without denoising. It omits polarization, birefringent doubling, scattering, zoning and edge rounding. Path-Traced retains the spectral model. Optical metrics, tilt sweeps and diagnostics keep their separate analytic tracer.</p>
     <figure class="fig fig-portrait" style="--fig-max: 360px">
       <a href="assets/images/fig_mobile_phone_design_ray.png"><img src="assets/images/fig_mobile_phone_design_ray.png" width="780" height="1600" alt="The Design page on a phone, Render view with a Ray-Traced picture" loading="lazy"></a>

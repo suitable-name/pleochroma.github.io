@@ -1,0 +1,48 @@
+WEBVTT
+
+00:00:11.733 --> 00:00:13.333
+The .asc file
+An .asc file is the long-standing plain-text schedule: every facet's angle,
+
+00:00:13.333 --> 00:00:14.933
+index and meet instruction.
+1. Export .asc in the command bar's File menu writes the design as you edited
+
+00:00:14.933 --> 00:00:16.533
+it, wherever you choose.
+2. Copy Cutting Schedule, in the same menu, puts the cut order on the clipboard
+
+00:00:16.533 --> 00:00:18.133
+as text instead.
+3. It does not add anything to your library. Save writes the whole .psdd design
+
+00:00:18.133 --> 00:00:30.367
+file instead.
+
+00:00:30.367 --> 00:00:33.033
+Export it
+Exporting re-solves every tier's depth from the design as it is now.
+
+00:00:33.033 --> 00:00:35.700
+1. Choose File > Export .asc in the command bar (or File, Export Edited .asc in
+the menu at the top of the window).
+
+00:00:35.700 --> 00:00:44.067
+2. In the Save dialog choose a folder and a name, then click Save.
+Look for: A toast says Exported edited schedule to the path you chose.
+
+00:00:44.067 --> 00:00:46.067
+What is in the file
+An .asc file has no room for some of what the editor knows.
+
+00:00:46.067 --> 00:00:48.067
+1. Tier names are written with every run of spaces turned into an underscore, so
+Crown Main reads Crown_Main.
+
+00:00:48.067 --> 00:00:50.067
+2. A cheater offset has no field of its own, so the tier's indices are shifted
+by a fraction of a tooth instead.
+
+00:00:50.067 --> 00:00:53.667
+3. A tier whose angle follows another tier's through a relation is written as a
+plain angle; the relation stays in the .psdd file.

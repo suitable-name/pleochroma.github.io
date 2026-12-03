@@ -1,0 +1,35 @@
+WEBVTT
+
+00:00:10.333 --> 00:00:13.000
+Remove a tier
+Remove takes one tier, with all its facets, out of the design.
+
+00:00:13.000 --> 00:00:15.667
+1. Open the … menu (Actions for Tier N) at the end of the Table row and click
+Delete, or pick the row and press Delete.
+
+00:00:15.667 --> 00:00:28.000
+Look for: the Table row is gone, and a note says Removed Table, Undo.
+
+00:00:28.000 --> 00:00:32.000
+Take it back
+Undo puts the tier back exactly as it was, in the same place.
+
+00:00:32.000 --> 00:00:40.633
+1. Press Ctrl+Z, or click Undo on the command bar.
+Look for: the Table row is back.
+
+00:00:40.633 --> 00:00:42.633
+Removing a tier others meet
+Some tiers cannot simply disappear.
+
+00:00:42.633 --> 00:00:44.633
+1. If other tiers still meet the tier by name, the table asks Remove anyway? and
+lists them.
+
+00:00:44.633 --> 00:00:46.633
+2. Confirming clears those references, so those tiers meet whatever vertex the
+solver finds; it is one Undo step.
+
+00:00:46.633 --> 00:00:50.100
+3. Tiers that followed it by a relation keep their angle and stop following.

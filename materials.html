@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Gem materials: refractive index, dispersion and color — Pleochroma</title>
-<meta name="description" content="The 39 built-in gem materials in Pleochroma: refractive index, dispersion, birefringence and crystal system from the optics literature, gem data (hardness, toughness, cleavage, specific gravity) with sources, and colors fitted to published measured absorption spectra.">
+<meta name="description" content="The 40 built-in gem materials in Pleochroma: refractive index, dispersion, birefringence and crystal system from the optics literature, gem data (hardness, toughness, cleavage, specific gravity) with sources, and colors fitted to published measured absorption spectra.">
 <!-- seo:start -->
 <link rel="canonical" href="https://pleochroma.com/materials.html">
 <meta name="theme-color" content="#16171a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pleochroma">
 <meta property="og:title" content="Gem materials: refractive index, dispersion and color — Pleochroma">
-<meta property="og:description" content="The 39 built-in gem materials in Pleochroma: refractive index, dispersion, birefringence and crystal system from the optics literature, gem data (hardness, toughness, cleavage, specific gravity) with sources, and colors fitted to published measured absorption spectra.">
+<meta property="og:description" content="The 40 built-in gem materials in Pleochroma: refractive index, dispersion, birefringence and crystal system from the optics literature, gem data (hardness, toughness, cleavage, specific gravity) with sources, and colors fitted to published measured absorption spectra.">
 <meta property="og:url" content="https://pleochroma.com/materials.html">
 <meta property="og:image" content="https://pleochroma.com/assets/images/fig_fvs_hero.jpg">
 <meta property="og:image:width" content="1800">
@@ -98,7 +98,7 @@
   </section>
 
   <section id="database-table">
-    <h2><span class="sec-num">2</span>The 39 built-in materials</h2>
+    <h2><span class="sec-num">2</span>The 40 built-in materials</h2>
     <p>
       All figures below are read from <code>crates/pleochroma/src/optics/materials/</code> (one file per group of species).
       n_D and dispersion (Δn, F−C) come from each material's own source
@@ -157,6 +157,7 @@
         <tr><td>Labradorite</td><td>Triclinic</td><td>Biaxial +</td><td>1.5625</td><td>0.0070<sup>&Dagger;</sup></td><td>0.012</td><td>+0.0080</td><td>2.69 (2.68–2.71)</td><td>6–6.5</td><td>Poor</td></tr>
         <tr><td>Moonstone</td><td>Monoclinic</td><td>Biaxial −</td><td>1.523</td><td>0.0070</td><td>0.012</td><td>0.0080</td><td>2.58 (2.56–2.59)</td><td>6–6.5</td><td>Poor</td></tr>
         <tr><td>Titanite (sphene)</td><td>Monoclinic</td><td>Biaxial +</td><td>1.894</td><td>0.0330</td><td>0.0577</td><td>0.1226</td><td>3.53 (3.48–3.60)</td><td>5–5.5</td><td>Not graded</td></tr>
+        <tr><td>Nanosital (glass-ceramic)</td><td>Cubic crystals in glass<sup>&Dagger;&Dagger;</sup></td><td>Isotropic</td><td>1.620</td><td>0.0087</td><td>0.0149</td><td>0.0000</td><td>3.00 (2.85–3.42)<sup>&sect;</sup></td><td>7</td><td>Not graded</td></tr>
       </tbody>
     </table>
     </div>
@@ -169,6 +170,13 @@
       <sup>&Dagger;</sup>No measured dispersion was found for labradorite; the
       entry borrows the size of moonstone&rsquo;s (B&minus;G 0.012) as a
       placeholder.
+      <sup>&Dagger;&Dagger;</sup>Nanosital is a manufactured glass-ceramic,
+      not a mineral: tiny cubic spinel crystals grown inside an aluminosilicate
+      glass, sold in many colors as an imitation of other gems. Its n_D is the
+      middle of the 1.60&ndash;1.63 GIA measured on 60 stones (<em>Gems &amp;
+      Gemology</em>, Summer 2026); its dispersion is the maker&rsquo;s own
+      B&minus;G 0.015, the only published figure, and its colors take their band
+      positions from GIA&rsquo;s spectra with estimated strengths.
       <sup>&sect;</sup>Derived specific gravity, explained <a href="#gem-data">below</a>.
       <sup>&para;</sup>The three opal rows share one cited range; another
       table prints a different, wider one that includes porous material.
@@ -198,9 +206,10 @@
       All of it is typical for the species, not a measurement of one stone, and
       a value that no reliable source gives is left out and shown as
       &ldquo;Not recorded&rdquo; (toughness: &ldquo;Not graded&rdquo;) instead
-      of being guessed. Toughness is not graded for benitoite, titanite and the
-      two reference glasses, and the cleavage and fracture of GGG are not
-      recorded.
+      of being guessed. Toughness is not graded for benitoite, titanite,
+      Nanosital and the two reference glasses; the cleavage of Nanosital and the
+      cleavage and fracture of GGG are not recorded. Nanosital&rsquo;s Mohs 7 is
+      the maker&rsquo;s figure, and its entry says so.
     </p>
     <p>
       Where sources differ the app follows one fixed order. Hardness and
@@ -218,14 +227,16 @@
       range.
     </p>
     <p>
-      Two specific-gravity entries are <strong>derived</strong>. A derived value
+      Three specific-gravity entries are <strong>derived</strong>. A derived value
       is computed from cited figures and is marked as such, never presented as a
       source&rsquo;s own number. Morganite&rsquo;s 2.86 is the midpoint of the
       range GIA prints (2.80&ndash;2.91), since no source gives a single figure.
       The color-change garnet&rsquo;s 3.92 is the midpoint of the range merged from two
       <em>Gems &amp; Gemology</em> studies of color-change pyrope-spessartine
       (3.83&ndash;3.88 and 3.93&ndash;4.00), because no source gives a range for
-      the species. Every input of a derived value is cited. For the garnets the
+      the species. Nanosital&rsquo;s 3.00 is the mean of the three faceted
+      glass-ceramics of the <em>Gems &amp; Gemology</em> study (3.06, 2.93 and
+      2.97), whose 60 stones measured 2.85&ndash;3.42. Every input of a derived value is cited. For the garnets the
       representative describes the gem the optical entry models, not the pure
       end-member (the handbook&rsquo;s 3.582 for pyrope and 4.318 for almandine are
       kept as notes). A value taken over from the species or the end-members, such
@@ -283,6 +294,12 @@
         a few specific-gravity averages.</li>
       <li><strong>Schott</strong> optical glass datasheets, for the density, Knoop
         hardness, transition temperature and chemical classes of the two reference glasses.</li>
+      <li><strong>Soonthorntantikul, Vertriest, Avakyan</strong>, &ldquo;Glass-ceramics as
+        imitation gemstones: a study on a silicon-aluminum-magnesium-zinc system&rdquo;,
+        <em>Gems &amp; Gemology</em>, Summer 2026, pp.&nbsp;164&ndash;176
+        (<a href="https://doi.org/10.5741/GEMS.62.2.164">doi 10.5741/GEMS.62.2.164</a>),
+        for Nanosital&rsquo;s refractive index, specific gravity, fracture and care, and the
+        maker&rsquo;s text in <em>Russian Jeweller</em>, 13 July 2016, for its Mohs hardness.</li>
     </ul>
     <h3 id="dispersion-bg">Dispersion: B&minus;G and F&minus;C</h3>
     <p>
@@ -308,7 +325,7 @@
       the design, so it can stay open beside the Stone tab. Open it from the Stone
       tab&rsquo;s identity card menu or the <strong>Material Details&hellip;</strong>
       button of the <strong>Gem Data</strong> card, from the Help menu, the command
-      palette or the Material Editor. It lists all 39 built-in materials and your own
+      palette or the Material Editor. It lists all 40 built-in materials and your own
       with the crystal system, optic character, refractive index, birefringence,
       dispersion, specific gravity, hardness, toughness and cleavage. A click on a column
       heading sorts by it, a second click reverses the order, and a missing value always
@@ -475,7 +492,7 @@
     </p>
     <figure class="fig">
       <a href="assets/images/fig_material_zones.png">
-        <img src="assets/images/fig_material_zones.png" width="880" height="204" alt="The Color Pattern section of the Material Editor for Ametrine: two color swatches and notes on built-in zones and on Path-Traced and Ray-Traced views" loading="lazy">
+        <img src="assets/images/fig_material_zones.png" width="880" height="190" alt="The Color Pattern section of the Material Editor for Ametrine: two color swatches and notes on built-in zones and on Path-Traced and Ray-Traced views" loading="lazy">
       </a>
       <figcaption>Fig. 3 &mdash; The Color Pattern section in the Material Editor for a zoned material such as Ametrine: one swatch for the base zone (the amethyst half, everywhere no zone covers) and one for the half space with offset 0 (the citrine half), the note that built-in color zones change only in a saved copy under a new name, and the note that patterns show in Path-Traced views while Ray-Traced shows the base color.</figcaption>
     </figure>
@@ -670,7 +687,7 @@
       Every material picker in the studio, the Stone tab&rsquo;s Material and
       Preview As combos, the New Design dialog&rsquo;s Starting Material combo, the
       Retarget target, the Rough Planner&rsquo;s material and the Material Editor, shares one
-      list: all 39 built-in materials above in that order, followed by every custom
+      list: all 40 built-in materials above in that order, followed by every custom
       material you have saved, sorted alphabetically. The Stone tab&rsquo;s Material combo
       also has <q>(none)</q> and a final <q>Custom RI&hellip;</q> entry.
     </p>

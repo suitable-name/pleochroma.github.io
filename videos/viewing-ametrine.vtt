@@ -1,0 +1,71 @@
+WEBVTT
+
+00:00:10.400 --> 00:00:11.733
+What Ametrine is
+Ametrine is bicolor quartz: a purple amethyst half and a yellow-orange citrine
+
+00:00:11.733 --> 00:00:13.067
+half in one stone.
+1. The built-in material has amethyst on one side of the plane through the
+
+00:00:13.067 --> 00:00:14.400
+stone's center that contains the table normal, and citrine on the other, with a
+sharp boundary.
+
+00:00:14.400 --> 00:00:15.733
+2. The boundary is fixed in the design's frame: it is the plane x = 0 of the
+model, with the citrine on the side of positive x. Seen face-up, the line runs
+
+00:00:15.733 --> 00:00:17.067
+along the design's Z axis through the center.
+3. Both halves are the same quartz with the same iron. The citrine half is the
+
+00:00:17.067 --> 00:00:28.767
+amethyst half after a heat treatment, so the stone darkens with size like every
+built-in material.
+
+00:00:28.767 --> 00:00:31.433
+Pick Ametrine
+The Stone tab's Material list sets the material of the open design at once.
+
+00:00:31.433 --> 00:00:34.100
+1. Open the Stone tab of the side panel (View > Stone Properties, or
+Ctrl+Alt+1).
+
+00:00:34.100 --> 00:00:41.433
+2. Set Material to Ametrine. It applies at once.
+Look for: the Stone tab shows Ametrine.
+
+00:00:41.433 --> 00:00:43.433
+Look at both halves in Path-Traced
+The zones show where light travels through the stone, so the Path-Traced view is
+
+00:00:43.433 --> 00:00:45.433
+where to look.
+1. Click Path-Traced in the row of view pills above the picture (it reads Path
+
+00:00:45.433 --> 00:00:47.433
+in a narrow window), and give the picture a moment to settle.
+Look for: The picture shows a purple half and a yellow-orange half that meet
+
+00:00:47.433 --> 00:00:58.667
+along one straight line.
+
+00:00:58.667 --> 00:01:00.267
+Why the color controls are gray
+The color of Ametrine is its two zones, so a single color has nothing to change.
+
+00:01:00.267 --> 00:01:01.867
+1. A design's Body Color in the Stone tab and the Color control of the Render
+tab are grayed out with a note. The refractive-index override still applies.
+
+00:01:01.867 --> 00:01:03.467
+2. To change a zone, open New/Edit Material... in the Stone tab. The Color
+Pattern section shows both halves as swatches with the note Built-in pattern.
+
+00:01:03.467 --> 00:01:05.067
+Save the material under a new name to change it.
+3. Saving Ametrine under a new name makes a custom material that keeps both
+
+00:01:05.067 --> 00:01:08.467
+zones, and its pattern can then be edited in the Color Pattern window.

@@ -1,0 +1,111 @@
+WEBVTT
+
+00:00:12.700 --> 00:00:14.700
+Look at the traced picture
+The picture shows the physically based stone when you ask for a traced view: the
+
+00:00:14.700 --> 00:00:16.700
+light, the material and the dispersion as they really behave.
+1. Click Path-Traced in the mode segment at the top left of the picture (it
+
+00:00:16.700 --> 00:00:18.700
+reads Path in a narrow window).
+Look for: The picture shows the stone lit with traced light and settles after a
+
+00:00:18.700 --> 00:00:33.833
+moment; the status pill at the bottom right shows the progress. The mode segment
+shows Path-Traced as chosen, with Solid chosen as well or on its own.
+
+00:00:33.833 --> 00:00:35.433
+Turn the stone and move the light
+The picture answers to the mouse in every view mode.
+
+00:00:35.433 --> 00:00:37.033
+1. Drag to turn the stone, and scroll to zoom.
+2. In the traced views, right-drag, or Shift and left-drag, moves the light; a
+
+00:00:37.033 --> 00:00:38.633
+middle-drag pans.
+3. Click the mouse button at the bottom left to see all the gestures (Gestures);
+
+00:00:38.633 --> 00:00:40.233
+it opens by itself the first time and closes when you first drag in the view.
+4. Front, Top and Turn 90° snap the camera to the standard poses; Reset Camera
+
+00:00:40.233 --> 00:01:08.800
+next to them puts the camera and the light back. Below about 1040 px of picture
+width these tools fold into a View menu.
+
+00:01:08.800 --> 00:01:10.800
+Choose a lighting rig
+The Lighting tab of the side panel changes the light the stone sits in.
+
+00:01:10.800 --> 00:01:12.800
+1. Open the Lighting tab in the tab row of the side panel (or press Ctrl+Alt+2).
+The rig card at the top shows the rig the picture is lit by.
+
+00:01:12.800 --> 00:01:14.800
+2. Click Change on the rig card and choose a different rig in the gallery, for
+example Gem Studio Ring Lights or Daylight sky + direct sun.
+
+00:01:14.800 --> 00:01:22.433
+Look for: A toast names the rig, and the picture starts again under the new
+light.
+
+00:01:22.433 --> 00:01:23.567
+The Lighting tab
+Everything else about the light is in the Lighting tab, beside the picture.
+
+00:01:23.567 --> 00:01:24.700
+1. The Lighting button in the tab row of the side panel (or Ctrl+Alt+2) opens
+the tab; the step has opened it for you.
+
+00:01:24.700 --> 00:01:25.867
+2. From the top it holds the rig card (with Change, which opens the gallery of
+rigs), MAIN LIGHT (the dome, the azimuth and elevation fields, Exposure),
+
+00:01:25.867 --> 00:01:27.000
+SURROUNDINGS (the backdrop As Lit, Black, Gray, White, Stone Shadow, Tray
+Reflection, STONE POSE and the HDR map), the Viewer card (Surface Glare and Head
+
+00:01:27.000 --> 00:01:28.133
+Shadow) and SAVED LIGHTINGS.
+3. The Viewer card and the Tilt, Turn and Spin rows of STONE POSE are Advanced
+
+00:01:28.133 --> 00:01:29.267
+controls; the step shows them for you.
+4. The Stone button (Ctrl+Alt+1) opens the Stone tab, the Render button
+
+00:01:29.267 --> 00:01:33.467
+(Ctrl+Alt+3) the Render tab, and Tiers brings back the tier editor.
+
+00:01:33.467 --> 00:01:34.800
+The stone's material
+The material belongs to the design and is changed in the Stone tab of the side
+
+00:01:34.800 --> 00:01:36.133
+panel.
+1. Open the Stone tab (the Stone button of the tab row, or Ctrl+Alt+1). Its
+
+00:01:36.133 --> 00:01:37.467
+Material drop-down changes the design's own material, and you can undo it.
+2. Preview As... (an Advanced control; the step shows it for you) shows the same
+
+00:01:37.467 --> 00:01:38.800
+stone in another material without changing the design. While it is on, an amber
+Previewing badge says so under the mode segment and in the export dialogs, and
+
+00:01:38.800 --> 00:01:40.133
+Back to Design ends it.
+3. The Material Menu (the … button on the material card) holds RI Override and
+
+00:01:40.133 --> 00:01:44.667
+New/Edit Material..., which opens the Material Editor (see the custom materials
+tutorial).
+
+00:01:44.667 --> 00:01:48.667
+Back to the Tiers tab
+The Tiers tab is where you change the design.
+
+00:01:48.667 --> 00:01:58.233
+1. Click Tiers in the tab row of the side panel.

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 21: Angle Sweeps — Pleochroma user manual</title>
+<meta name="description" content="Try one tier&#x27;s angle over a range, or crown against pavilion on a heat map.">
+<!-- seo:start -->
+<link rel="canonical" href="https://pleochroma.com/manual/21-angle-sweeps.html">
+<meta name="theme-color" content="#16171a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pleochroma">
+<meta property="og:title" content="Chapter 21: Angle Sweeps — Pleochroma user manual">
+<meta property="og:description" content="Try one tier&#x27;s angle over a range, or crown against pavilion on a heat map.">
+<meta property="og:url" content="https://pleochroma.com/manual/21-angle-sweeps.html">
+<meta property="og:image" content="https://pleochroma.com/assets/images/fig_angle_sweep.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="manual">
+<header class="masthead">
+  <div class="container">
+    <a href="../" class="brand"><img src="../assets/images/icon.png" width="256" height="256" alt="">Pleochroma</a>
+    <nav>
+      <a href="../">Overview</a>
+      <a href="../physics.html">Physics</a>
+      <a href="../editor.html">Studio &amp; CAD</a>
+      <a href="../web.html">Web app</a>
+      <a href="../mobile.html">Mobile app</a>
+      <a href="../materials.html">Materials</a>
+      <a href="../designs.html">Designs</a>
+      <a href="../comparison.html">Comparison</a>
+      <a href="../distributed.html">Distributed</a>
+      <a href="../gallery.html">Figures</a>
+      <a href="../project.html">Project</a>
+    </nav>
+    <a href="https://github.com/suitable-name/pleochroma" class="gh-link">GitHub</a>
+  </div>
+</header>
+
+<main class="container manual-main">
+  <div class="page-head">
+    <p class="crumbs"><a href="index.html">User manual</a> › Solve and improve</p>
+    <span class="tag">Chapter 21</span>
+    <h1>Angle Sweeps</h1>
+    <p class="subtitle">Try one tier&#x27;s angle over a range, or crown against pavilion on a heat map.</p>
+    <details class="manual-chapters"><summary>All chapters</summary><div class="ch-parts"><div class="ch-part"><p class="ch-part-name">Start here</p><ul><li><a href="01-getting-started.html"><span class="ch-num">1</span>Getting Started</a></li><li><a href="02-catalogue-and-viewing.html"><span class="ch-num">2</span>Browsing the Catalog and Viewing a Design</a></li><li><a href="22-tutorials.html"><span class="ch-num">22</span>Tutorials and the Welcome Tour</a></li><li><a href="17-preferences-and-accessibility.html"><span class="ch-num">17</span>Preferences and Accessibility</a></li><li><a href="19-command-palette-and-keyboard.html"><span class="ch-num">19</span>The Command Palette and the Keyboard</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Design</p><ul><li><a href="03-loading-and-tier-list.html"><span class="ch-num">3</span>Loading a Design and the Tier List</a></li><li><a href="04-editing-tiers.html"><span class="ch-num">4</span>Editing Tiers</a></li><li><a href="07-new-design-worked-example.html"><span class="ch-num">7</span>A New Design from Scratch: A Worked Example</a></li><li><a href="16-concave-tiers.html"><span class="ch-num">16</span>Concave Tiers</a></li><li><a href="13-solid-inspection-view.html"><span class="ch-num">13</span>The Solid Inspection View</a></li><li><a href="18-history-and-variants.html"><span class="ch-num">18</span>History and Variants</a></li><li><a href="20-cutting-mode.html"><span class="ch-num">20</span>Cutting Mode</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Solve and improve</p><ul><li><a href="05-solving.html"><span class="ch-num">5</span>Solving</a></li><li><a href="08-deep-solve-optimize-adopt.html"><span class="ch-num">8</span>Deep Solve, Optimize, Adopt and Apply</a></li><li><a href="31-design-paths.html"><span class="ch-num">31</span>Design Paths</a></li><li><a href="06-materials-and-refractive-index.html"><span class="ch-num">6</span>Adapting a Design for Another Material</a></li><li><a href="14-retarget-snapshot-compare-tilt-curves.html"><span class="ch-num">14</span>Retarget, Baseline, Compare and Tilt Curves</a></li><li><a href="21-angle-sweeps.html" aria-current="page"><span class="ch-num">21</span>Angle Sweeps</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Render and look</p><ul><li><a href="09-rendering-and-export.html"><span class="ch-num">9</span>Rendering and Export</a></li><li><a href="23-render-jobs.html"><span class="ch-num">23</span>Render Jobs</a></li><li><a href="10-remote-worker-setup.html"><span class="ch-num">10</span>Remote Worker Setup</a></li><li><a href="30-the-coordinator-window.html"><span class="ch-num">30</span>The Coordinator Window</a></li><li><a href="25-crystal-axis.html"><span class="ch-num">25</span>Crystal Axis</a></li><li><a href="26-surface-finish.html"><span class="ch-num">26</span>Surface Finish</a></li><li><a href="27-inclusions-and-silk.html"><span class="ch-num">27</span>Inclusions and Silk</a></li><li><a href="28-play-of-color-and-schiller.html"><span class="ch-num">28</span>Play-of-Color and Schiller</a></li><li><a href="29-custom-materials-and-color-patterns.html"><span class="ch-num">29</span>Custom Materials and Color Patterns</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Plan the rough</p><ul><li><a href="15-planning-a-rough.html"><span class="ch-num">15</span>Planning a Rough</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Files and help</p><ul><li><a href="11-saving-and-file-formats.html"><span class="ch-num">11</span>Saving and File Formats</a></li><li><a href="12-troubleshooting-and-limitations.html"><span class="ch-num">12</span>Troubleshooting and Limitations</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Appendices</p><ul><li><a href="appendix-a-glossary.html"><span class="ch-num">A</span>Appendix A: Glossary</a></li><li><a href="appendix-b-keyboard-shortcuts.html"><span class="ch-num">B</span>Appendix B: Keyboard Shortcuts</a></li><li><a href="appendix-c-render-materials.html"><span class="ch-num">C</span>Appendix C: Built-in Render Materials</a></li></ul></div></div></details>
+  </div>
+  <section id="what-you-will-do">
+    <h2><span class="sec-num">21.1</span> What You Will Do</h2>
+<p>This chapter covers <strong>Edit → Angle Sweep...</strong>: a way to try one tier's angle over a
+range, one angle after another, and read how the stone's figures change. Use it when
+you wonder &quot;what does 40.5° do to this pavilion compared with 41.5°?&quot; and would
+rather see the whole row of answers at once than type each angle, solve and look.</p>
+<p>A sweep gives you three things from the same run: a <strong>table</strong> with a row for every
+angle, a <strong>chart</strong> of the figures against the angle, and the same rows as <strong>CSV</strong> text
+for a spreadsheet. When you find an angle you like, one button makes it the tier's real
+angle.</p>
+<p>A sweep never changes your design while it runs. Every angle is tried on a private
+copy of the design. Only the button <strong>Use This Angle</strong> (see below) edits the design,
+and it is one undo step.</p>
+
+  </section>
+  <section id="opening-the-dialog">
+    <h2><span class="sec-num">21.2</span> Opening the Dialog</h2>
+<p>Open a design in the editor, then choose <strong>Edit → Angle Sweep...</strong>. You can also press
+<strong>Ctrl+K</strong> and type <code>sweep</code> to run <strong>Angle Sweep...</strong> (Chapter 19). The menu item and
+the palette entry are dim while no design is open, and while the guided walkthrough
+(Help → Guide: New Design Walkthrough) has the advanced tools locked.</p>
+<p>The dialog is a window of its own over the main one. <strong>Esc</strong> closes it; while a sweep
+is running, <strong>Esc</strong> stops the sweep first.</p>
+
+  </section>
+  <section id="choosing-the-tier-the-range-and-the-step">
+    <h2><span class="sec-num">21.3</span> Choosing the Tier, the Range, and the Step</h2>
+<p>The top of the dialog is the form.</p>
+<ul>
+<li><strong>Tier.</strong> The list holds every tier whose angle you can vary, written as the tier
+table writes it: the row number, the name and the angle, for example
+<code>6. Pavilion Main (41.00°)</code>. The dialog opens on the tier selected in the tier
+table when that tier can be swept, otherwise on the first one in the list. A tier
+with an old-style name (<code>1</code>, <code>A</code>) is listed under its standard code (<code>P1</code>, <code>C1</code>),
+as the tier table shows it.</li>
+<li><strong>From, To and Step</strong>, all in degrees. When you choose a tier they start at five
+degrees either side of its angle in steps of half a degree, the flatter end in
+<strong>From</strong> (<code>36</code> and <code>46</code> for a pavilion tier at 41°). Each field takes
+arithmetic, as the angle fields of the tier form do: <code>41.5 - 3</code> is 38.5. The two
+ends can be given in either order.</li>
+</ul>
+<p>Some tiers are not in the list:</p>
+<ul>
+<li>The <strong>table</strong> and the <strong>culet</strong> are flat, and a <strong>girdle</strong> tier is vertical. They
+have no slant to sweep.</li>
+<li>A tier whose angle <strong>follows a relation</strong> (Chapter 4) is not free, so it cannot be
+swept. A line under the form names the tiers that were left out for that reason.
+Sweep a tier it reads instead: the tiers that follow it move with it on every
+angle of the sweep, exactly as they do when you edit it by hand.</li>
+</ul>
+<p>Angles are plain positive numbers, here as everywhere in the editor. The tier decides
+which side of the girdle they are on, so a pavilion tier is swept from <code>36</code> to <code>46</code>
+and a crown tier from <code>30</code> to <code>40</code> in the same way. A minus sign typed in front of an
+end is ignored (<code>-40</code> means <code>40</code>). A range has to stay between 0.1° and 89.9° from
+flat. The rows come flattest first.</p>
+<p>A sweep tries at most <strong>200 angles</strong>. The design's own angle is always among them, even
+when it falls between two steps of your grid, so the table always has the design as it
+is to compare against; it is marked <strong>Current</strong>.</p>
+<p>The line under the fields says what the sweep will do, or what is wrong with the form
+and how to put it right. For example, &quot;21 angles from 36.00 to 46.00 degrees. This
+takes about 10 seconds.&quot; The time is a rough guess from the size of the design and the
+number of processor cores; it is a guide, not a promise.</p>
+<h3 id="averaging-the-tilt-performance">Averaging the Tilt Performance<a class="anchor" href="#averaging-the-tilt-performance" aria-label="Link to this section">#</a></h3>
+<p>The check box <strong>Also Average the Tilt Performance (Slower)</strong> adds three more figures to
+every angle: the brilliance, windowing and extinction of the Tilt Performance graph
+(Chapter 2), averaged over all four tilt axes and all tilts to ±90°. They answer a
+different question from the quick figures: how the stone behaves as it is tilted, not
+only straight down on the table. The Tilt Average Range preference (Chapter 17) does not
+change them: the sweep always rates all tilts to ±90°. They cost about a second and a half of work for every
+angle, so a long sweep takes much longer with this on, and the time estimate says so.</p>
+
+  </section>
+  <section id="running-a-sweep">
+    <h2><span class="sec-num">21.4</span> Running a Sweep</h2>
+<p>Press <strong>Run Sweep</strong>. The dialog shows a progress bar and &quot;3 of 21 angles done&quot;. The
+program keeps working while the sweep runs, and a sweep uses all the processor cores
+but one, so the rest of the program may feel slower until it is over.</p>
+<p><strong>Cancel</strong> (the same button while a sweep runs) stops it. The rows already finished
+stay in the table, and the chart is drawn from them. Closing the dialog also stops a
+running sweep, and then the rows are dropped.</p>
+<p>Each angle is solved and checked on its own. An angle at which the design cannot be
+cut, for example because a facet vanishes, a relation cannot be kept, or the solver
+finds no closed stone, still gets its row. The row is marked <strong>Not valid</strong>, its
+figures are dashes, and the <strong>Notes</strong> column says why.</p>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/optimizing-sweep.jpg"><source src="../videos/optimizing-sweep.mp4" type="video/mp4"><track kind="subtitles" src="../videos/optimizing-sweep.vtt" srclang="en" label="Lesson steps" default><a href="../videos/optimizing-sweep.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Angle Sweep</strong> · 1:20</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="reading-the-table">
+    <h2><span class="sec-num">21.5</span> Reading the Table</h2>
+<figure class="fig">
+  <a href="../assets/images/fig_angle_sweep.jpg"><img src="../assets/images/fig_angle_sweep.jpg" width="1800" height="1440" loading="lazy" alt="The Angle Sweep dialog after a sweep: the table, the chart and the Use This Angle button."></a>
+  <figcaption>Fig. 21.1 — The Angle Sweep dialog after a sweep: the table, the chart and the Use This Angle button.</figcaption>
+</figure>
+<p>Each row is one angle. The columns are:</p>
+<ul>
+<li><strong>Angle</strong>, in degrees, and <strong>Status</strong>: <strong>Current</strong> for the design's own angle, <strong>Not
+valid</strong> for an angle that gives no stone, and empty for the others.</li>
+<li><strong>Brilliance %</strong>, <strong>Windowing %</strong> and <strong>Extinction %</strong>, scored looking straight down
+on the table (the same quick score Optimize searches with, Chapter 8), in the
+material and under the Grading tray, the light every optimization rates with
+(whatever rig the viewport shows). Higher brilliance is
+better; lower windowing and lower extinction are better.</li>
+<li><strong>Fire</strong> (the fire index) and <strong>Scint. %</strong> (scintillation). More of either is more
+sparkle, but neither is &quot;better&quot; in a fixed sense, so they are marked like
+brilliance, as the highest.</li>
+<li><strong>Yield %</strong>, the finished stone's volume as a share of the rough's volume. It is
+shown only when the design's rough has a volume.</li>
+<li><strong>Tilt brill. %</strong>, <strong>Tilt wind. %</strong> and <strong>Tilt ext. %</strong>, only when you asked for the
+tilt averages.</li>
+<li><strong>Contrast</strong>, 0 to 100: how finely the viewer's own shadow is broken up across the
+face, scored face-up like the other figures. It is Pleochroma's own measure, not an
+AGS or GIA figure, and a higher value counts as better in the table (best is bold
+and green), though a high value means finely broken-up shadow and not a better
+grade. The column appears only when the rows measured it. Chapter 2 (&quot;How the
+Face-Up Figures Are Measured&quot;) defines it.</li>
+<li><strong>Notes</strong>: remarks in plain words. They give the reason a row is not valid, and they
+warn about an angle that works but changes something: for example, that the girdle
+band is gone at that angle, or that some facets vanish or come out very small.</li>
+</ul>
+<p>In every column the <strong>best figure is bold and green</strong>. Windowing and extinction are
+best when lowest, the rest when highest. Figures that agree to the two decimals shown
+are marked together, and when every row agrees nothing is marked. Only valid rows are
+compared.</p>
+<p>Click a row to select it. The chart marks it, and <strong>Use This Angle</strong> (below) names it.</p>
+
+  </section>
+  <section id="reading-the-chart">
+    <h2><span class="sec-num">21.6</span> Reading the Chart</h2>
+<p>The chart draws one line per figure over the swept angles, the flattest angle at the left
+and the steepest at the right. Because the figures have different sizes, <strong>each line is
+scaled to its own lowest and highest value</strong>: the top of a line is that figure's highest
+value in this sweep and its bottom the lowest, so two lines can only be compared by
+their shapes, not by their heights. Read the legend under the chart (&quot;Brilliance 77.10
+to 79.60 %&quot;) for the real numbers behind the top and the bottom of each line. A gap in
+a line is an angle that is not valid.</p>
+<ul>
+<li>The buttons above the chart, one per figure, switch its line on and off; <strong>Contrast</strong>
+has its own button and a <strong>dashed</strong> line in a neutral light gray (the dashes keep it apart
+from Yield's solid light line, and from Fire's purple, also for readers who do not see
+colors well; its legend chip shows two dashes). The chart
+starts with brilliance, windowing and extinction.</li>
+<li>A thin vertical line and the word <strong>current</strong> mark the design's own angle.</li>
+<li>Move the pointer over the chart and the sentence under it follows the nearest angle:
+its figures for the lines on the chart, and why it is not valid when it is not.</li>
+<li>Click the chart to select the row nearest the pointer. The table scrolls to it.</li>
+</ul>
+
+  </section>
+  <section id="using-an-angle">
+    <h2><span class="sec-num">21.7</span> Using an Angle</h2>
+<p>Select a valid row other than the current one. The button at the bottom then names the
+angle, for example <strong>Use 42.00°</strong>. Press it and the tier takes that angle, on the same
+side of the girdle as before. It is one
+undo step (Chapter 4): <strong>Ctrl+Z</strong> puts the old angle back. Tiers that follow a relation
+to the tier follow in the same step. The toast says what was set.</p>
+<p>As after any change of an angle, the solved values in the tier table are out of date
+until the design is solved again (Chapter 5); the Solid view solves it in the
+background.</p>
+<p>The dialog stays open, with the <strong>Current</strong> mark moved to the angle you used, so you can
+try another row. Every row stays true: each is the design with only that tier's angle
+changed.</p>
+<p><strong>Use This Angle</strong> is refused when the design has changed since the sweep ran (for
+example after an Undo from the menu, or after another design was opened), because the
+rows no longer describe the design. Run the sweep again. It is also dim for the current
+angle, for a row that is not valid, and while a sweep runs.</p>
+
+  </section>
+  <section id="two-tiers-crown-against-pavilion">
+    <h2><span class="sec-num">21.8</span> Two Tiers: Crown Against Pavilion</h2>
+<p>Two tiers often depend on each other: the best pavilion angle for one crown angle is
+not the best for another. The dialog's <strong>One Tier | Two Tiers</strong> pills, at its top,
+switch to a mode that sweeps two tiers together and draws the answer as a map.
+Everything in this chapter above is <strong>One Tier</strong>; the rest of this section is <strong>Two
+Tiers</strong>.</p>
+<p><strong>The form.</strong> It has two rows, one for each tier, each with its own range:</p>
+<ul>
+<li><strong>Across Tier to Sweep</strong>: the tier whose angles run along the map from left to
+right, with its <strong>From</strong>, <strong>To</strong> and <strong>Step</strong> in degrees.</li>
+<li><strong>Down Tier to Sweep</strong>: the tier whose angles run down the map from top to bottom,
+with its own <strong>From</strong>, <strong>To</strong> and <strong>Step</strong>. It must be a different tier from the
+across tier.</li>
+</ul>
+<p>The two lists hold the same tiers as in One Tier mode, and the same rules apply:
+angles are positive numbers from flat, a tier that follows a relation cannot be swept,
+and one tier cannot drive the other. The dialog opens with the tier selected in the
+tier table across, and with a tier on the other side of the girdle down (for a round
+brilliant, the main pavilion against the main crown), each at two degrees either side of
+its angle in steps of half a degree. The design's own pair is always one of the cells.
+The line under the form says how many angle pairs the grid has and how long it takes.</p>
+<p>A grid holds at most <strong>900 angle pairs</strong> (30 by 30). Over that, the line says so and
+<strong>Run</strong> stays off; widen the step or narrow a range. Try <strong>Refine Around This</strong> (below)
+to look closely at a small area.</p>
+<p><strong>Tilt averages.</strong> The same check box as in One Tier mode, <strong>Also Average the Tilt
+Performance (Slower)</strong>, adds the tilt figures for every pair, again over all tilts to ±90°. They cost about a second
+and a half of work per pair, so above 100 pairs the form asks once: &quot;This sweep takes
+about 3 minutes with Tilt Averages. Run it?&quot; with <strong>Run Anyway</strong> and <strong>Cancel</strong>.</p>
+<p><strong>The map.</strong> Press <strong>Run</strong>. The map fills with one colored cell per angle pair while
+the sweep runs; <strong>Cancel</strong> stops it and keeps the finished cells. Above the map the
+across angles run left to right and the down angles top to bottom, flattest first, as
+the table of One Tier mode does.</p>
+<ul>
+<li>The <strong>Figure</strong> list chooses which figure the map shows: Brilliance, Windowing,
+Extinction, Fire, Scintillation, Yield, Contrast and the tilt figures when you asked for them.
+Bright cells are the best values of that figure, whichever way is better for it
+(low for Windowing and Extinction, high for the rest). The legend under the map gives
+the real values at the dark and the bright end and says which direction is better.</li>
+<li>A <strong>ring</strong> marks the design's own pair and a <strong>star</strong> the best pair.</li>
+<li>A pair that gives no stone is <strong>hatched</strong>. Hover it to see why (for example &quot;The
+girdle vanishes&quot;).</li>
+<li><strong>Outline the Best Cells</strong> draws a contour around the pairs that are as good as the
+best one, <strong>within the noise threshold of the figure</strong> (the thresholds of Chapter 14).
+This is the plateau: every pair inside it is as good as the star as far as the
+measurement can tell, so choose among them for other reasons, such as a pair that is
+easier to cut or has a larger yield.</li>
+</ul>
+<p><strong>Reading a pair.</strong> Move the pointer over the map, or click a pair to select it. The
+readout under the map names the two angles (&quot;Selected: Crown Main 35.00°, Pavilion Main
+41.00°&quot;) with the figures of that pair and their change from the design's own pair,
+colored as in the Baseline strip (green better, red worse, gray within the noise
+threshold; Chapter 5), and any notes. With the keyboard, <strong>Tab</strong> to the map, then the
+<strong>arrow keys</strong> choose the neighboring pair and <strong>Enter</strong> uses it.</p>
+<p><strong>Use These Angles</strong> makes the selected pair the angles of both tiers, as <strong>one
+change</strong>: one <strong>Ctrl+Z</strong> puts both back. Tiers that follow a relation follow. It is
+refused when the design has changed since the sweep, and it is dim for the design's
+own pair and for a pair that gives no stone. Like Use This Angle, it adds a trial to the
+History tab's Trials view (Chapter 18).</p>
+<p><strong>Refine Around This</strong> starts a finer grid around the selected pair, with about the
+same number of pairs, ready to run.</p>
+<p><strong>CSV.</strong> <strong>Copy CSV</strong> and <strong>Save CSV...</strong> write one line per angle pair: the two
+angles, the figures and the notes.</p>
+<p>The Tune view of the Optimize tab (Chapter 8) opens this mode already filled in for
+two tiers with <strong>Pair With...</strong>.</p>
+<figure class="fig">
+  <a href="../assets/images/manual_angle_sweep_two_tiers.png"><img src="../assets/images/manual_angle_sweep_two_tiers.png" width="1800" height="1440" loading="lazy" alt="Two Tiers mode: crown against pavilion on a heat map, the best pair starred."></a>
+  <figcaption>Fig. 21.2 — Two Tiers mode: crown against pavilion on a heat map, the best pair starred.</figcaption>
+</figure><div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/optimizing-sweep-two-tiers.jpg"><source src="../videos/optimizing-sweep-two-tiers.mp4" type="video/mp4"><track kind="subtitles" src="../videos/optimizing-sweep-two-tiers.vtt" srclang="en" label="Lesson steps" default><a href="../videos/optimizing-sweep-two-tiers.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Sweep Two Tiers</strong> · 1:09</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="csv">
+    <h2><span class="sec-num">21.9</span> CSV</h2>
+<p><strong>Copy CSV</strong> puts the table on the clipboard, and <strong>Save CSV...</strong> asks for a file and
+writes it. The file name starts as the design's title, the tier and &quot;angle sweep&quot;. Both
+buttons are dim until a sweep has rows.</p>
+<p>The first line holds the column names: <code>tier</code>, <code>angle_deg</code>, <code>current</code>, <code>valid</code>, then
+one column per figure (<code>brilliance_pct</code>, <code>windowing_pct</code>, <code>extinction_pct</code>,
+<code>fire_index</code>, <code>scintillation_pct</code>, <code>yield_pct</code>, and the three <code>tilt_</code> columns when you
+asked for them), then <code>problem_facets</code> (how many facets vanish or come out very small
+at that angle) and <code>notes</code>, and after the notes <code>contrast</code> and the six zone columns
+<code>aset_red_pct</code>, <code>aset_green_pct</code>, <code>aset_blue_pct</code>, <code>aset_dark_pct</code>, <code>aset_leak_pct</code> and
+<code>aset_lost_pct</code> (the Zones (ASET-style) shares of Chapter 2; they are in the CSV only,
+not in the table). The columns after <code>notes</code> come last so that a spreadsheet or script
+that reads the earlier columns by position keeps working. Numbers are written with a point and four decimals, the
+angle as a plain positive number, and an angle that is not valid has empty figure cells. A spreadsheet opens it directly; if
+yours expects a decimal comma, import it as comma-separated text with a point as the
+decimal mark.</p>
+
+  </section>
+  <section id="limitations">
+    <h2><span class="sec-num">21.10</span> Limitations</h2>
+<ul>
+<li><strong>One Tier</strong> mode varies one tier at a time; <strong>Two Tiers</strong> varies two together, up to
+900 angle pairs. More than two tiers at once is not offered: sweep a pair, use its
+best angles, then sweep another pair.</li>
+<li>The figures are the quick <strong>table-up</strong> score, under the Grading tray. A design that
+wins here can still lose in the full render; confirm a choice with the Tilt
+Performance graph (Chapter 2), or tick the tilt option.</li>
+<li>The tools of <strong>concave tiers</strong> (Chapter 16) are part of the figures: a design with
+them is scored on the stone with its tools cut out, as the Compare window does. The
+tier you sweep is always a flat one.</li>
+<li>The rows are not saved with the design and are gone when the dialog closes. Save the
+CSV if you want them later.</li>
+<li>A sweep tries at most 200 angles, and a tier that follows a relation, a table, a culet
+and a girdle tier cannot be swept.</li>
+<li>A very small design may finish in seconds, and a large design with tier targets
+(Chapter 8) may take much longer than the guess in the form says. Cancel stops it.</li>
+</ul>
+
+  </section>
+  <nav class="manual-pn" aria-label="Chapter navigation"><a class="card pn-prev" href="20-cutting-mode.html"><p class="pn-kind">← Previous</p><h3>Chapter 20: Cutting Mode</h3></a><a class="card pn-next" href="22-tutorials.html"><p class="pn-kind">Next →</p><h3>Chapter 22: Tutorials and the Welcome Tour</h3></a></nav>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Pleochroma Gem Design Suite · &copy; 2026 suitable-name · <a href="https://github.com/suitable-name/pleochroma/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/suitable-name/pleochroma">Source on GitHub</a> · <a href="https://crates.io/crates/pleochroma">crates.io</a> · <a href="https://docs.rs/pleochroma">docs.rs</a> · <a href="https://www.youtube.com/@Pleochroma">YouTube</a> · <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a></p>
+    <p><a href="../">Overview</a> · <a href="../physics.html">Physics</a> · <a href="../web.html">Web app</a> · <a href="../mobile.html">Mobile app</a> · <a href="../materials.html">Materials</a> · <a href="../designs.html">Designs</a> · <a href="../comparison.html">Comparison</a> · <a href="../distributed.html">Distributed</a> · <a href="../gallery.html">Figures</a> · <a href="../project.html">Project</a> · <a href="../privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

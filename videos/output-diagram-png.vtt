@@ -1,0 +1,27 @@
+WEBVTT
+
+00:00:10.967 --> 00:00:13.633
+The diagram as a picture
+The same drawing the Diagram view shows, as an image of its own.
+
+00:00:13.633 --> 00:00:16.300
+1. It is about 1800 by 720 pixels, roughly 150 DPI across an A4 landscape page,
+so it is meant to be viewed or printed at full size.
+
+00:00:16.300 --> 00:00:29.567
+2. The cutting sheet carries four smaller views of the stone instead.
+
+00:00:29.567 --> 00:00:32.233
+Export it
+The diagram is in the File menu of the command bar.
+
+00:00:32.233 --> 00:00:34.900
+1. Click File in the command bar, then Export Diagram (PNG)...
+2. In the Save dialog choose a folder and a name, then click Save.
+
+00:00:34.900 --> 00:00:43.300
+Look for: A toast says Wrote diagram to the path you chose.
+
+00:00:43.300 --> 00:00:50.900
+Done
+You can put the picture on a bench sheet or send it along with the .asc file.

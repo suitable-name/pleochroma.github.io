@@ -1,0 +1,145 @@
+WEBVTT
+
+00:00:10.300 --> 00:00:11.433
+What a color variant is
+A color variant is a named color of one material, such as a yellow or a pink
+
+00:00:11.433 --> 00:00:12.600
+sapphire. You pick it for a design without making a custom material.
+1. A variant keeps everything else about the material and changes only how it
+
+00:00:12.600 --> 00:00:13.733
+absorbs light.
+2. A crystal that shows a different color in each direction (pleochroism) keeps
+
+00:00:13.733 --> 00:00:14.867
+that in every variant, so a variant is a color for each direction, not one flat
+color.
+
+00:00:14.867 --> 00:00:16.000
+3. Material Default is the material's own color. Many built-in variants are
+fitted to measured spectra, but almost all of them use a strength chosen for a
+
+00:00:16.000 --> 00:00:17.167
+typical face-up color, and the tip on each estimated one says which part is
+estimated.
+
+00:00:17.167 --> 00:00:29.867
+4. A variant you save yourself is listed after the built-in ones, for every
+design of that material.
+
+00:00:29.867 --> 00:00:31.867
+Choose Sapphire
+A sapphire is a crystal with one special direction, so its variants hold a color
+
+00:00:31.867 --> 00:00:33.867
+for each of the two directions.
+1. Open the Stone tab of the side panel (View > Stone Properties, or
+
+00:00:33.867 --> 00:00:35.867
+Ctrl+Alt+1).
+2. Set Material to Sapphire. It applies at once.
+
+00:00:35.867 --> 00:00:42.100
+Look for: The Stone tab shows Sapphire.
+
+00:00:42.100 --> 00:00:43.700
+Pick a built-in variant
+The COLOR tiles of the Stone tab hold the material's own color, its color
+
+00:00:43.700 --> 00:00:45.300
+variants and Custom.
+1. In the Stone tab find the COLOR section, a grid of tiles.
+
+00:00:45.300 --> 00:00:46.900
+2. A sapphire shows Default first, then its color variants, and Custom last. The
+generic colors are not offered, because a sapphire shows a different color in
+
+00:00:46.900 --> 00:00:48.500
+each direction.
+3. Pick the Yellow tile, or any other variant. It applies at once.
+
+00:00:48.500 --> 00:00:56.300
+Look for: Each tile shows the face-up color, and the line under the tiles names
+the color Along the Axis and Across the Axis.
+
+00:00:56.300 --> 00:00:58.300
+Look at it in Path-Traced
+The color of each direction shows where light travels through the stone, so the
+
+00:00:58.300 --> 00:01:00.300
+Path-Traced view is where to look.
+1. Click Path-Traced in the row of view pills above the picture (it reads Path
+
+00:01:00.300 --> 00:01:02.300
+in a narrow window), and give the picture a moment to settle.
+Look for: The picture shows the stone lit with traced light, in the colors you
+
+00:01:02.300 --> 00:01:12.633
+chose.
+
+00:01:12.633 --> 00:01:13.967
+Set the Along color yourself
+Custom opens an editor with one row for each direction of the stone.
+
+00:01:13.967 --> 00:01:15.300
+1. In the Stone tab pick the Custom tile of the COLOR section. The color editor
+opens under the tiles.
+
+00:01:15.300 --> 00:01:16.633
+2. A sapphire has two rows, Along the Axis and Across the Axis. Each shows a
+swatch and the coarse color of that direction. Under the sliders, Face-Up and
+
+00:01:16.633 --> 00:01:17.967
+one swatch for each direction show the solved colors.
+3. Click the Along the Axis row, move Tone, Saturation and Hue to a color you
+
+00:01:17.967 --> 00:01:19.300
+like, and wait for Matching... to end.
+4. Click Apply Color.
+
+00:01:19.300 --> 00:01:48.233
+Look for: The Custom tile is on and the editor has closed. Choose Color... opens
+it again, with a swatch for the color of each direction.
+
+00:01:48.233 --> 00:01:49.833
+Save it as a variant
+A Custom Color can be kept under a name and picked again for any design of the
+
+00:01:49.833 --> 00:01:51.433
+same material.
+1. Click Choose Color..., under the COLOR tiles, to open the editor again.
+
+00:01:51.433 --> 00:01:53.033
+2. Move a slider a little, so the colors are matched again, and wait for
+Matching... to end. Save as Variant... stays dimmed until they are.
+
+00:01:53.033 --> 00:01:54.633
+3. Click Save as Variant... and a name row opens with a suggested name. Type a
+name of your own, for example Sunset Sapphire, and click Save.
+
+00:01:54.633 --> 00:02:31.833
+Look for: A COLOR tile shows your name, and the design uses that variant.
+
+00:02:31.833 --> 00:02:33.167
+Find it in Color Variants
+The Material Editor lists every color variant of a material, the built-in ones
+
+00:02:33.167 --> 00:02:34.500
+and your own.
+1. Read this step, then click New/Edit Material... in the Stone tab. The
+
+00:02:34.500 --> 00:02:35.833
+Material Editor opens over the window.
+2. Scroll to Color Variants. Its Material list starts on the material of this
+
+00:02:35.833 --> 00:02:37.167
+stone. Your variant sits after the built-in ones and says Saved by you.
+3. Built-in variants are read-only, and the estimated ones carry an Estimated
+
+00:02:37.167 --> 00:02:38.500
+tag. Duplicate makes a copy of any variant that you can rename and delete.
+Rename and Delete work on your own, and Delete asks again first.
+
+00:02:38.500 --> 00:03:05.133
+4. Close the Material Editor with Cancel when you are done.

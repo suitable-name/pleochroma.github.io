@@ -1,0 +1,126 @@
+WEBVTT
+
+00:00:12.800 --> 00:00:14.800
+Queue a picture
+The queue needs a job. The lesson before this one explains each setting; here
+
+00:00:14.800 --> 00:00:16.800
+only the way there matters.
+1. Click Export at the top right of the picture, then choose Picture… in its
+
+00:00:16.800 --> 00:00:18.800
+menu.
+2. Click Add to Queue.
+
+00:00:18.800 --> 00:00:37.000
+3. Close the export dialog.
+Look for: A message says Added 1 render job to the queue.
+
+00:00:37.000 --> 00:00:39.000
+Open the Render Jobs window
+Every job you add waits in the Render Jobs window. It opens over the picture,
+
+00:00:39.000 --> 00:00:41.000
+beside this panel.
+1. Close the export dialog with its Close button if it is still open.
+
+00:00:41.000 --> 00:00:43.000
+2. Click the Jobs button at the top of the window. It reads Jobs: 1 waiting.
+File, Render Jobs... and Render Jobs… in the Export menu of the picture open the
+
+00:00:43.000 --> 00:00:49.867
+same window.
+Look for: A window titled Render Jobs lists your picture with the state Queued.
+
+00:00:49.867 --> 00:00:52.533
+Start the queue
+Start Queue renders the waiting jobs from the top of the list down, one at a
+
+00:00:52.533 --> 00:00:55.167
+time.
+1. Click Start Queue.
+
+00:00:55.167 --> 00:01:03.267
+Look for: The job's state changes to Running, a progress bar fills, and the
+button now reads Pause Queue.
+
+00:01:03.267 --> 00:01:05.933
+Pause the queue
+Pause Queue stops the job that is rendering and keeps the rest waiting.
+
+00:01:05.933 --> 00:01:08.600
+1. Click Pause Queue.
+Look for: The job's state changes to Paused, and the button reads Start Queue
+
+00:01:08.600 --> 00:01:15.767
+again.
+
+00:01:15.767 --> 00:01:19.767
+Resume the job
+A paused job waits until you put it back in line.
+
+00:01:19.767 --> 00:01:28.367
+1. Click Resume on the paused job's row.
+Look for: The job's state changes back to Queued.
+
+00:01:28.367 --> 00:01:29.700
+What pausing keeps
+Pausing works frame by frame.
+
+00:01:29.700 --> 00:01:31.033
+1. A still picture starts again from the beginning when you resume it: it is
+rendered as a whole, so nothing is kept.
+
+00:01:31.033 --> 00:01:32.367
+2. A tilt video keeps every frame it finished. Resume continues with the first
+missing frame, in the same folder, and the video file is made once all frames
+
+00:01:32.367 --> 00:01:33.700
+are there.
+3. A paused video keeps its frames on disk until it is finished or you delete
+
+00:01:33.700 --> 00:01:35.033
+the folder. At large sizes that can be many gigabytes.
+4. If you close the program while a job renders, it asks first. If you go on,
+
+00:01:35.033 --> 00:01:38.167
+the job waits as Paused and the queue is stopped.
+
+00:01:38.167 --> 00:01:39.767
+Export a script
+Export Script writes the jobs that are not finished to a new folder, so another
+
+00:01:39.767 --> 00:01:41.367
+computer can render them.
+1. Click Export Script... at the top of the window. A section opens at the foot
+
+00:01:41.367 --> 00:01:42.967
+of the window.
+2. Choose the Script Type and what to Render On, or keep Both and This Computer.
+
+00:01:42.967 --> 00:01:44.567
+3. Click Choose Folder and Export, and pick a folder.
+Look for: A message says Exported 1 job and the run-render-jobs script, and the
+
+00:01:44.567 --> 00:01:52.533
+section closes.
+
+00:01:52.533 --> 00:01:54.133
+Run the script elsewhere
+The new folder holds everything another computer needs.
+
+00:01:54.133 --> 00:01:55.733
+1. The folder holds run-render-jobs.ps1, run-render-jobs.sh, a jobs folder with
+one job file for each job, and a renders folder if you chose to put the finished
+
+00:01:55.733 --> 00:01:57.333
+files there.
+2. Copy the whole folder to the computer that should render. On Windows run
+
+00:01:57.333 --> 00:01:58.933
+powershell -ExecutionPolicy Bypass -File run-render-jobs.ps1. On macOS and Linux
+run sh run-render-jobs.sh.
+
+00:01:58.933 --> 00:02:02.233
+3. The script runs pleochroma-cli once for each job. If the tool is not on the
+PATH, set the environment variable PLEOCHROMA_CLI to its full path first.

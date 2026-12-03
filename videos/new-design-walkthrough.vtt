@@ -1,0 +1,176 @@
+WEBVTT
+
+00:00:08.167 --> 00:00:09.500
+Start a new design
+The walkthrough builds its stone from an empty design with a known gear and
+
+00:00:09.500 --> 00:00:10.833
+symmetry.
+1. Choose File > New Design... in the command bar (or in the File menu at the
+
+00:00:10.833 --> 00:00:12.167
+top of the window).
+2. Start From: Empty.
+
+00:00:12.167 --> 00:00:13.500
+3. Preform Shape: Cylinder — Half-Width 1.50, Length / Width 1.00, Depth 1.50.
+4. Index Gear: 96. Symmetry Order: 8. Mirror: on.
+
+00:00:13.500 --> 00:00:14.833
+5. Starting Material: (none).
+6. Click Create.
+
+00:00:14.833 --> 00:00:28.300
+Look for: the cylinder preform in the viewport, with a "no tiers yet" hint above
+it.
+
+00:00:28.300 --> 00:00:29.900
+Add the girdle first
+The girdle goes in first. Its half-width sets the size of the whole stone.
+
+00:00:29.900 --> 00:00:31.500
+1. Click + Add Tier.
+2. Angle (deg): 90.0 — or click Girdle Facet Preset, which sets Angle 90.0 and
+
+00:00:31.500 --> 00:00:33.100
+Meets Exact Scale Value 1.0 in one click.
+3. Meets: Exact Scale Value (Scale segment) — 1.0
+
+00:00:33.100 --> 00:00:34.700
+4. Name: G1
+5. Indices: 0, 12, 24, 36, 48, 60, 72, 84
+
+00:00:34.700 --> 00:01:05.500
+6. Click Add This Tier.
+Look for: the new G1 row shows its code, G1, before the angle.
+
+00:01:05.500 --> 00:01:07.100
+Add the pavilion main facets
+Eight facets, one per repeat, angled steeply below the girdle.
+
+00:01:07.100 --> 00:01:08.700
+1. Click + Add Tier.
+2. Angle (deg): 40.0
+
+00:01:08.700 --> 00:01:10.300
+3. Meets: Exact Scale Value (Scale segment) — 0.56
+4. Name: P1
+
+00:01:10.300 --> 00:01:11.900
+5. Indices: 0, 12, 24, 36, 48, 60, 72, 84
+6. Click Add This Tier.
+
+00:01:11.900 --> 00:01:42.933
+Look for: the mark at the right end of the P1 row reads window -0.5° in red.
+
+00:01:42.933 --> 00:01:44.533
+Add the crown main facets
+Eight facets, one per repeat, angled above the girdle.
+
+00:01:44.533 --> 00:01:46.133
+1. Click + Add Tier.
+2. Angle (deg): 34.5
+
+00:01:46.133 --> 00:01:47.733
+3. Meets: Exact Scale Value (Scale segment) — 0.70
+4. Name: C1
+
+00:01:47.733 --> 00:01:49.333
+5. Indices: 0, 12, 24, 36, 48, 60, 72, 84
+6. Click Add This Tier.
+
+00:01:49.333 --> 00:02:21.067
+Look for: the C1 row shows its code, C1, before the angle.
+
+00:02:21.067 --> 00:02:22.667
+Add the table
+One flat facet on top, not repeated around the gear.
+
+00:02:22.667 --> 00:02:24.267
+1. Click + Add Tier.
+2. Angle (deg): 0.0
+
+00:02:24.267 --> 00:02:25.867
+3. Meets: Exact Scale Value (Scale segment) — 0.46
+4. Name: T
+
+00:02:25.867 --> 00:02:27.467
+5. Indices: leave blank
+6. Click Add This Tier.
+
+00:02:27.467 --> 00:02:57.733
+Look for: the tier table lists G1, P1, C1 and T.
+
+00:02:57.733 --> 00:02:59.733
+Pick a real material
+The material sets the refractive index, and with it the critical angle every
+
+00:02:59.733 --> 00:03:01.733
+pavilion facet is judged against.
+1. Open the Stone tab of the side panel (View > Stone Properties, or
+
+00:03:01.733 --> 00:03:03.733
+Ctrl+Alt+1).
+2. Set Material: Diamond. It applies at once.
+
+00:03:03.733 --> 00:03:17.900
+Look for: The RI and Critical chips update, and the mark at the right end of the
+P1 row turns green and reads +15.6°.
+
+00:03:17.900 --> 00:03:20.567
+Solve and check
+Solve computes every tier's depth and checks that the result is a closed stone.
+
+00:03:20.567 --> 00:03:23.233
+1. Click Solve on the command bar (or press F5).
+2. Read the status strip at the bottom of the Tiers tab.
+
+00:03:23.233 --> 00:03:36.433
+Look for: the status strip reports "Closed solid" and the stone's volume.
+
+00:03:36.433 --> 00:03:39.100
+Check the orbits
+Each symmetric tier should repeat all the way around the stone.
+
+00:03:39.100 --> 00:03:41.767
+1. Read the small line under each tier's indices in the tier list.
+2. Check that the lines of G1, P1 and C1 show no orbit count. A complete orbit
+
+00:03:41.767 --> 00:03:47.467
+is not listed. Scroll the tier list if a row is out of view.
+Look for: no row's line shows a count such as 6/8 orbit.
+
+00:03:47.467 --> 00:03:49.467
+Yield and rendering (optional)
+Give the stone a real size to see its volumetric yield and carat weight.
+
+00:03:49.467 --> 00:03:51.467
+1. Open the inspector's Preform tab.
+2. Girdle Diameter (mm): the stone's real width.
+
+00:03:51.467 --> 00:03:53.467
+3. Specific Gravity Override: leave it blank to use Diamond's.
+4. Press Enter in the field: the value applies when you press Enter or leave it.
+
+00:03:53.467 --> 00:04:06.233
+Look for: Volumetric Yield and Est. Carat Weight show values after the next
+solve.
+
+00:04:06.233 --> 00:04:07.833
+You have a working design
+A girdle, pavilion, crown and table that solve to a closed stone: the full
+
+00:04:07.833 --> 00:04:09.433
+worked example.
+1. Click Path-Traced above the picture to see the stone rendered in Diamond.
+
+00:04:09.433 --> 00:04:11.033
+2. The verdict may report a Problem for light lost inside the stone
+(extinction). The stone is closed and sound, but four tiers return little light;
+
+00:04:11.033 --> 00:04:12.633
+refining the angles and adding tiers is what the next chapter is for.
+3. Save it with Save (Ctrl+S), or keep editing.
+
+00:04:12.633 --> 00:04:23.100
+4. Continue with Chapter 8 of the manual: Deep Solve, Optimize, Adopt and Apply.

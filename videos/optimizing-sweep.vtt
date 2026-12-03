@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:08.867 --> 00:00:10.867
+What a sweep tells you
+A sweep answers: what does 40.5 degrees do to this pavilion compared with 41.5?
+
+00:00:10.867 --> 00:00:12.867
+1. It tries one tier's angle over a range, one angle after another, on a private
+copy of the design.
+
+00:00:12.867 --> 00:00:14.867
+2. You get a table with a row for every angle, a chart of the figures against
+the angle, and the same rows as CSV text.
+
+00:00:14.867 --> 00:00:20.033
+3. Your design does not change while the sweep runs. Only the Use button changes
+it.
+
+00:00:20.033 --> 00:00:21.033
+Run a sweep and use an angle
+Sweep the pavilion mains, then make the best angle the real one.
+
+00:00:21.033 --> 00:00:22.033
+1. Choose Edit > Angle Sweep... (or press Ctrl+K and type sweep).
+2. Set Tier to the Pavilion Main entry. Set From to 38, To to 42 and Step to 1.
+
+00:00:22.033 --> 00:00:23.033
+The line under the form says how many angles it tries and about how long it
+takes.
+
+00:00:23.033 --> 00:00:24.033
+3. Click Run Sweep. A bar shows how many angles are done. Cancel keeps the rows
+already finished.
+
+00:00:24.033 --> 00:00:25.033
+4. Read the table. The best figure in each column is bold and green. The row
+marked Current is your design as it is.
+
+00:00:25.033 --> 00:00:26.033
+5. Click a row that is not Current. The button at the bottom then names it, for
+example Use 42.00°. Click it.
+
+00:00:26.033 --> 00:00:27.033
+6. This lesson goes on when the tier has its new angle. Then press Close (or
+Esc) to leave the dialog.
+
+00:00:27.033 --> 00:00:47.700
+Look for: the Pavilion Main row of the tier table shows a new angle.
+
+00:00:47.700 --> 00:00:51.700
+Undo it
+Using a sweep angle is one undo step.
+
+00:00:51.700 --> 00:01:00.300
+1. Press Ctrl+Z, or click Undo on the command bar.
+Look for: the pavilion main is back at its first angle.
+
+00:01:00.300 --> 00:01:01.633
+The chart, the tilt option and the CSV
+The same run gives you more than the table.
+
+00:01:01.633 --> 00:01:02.967
+1. The chart draws one line per figure over the angles. Each line is scaled to
+its own lowest and highest value, so compare their shapes, not their heights.
+
+00:01:02.967 --> 00:01:04.300
+The legend under it gives the real numbers. The buttons above the chart switch a
+line on and off, and a click on the chart selects the nearest angle.
+
+00:01:04.300 --> 00:01:05.633
+2. Also average the tilt performance (slower) adds the tilt brilliance,
+windowing and extinction of the Tilt Performance graph to every angle, at about
+
+00:01:05.633 --> 00:01:06.967
+a second and a half of work per angle.
+3. Copy CSV puts the table on the clipboard and Save CSV... writes it to a file
+
+00:01:06.967 --> 00:01:18.333
+for a spreadsheet.

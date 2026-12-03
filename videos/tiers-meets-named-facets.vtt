@@ -1,0 +1,59 @@
+WEBVTT
+
+00:00:10.667 --> 00:00:13.333
+Three ways to set a depth
+The Meets setting of a tier decides how its depth is found.
+
+00:00:13.333 --> 00:00:16.000
+1. Unspecified Vertex: the tier closes against whatever vertex the solver finds.
+2. Named Facet(s): the tier closes against the facets you name.
+
+00:00:16.000 --> 00:00:29.200
+3. Exact Scale Value: you state the depth outright.
+
+00:00:29.200 --> 00:00:31.867
+Meet a named facet
+Naming the facet a tier meets lets the solver find the depth for you.
+
+00:00:31.867 --> 00:00:34.533
+1. Click the Upper Girdle row.
+2. Set Meets to Named Facet(s) (Facets segment).
+
+00:00:34.533 --> 00:00:57.900
+3. Facet Names: Lower Girdle, then press Enter.
+Look for: the detail line under Upper Girdle's indices reads meets Lower Girdle.
+
+00:00:57.900 --> 00:01:00.567
+Let the solver choose
+An unspecified vertex names nothing: the tier closes against whichever vertex
+
+00:01:00.567 --> 00:01:03.233
+the solver finds.
+1. Click the Table row.
+
+00:01:03.233 --> 00:01:26.867
+2. Set Meets to Unspecified Vertex (Vertex segment); it applies at once.
+Look for: the Table row's detail line reads meet point.
+
+00:01:26.867 --> 00:01:29.533
+Rename a facet others meet
+Upper Girdle now meets Lower Girdle by name. See what happens when Lower Girdle
+
+00:01:29.533 --> 00:01:32.200
+changes its name.
+1. Click the Lower Girdle row.
+
+00:01:32.200 --> 00:01:54.700
+2. Change Name to LG1 and press Enter.
+Look for: Upper Girdle's row now reads meets LG1.
+
+00:01:54.700 --> 00:01:57.367
+Names must stay unique
+A name is how other tiers find a tier, so two tiers may not share one.
+
+00:01:57.367 --> 00:02:00.033
+1. A tier cannot be left unnamed while another tier meets it.
+2. Join several names with / to give one tier more than one name, for example
+
+00:02:00.033 --> 00:02:04.367
+P1/P2.

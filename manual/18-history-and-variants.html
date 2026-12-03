@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 18: History and Variants — Pleochroma user manual</title>
+<meta name="description" content="Every change as a step with a picture, going back, named variants and trials.">
+<!-- seo:start -->
+<link rel="canonical" href="https://pleochroma.com/manual/18-history-and-variants.html">
+<meta name="theme-color" content="#16171a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pleochroma">
+<meta property="og:title" content="Chapter 18: History and Variants — Pleochroma user manual">
+<meta property="og:description" content="Every change as a step with a picture, going back, named variants and trials.">
+<meta property="og:url" content="https://pleochroma.com/manual/18-history-and-variants.html">
+<meta property="og:image" content="https://pleochroma.com/assets/images/fig_history_steps.png">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="manual">
+<header class="masthead">
+  <div class="container">
+    <a href="../" class="brand"><img src="../assets/images/icon.png" width="256" height="256" alt="">Pleochroma</a>
+    <nav>
+      <a href="../">Overview</a>
+      <a href="../physics.html">Physics</a>
+      <a href="../editor.html">Studio &amp; CAD</a>
+      <a href="../web.html">Web app</a>
+      <a href="../mobile.html">Mobile app</a>
+      <a href="../materials.html">Materials</a>
+      <a href="../designs.html">Designs</a>
+      <a href="../comparison.html">Comparison</a>
+      <a href="../distributed.html">Distributed</a>
+      <a href="../gallery.html">Figures</a>
+      <a href="../project.html">Project</a>
+    </nav>
+    <a href="https://github.com/suitable-name/pleochroma" class="gh-link">GitHub</a>
+  </div>
+</header>
+
+<main class="container manual-main">
+  <div class="page-head">
+    <p class="crumbs"><a href="index.html">User manual</a> › Design</p>
+    <span class="tag">Chapter 18</span>
+    <h1>History and Variants</h1>
+    <p class="subtitle">Every change as a step with a picture, going back, named variants and trials.</p>
+    <details class="manual-chapters"><summary>All chapters</summary><div class="ch-parts"><div class="ch-part"><p class="ch-part-name">Start here</p><ul><li><a href="01-getting-started.html"><span class="ch-num">1</span>Getting Started</a></li><li><a href="02-catalogue-and-viewing.html"><span class="ch-num">2</span>Browsing the Catalog and Viewing a Design</a></li><li><a href="22-tutorials.html"><span class="ch-num">22</span>Tutorials and the Welcome Tour</a></li><li><a href="17-preferences-and-accessibility.html"><span class="ch-num">17</span>Preferences and Accessibility</a></li><li><a href="19-command-palette-and-keyboard.html"><span class="ch-num">19</span>The Command Palette and the Keyboard</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Design</p><ul><li><a href="03-loading-and-tier-list.html"><span class="ch-num">3</span>Loading a Design and the Tier List</a></li><li><a href="04-editing-tiers.html"><span class="ch-num">4</span>Editing Tiers</a></li><li><a href="07-new-design-worked-example.html"><span class="ch-num">7</span>A New Design from Scratch: A Worked Example</a></li><li><a href="16-concave-tiers.html"><span class="ch-num">16</span>Concave Tiers</a></li><li><a href="13-solid-inspection-view.html"><span class="ch-num">13</span>The Solid Inspection View</a></li><li><a href="18-history-and-variants.html" aria-current="page"><span class="ch-num">18</span>History and Variants</a></li><li><a href="20-cutting-mode.html"><span class="ch-num">20</span>Cutting Mode</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Solve and improve</p><ul><li><a href="05-solving.html"><span class="ch-num">5</span>Solving</a></li><li><a href="08-deep-solve-optimize-adopt.html"><span class="ch-num">8</span>Deep Solve, Optimize, Adopt and Apply</a></li><li><a href="31-design-paths.html"><span class="ch-num">31</span>Design Paths</a></li><li><a href="06-materials-and-refractive-index.html"><span class="ch-num">6</span>Adapting a Design for Another Material</a></li><li><a href="14-retarget-snapshot-compare-tilt-curves.html"><span class="ch-num">14</span>Retarget, Baseline, Compare and Tilt Curves</a></li><li><a href="21-angle-sweeps.html"><span class="ch-num">21</span>Angle Sweeps</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Render and look</p><ul><li><a href="09-rendering-and-export.html"><span class="ch-num">9</span>Rendering and Export</a></li><li><a href="23-render-jobs.html"><span class="ch-num">23</span>Render Jobs</a></li><li><a href="10-remote-worker-setup.html"><span class="ch-num">10</span>Remote Worker Setup</a></li><li><a href="30-the-coordinator-window.html"><span class="ch-num">30</span>The Coordinator Window</a></li><li><a href="25-crystal-axis.html"><span class="ch-num">25</span>Crystal Axis</a></li><li><a href="26-surface-finish.html"><span class="ch-num">26</span>Surface Finish</a></li><li><a href="27-inclusions-and-silk.html"><span class="ch-num">27</span>Inclusions and Silk</a></li><li><a href="28-play-of-color-and-schiller.html"><span class="ch-num">28</span>Play-of-Color and Schiller</a></li><li><a href="29-custom-materials-and-color-patterns.html"><span class="ch-num">29</span>Custom Materials and Color Patterns</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Plan the rough</p><ul><li><a href="15-planning-a-rough.html"><span class="ch-num">15</span>Planning a Rough</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Files and help</p><ul><li><a href="11-saving-and-file-formats.html"><span class="ch-num">11</span>Saving and File Formats</a></li><li><a href="12-troubleshooting-and-limitations.html"><span class="ch-num">12</span>Troubleshooting and Limitations</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Appendices</p><ul><li><a href="appendix-a-glossary.html"><span class="ch-num">A</span>Appendix A: Glossary</a></li><li><a href="appendix-b-keyboard-shortcuts.html"><span class="ch-num">B</span>Appendix B: Keyboard Shortcuts</a></li><li><a href="appendix-c-render-materials.html"><span class="ch-num">C</span>Appendix C: Built-in Render Materials</a></li></ul></div></div></details>
+  </div>
+  <section id="what-you-will-do">
+    <h2><span class="sec-num">18.1</span> What You Will Do</h2>
+<p>This chapter covers the inspector's <strong>History</strong> tab. It has three views, picked with
+the <strong>Steps</strong>, <strong>Variants</strong> and <strong>Trials</strong> buttons at the top of the tab.</p>
+<p><strong>Steps</strong> is a list of every change you have made to the open design, each with a
+small picture of the design as it was at that step. Use it when you have tried
+several things, one of them looked good, and you want to go straight back to it
+instead of pressing Undo over and over.</p>
+<p><strong>Variants</strong> is a list of named copies of the design that you chose to keep. Use it
+when you want to keep a design as it is now, go on and try something else, and be
+able to come back, or compare two versions side by side. The second half of this
+chapter (&quot;Variants&quot;) covers it.</p>
+<p><strong>Trials</strong> is a numbered list of the states you tried while tuning, each with its
+figures, so you can compare them, restore one, or keep one. It lives for the session
+only. The last section of this chapter (&quot;Trials&quot;) covers it.</p>
+<p>Undo and Redo themselves are described in Chapter 4. The Steps view is the same
+history seen as a list, with a way to go to any step in one click.</p>
+
+  </section>
+  <section id="opening-the-tab">
+    <h2><span class="sec-num">18.2</span> Opening the Tab</h2>
+<p>Open the inspector below the tier table (Chapter 4) and click <strong>History</strong>, the
+fourth tab pill. You can also press <strong>Ctrl+K</strong> and type <code>history</code> to run
+<strong>Inspector: History Tab</strong> (Chapter 19). Until you change something, the list holds
+only the <strong>Start</strong> row.</p>
+<figure class="fig">
+  <a href="../assets/images/fig_history_steps.png"><img src="../assets/images/fig_history_steps.png" width="1256" height="730" loading="lazy" alt="The History tab listing one step for each of three angle changes."></a>
+  <figcaption>Fig. 18.1 — The History tab listing one step for each of three angle changes.</figcaption>
+</figure>
+<p>While a guided lesson has Undo and Redo switched off, the History tab is switched
+off for the same reason: its pill is dim, and it carries the same short note
+about why.</p>
+
+  </section>
+  <section id="reading-the-list">
+    <h2><span class="sec-num">18.3</span> Reading the List</h2>
+<p>The newest step is at the top. Each row shows:</p>
+<ul>
+<li><strong>A picture</strong> of the design at that step (see &quot;The Pictures,&quot; below).</li>
+<li><strong>What the step did</strong>, in the same words the Undo button's hover text uses,
+for example &quot;Set P1 angle to -41.0 degrees.&quot;</li>
+<li><strong>The step number</strong>, as &quot;Step 3.&quot; A step you have undone reads &quot;Step 3, undone.&quot;</li>
+<li><strong>A &quot;Now&quot; mark</strong> on the step the design stands at right now. Its row has a
+colored outline.</li>
+<li><strong>A small save button</strong> at the right end of the row (Advanced interface only).
+It keeps the design as it was at that step as a variant (see &quot;Saving a
+Variant,&quot; below). The Simple interface leaves it out; <strong>Save as Variant...</strong> in
+the Variants view keeps the design as it is now.</li>
+</ul>
+<p>Hover a row to see what a click on it does. A small <strong>?</strong> button at the top
+right of the tab opens this chapter.</p>
+<p>The last row is always <strong>Start</strong>: the design as it was when you opened or
+created it, before your first change.</p>
+<p>Steps <strong>after</strong> the current one are the ones you have undone. They are shown
+dimmed and marked &quot;undone.&quot; They stay in the list, ready to go forward to, until
+you make a new change (see &quot;A New Change After Going Back,&quot; below).</p>
+<p>Several quick nudges of the same angle (for example by keeping an arrow key
+pressed) count as one step, exactly as they do for Undo. The row shows the words
+of the latest nudge.</p>
+
+  </section>
+  <section id="going-to-a-step">
+    <h2><span class="sec-num">18.4</span> Going to a Step</h2>
+<p>Click a row to go to that step. The design changes to what it was at that step,
+and the tier table and the Solid view update at once; the Solid view solves the
+design again in the background, as it does after Undo or Redo. A jump does not
+press Solve for you, either: as after Undo, the solved values in the tier table
+are out of date until you click Solve, or until auto-solve runs, if you turned it
+on (Chapter 5). If the row you had selected is beyond the end of the list at that
+step, the selection is cleared; otherwise it stays on the same row number, which
+can now show a different tier. Chapter 4 (&quot;Undo and Redo&quot;) describes the same
+rules for Undo and Redo.</p>
+<p>The whole list is <strong>one Tab stop</strong>: press Tab until the list has a colored
+outline on a row, or click a row. Then:</p>
+<ul>
+<li><strong>Up</strong> and <strong>Down</strong> move the outlined row to a newer or an older step.</li>
+<li><strong>Enter</strong> (or <strong>Space</strong>) goes to the outlined row's step.</li>
+<li><strong>Home</strong> moves to the newest step and <strong>End</strong> to <strong>Start</strong>.</li>
+<li><strong>Tab</strong> moves on to the save button of the outlined row (Advanced interface),
+then out of the list. The other rows' save buttons are not Tab stops, so a
+long list never takes many presses of Tab to get past.</li>
+</ul>
+<p>A screen reader announces the list as &quot;History Steps&quot; and each row with its
+words, its step number and whether it is the current step.</p>
+<p>Moving the outlined row only looks; nothing changes until you press Enter. After
+every jump the outline goes back to the step the design stands at.</p>
+<p>If a step cannot be reached (this should not happen, but a step is a recorded
+edit and an edit can in principle fail to replay), a message says so and the
+design stays at the last step it reached.</p>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/solving-history.jpg"><source src="../videos/solving-history.mp4" type="video/mp4"><track kind="subtitles" src="../videos/solving-history.vtt" srclang="en" label="Lesson steps" default><a href="../videos/solving-history.mp4">Download the video (MP4)</a></video></div><figcaption><strong>History Panel and Jumping</strong> · 2:27</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="going-back-is-not-a-step">
+    <h2><span class="sec-num">18.5</span> Going Back Is Not a Step</h2>
+<p>A jump is not an edit. It adds nothing to the history, and every step stays where
+it was. That means you can always change your mind:</p>
+<ol>
+<li>Click an older step to look at it.</li>
+<li>Click the step you came from, which is now marked &quot;undone,&quot; to return to it.</li>
+</ol>
+<p><strong>Undo</strong> and <strong>Redo</strong> keep working after a jump. Undo moves one step older than
+where you stand, Redo one step newer, exactly as if you had pressed them that
+many times.</p>
+
+  </section>
+  <section id="a-new-change-after-going-back">
+    <h2><span class="sec-num">18.6</span> A New Change After Going Back</h2>
+<p>If you go back to an older step and then change the design, the steps that came
+after the one you stood at are dropped from the list. This is the same rule as
+after pressing Undo and then editing, and the dropped steps cannot be brought
+back. So if you want to keep a later step, go back to it (or note its step
+number) before you try something else from the older one.</p>
+
+  </section>
+  <section id="the-pictures">
+    <h2><span class="sec-num">18.7</span> The Pictures</h2>
+<p>Each picture is about 72 by 72 pixels at normal size, and it is sharper on a
+high-density screen. Every picture is drawn from the same angle, so two steps can
+be compared at a glance. They use the flat shading of the Solid view.</p>
+<ul>
+<li>Pictures are drawn <strong>in the background, only for the rows in view.</strong> You can
+scroll and click while they fill in, and a row shows &quot;Drawing&quot; until its picture
+is ready. A long list does not slow the program down.</li>
+<li>A step whose design <strong>does not solve</strong> (for example a tier that no longer meets
+anything) shows &quot;Does Not Solve&quot; instead of a picture. You can still go to that
+step.</li>
+<li>A step's picture shows the stone with the cuts of its concave tiers (Chapter 16),
+the grooves and dimples, as the compare window does (Chapter 14).</li>
+<li>A picture is kept while the program is running, so scrolling back to a row, or
+jumping to another step and back, does not draw it again. A picture is drawn
+again when the step's words or its design change, or when the window's scale
+changes.</li>
+</ul>
+
+  </section>
+  <section id="what-the-history-includes">
+    <h2><span class="sec-num">18.8</span> What the History Includes</h2>
+<p>The History tab shows the same history that Undo and Redo use, so it holds the
+same kinds of change: adding, saving, removing, detaching and reordering tiers,
+per-facet editing, a handle drag in the Solid view (one drag is one step), applying
+a preform, adopting a meet, a Retarget and applying an Optimize result.</p>
+<p>Creating a new design, opening a file, or loading a library design starts a
+new history: the list begins again with <strong>Start</strong>. The history is not saved with
+the design file.</p>
+
+  </section>
+  <section id="limitations-of-the-steps-view">
+    <h2><span class="sec-num">18.9</span> Limitations of the Steps View</h2>
+<ul>
+<li>The list does not search or filter, and a step cannot be renamed.</li>
+<li>The history belongs to the design that is open. There is no way to bring back
+the steps of a design you have closed. To keep a design for good, save it as a
+variant (below).</li>
+<li>A picture shows only the solid. Whether the design was solved, or marked stale,
+at that step is not shown.</li>
+</ul>
+
+  </section>
+  <section id="variants">
+    <h2><span class="sec-num">18.10</span> Variants</h2>
+<h3 id="what-a-variant-is">What a Variant Is<a class="anchor" href="#what-a-variant-is" aria-label="Link to this section">#</a></h3>
+<p>A <strong>variant</strong> is a named copy of the design that you keep so you can come back to
+it. Save one before you try something risky, or when you have two good ideas and
+want to look at them next to each other.</p>
+<p>A variant keeps the whole design as it was when you saved it: the cutting
+instructions, the rough, the girdle size, the material and the concave tiers
+(Chapter 16). It does not keep the lighting you chose, the undo history or any files
+attached to the design.</p>
+<p>Variants are kept in your library on this computer, under the design's id, and
+<strong>not in the design file</strong>. Saving a variant never changes the file, and a design
+file you send to someone does not carry your variants. Chapter 11 (&quot;What the
+Library Keeps About a Design Besides the File&quot;) explains the id: Save As keeps it,
+so a copy of a design shows the same variants as the original; a new design that you
+never save gets a new id each time it opens, so its variants cannot be found again
+after you close it. Save the design once to give it a lasting id.</p>
+<h3 id="opening-the-variants-view">Opening the Variants View<a class="anchor" href="#opening-the-variants-view" aria-label="Link to this section">#</a></h3>
+<p>Open the inspector, click the <strong>History</strong> tab, then <strong>Variants</strong>. You can also press
+<strong>Ctrl+K</strong> and run <strong>Inspector: Variants</strong> (Chapter 19). While a guided lesson has
+Undo and Redo switched off, the whole tab is switched off, and Variants with it.</p>
+<figure class="fig">
+  <a href="../assets/images/fig_history_variants.png"><img src="../assets/images/fig_history_variants.png" width="1256" height="910" loading="lazy" alt="The Variants view of the History tab with two saved variants."></a>
+  <figcaption>Fig. 18.2 — The Variants view of the History tab with two saved variants.</figcaption>
+</figure>
+<p>The view lists only the variants of the open design, found by its id. Open another
+design and the list changes with it. If no design is open, the view asks you to open
+or create one.</p>
+<h3 id="saving-a-variant">Saving a Variant<a class="anchor" href="#saving-a-variant" aria-label="Link to this section">#</a></h3>
+<p>There are three ways to start:</p>
+<ul>
+<li>Click <strong>Save as Variant...</strong> at the top of the Variants view. This keeps the design
+as it is now.</li>
+<li>Click the small save button on a row of the <strong>Steps</strong> view (Advanced interface). This
+keeps the design as it was at that step; the form says which step (&quot;Keeps the design
+as it was after step 3: ...&quot;). Use it to rescue a step you went past.</li>
+<li>Press <strong>Ctrl+K</strong> and run <strong>Save as Variant...</strong>.</li>
+</ul>
+<p>A small form opens above the list:</p>
+<ul>
+<li><strong>Name</strong> starts as &quot;Variant 1&quot;, &quot;Variant 2&quot; and so on, one more than the highest
+number in use. Change it to something you will recognise. A name cannot be empty and
+can have up to 80 characters. Two variants may share a name.</li>
+<li><strong>Note</strong> is optional. Write why you kept it, for example &quot;steeper crown, more
+brilliance&quot;. A note can have up to 400 characters.</li>
+</ul>
+<p>Click <strong>Save</strong> or press Enter to save, or <strong>Cancel</strong> or press Esc to leave without
+saving. A message under the fields says what is wrong if the name or note cannot be
+used. Every field and button has a hover tip, and a screen reader names the fields
+&quot;Variant Name&quot; and &quot;Variant Note&quot;.</p>
+<p>If you chose a step and the history has changed since (you made a new change after
+going back, which drops steps), a message asks you to choose the step again, rather
+than saving something other than what you picked.</p>
+<p>A small picture is drawn for the variant in the background, from the flat facets of the
+Solid view at the same angle as the Steps pictures. A design that does not solve is saved
+without a picture and shows &quot;No picture&quot; in the list.</p>
+<h3 id="reading-the-variants-list">Reading the Variants List<a class="anchor" href="#reading-the-variants-list" aria-label="Link to this section">#</a></h3>
+<p>The newest variant is at the top. Each row shows:</p>
+<ul>
+<li><strong>A picture</strong> of the design.</li>
+<li><strong>The name</strong>, and under it who it was made from and how long ago (&quot;from: Variant 2
+· 12 minutes ago&quot;). Older than a month it shows the date. Hover over the age to see
+the exact time in UTC.</li>
+<li><strong>The note</strong>, if there is one.</li>
+<li><strong>A &quot;Working From&quot; mark</strong> on the variant that the open design was last opened from
+or saved as. The next variant you save is marked as made from it.</li>
+</ul>
+<p>Each row has four buttons: <strong>Open</strong>, <strong>Rename</strong>, <strong>Note</strong> and <strong>Delete</strong>. They are
+switched off while a save, open or comparison is being worked out (&quot;Working...&quot;); their
+hover tips then say why. Each is a Tab stop with a colored ring while it has the
+keyboard, and Space or Enter presses it. A screen reader reads the variant's name
+with the button (&quot;Open Variant 2&quot;).</p>
+<p><strong>Rename</strong> and <strong>Note</strong> open the same small form with the current text in it.
+<strong>Delete</strong> asks &quot;Delete This Variant?&quot; first. A deleted variant cannot be brought back.
+Your current design is not changed by any of these.</p>
+<h3 id="opening-a-variant">Opening a Variant<a class="anchor" href="#opening-a-variant" aria-label="Link to this section">#</a></h3>
+<p>Click <strong>Open</strong> on a row. The open design becomes the variant, as <strong>one undo step</strong>:</p>
+<ul>
+<li>Press <strong>Undo</strong> once and the design is exactly what it was before, including the
+rough, the girdle size, the material and any concave tiers. <strong>Redo</strong> brings the
+variant back.</li>
+<li>The step appears in the Steps view like any other change. The earlier steps stay
+where they are.</li>
+<li>No tier is selected afterwards, because the tiers may be a different list.</li>
+<li>As after Undo or a jump to a step, the Solid view solves in the background, but the
+solved values in the tier table are out of date until you click Solve, or until
+auto-solve runs, if you turned it on (Chapter 5).</li>
+<li>If the open design is already the same as the variant, nothing changes and a message
+says so.</li>
+</ul>
+<p>Opening a variant works on the design that is open, not on the file. Save it with
+<strong>Save</strong> when you want to keep the result in the file.</p>
+<h4 id="relations-come-with-the-variant">Relations Come with the Variant<a class="anchor" href="#relations-come-with-the-variant" aria-label="Link to this section">#</a></h4>
+<p>A variant brings its own <strong>relations</strong> (Chapter 4, &quot;Relations Between Tiers&quot;), the same
+way it brings its own angles. If the open design has a tier whose angle follows a
+relation and the variant has a different angle for that tier, nothing stops the open:
+the variant's angles and the variant's relations replace the open design's. A tier that
+followed a relation in the open design but not in the variant is a plain tier
+afterwards, and the other way round. It is still <strong>one undo step</strong>: Undo brings back
+the old angles and the old relations together.</p>
+<h4 id="when-a-variant-cannot-be-opened">When a Variant Cannot Be Opened<a class="anchor" href="#when-a-variant-cannot-be-opened" aria-label="Link to this section">#</a></h4>
+<ul>
+<li>If the variant's relations cannot hold (two tiers that read each other in a loop, or
+an angle that would come out above 90 degrees), the program says so in a sentence and
+the design is not changed.</li>
+<li>If the variant was deleted in the meantime, a message says so and the list is read
+again.</li>
+<li>If the design changed while the variant was loading (for example you opened another
+file), a message asks you to open the variant again.</li>
+</ul>
+<h3 id="branches-where-a-variant-came-from">Branches: Where a Variant Came From<a class="anchor" href="#branches-where-a-variant-came-from" aria-label="Link to this section">#</a></h3>
+<p>When you open a variant, or save one, the program remembers it as the variant the open
+design came from. The next variant you save is marked &quot;from:&quot; that one. So:</p>
+<ul>
+<li>Save &quot;Variant 1&quot;, change something, save &quot;Variant 2&quot;: Variant 2 reads &quot;from:
+Variant 1&quot;. A run of saves reads as a chain.</li>
+<li>Open Variant 1 again, change something else and save &quot;Variant 3&quot;: Variant 3 also
+reads &quot;from: Variant 1&quot;. That is a second branch.</li>
+</ul>
+<p>The program remembers this only while the design stays open. If you open the file
+again, the first variant you save has no &quot;from:&quot; line. If the variant a row came from
+is deleted, the &quot;from:&quot; line disappears.</p>
+<h3 id="comparing-designs">Comparing Designs<a class="anchor" href="#comparing-designs" aria-label="Link to this section">#</a></h3>
+<p>Below the buttons, <strong>Compare Two Designs</strong> has two boxes. Each lists <strong>Current design</strong>
+(the design as it is now) and every variant, the newest first. If two variants have the
+same name, the time they were saved is added to tell them apart. Pick two different
+entries, then:</p>
+<ul>
+<li><strong>Compare Pictures</strong> opens the compare window (Chapter 14) with the first design on
+the left and the second on the right. You can turn both with the mouse, switch to the
+difference overlay, and see the optical figures. This window only looks: it has no
+Keep or Discard buttons. To go to a variant, use <strong>Open</strong> on its row.</li>
+<li><strong>Compare Text</strong> (Advanced interface only) shows the cutting instructions of the two
+designs, written the way Export writes them, line by line. Lines only in the second
+design are marked as added, lines only in the first as removed. Long runs of unchanged
+lines are folded into one row (&quot;12 unchanged lines&quot;). Click <strong>Back to Variants</strong>, or
+press Esc, to return to the list.</li>
+</ul>
+<p>The text holds the cutting instructions only. A different rough, girdle size or
+material shows in the pictures, not in the text; the summary line says so. A design
+that does not solve cannot be written as text, and the comparison says which one.</p>
+<p>Both comparisons need two entries. With no variants yet, the strip asks you to save one
+first.</p>
+<h3 id="limitations-of-variants">Limitations of Variants<a class="anchor" href="#limitations-of-variants" aria-label="Link to this section">#</a></h3>
+<ul>
+<li>Variants are kept on this computer only. They are not in the design file and do not
+travel with it, and deleting a design from the catalog does not delete them.</li>
+<li>A variant cannot be edited in place. Open it, change the design, and save a new
+variant. A name or note can be changed with <strong>Rename</strong> and <strong>Note</strong>.</li>
+<li>The list does not search or filter, and a variant cannot be exported by itself. To
+keep one as a file, open it and use <strong>Save As</strong>.</li>
+<li>A variant's picture shows the flat facets only; tool-cut (concave) facets are not
+drawn (Chapter 16), unlike the Steps pictures.</li>
+<li>Comparing as text needs a design that solves.</li>
+</ul>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/solving-variants.jpg"><source src="../videos/solving-variants.mp4" type="video/mp4"><track kind="subtitles" src="../videos/solving-variants.vtt" srclang="en" label="Lesson steps" default><a href="../videos/solving-variants.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Variants</strong> · 2:27</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="trials">
+    <h2><span class="sec-num">18.11</span> Trials</h2>
+<p>A <strong>trial</strong> is the design as it was at a moment you chose to remember, together
+with its figures (Brilliance, Windowing, Extinction, Fire, Yield and the number of
+warnings, scored the way the strip under the tabs scores them, Chapter 5). It is the
+quick way to try something, look at the numbers, and go back if it was not better.
+Trials differ from Steps (every change, automatically, with pictures) and from
+Variants (named copies, kept on disk): a trial is a numbered line with figures, kept
+for the session.</p>
+<p>Click <strong>Trials</strong> at the top of the History tab.</p>
+<h3 id="what-records-a-trial">What Records a Trial<a class="anchor" href="#what-records-a-trial" aria-label="Link to this section">#</a></h3>
+<ul>
+<li><strong>Keep as Trial</strong>, a button at the top of the view and on the Baseline strip, or
+<strong>Ctrl+Shift+K</strong> (also <strong>Keep as Trial</strong> in the command palette, Chapter 19), keeps
+the design as it is now.</li>
+<li><strong>Automatically</strong>: <strong>Use This Angle</strong> and <strong>Use These Angles</strong> in the Angle Sweep
+(Chapter 21), applying an Optimize candidate and applying a Retarget (Chapter 8,
+Chapter 6) each add a trial. Before an Optimize or a Retarget is applied, the design
+as it was is recorded too, as <strong>Before Optimize</strong> or <strong>Before Retarget</strong>, so the
+way back is one click. <strong>Accept</strong> in Tune (Chapter 8) adds a trial. Applying a path
+of Design Paths (Chapter 31) records the design as it was, as <strong>Before Design
+Paths</strong>, and the new design, as <strong>Design Path</strong>; <strong>Keep as Trial</strong> in a card's
+menu keeps the path without applying it.</li>
+<li><strong>Record Every Change</strong>, a check box (off by default), adds a trial for every
+change you make, at most one per second. Undo, Redo and going to a step in the Steps
+view never add one.</li>
+</ul>
+<p>The list holds up to 50 trials; when it is full the oldest trial that is not starred drops out.</p>
+<h3 id="reading-the-table">Reading the Table<a class="anchor" href="#reading-the-table" aria-label="Link to this section">#</a></h3>
+<p>The top row is the <strong>Baseline</strong>, marked &quot;The Baseline: the figures every trial is read
+against.&quot; Each trial then has a two-line row: its number, an automatic label that says
+what changed (for example &quot;P1 40.75 -&gt; 41.25&quot;), its <strong>Origin</strong> (Manual, Sweep,
+Two-Tier Sweep, Optimize Candidate, Before Optimize, Before Retarget, Tune, Design
+Path or Before Design Paths), your
+<strong>Note</strong> and the figures. The figures are colored against the Baseline by the same rule as
+the strip: green better, red worse, gray within the noise threshold. The best figure in
+each column has an outline. A trial scored in another material shows its figures gray
+with a note until you press <strong>Re-score Trials</strong>.</p>
+<p><strong>Sort</strong> orders the list by the number or by any figure.</p>
+<p>Click a trial to see it on the stone; click it again to put the design back to how it
+was. Then use the buttons under the table:</p>
+<ul>
+<li><strong>Restore</strong> brings that trial's design back as one step you can undo (it reads
+&quot;Restore Trial 3&quot; in the Steps view). A restored trial is not a new trial. If the trial
+is the design as it is now, you are told so instead.</li>
+<li><strong>Compare to Current</strong> shows the trial and the design now side by side in the
+Compare window (Chapter 14).</li>
+<li><strong>Set as Baseline</strong> makes the trial the Baseline, so the strip and the table then
+show the change from it.</li>
+<li><strong>Save as Variant...</strong> keeps the trial's design as a named variant in the library
+(see &quot;Saving a Variant&quot; above), not the design as it is now.</li>
+<li><strong>Delete</strong> removes the trial from the list; the design is not changed.</li>
+<li><strong>Star</strong> keeps a trial when the list is full. The <strong>Note</strong> field takes a short remark.</li>
+</ul>
+<p><strong>The figures of one trial.</strong> Under the Note field the detail of the selected trial shows
+its figures as value and change against the Baseline, in groups:</p>
+<ul>
+<li><strong>Table up</strong>: Scintillation.</li>
+<li><strong>Tilt average, all tilts to ±90°</strong>: brilliance, windowing and extinction, when the trial
+carries tilt averages. A trial's tilt figures are the ones Optimize scores with, so this
+caption does not follow the Tilt Average Range preference. A <strong>Design Path</strong> or <strong>Before
+Design Paths</strong> trial has its tilt figures from the Paths run instead, so its group is
+headed &quot;Rated tilt, to ±30°&quot; (or the range of that run) and its changes are against the
+design the run started from, which was rated over the same range.</li>
+<li><strong>Pattern, center (grading tray)</strong>: Viewer's reflection, Static area, Light mix and the
+Contrast of the face. A Design Path or Before Design Paths trial has these from the run.
+Any other trial says &quot;Pattern not measured.&quot; with the link <strong>Measure the Pattern</strong>, which
+measures that one trial, and the Baseline's design, on request (a few seconds; the link
+reads &quot;Measuring…&quot; meanwhile). With no Baseline design the values show without a change.</li>
+</ul>
+<h3 id="trials-live-only-for-the-session">Trials Live Only for the Session<a class="anchor" href="#trials-live-only-for-the-session" aria-label="Link to this section">#</a></h3>
+<p>Trials are <strong>not saved</strong>. They are gone when the design closes, when another design
+opens and when the program closes. To keep one, press <strong>Save as Variant...</strong>.
+Trials are scored in the material the design had when they were kept; <strong>Re-score
+Trials</strong> scores the others under the current material. All scoring uses the Grading
+tray lighting, so the figures do not depend on the viewport's light.</p>
+<figure class="fig fig-portrait" style="--fig-max: 592px">
+  <a href="../assets/images/manual_history_trials.png"><img src="../assets/images/manual_history_trials.png" width="1256" height="1508" loading="lazy" alt="The Trials view of the History tab."></a>
+  <figcaption>Fig. 18.3 — The Trials view of the History tab.</figcaption>
+</figure><div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/solving-trials.jpg"><source src="../videos/solving-trials.mp4" type="video/mp4"><track kind="subtitles" src="../videos/solving-trials.vtt" srclang="en" label="Lesson steps" default><a href="../videos/solving-trials.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Keep Trials</strong> · 2:12</figcaption></figure></div>
+</div>
+
+  </section>
+  <nav class="manual-pn" aria-label="Chapter navigation"><a class="card pn-prev" href="17-preferences-and-accessibility.html"><p class="pn-kind">← Previous</p><h3>Chapter 17: Preferences and Accessibility</h3></a><a class="card pn-next" href="19-command-palette-and-keyboard.html"><p class="pn-kind">Next →</p><h3>Chapter 19: The Command Palette and the Keyboard</h3></a></nav>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Pleochroma Gem Design Suite · &copy; 2026 suitable-name · <a href="https://github.com/suitable-name/pleochroma/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/suitable-name/pleochroma">Source on GitHub</a> · <a href="https://crates.io/crates/pleochroma">crates.io</a> · <a href="https://docs.rs/pleochroma">docs.rs</a> · <a href="https://www.youtube.com/@Pleochroma">YouTube</a> · <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a></p>
+    <p><a href="../">Overview</a> · <a href="../physics.html">Physics</a> · <a href="../web.html">Web app</a> · <a href="../mobile.html">Mobile app</a> · <a href="../materials.html">Materials</a> · <a href="../designs.html">Designs</a> · <a href="../comparison.html">Comparison</a> · <a href="../distributed.html">Distributed</a> · <a href="../gallery.html">Figures</a> · <a href="../project.html">Project</a> · <a href="../privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

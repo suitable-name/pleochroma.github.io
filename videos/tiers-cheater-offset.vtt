@@ -1,0 +1,36 @@
+WEBVTT
+
+00:00:10.400 --> 00:00:13.067
+A correction on the sheet
+A cheater offset turns a tier's facets a little around the stone. It is printed
+
+00:00:13.067 --> 00:00:15.733
+on the cutting sheet beside the tier.
+1. The field is Cheater Offset (deg), under the facet chips in the Tier tab.
+
+00:00:15.733 --> 00:00:28.933
+2. A positive offset moves the facets toward higher index numbers; a blank field
+means none.
+
+00:00:28.933 --> 00:00:30.933
+Set an offset
+Offsets belong to one tier, and they take effect at once.
+
+00:00:30.933 --> 00:00:32.933
+1. Click the Crown Main row.
+2. In the Tier tab, type 0.5 in Cheater Offset (deg).
+
+00:00:32.933 --> 00:00:34.933
+3. Press Enter, or click away; there is no Set button.
+Look for: the field keeps 0.5, and the cutting sheet shows cheater: +0.50 deg
+
+00:00:34.933 --> 00:01:05.600
+for Crown Main.
+
+00:01:05.600 --> 00:01:09.267
+Clear it
+An offset can be taken off again.
+
+00:01:09.267 --> 00:01:33.600
+1. Click Clear next to the field.
+Look for: the field reads none.

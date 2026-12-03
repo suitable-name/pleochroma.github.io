@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 19: The Command Palette and the Keyboard — Pleochroma user manual</title>
+<meta name="description" content="Ctrl+K finds and runs any action by name; the shortcuts worth learning.">
+<!-- seo:start -->
+<link rel="canonical" href="https://pleochroma.com/manual/19-command-palette-and-keyboard.html">
+<meta name="theme-color" content="#16171a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pleochroma">
+<meta property="og:title" content="Chapter 19: The Command Palette and the Keyboard — Pleochroma user manual">
+<meta property="og:description" content="Ctrl+K finds and runs any action by name; the shortcuts worth learning.">
+<meta property="og:url" content="https://pleochroma.com/manual/19-command-palette-and-keyboard.html">
+<meta property="og:image" content="https://pleochroma.com/assets/images/fig_command_palette.png">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="manual">
+<header class="masthead">
+  <div class="container">
+    <a href="../" class="brand"><img src="../assets/images/icon.png" width="256" height="256" alt="">Pleochroma</a>
+    <nav>
+      <a href="../">Overview</a>
+      <a href="../physics.html">Physics</a>
+      <a href="../editor.html">Studio &amp; CAD</a>
+      <a href="../web.html">Web app</a>
+      <a href="../mobile.html">Mobile app</a>
+      <a href="../materials.html">Materials</a>
+      <a href="../designs.html">Designs</a>
+      <a href="../comparison.html">Comparison</a>
+      <a href="../distributed.html">Distributed</a>
+      <a href="../gallery.html">Figures</a>
+      <a href="../project.html">Project</a>
+    </nav>
+    <a href="https://github.com/suitable-name/pleochroma" class="gh-link">GitHub</a>
+  </div>
+</header>
+
+<main class="container manual-main">
+  <div class="page-head">
+    <p class="crumbs"><a href="index.html">User manual</a> › Start here</p>
+    <span class="tag">Chapter 19</span>
+    <h1>The Command Palette and the Keyboard</h1>
+    <p class="subtitle">Ctrl+K finds and runs any action by name; the shortcuts worth learning.</p>
+    <details class="manual-chapters"><summary>All chapters</summary><div class="ch-parts"><div class="ch-part"><p class="ch-part-name">Start here</p><ul><li><a href="01-getting-started.html"><span class="ch-num">1</span>Getting Started</a></li><li><a href="02-catalogue-and-viewing.html"><span class="ch-num">2</span>Browsing the Catalog and Viewing a Design</a></li><li><a href="22-tutorials.html"><span class="ch-num">22</span>Tutorials and the Welcome Tour</a></li><li><a href="17-preferences-and-accessibility.html"><span class="ch-num">17</span>Preferences and Accessibility</a></li><li><a href="19-command-palette-and-keyboard.html" aria-current="page"><span class="ch-num">19</span>The Command Palette and the Keyboard</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Design</p><ul><li><a href="03-loading-and-tier-list.html"><span class="ch-num">3</span>Loading a Design and the Tier List</a></li><li><a href="04-editing-tiers.html"><span class="ch-num">4</span>Editing Tiers</a></li><li><a href="07-new-design-worked-example.html"><span class="ch-num">7</span>A New Design from Scratch: A Worked Example</a></li><li><a href="16-concave-tiers.html"><span class="ch-num">16</span>Concave Tiers</a></li><li><a href="13-solid-inspection-view.html"><span class="ch-num">13</span>The Solid Inspection View</a></li><li><a href="18-history-and-variants.html"><span class="ch-num">18</span>History and Variants</a></li><li><a href="20-cutting-mode.html"><span class="ch-num">20</span>Cutting Mode</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Solve and improve</p><ul><li><a href="05-solving.html"><span class="ch-num">5</span>Solving</a></li><li><a href="08-deep-solve-optimize-adopt.html"><span class="ch-num">8</span>Deep Solve, Optimize, Adopt and Apply</a></li><li><a href="31-design-paths.html"><span class="ch-num">31</span>Design Paths</a></li><li><a href="06-materials-and-refractive-index.html"><span class="ch-num">6</span>Adapting a Design for Another Material</a></li><li><a href="14-retarget-snapshot-compare-tilt-curves.html"><span class="ch-num">14</span>Retarget, Baseline, Compare and Tilt Curves</a></li><li><a href="21-angle-sweeps.html"><span class="ch-num">21</span>Angle Sweeps</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Render and look</p><ul><li><a href="09-rendering-and-export.html"><span class="ch-num">9</span>Rendering and Export</a></li><li><a href="23-render-jobs.html"><span class="ch-num">23</span>Render Jobs</a></li><li><a href="10-remote-worker-setup.html"><span class="ch-num">10</span>Remote Worker Setup</a></li><li><a href="30-the-coordinator-window.html"><span class="ch-num">30</span>The Coordinator Window</a></li><li><a href="25-crystal-axis.html"><span class="ch-num">25</span>Crystal Axis</a></li><li><a href="26-surface-finish.html"><span class="ch-num">26</span>Surface Finish</a></li><li><a href="27-inclusions-and-silk.html"><span class="ch-num">27</span>Inclusions and Silk</a></li><li><a href="28-play-of-color-and-schiller.html"><span class="ch-num">28</span>Play-of-Color and Schiller</a></li><li><a href="29-custom-materials-and-color-patterns.html"><span class="ch-num">29</span>Custom Materials and Color Patterns</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Plan the rough</p><ul><li><a href="15-planning-a-rough.html"><span class="ch-num">15</span>Planning a Rough</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Files and help</p><ul><li><a href="11-saving-and-file-formats.html"><span class="ch-num">11</span>Saving and File Formats</a></li><li><a href="12-troubleshooting-and-limitations.html"><span class="ch-num">12</span>Troubleshooting and Limitations</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Appendices</p><ul><li><a href="appendix-a-glossary.html"><span class="ch-num">A</span>Appendix A: Glossary</a></li><li><a href="appendix-b-keyboard-shortcuts.html"><span class="ch-num">B</span>Appendix B: Keyboard Shortcuts</a></li><li><a href="appendix-c-render-materials.html"><span class="ch-num">C</span>Appendix C: Built-in Render Materials</a></li></ul></div></div></details>
+  </div>
+  <section id="what-you-will-do">
+    <h2><span class="sec-num">19.1</span> What You Will Do</h2>
+<p>Pleochroma Cut has a lot of actions, and only a few of them have a key of their own.
+The <strong>command palette</strong> is one small window that lists all of them. You type a few
+letters of what you want, press <strong>Enter</strong>, and it happens: no hunting through menus,
+tabs and panels, and no mouse needed. This chapter covers how to open it, how the
+search behaves, what the rows tell you, which actions it offers, and where it stops.
+The shortcuts that do have their own key are collected at the end and in Appendix B.</p>
+
+  </section>
+  <section id="opening-the-palette">
+    <h2><span class="sec-num">19.2</span> Opening the Palette</h2>
+<figure class="fig">
+  <a href="../assets/images/fig_command_palette.png"><img src="../assets/images/fig_command_palette.png" width="1120" height="924" loading="lazy" alt="The command palette with the query export."></a>
+  <figcaption>Fig. 19.1 — The command palette with the query export.</figcaption>
+</figure>
+<p>There are three ways, and they all do the same thing:</p>
+<ul>
+<li>Press <strong>Ctrl+K</strong>.</li>
+<li>Press <strong>Ctrl+Shift+P</strong>.</li>
+<li>Choose <strong>Edit → Command Palette...</strong> in the menu bar.</li>
+</ul>
+<p>The two key presses work <strong>anywhere in the window, even while you are typing in a text
+field</strong>, because neither of them types a character. The menu item is grayed out only
+while one of the confirmation dialogs (unsaved changes, overwrite, close) or the
+start-up restore question is on screen: answer that first.</p>
+<p>The palette opens in the middle of the window with the cursor already in its search
+box, so you can start typing at once.</p>
+<p><strong>It lists what belongs to the page you are on.</strong> In the Design place you get the designing
+commands (tiers, Solve, Optimize, Undo, the view modes and the inspector tabs), the side
+panel's tabs and the render settings. The Cutting Instructions
+tab offers its instructions commands (Edit as Text, Cutting Mode, the cutting sheet and
+diagram exports). File, Help, the library and interface commands are there on every page.
+A command that takes you to the page already on screen is left out, and Abandon Solve,
+Cancel Deep Solve and Cancel Optimize appear on every page, but only while that work runs.
+To reach a designing command from another page, run <strong>Go to Design</strong> first.</p>
+<p>While the picture shows a library design or a render job's view instead of the design
+open in the editor, the designing commands (every tier and solve command, Undo and Redo,
+Keep as Trial, Save as Variant, Angle Sweep, the Diagram, Slice, Pick Meet, Snap and the
+inspector tabs) stay listed but dimmed with &quot;Go back to your own design first&quot;.
+<strong>Show Design</strong> hands the picture back to the editor's design. The view modes Solid,
+Path-Traced, Ray-Traced and Solid and Path-Traced, the render settings and the export
+commands work on any picture.</p>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/app-command-palette.jpg"><source src="../videos/app-command-palette.mp4" type="video/mp4"><track kind="subtitles" src="../videos/app-command-palette.vtt" srclang="en" label="Lesson steps" default><a href="../videos/app-command-palette.mp4">Download the video (MP4)</a></video></div><figcaption><strong>The Command Palette</strong> · 0:59</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="searching">
+    <h2><span class="sec-num">19.3</span> Searching</h2>
+<p>Type a few letters of the action's name. The list narrows as you type and the best
+match is highlighted at the top.</p>
+<ul>
+<li><strong>The search is forgiving.</strong> The letters only have to appear in order, not next to
+each other. <code>sv</code> finds <strong>Save</strong>, <code>dsolve</code> finds <strong>Deep Solve</strong>, and an
+abbreviation such as <code>exgcs</code> finds <strong>Export as Gem Cut Studio (.gcs)...</strong></li>
+<li><strong>Capitals do not matter.</strong></li>
+<li><strong>The start of a word counts for more</strong> than a letter in the middle of one, so <code>od</code>
+ranks a title with words starting O and D above a title that merely contains an o
+followed later by a d.</li>
+<li><strong>Every word you type has to match.</strong> <code>export png</code> finds only commands that mention
+both. This is the quickest way to narrow a long family such as the export commands.</li>
+<li><strong>A match in the title beats a match in the hidden search words.</strong> Each command also
+carries a few alternative words, so <code>revert</code> finds Undo, and <code>documentation</code> finds
+the User Manual. The category (File, Edit, View and so
+on) is searched too, so typing <code>view</code> lists the view commands.</li>
+<li>A shorter title beats a longer one when the match is otherwise equal: <strong>Save</strong> is
+listed above <strong>Save As...</strong> when you type <code>save</code>.</li>
+<li>When two commands match equally well, they keep the same order as in the list below,
+so the result of a search never jumps around.</li>
+</ul>
+<p>If nothing matches, the palette says so and shows no rows. Clear a few letters and the
+list returns.</p>
+
+  </section>
+  <section id="moving-around-and-choosing">
+    <h2><span class="sec-num">19.4</span> Moving Around and Choosing</h2>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Key</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Up / Down</td>
+<td>Move the highlight one row. At the end of the list it wraps round to the other end.</td>
+</tr>
+<tr>
+<td>Page Up / Page Down</td>
+<td>Move the highlight a page (eleven rows) at a time, without wrapping.</td>
+</tr>
+<tr>
+<td>Home / End</td>
+<td>Jump to the first / last row.</td>
+</tr>
+<tr>
+<td>Enter</td>
+<td>Run the highlighted command.</td>
+</tr>
+<tr>
+<td>Esc</td>
+<td>Close the palette without doing anything.</td>
+</tr>
+<tr>
+<td>Ctrl+K or Ctrl+Shift+P</td>
+<td>Close the palette again (the keys open and close it).</td>
+</tr>
+</tbody>
+</table></div>
+<p>Pointing at a row with the mouse highlights it, and clicking a row runs it. Clicking
+outside the palette's card closes it. Tab does nothing in the palette: the search box
+is the only place that takes typing, so you cannot lose your place, and the rows are
+chosen with Up and Down, the way a drop-down list is. Every row tells a screen reader
+its name, its category, its shortcut and, when it is dimmed, why; hover a row for the
+same words in a tooltip.</p>
+<p>The list scrolls to keep the highlighted row visible, and shows at most twelve rows at
+a time. The bottom line of the card reminds you of the keys and says how many commands
+match.</p>
+
+  </section>
+  <section id="recent-commands">
+    <h2><span class="sec-num">19.5</span> Recent Commands</h2>
+<p>Before you type anything, the palette shows the commands you ran lately first, newest
+at the top (up to eight), followed by everything else, grouped by category and sorted
+by name. If you do the same few things all day, such as Solve and Save, they are
+already at the top when you press Ctrl+K.</p>
+<p>This memory lives only as long as the app is running. It is not saved, so each start
+begins with the plain category order. Cancelling out of the palette does not count as
+running a command, and neither does choosing a command that turns out to be
+unavailable.</p>
+
+  </section>
+  <section id="why-some-rows-look-dim">
+    <h2><span class="sec-num">19.6</span> Why Some Rows Look Dim</h2>
+<p>A row that cannot run right now is not hidden: it is shown dimmed with a short reason
+under its name. That way you can see that the command exists and what it is waiting
+for. Examples:</p>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Reason</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Open or create a design first</td>
+<td>The command works on the design in the editor, and there is none yet.</td>
+</tr>
+<tr>
+<td>Select a tier first</td>
+<td>The command needs a selected tier (for example Duplicate Selected Tier).</td>
+</tr>
+<tr>
+<td>Nothing to undo / Nothing to redo</td>
+<td>The history is empty in that direction.</td>
+</tr>
+<tr>
+<td>Wait for the running solve to finish</td>
+<td>A solve, Deep Solve or Optimize is running, and this command would change the design underneath it.</td>
+</tr>
+<tr>
+<td>No solve is running</td>
+<td>Abandon Solve and the Cancel commands only make sense while their job runs.</td>
+</tr>
+<tr>
+<td>Set a Baseline first</td>
+<td>Compare to Baseline needs a Baseline (Chapter 14). A Baseline is set when a design opens, so this shows only before a design has one.</td>
+</tr>
+<tr>
+<td>Needs a library design with printed proportions</td>
+<td>Deep Solve compares against catalog proportions (Chapter 8).</td>
+</tr>
+<tr>
+<td>Select a design in the library first</td>
+<td>Load Selected Library Design needs a highlighted design. A click on a library row opens it already; the command opens the selection in every state, with the Save / Discard / Cancel question.</td>
+</tr>
+<tr>
+<td>Open the Design place first</td>
+<td>The command only makes sense in the Design place.</td>
+</tr>
+<tr>
+<td>Go back to your own design first</td>
+<td>The picture shows a library design or a render job's view, and the command works on the design open in the editor. Run Show Design, or press &quot;Back to &lt;name&gt;&quot;.</td>
+</tr>
+<tr>
+<td>Leave the Diagram view first</td>
+<td>Slice mode needs the 3D picture, not the flat diagram.</td>
+</tr>
+<tr>
+<td>Already using the Simple interface</td>
+<td>You are already in the interface the command would switch to.</td>
+</tr>
+<tr>
+<td>Switch to the Advanced interface first</td>
+<td>The control exists only in the Advanced interface (for example Surface Finish; Chapter 17).</td>
+</tr>
+<tr>
+<td>No render jobs yet</td>
+<td>Load Job View... needs at least one job in the Render Jobs window (Chapter 23).</td>
+</tr>
+<tr>
+<td>No job view is showing</td>
+<td>Back to My View works only while a job's view is shown on the Design place's picture.</td>
+</tr>
+<tr>
+<td>The job cannot be updated from this view right now</td>
+<td>Update Job from This View needs a job view on screen and the job not rendering.</td>
+</tr>
+<tr>
+<td>The material check set cannot be queued right now</td>
+<td>Queue Material Check Set needs a design open and the RI chart's conditions met (Chapter 6).</td>
+</tr>
+<tr>
+<td>Locked by the guide</td>
+<td>A guide or tutorial step has locked this control (Chapters 7 and 22).</td>
+</tr>
+</tbody>
+</table></div>
+<p>Picking a dimmed command does not close the palette. It shows a short message instead,
+such as &quot;Save is not available right now. Open or create a design first.&quot; so you learn
+why, and you can go on typing to pick something else.</p>
+<p>The palette follows exactly the same rules as the buttons and menus. It never lets you
+do something the matching button would refuse; this includes the guide's locks, which
+apply to the palette as strictly as they apply to the controls themselves.</p>
+
+  </section>
+  <section id="what-happens-when-a-command-runs">
+    <h2><span class="sec-num">19.7</span> What Happens When a Command Runs</h2>
+<p>The palette closes first, and the command starts a fraction of a second later. This is
+deliberate: a command that opens a dialog (New Design..., Preferences..., Retarget...)
+would otherwise lose the keyboard focus to the palette's closing. After the command has
+run, keyboard shortcuts such as F5 and Ctrl+Z work again at once, without clicking
+into the window first.</p>
+<p><strong>A command shows you the place where its result appears.</strong> The same rule holds for
+the keys, the menus and the buttons:</p>
+<ul>
+<li>An action whose controls live in one area opens that area. <strong>Add Tier</strong> shows the
+inspector's Tier tab, <strong>Filter Tiers</strong> puts the cursor in the tier list's filter box,
+<strong>Optimize</strong> shows the Optimize tab's Search view with the weights it runs with, and a
+view mode or <strong>Toggle Slice Mode</strong> shows the 3D picture. Whatever is folded on the way
+(the tier list, the inspector, the side panel) is unfolded, and <strong>Filter Tiers</strong> opens the
+Tiers tab first. On a short, narrow window the Design place
+shows one pane at a time, <strong>3D View</strong> or <strong>Tier Editor</strong>; the command switches to the
+pane it needs. <strong>Pick Meet Point</strong> switches to the 3D View for the pick and goes back
+to the Tier Editor afterwards.</li>
+<li>A dialog that floats over every page does not move you while it is open (New
+Design..., Export Render Image..., Edit Instructions as Text..., RI Chart...). When
+it commits, you are taken to the result if you could not see it otherwise: applying
+the instructions text from the Files &amp; Downloads tab shows the Design place.</li>
+<li>Work that finishes later does not pull you away from what you are doing. When
+Optimize finishes, a message says so; the inspector switches to the Optimize tab only
+if it is folded, already on that tab, or the Design place is not on screen, and never
+while you are typing in a field.</li>
+<li>Nothing moves when the result is already on screen, and a guide's lock always wins: a
+command never takes you to a place the current guide step has locked.</li>
+</ul>
+
+  </section>
+  <section id="what-the-palette-offers">
+    <h2><span class="sec-num">19.8</span> What the Palette Offers</h2>
+<p>The commands are grouped in seven categories, each shown as a small label on the right
+of the row.</p>
+<ul>
+<li><strong>File:</strong> New Design..., Open..., Save, Save As..., Save as Variant... (Chapter 18),
+Load Selected Library Design,
+Export Edited .asc, Export as Gem Cut Studio (.gcs)..., Export Cutting Sheet
+(HTML)..., Export Cutting Sheet (PDF)..., Export Diagram (PNG)..., Show Last Saved File in
+Folder.</li>
+<li><strong>Edit:</strong> Undo, Redo, Keep as Trial (<strong>Ctrl+Shift+K</strong>, Chapter 18), Edit Instructions as Text... (Chapter 11), Preferences..., Use the
+Simple Interface, Use the Advanced Interface.</li>
+<li><strong>View:</strong> Go to Design, Go to Cutting Instructions, Go to Files &amp;
+Downloads, Show Design, Fold or Unfold the Side Panel (<strong>Ctrl+E</strong>), the five picture views (Solid,
+Path-Traced, Solid and Path-Traced, Diagram, Ray-Traced), the
+inspector tabs (Tier, Preform, Optimize, History) and the History tab's
+Variants view (Chapter 18), Show or Hide the Library Panel,
+Toggle Slice Mode, Pick Meet Point, Toggle Snap to Gear Steps.</li>
+<li><strong>Tiers:</strong> Add Tier, Add Concave Tier, Duplicate Selected Tier, Delete Selected Tier,
+Move Selected Tier Earlier / Later, Adopt All Imported Meets, Adopt Imported Meets of
+Selected Tiers, Filter Tiers, Clear Tier Selection, and the four commands cut to a meet
+point (Chapter 4): Add Culet Facets, Add Break Facets, Split Selected Tier and Merge
+Selected Tier With Another.</li>
+<li><strong>Solve:</strong> Solve, Abandon Solve, Deep Solve, Cancel Deep Solve, Optimize, Cancel
+Optimize, Explore Paths (Chapter 31), Retarget..., Set Baseline, Compare to Baseline, Compute Tilt Curves, and
+the five Auto-solve settings (Off, 150 ms, 300 ms, 1 s, 3 s).</li>
+<li><strong>Tools:</strong> Plan Rough..., Angle Sweep... (Chapter 21), Cutting Mode... (Chapter 20), the
+three Regenerate commands for the catalog's preview images and tilt curves, Show Tilt
+Performance Chart, New or Edit Gem Material..., Stone Properties..., Lighting &amp; Environment..., Render &amp; Output... (the side panel's Stone, Lighting and Render tabs; the Render Settings... entry, kept as an alias, opens the last one), Export Render Image..., and six commands for render jobs and refractive-index ranges:
+<strong>Load Job View...</strong>, <strong>Back to My View</strong>, <strong>Update Job from This View</strong> (Chapter 23), <strong>RI Chart...</strong>, <strong>Queue Material Check Set</strong> (Chapter 6) and <strong>Compute RI Ranges...</strong>, which computes the stored RI ranges of the library's designs as a batch (Chapter 6).</li>
+<li><strong>Help:</strong> User Manual, Help for This Screen (F1), Keyboard Shortcuts, Guide: New Design
+Walkthrough, Tutorials..., Build the Selected Library Design and Welcome Tour
+(Chapter 22).</li>
+</ul>
+<p>Every command that has a key of its own shows that key at the right-hand end of its
+row, so the palette also teaches you the shortcuts: look at what you ran, and use the
+key next time.</p>
+<p><strong>Ray-Traced View</strong> selects the picture's deterministic renderer (key <strong>5</strong>). Keys <strong>1–4</strong>
+select Solid, Path-Traced, Solid + Path-Traced and Diagram.</p>
+<p>Where a command is a pair of states (Simple and Advanced interface, Slice mode, Snap,
+the Library panel), the palette flips the same setting the matching button flips, so
+the button and the palette never disagree.</p>
+
+  </section>
+  <section id="the-shortcuts-worth-learning">
+    <h2><span class="sec-num">19.9</span> The Shortcuts Worth Learning</h2>
+<p>You never need to learn any of these, because the palette finds everything. The ones
+below are the ones people use all day. Appendix B lists every one, grouped by where it
+works, and the in-app <strong>Help → Keyboard Shortcuts</strong> window (or <strong>?</strong>) shows the same
+list.</p>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Area</th>
+<th>Keys</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>File</td>
+<td>Ctrl+N New, Ctrl+O Open, Ctrl+S Save, Ctrl+Shift+S Save As</td>
+</tr>
+<tr>
+<td>History</td>
+<td>Ctrl+Z Undo, Ctrl+Y (or Ctrl+Shift+Z) Redo, Ctrl+Shift+K Keep as Trial</td>
+</tr>
+<tr>
+<td>Solving</td>
+<td>F5 Solve</td>
+</tr>
+<tr>
+<td>Places</td>
+<td>Ctrl+1, Ctrl+2, Ctrl+3 switch the three places (Design, Cutting Instructions, Files &amp; Downloads)</td>
+</tr>
+<tr>
+<td>Side panel</td>
+<td>Ctrl+E folds and unfolds it, and goes to Design from the other two places; Ctrl+Alt+1, Ctrl+Alt+2, Ctrl+Alt+3 open its Stone, Lighting and Render tabs</td>
+</tr>
+<tr>
+<td>Picture</td>
+<td>1, 2, 3, 4, 5 switch the view; S toggles Slice mode</td>
+</tr>
+<tr>
+<td>Tier list</td>
+<td>Up / Down, Home / End, Delete, Ctrl+D, Alt+Up / Alt+Down, F2</td>
+</tr>
+<tr>
+<td>Search</td>
+<td>Ctrl+F focuses the library search and unfolds the library; Ctrl+Shift+F focuses the tier filter and opens the Tiers tab</td>
+</tr>
+<tr>
+<td>Everywhere</td>
+<td>Ctrl+K opens the palette, Ctrl+, opens Preferences, Esc backs out, ? shows the shortcuts</td>
+</tr>
+</tbody>
+</table></div>
+<p>A key that types a character (a digit, S, ? or a comma) does nothing while you are
+typing in a text field, so you can still type those characters. That is another reason
+to keep Ctrl+K in mind: it works even then.</p>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/app-keyboard-shortcuts.jpg"><source src="../videos/app-keyboard-shortcuts.mp4" type="video/mp4"><track kind="subtitles" src="../videos/app-keyboard-shortcuts.vtt" srclang="en" label="Lesson steps" default><a href="../videos/app-keyboard-shortcuts.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Keyboard Shortcuts</strong> · 1:25</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="limits-of-the-palette">
+    <h2><span class="sec-num">19.10</span> Limits of the Palette</h2>
+<ul>
+<li>It lists <strong>actions</strong>, not data. It does not search your library designs, your tiers
+or your files by name; the catalog's search box and the tier list's filter do
+that. <strong>Filter Tiers</strong> (Ctrl+Shift+F) is the palette's way to jump to the
+filter.</li>
+<li>There is no <strong>Open Recent</strong> list in it, and the import commands are not in it yet;
+use the menus and panels they live in for those.</li>
+<li>It does not press the buttons inside a dialog. Open the dialog from the palette, then
+use its own fields and buttons.</li>
+<li>It does not move the camera. Orbiting, zooming, moving the light and moving the stone
+within the picture (middle-drag, or Ctrl and drag) are mouse gestures in the 3D views
+(Chapter 2); <strong>Reset Camera</strong> and the named views in the picture's <strong>View</strong> menu center the
+stone again.</li>
+<li>While a confirmation question (unsaved changes, overwrite, close) is on screen,
+the menu item is grayed out. Answer the question before you start anything else.</li>
+<li>The recent-commands list is forgotten when you close the app.</li>
+</ul>
+
+  </section>
+  <section id="troubleshooting">
+    <h2><span class="sec-num">19.11</span> Troubleshooting</h2>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Likely cause</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ctrl+K does nothing</td>
+<td>A dialog or another window has the keyboard, so the main window never sees the key</td>
+<td>Click the main window (or close the other dialog) and press Ctrl+K again; or use Edit → Command Palette....</td>
+</tr>
+<tr>
+<td>A command is dim although it should work</td>
+<td>One of its conditions is not met</td>
+<td>Read the reason under its name; it names the missing condition.</td>
+</tr>
+<tr>
+<td>A key such as S or 1 does nothing</td>
+<td>A text field has the focus</td>
+<td>Click an empty part of the window, or press Esc, then press the key again.</td>
+</tr>
+<tr>
+<td>The palette does not list a command you remember</td>
+<td>It is a button inside a dialog, or an import</td>
+<td>See &quot;Limits of the Palette&quot; above.</td>
+</tr>
+</tbody>
+</table></div>
+
+  </section>
+  <nav class="manual-pn" aria-label="Chapter navigation"><a class="card pn-prev" href="18-history-and-variants.html"><p class="pn-kind">← Previous</p><h3>Chapter 18: History and Variants</h3></a><a class="card pn-next" href="20-cutting-mode.html"><p class="pn-kind">Next →</p><h3>Chapter 20: Cutting Mode</h3></a></nav>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Pleochroma Gem Design Suite · &copy; 2026 suitable-name · <a href="https://github.com/suitable-name/pleochroma/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/suitable-name/pleochroma">Source on GitHub</a> · <a href="https://crates.io/crates/pleochroma">crates.io</a> · <a href="https://docs.rs/pleochroma">docs.rs</a> · <a href="https://www.youtube.com/@Pleochroma">YouTube</a> · <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a></p>
+    <p><a href="../">Overview</a> · <a href="../physics.html">Physics</a> · <a href="../web.html">Web app</a> · <a href="../mobile.html">Mobile app</a> · <a href="../materials.html">Materials</a> · <a href="../designs.html">Designs</a> · <a href="../comparison.html">Comparison</a> · <a href="../distributed.html">Distributed</a> · <a href="../gallery.html">Figures</a> · <a href="../project.html">Project</a> · <a href="../privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

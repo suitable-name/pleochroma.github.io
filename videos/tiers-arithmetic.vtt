@@ -1,0 +1,52 @@
+WEBVTT
+
+00:00:10.733 --> 00:00:13.400
+Calculate an angle
+Any number field takes + - / and brackets, worked out when you press Enter or
+
+00:00:13.400 --> 00:00:16.067
+leave the field.
+1. Click the Crown Main row.
+
+00:00:16.067 --> 00:00:28.300
+2. In the Tier tab, set Angle (deg) to 34.5+0.3 and press Enter.
+Look for: Crown Main reads 34.80.
+
+00:00:28.300 --> 00:00:30.967
+Calculate a scale value
+The Exact Scale Value takes a sum too.
+
+00:00:30.967 --> 00:00:33.633
+1. Click the Table row.
+2. Meets: Exact Scale Value (Scale segment), Scale Value: 0.5-0.15, then press
+
+00:00:33.633 --> 00:00:56.067
+Enter.
+Look for: the Table row's detail line reads scale 0.35.
+
+00:00:56.067 --> 00:00:58.733
+Calculate a facet position
+The position box under the facet chips takes a sum as well.
+
+00:00:58.733 --> 00:01:01.400
+1. Click the Crown Main row.
+2. Under Facets, type 96/16 in the position box.
+
+00:01:01.400 --> 00:01:15.300
+3. Click + Add.
+Look for: Crown Main gains the ring at 6, 18, 30 and so on up to 90.
+
+00:01:15.300 --> 00:01:17.300
+Where arithmetic works
+Wherever a field wants a number it will also take a sum.
+
+00:01:17.300 --> 00:01:19.300
+1. The Angle field of the Tier tab and of the table's own angle cell.
+2. The Scale Value and the millimeter values of Meets.
+
+00:01:19.300 --> 00:01:21.300
+3. The position box, the Rotate teeth box, the Offset box and the cheater
+offset.
+
+00:01:21.300 --> 00:01:26.167
+4. The concave tier form's number fields.

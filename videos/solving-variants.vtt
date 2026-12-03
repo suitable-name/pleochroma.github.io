@@ -1,0 +1,113 @@
+WEBVTT
+
+00:00:10.100 --> 00:00:12.100
+Open the Variants view
+A variant is a named copy of the design that you keep, to come back to it or to
+
+00:00:12.100 --> 00:00:14.100
+compare it with another.
+1. Click History, the last tab at the top of the inspector below the tier table.
+
+00:00:14.100 --> 00:00:16.100
+2. Click Variants at the top of the tab. If the tab already shows Variants,
+click Steps and then Variants again.
+
+00:00:16.100 --> 00:00:30.567
+Look for: the tab shows a Save as Variant... button.
+
+00:00:30.567 --> 00:00:32.567
+Save the first variant
+Keep the design as it is now.
+
+00:00:32.567 --> 00:00:34.567
+1. Click Save as Variant...
+2. Leave the name as Variant 1, or type one you will recognize. A note is
+
+00:00:34.567 --> 00:00:36.567
+optional.
+3. Click Save, or press Enter.
+
+00:00:36.567 --> 00:00:45.333
+Look for: a row with a picture, the name and the buttons Open, Rename, Note and
+Delete.
+
+00:00:45.333 --> 00:00:48.000
+Change the crown
+Try something else.
+
+00:00:48.000 --> 00:00:50.667
+1. Double-click the ANGLE cell of the Crown Main row in the tier table, or pick
+the row and press F2.
+
+00:00:50.667 --> 00:01:10.800
+2. Type 38 and press Enter.
+Look for: the Crown Main row shows 38.00.
+
+00:01:10.800 --> 00:01:13.467
+Save a second variant
+Keep this version too.
+
+00:01:13.467 --> 00:01:16.133
+1. Click Save as Variant... again, name it Steeper crown, and click Save.
+Look for: two rows. The newest one is at the top, and under its name it says it
+
+00:01:16.133 --> 00:01:27.200
+was made from the first.
+
+00:01:27.200 --> 00:01:29.867
+Go back to the first variant
+Opening a variant makes it the open design.
+
+00:01:29.867 --> 00:01:32.533
+1. On the older row, Variant 1, click Open.
+Look for: Crown Main reads 34.50 again, and the row you opened has the Working
+
+00:01:32.533 --> 00:01:39.300
+from mark.
+
+00:01:39.300 --> 00:01:43.300
+Undo the open
+One Undo takes it back.
+
+00:01:43.300 --> 00:01:51.967
+1. Press Ctrl+Z, or click Undo on the command bar.
+Look for: Crown Main reads 38.00 again.
+
+00:01:51.967 --> 00:01:53.300
+Compare two designs
+Look at two versions next to each other.
+
+00:01:53.300 --> 00:01:54.633
+1. Under Compare Two Designs, pick Variant 1 in the first box and Current Design
+in the second.
+
+00:01:54.633 --> 00:01:55.967
+2. Click Compare Pictures. The compare window opens with the first design on the
+left and the second on the right.
+
+00:01:55.967 --> 00:01:57.300
+3. In the Advanced interface, Compare Text shows the cutting instructions of the
+two designs line by line instead. Lines only in the second design are marked
+
+00:01:57.300 --> 00:01:58.633
+added, lines only in the first removed, and long runs of unchanged lines are
+folded into one row. Back to Variants, or Esc, returns to the list.
+
+00:01:58.633 --> 00:02:08.567
+Look for: the compare window, or the line-by-line list.
+
+00:02:08.567 --> 00:02:10.567
+Tidy up
+These two variants now live in your library.
+
+00:02:10.567 --> 00:02:12.567
+1. Rename and Note on a row change its name or note. Delete asks first, and a
+deleted variant cannot be brought back. None of them changes the open design.
+
+00:02:12.567 --> 00:02:14.567
+2. Delete the two variants of this lesson if you do not want to keep them.
+3. A new design that you never save gets a new id each time it opens, so its
+
+00:02:14.567 --> 00:02:25.300
+variants cannot be found again after you close it. Save the design once to give
+it a lasting id.

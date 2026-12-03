@@ -1,0 +1,51 @@
+WEBVTT
+
+00:00:09.867 --> 00:00:11.200
+Open a design
+A click on a design in the Catalog list opens it in the editor when nothing
+
+00:00:11.200 --> 00:00:12.533
+would be lost.
+1. Click a card in the Catalog list. If the list is empty, run the Import
+
+00:00:12.533 --> 00:00:13.867
+tutorial first.
+2. If a line above the tier list says the design is shown view-only, the open
+
+00:00:13.867 --> 00:00:15.200
+design has unsaved changes: Edit This Design on that line opens the clicked
+design after asking what to do with them, and Back to &lt;name> keeps your own
+
+00:00:15.200 --> 00:00:16.533
+design.
+Look for: The tiers of the design are in the tier list of the Tiers tab and its
+
+00:00:16.533 --> 00:00:29.000
+stone is in the picture.
+
+00:00:29.000 --> 00:00:31.667
+Where the design comes from
+The design is built from the entry's own file.
+
+00:00:31.667 --> 00:00:34.333
+1. The editor reads the entry's .asc file; without one its .gem, and without
+that its .gcs.
+
+00:00:34.333 --> 00:00:38.733
+2. An entry with only an angle table is rebuilt from the table with placeholder
+depths, so solve it before you trust it.
+
+00:00:38.733 --> 00:00:40.733
+What loading does not do
+Loading never changes the library entry.
+
+00:00:40.733 --> 00:00:42.733
+1. Your edits belong to the design in the editor. Save writes them to a .psdd
+file and updates the library entry; Export .asc writes a file and leaves the
+
+00:00:42.733 --> 00:00:44.733
+library alone.
+2. The status strip may offer to set the material when the design's refractive
+
+00:00:44.733 --> 00:00:48.133
+index matches a built-in one.

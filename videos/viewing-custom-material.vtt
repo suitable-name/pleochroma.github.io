@@ -1,0 +1,61 @@
+WEBVTT
+
+00:00:10.400 --> 00:00:12.000
+What a custom material holds
+The built-in list has 40 materials. A custom material is one you describe
+
+00:00:12.000 --> 00:00:13.600
+yourself, for a stone the list does not have.
+1. Refractive index (nd) and dispersion (the fire, as the spread between the
+
+00:00:13.600 --> 00:00:15.200
+blue and red lines).
+2. Double refraction (birefringence), the crystal system and the optical
+
+00:00:15.200 --> 00:00:16.800
+character.
+3. A body color, and the specific gravity if you know it, which the Rough
+
+00:00:16.800 --> 00:00:28.767
+Planner uses to turn volume into carats.
+4. Load Preset Template starts you from a built-in material to tweak.
+
+00:00:28.767 --> 00:00:30.100
+Make a material
+The Material Editor opens over the window, so this step carries everything you
+
+00:00:30.100 --> 00:00:31.433
+need.
+1. Open the Stone tab of the side panel (View > Stone Properties, or
+
+00:00:31.433 --> 00:00:32.733
+Ctrl+Alt+1), open the Material Menu (the … button on the material card) and
+click New/Edit Material... to open the Material Editor.
+
+00:00:32.733 --> 00:00:34.067
+2. Optionally pick a Load Preset Template, for example Quartz.
+3. Type a Material Name that no built-in material uses, for example Tutorial
+
+00:00:34.067 --> 00:00:35.400
+glass.
+4. Move the Refractive Index (nd) and Dispersion sliders to values you like.
+
+00:00:35.400 --> 00:01:07.133
+5. Click Save. Save &amp; Apply would also make it the design's material.
+Look for: A toast says Saved custom material with the name you typed.
+
+00:01:07.133 --> 00:01:09.133
+Use it on the design
+Saving only adds the material to the lists. The design keeps its own material
+
+00:01:09.133 --> 00:01:11.133
+until you change it.
+1. In the Stone tab, open the Material drop-down: your material is listed after
+
+00:01:11.133 --> 00:01:13.133
+the built-ins.
+2. Pick it. It applies at once, and you can undo it.
+
+00:01:13.133 --> 00:01:18.733
+3. To change or remove it later, open the Material Editor, pick it and use Save
+or Delete.

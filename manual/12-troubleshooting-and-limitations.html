@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 12: Troubleshooting and Limitations — Pleochroma user manual</title>
+<meta name="description" content="A symptom, cause and fix table, the log file, and every current limitation in one place.">
+<!-- seo:start -->
+<link rel="canonical" href="https://pleochroma.com/manual/12-troubleshooting-and-limitations.html">
+<meta name="theme-color" content="#16171a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pleochroma">
+<meta property="og:title" content="Chapter 12: Troubleshooting and Limitations — Pleochroma user manual">
+<meta property="og:description" content="A symptom, cause and fix table, the log file, and every current limitation in one place.">
+<meta property="og:url" content="https://pleochroma.com/manual/12-troubleshooting-and-limitations.html">
+<meta property="og:image" content="https://pleochroma.com/assets/images/fig_studio_main.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="manual">
+<header class="masthead">
+  <div class="container">
+    <a href="../" class="brand"><img src="../assets/images/icon.png" width="256" height="256" alt="">Pleochroma</a>
+    <nav>
+      <a href="../">Overview</a>
+      <a href="../physics.html">Physics</a>
+      <a href="../editor.html">Studio &amp; CAD</a>
+      <a href="../web.html">Web app</a>
+      <a href="../mobile.html">Mobile app</a>
+      <a href="../materials.html">Materials</a>
+      <a href="../designs.html">Designs</a>
+      <a href="../comparison.html">Comparison</a>
+      <a href="../distributed.html">Distributed</a>
+      <a href="../gallery.html">Figures</a>
+      <a href="../project.html">Project</a>
+    </nav>
+    <a href="https://github.com/suitable-name/pleochroma" class="gh-link">GitHub</a>
+  </div>
+</header>
+
+<main class="container manual-main">
+  <div class="page-head">
+    <p class="crumbs"><a href="index.html">User manual</a> › Files and help</p>
+    <span class="tag">Chapter 12</span>
+    <h1>Troubleshooting and Limitations</h1>
+    <p class="subtitle">A symptom, cause and fix table, the log file, and every current limitation in one place.</p>
+    <details class="manual-chapters"><summary>All chapters</summary><div class="ch-parts"><div class="ch-part"><p class="ch-part-name">Start here</p><ul><li><a href="01-getting-started.html"><span class="ch-num">1</span>Getting Started</a></li><li><a href="02-catalogue-and-viewing.html"><span class="ch-num">2</span>Browsing the Catalog and Viewing a Design</a></li><li><a href="22-tutorials.html"><span class="ch-num">22</span>Tutorials and the Welcome Tour</a></li><li><a href="17-preferences-and-accessibility.html"><span class="ch-num">17</span>Preferences and Accessibility</a></li><li><a href="19-command-palette-and-keyboard.html"><span class="ch-num">19</span>The Command Palette and the Keyboard</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Design</p><ul><li><a href="03-loading-and-tier-list.html"><span class="ch-num">3</span>Loading a Design and the Tier List</a></li><li><a href="04-editing-tiers.html"><span class="ch-num">4</span>Editing Tiers</a></li><li><a href="07-new-design-worked-example.html"><span class="ch-num">7</span>A New Design from Scratch: A Worked Example</a></li><li><a href="16-concave-tiers.html"><span class="ch-num">16</span>Concave Tiers</a></li><li><a href="13-solid-inspection-view.html"><span class="ch-num">13</span>The Solid Inspection View</a></li><li><a href="18-history-and-variants.html"><span class="ch-num">18</span>History and Variants</a></li><li><a href="20-cutting-mode.html"><span class="ch-num">20</span>Cutting Mode</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Solve and improve</p><ul><li><a href="05-solving.html"><span class="ch-num">5</span>Solving</a></li><li><a href="08-deep-solve-optimize-adopt.html"><span class="ch-num">8</span>Deep Solve, Optimize, Adopt and Apply</a></li><li><a href="31-design-paths.html"><span class="ch-num">31</span>Design Paths</a></li><li><a href="06-materials-and-refractive-index.html"><span class="ch-num">6</span>Adapting a Design for Another Material</a></li><li><a href="14-retarget-snapshot-compare-tilt-curves.html"><span class="ch-num">14</span>Retarget, Baseline, Compare and Tilt Curves</a></li><li><a href="21-angle-sweeps.html"><span class="ch-num">21</span>Angle Sweeps</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Render and look</p><ul><li><a href="09-rendering-and-export.html"><span class="ch-num">9</span>Rendering and Export</a></li><li><a href="23-render-jobs.html"><span class="ch-num">23</span>Render Jobs</a></li><li><a href="10-remote-worker-setup.html"><span class="ch-num">10</span>Remote Worker Setup</a></li><li><a href="30-the-coordinator-window.html"><span class="ch-num">30</span>The Coordinator Window</a></li><li><a href="25-crystal-axis.html"><span class="ch-num">25</span>Crystal Axis</a></li><li><a href="26-surface-finish.html"><span class="ch-num">26</span>Surface Finish</a></li><li><a href="27-inclusions-and-silk.html"><span class="ch-num">27</span>Inclusions and Silk</a></li><li><a href="28-play-of-color-and-schiller.html"><span class="ch-num">28</span>Play-of-Color and Schiller</a></li><li><a href="29-custom-materials-and-color-patterns.html"><span class="ch-num">29</span>Custom Materials and Color Patterns</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Plan the rough</p><ul><li><a href="15-planning-a-rough.html"><span class="ch-num">15</span>Planning a Rough</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Files and help</p><ul><li><a href="11-saving-and-file-formats.html"><span class="ch-num">11</span>Saving and File Formats</a></li><li><a href="12-troubleshooting-and-limitations.html" aria-current="page"><span class="ch-num">12</span>Troubleshooting and Limitations</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Appendices</p><ul><li><a href="appendix-a-glossary.html"><span class="ch-num">A</span>Appendix A: Glossary</a></li><li><a href="appendix-b-keyboard-shortcuts.html"><span class="ch-num">B</span>Appendix B: Keyboard Shortcuts</a></li><li><a href="appendix-c-render-materials.html"><span class="ch-num">C</span>Appendix C: Built-in Render Materials</a></li></ul></div></div></details>
+  </div>
+  <section id="what-you-will-do">
+    <h2><span class="sec-num">12.1</span> What You Will Do</h2>
+<p>This chapter is a quick-reference table of symptom, cause, and fix for the
+problems you are most likely to run into, followed by a single consolidated
+list of the app's current limitations gathered from earlier chapters into
+one place.</p>
+
+  </section>
+  <section id="solving-problems">
+    <h2><span class="sec-num">12.2</span> Solving Problems</h2>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Status strip reads <code>Not solved -- click Solve to compute masts and validate this design.</code></td>
+<td>The design is <strong>stale</strong>: some edit (a tier edit, Remove, Apply Preform, Undo/Redo, or loading in the first place) happened since the last Solve. This is normal, not an error.</td>
+<td>Click <strong>Solve</strong> (Chapter 5).</td>
+</tr>
+<tr>
+<td><code>Crown has no anchor: set one of its tiers to Center Point, or give one a depth or a girdle thickness.</code> or the same for <code>Pavilion</code></td>
+<td>The crown or the pavilion has no anchor tier. Meet-point geometry alone can never fix a block's overall size.</td>
+<td>Set one of that block's tiers to <strong>Center Point</strong> in Meets (it needs no number, Chapter 4), or give one tier a depth or a girdle thickness: an <strong>Exact Scale Value</strong>, a <strong>Cut to Depth</strong>, a <strong>Girdle</strong> or a <strong>Table</strong> value (Chapter 4). The tier table's own <strong>Add Anchor</strong> button on one of that block's rows opens the form on Exact Scale Value (Chapter 3). Then Solve again.</td>
+</tr>
+<tr>
+<td><code>Girdle has no anchor: add a tier with an exact scale value.</code></td>
+<td>The girdle has no tier of kind <strong>Exact Scale Value</strong>.</td>
+<td>Add an <strong>Exact Scale Value</strong> tier to the girdle (Chapter 4), or click the tier table's own <strong>Add Anchor</strong> button on one of its rows (Chapter 3), then Solve again.</td>
+</tr>
+<tr>
+<td><code>crown and pavilion are both cut to a center point -- give one tier a girdle thickness, so the two halves have a distance</code></td>
+<td>Both the crown and the pavilion are placed by Center Point, and no tier states a girdle thickness.</td>
+<td>Give one tier a girdle thickness in Meets (Girdle, in millimeters or in percent of the stone's width), then Solve again.</td>
+</tr>
+<tr>
+<td><code>cut-to-depth needs a girdle diameter — set one in Design settings.</code></td>
+<td>A tier holds a target in millimeters (Cut to Depth, or a Girdle or Table value in mm) and the design has no stone size.</td>
+<td>Set <strong>Girdle Diameter (mm)</strong> on the Preform tab's Yield group, or switch a Girdle or Table value to <strong>%</strong> (percent of the stone's width), which needs no stone size (Chapter 4). A Cut to Depth value stays in millimeters.</td>
+</tr>
+<tr>
+<td><code>Degenerate: only N distinct vertex(es), volume &lt;value or &quot;non-finite&quot;&gt; -- check tier 5 (Girdle), tier 8.</code></td>
+<td>The facets bound a region, but it is not a valid solid -- usually two facets meeting somewhere they should not, or a wrong angle/constraint on a recently edited tier. The trailing &quot;check ...&quot; clause, when present, already names the likeliest tier(s).</td>
+<td>Check the named tier(s) first, or otherwise whichever you edited most recently, especially ones sharing an anchor or a named-facet reference (Chapter 5).</td>
+</tr>
+<tr>
+<td><code>Unbounded: tier 3 (P1) never close the solid.</code></td>
+<td>One or more facet planes never meet enough neighbours to close the stone in some direction; the message names the tier(s) by number and name.</td>
+<td>Check the named tier(s) for a missing meet partner, or an angle too shallow/steep to intersect its neighbours (Chapter 5).</td>
+</tr>
+<tr>
+<td>MAST/SOLVE columns show <code>-</code>, <code>?</code>, or amber <strong>not solved</strong> / <strong>no anchor yet</strong></td>
+<td>Same staleness or missing-anchor causes as above, scoped to one tier.</td>
+<td>Solve the whole design; if a single tier still will not resolve, check that its block has an anchor and that its Meets constraint names real, existing facets.</td>
+</tr>
+<tr>
+<td>SOLVE column shows bold amber <strong>Least-squares est.</strong> or <strong>FAILED (untrusted)</strong></td>
+<td>The solver could not derive that tier's mast from real geometry and fell back to an estimate or a placeholder.</td>
+<td>Treat the design as not actually finished. Review the tier's constraint and its neighbours; re-solve after changes.</td>
+</tr>
+<tr>
+<td>Solve is slow on a large design</td>
+<td>Solve is a full geometric solve plus a solid-closure check across every tier -- this can take a second or two once a design has over a hundred tiers. This is expected, not a hang.</td>
+<td>Wait for it to finish; this is exactly why Solve is a deliberate button press rather than something that reruns on every keystroke (Chapter 5).</td>
+</tr>
+<tr>
+<td>Deep Solve takes minutes</td>
+<td>Deep Solve is a separate, much slower external verification pass -- a mean of roughly 68 solves per design on the app's own reference corpus. This is normal for Deep Solve specifically, not for ordinary Solve.</td>
+<td>Let it finish, or click <strong>Cancel</strong> to stop waiting (the background computation keeps running to completion regardless; its result is simply discarded) -- Chapter 8.</td>
+</tr>
+<tr>
+<td>Deep Solve button is grayed out, saying it needs the design's printed proportions</td>
+<td>This design has no printed proportions (Vol/W^3, L/W, C/W, P/W, H/W) recorded in the catalog to verify against, as with a brand-new design.</td>
+<td>Nothing to fix. Deep Solve has nothing to check the design against (Chapter 8).</td>
+</tr>
+<tr>
+<td>Deep Solve button is grayed out, saying every tier is pinned</td>
+<td>Every tier is still pinned exactly as imported -- there is nothing Deep Solve could move even if it found a discrepancy.</td>
+<td>Adopt at least one tier first (Chapter 8), then try again.</td>
+</tr>
+<tr>
+<td>Deep Solve on a concave design says &quot;flat stone&quot;</td>
+<td>Deep Solve verifies the flat stone against the printed proportions; concave tools are not part of printed proportions. The hint and the verdict line both say so.</td>
+<td>Nothing to fix. A pass means the flat facets reproduce the printed figures, not that the carved stone was checked. Do not enter figures measured on the carved stone as printed proportions (Chapter 8).</td>
+</tr>
+<tr>
+<td>Optimize button is grayed out: &quot;Every tier is currently pinned as a scale reference...&quot;</td>
+<td>A freshly loaded catalog design starts with zero free tiers -- this is expected, not broken.</td>
+<td>Adopt at least one tier's real meet constraint, or author one by hand (Chapter 8).</td>
+</tr>
+<tr>
+<td>Optimize will not move a particular tier</td>
+<td>That tier is either pinned as an Exact Scale Value (including the girdle, which Optimize never moves), or its SOLVE strategy is still uncertain (Least-squares est. / FAILED / not solved / blocked / no anchor yet).</td>
+<td>Adopt the tier if it is pinned and you want it free; otherwise fix the uncertain solve first -- see &quot;Trusting the SOLVE Column&quot; (Chapter 8).</td>
+</tr>
+<tr>
+<td>Clicking Solve turns the button into <strong>Abandon Solve</strong> instead of Cancel</td>
+<td>A background solve (a design of more than 16 tiers, or an auto-solve) has no partial result to keep, so the same button is relabeled Abandon rather than Cancel. It stops the solver within a sweep or pipeline run, typically a few milliseconds, and discards the result (Chapter 5).</td>
+<td>Nothing to fix; click it to stop waiting, then Solve again when you are ready.</td>
+</tr>
+<tr>
+<td>A dialog titled &quot;This Design Is Not a Closed Solid&quot; appears when saving or exporting</td>
+<td>The design does not currently solve to a closed solid, and you are about to write a file anyway.</td>
+<td>Click <strong>Cancel</strong> and fix the design first, or <strong>Save Anyway</strong> (<strong>Export Anyway</strong>) to write it with a <code>NOT A CLOSED SOLID</code> header stamp so the file itself carries the warning (Chapter 11).</td>
+</tr>
+<tr>
+<td>Save writes a <strong>draft</strong> even though every block has an anchor tier</td>
+<td>The design has more facet planes than the solver can verify (currently more than 400 total planes) -- the masts it would otherwise produce are untrustworthy placeholders, so the app saves a draft instead, the same as a design with no anchor tiers yet (Chapter 11).</td>
+<td>Reduce the design's total plane count (fewer indices per tier, or split the design) and save again once it solves within the limit.</td>
+</tr>
+<tr>
+<td>The cutting sheet row reads only <code>Cut to depth 2.81 mm.</code></td>
+<td>When that tier is cut, its facets reach no corner of the stone cut so far, so the sheet names no meet point. The sheet names only corners that already exist at that step (Chapter 11).</td>
+<td>Nothing is wrong with the design's shape. Cut the tier to the printed depth by measurement, or press <strong>Snap to Meets</strong> in the verdict's list (Chapter 5) to move such depths onto the nearest corner, then check the stone (the snap can cut small tiers away) and the optics.</td>
+</tr>
+<tr>
+<td>The verdict says &quot;About 22 % of the stone leaks light straight out of the bottom when the stone is tilted by 10° (windowing). Table up it is about 9 %.&quot;</td>
+<td>The windowing Check takes the larger of the table-up figure and the figure with the stone tilted by 10° on its four profile axes (the figures here are only an example). Here the tilted reading is the larger one, so the sentence names the tilt and gives the table-up figure too. The tilted figure comes from a calculation that runs a moment after a solve, so the sentence can appear or change a moment after the solve lands.</td>
+<td>A pavilion that is fine table up can still leak when the stone is tilted a little. Check the pavilion angles against the material's critical angle (Chapter 6); the Stone tab's RI chip and the RI chart show how low an index the design works in.</td>
+</tr>
+<tr>
+<td>The cutting sheet row reads <code>Cut to level girdle.</code> or <code>Meet P1 at centerpoint</code></td>
+<td>These are the short wordings of the sheet: the first for a crown or pavilion tier whose facets all end on the girdle line the earlier tiers set, the second for a tier whose facets meet at the axis of the stone (Chapter 11, &quot;Meet Points on the Sheet&quot;).</td>
+<td>Nothing to fix. A tier that cuts into the girdle keeps its &quot;Meet ...&quot; list, and the verdict says &quot;The girdle is not level&quot;.</td>
+</tr>
+<tr>
+<td>The verdict says &quot;The girdle is not level&quot;</td>
+<td>Facets cut into the girdle line and thin the girdle in places, so it is thinner there than elsewhere (Chapter 5).</td>
+<td>Move the named tiers' depth or angle until they stop at the girdle line, or keep the design if the setting will hide it.</td>
+</tr>
+</tbody>
+</table></div>
+
+  </section>
+  <section id="rendering-and-remote-worker-problems">
+    <h2><span class="sec-num">12.3</span> Rendering and Remote-Worker Problems</h2>
+<p>Ray-Traced is a deterministic approximation. Tint may shift with path length, frost
+uses outside-light quadrature, and paths beyond the bounce limit are discarded.
+Polarization, double refraction, haze, zoning and edge rounding are
+not shown.
+Increasing AA taps smooths boundaries; it does not restore those optical models.
+Ray-Traced needs no denoising. Metrics and tilt curves keep their existing model.</p>
+<p>Remote Ray-Traced work requires matching protocol-44 peers. Update the viewer,
+coordinator and joined workers together if the handshake refuses an old version.
+The GPU path uses Vulkan, DX12 or Metal; OpenGL is not used on the desktop (a machine with
+only OpenGL renders on the CPU; setting the environment variable <code>WGPU_BACKEND=gl</code> tries it
+anyway, at your own risk, since the OpenGL driver layer can crash on exit).
+An unavailable or declined local GPU falls back to the CPU; Remote Only retains its
+usual refusal behavior when no remote lane can finish the work.</p>
+<p><strong>The shader cache.</strong> Path-Traced and Ray-Traced render on the graphics card, which must
+compile its shaders before the first picture. The program does this in the background as soon
+as it starts: Ray-Traced first, then Path-Traced, beginning with the open stone's material and
+then every other kind of material. A card at the bottom right, <strong>Building the Shader Cache</strong>,
+shows a bar for each renderer, and the status strip shows the same activity. <strong>Hide</strong> puts the
+card away; the build goes on. A render that waits for its shaders says so in its progress line,
+for example &quot;Building shader cache: Path-Traced 3 of 9&quot;. The build runs after an install or an
+update; later starts load the finished cache and show no card. The card appears only while
+shaders are being built, never while they load from the cache; if a start finds part of the
+cache missing (a new graphics driver, say), the card comes up from the first missing shader.
+The status strip is separate and still shows the activity while a start takes a while. Some graphics drivers keep no
+cache between starts, and the card says so: there only the open stone's shaders are built, at
+every start, and another material's shaders when that material is first rendered. With
+<strong>Local Compute</strong> set to CPU nothing is built: the graphics card is not used at all.</p>
+<p><strong>Linux with an AMD graphics card (Mesa's RADV driver).</strong> On Mesa's open AMD Vulkan driver
+some stones render wrong on the graphics card: stones with color zones, a play-of-color
+structure or oriented inclusions come out too bright or with errors, while the same stone on
+the CPU is right. The cause is the driver's shader compiler, not the stone. The first time the
+program finds this driver it asks <strong>RADV Shader Workaround</strong>: <strong>Restart With Workaround</strong>
+turns off one optimization of the AMD shader compiler and restarts the program (you are asked
+about unsaved changes first), <strong>Not Now</strong> asks again at the next start, and <strong>Don't Use It</strong>
+never asks again. With the workaround on, GPU rendering is about 10 % slower, and the start
+after switching it on builds the shader cache again, once.
+Change the answer later in <strong>Edit &gt; Preferences &gt; Graphics Driver &gt; RADV Shader Workaround</strong>
+(the section exists on Linux only); the switch takes effect after a restart, and <strong>Restart
+Now</strong> restarts at once. It only concerns Mesa's AMD driver: NVIDIA, Intel and Windows or macOS
+drivers are never asked and never changed. A value of <code>ACO_DEBUG</code> that you set yourself in the
+environment is left alone. A headless worker has the same switch as a command-line option
+(<code>--radv-workaround on|off</code>, see the worker's <code>--help</code>).</p>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>&quot;Remote render failed: worker silent for &lt;N&gt;s&quot;</td>
+<td>The app sent work to the remote worker and got no response at all -- not even a routine status update -- for longer than the allowed wait: 8 seconds once a job is underway, or a more generous 30 seconds for a brand-new job's very first response (plus the time a large finished picture needs to cross a slow link, while one is in flight).</td>
+<td>With <strong>Local + Remote</strong> selected, the app finishes the job locally automatically and tells you it happened -- no action needed beyond checking the worker later. With <strong>Remote Only</strong> selected, switch to <strong>Local + Remote</strong> or <strong>Local Only</strong> and retry (Chapters 9-10).</td>
+</tr>
+<tr>
+<td>Worker keeps going silent</td>
+<td>The worker machine may be asleep, unreachable, or its render-serving program may have stopped.</td>
+<td>Check that the worker machine is on and awake, still reachable on your network (same network, VPN still connected, no firewall change), and that its serving process is still running (Chapter 10).</td>
+</tr>
+<tr>
+<td>Test Connection fails with a message starting &quot;TLS error: ...&quot;</td>
+<td>A problem with the mutual-TLS handshake itself -- often an expired or mismatched certificate bundle.</td>
+<td>Re-generate or re-request the certificate bundle (Chapter 10) and re-enter it; confirm the worker's own certificates have not been reissued or revoked since you last connected.</td>
+</tr>
+<tr>
+<td>Test Connection fails with &quot;not a valid worker hostname: ...&quot;</td>
+<td>The <strong>Address (host:port)</strong> field is not a usable hostname or IP.</td>
+<td>Re-check the address you entered against what the worker's operator gave you.</td>
+</tr>
+<tr>
+<td>Test Connection fails with a message starting &quot;connection error: ...&quot;</td>
+<td>An ordinary network problem -- the worker is unreachable at that address, or a firewall is blocking it.</td>
+<td>Confirm the address and port, that the worker machine is on and reachable, and that no firewall is blocking the connection.</td>
+</tr>
+<tr>
+<td>Test Connection succeeds but says &quot;library only (no render capacity)&quot;</td>
+<td>The remote has nothing to render with: it was built without render support, or it is a coordinator started without <code>--render</code> that no worker has joined yet.</td>
+<td>This is not a fault; use it for browsing/mirroring its library (Chapter 10). For remote rendering, ask its operator to join a worker to it or start it with <code>--render</code>.</td>
+</tr>
+<tr>
+<td>An HDR-lit scene renders locally with the note &quot;This remote doesn't support HDR environments; rendering locally&quot;</td>
+<td>The remote does not report HDR support -- typically its asset cache could not be opened.</td>
+<td>Ask the remote's operator to check the asset cache (worker README, &quot;HDR environment maps&quot;). Studio-lit scenes are unaffected (Chapter 10).</td>
+</tr>
+<tr>
+<td>&quot;This HDR environment can't be sent to the remote; rendering locally&quot;</td>
+<td>The loaded map has no source file the app could send, or the file is larger than 256 MiB.</td>
+<td>Load the map from a smaller <code>.hdr</code> file, or render that scene locally (Chapter 10).</td>
+</tr>
+<tr>
+<td>&quot;Security warning: &lt;address&gt; did not present the certificate authority this token was issued for...&quot; during enrollment</td>
+<td>The address you redeemed the token against is not the worker your token was actually issued for -- possibly a wrong address, or something intercepting the connection.</td>
+<td>Stop. Do not retry against a different address on your own judgement -- confirm the correct address with whoever gave you the token first (Chapter 10).</td>
+</tr>
+<tr>
+<td>&quot;This token was not accepted -- it may be mistyped, already used, or expired...&quot;</td>
+<td>Enrollment tokens are single-use and expire 180 seconds after being issued.</td>
+<td>Ask whoever manages the worker for a fresh token and redeem it promptly (Chapter 10).</td>
+</tr>
+<tr>
+<td>Live viewport or export silently uses the CPU even though your build has GPU support</td>
+<td>The current scene declined the GPU path for this frame or batch -- either this machine has no usable graphics adapter (or it stopped responding), or the scene uses an HDR environment map too large for the graphics card's buffer limits. (Concave tools, Chapter 16, are traced on the graphics card like any other facet.)</td>
+<td>This is a normal, per-frame fallback, not an error -- nothing fails to render. If you expect GPU rendering and never see it, confirm your build was compiled with GPU support and that <strong>Local Compute</strong> is not set to plain <strong>CPU</strong> (Chapter 2).</td>
+</tr>
+<tr>
+<td>High-resolution export fails outright partway through</td>
+<td>You have <strong>Compute: Remote Only</strong> selected and a remote chunk timed out or failed, with no local fallback available to pick up the remainder.</td>
+<td>Switch to <strong>Local + Remote</strong> and re-export, or fix the remote worker first (Chapter 9).</td>
+</tr>
+<tr>
+<td>&quot;Cannot export: &lt;reason&gt;&quot; when clicking Export Edited .asc from the editor</td>
+<td>The design is not currently in a solvable state.</td>
+<td>Solve the design successfully first (Chapter 5), then export.</td>
+</tr>
+<tr>
+<td>A render job is <strong>Failed</strong> with &quot;The HDR map ... changed since the job was added.&quot;</td>
+<td>The <code>.hdr</code> file the job's lighting uses was edited, replaced or moved after you added the job.</td>
+<td>Put the original file back and press <strong>Resume</strong>, or add the job again from the export dialog (Chapter 23).</td>
+</tr>
+<tr>
+<td>A render job is <strong>Failed</strong> with &quot;The folder ... belongs to another render job.&quot;</td>
+<td>The frame folder of a tilt video already holds frames, or a marker, from a different job or export.</td>
+<td>Choose another folder when you add the job, or delete the frames in that folder, then press <strong>Restart</strong> (Chapter 23).</td>
+</tr>
+<tr>
+<td>The exported script does nothing on Windows, or PowerShell says running scripts is disabled</td>
+<td>Windows blocks unsigned scripts by default.</td>
+<td>Run it as <code>powershell -ExecutionPolicy Bypass -File run-render-jobs.ps1</code> (Chapter 23).</td>
+</tr>
+</tbody>
+</table></div>
+
+  </section>
+  <section id="catalog-problems">
+    <h2><span class="sec-num">12.4</span> Catalog Problems</h2>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Cause</th>
+<th>Fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A design's notes contain what looks like leftover web-page text, or only one tier (crown or pavilion) is stored where you would expect two</td>
+<td>The design was imported from an external design-sharing source whose import left web-page text in the notes or dropped a tier.</td>
+<td>Re-sync your catalog against its original source to pick up a clean import. If you do not manage the catalog yourself, ask whoever does to re-run the sync.</td>
+</tr>
+<tr>
+<td>Catalog seems to have lost designs you had before</td>
+<td>You most likely started the program from a different folder than usual -- the catalog file is opened relative to the program's working directory, not a fixed location (Chapter 1).</td>
+<td>Start the program the same way you did before. Your designs are not deleted, just not the ones this session is looking at.</td>
+</tr>
+</tbody>
+</table></div>
+
+  </section>
+  <section id="log-file">
+    <h2><span class="sec-num">12.5</span> Log File</h2>
+<p>An app started with <code>--log</code> (for example <code>pleochroma-cut --log</code>) writes a
+plain-text log file, <code>pleochroma-cut.log</code>, next to the
+app's executable — falling back to the system temp folder if that
+location is not writable (Program Files, a read-only mount). By default
+it logs at <code>warn</code> for everything, with this app's own two crates turned
+up to <code>info</code>: the geometry/solver library (<code>pleochroma</code>) and the app
+itself (<code>pleochroma_cut</code>). The same messages also print to stderr when a
+console is attached — a debug build, or the app started from a terminal;
+a normal release-build launch has no console, so without <code>--log</code> those
+messages go nowhere.</p>
+<p>To see more detail while reproducing a problem, set the <code>RUST_LOG</code>
+environment variable before starting the app — for example
+<code>RUST_LOG=pleochroma=debug,pleochroma_cut=debug</code> for both of this app's
+own crates at debug level, or <code>RUST_LOG=trace</code> for the noisiest level
+everywhere. <code>RUST_LOG</code>, when set, replaces the default filter above
+entirely rather than adding to it.</p>
+<p>If you are filing a bug report, restart with <code>--log</code>, reproduce the problem and
+attach <code>pleochroma-cut.log</code> (from beside
+the executable, or the temp folder if that is where it landed) — it is
+the single most useful thing to include alongside a description of what
+you were doing. A crash additionally writes <code>pleochroma-cut-panic.log</code> in
+the same location, with the panic message, the thread it happened on, and
+a full backtrace; attach that too if it exists.</p>
+
+  </section>
+  <section id="known-limitations">
+    <h2><span class="sec-num">12.6</span> Known Limitations</h2>
+<ul>
+<li><strong>Exit collection changes what a render costs.</strong> The app renders with exit collection
+(Chapter 9). A render with a fixed number of samples takes somewhat longer per sample, but
+it is much cleaner. The path cache is off with it. Frames with an HDR map, Daylight + Sun,
+a stone with tools, a rough or ground surface, or Tray Reflection fall back to the classic
+estimator and are as noisy as before.</li>
+<li><strong>The live margin estimate under an angle field ignores custom materials.</strong>
+Export Edited .asc, Save, the cutting sheet, the Solid view's windowing-risk
+hatch and a tier row's margin mark all resolve a custom catalog material's own RI
+(Chapter 6), but the small estimate shown while you type an angle uses the
+built-in materials only. For a design whose Material names a custom catalog
+material with no RI override, it can differ a little from the row's margin mark until
+you commit the angle. Set an explicit RI override matching the custom
+material's own value if you notice this (Chapter 6).</li>
+<li><strong>Deep Solve never modifies the design.</strong> It is a read-only diagnostic
+that reports and suggests; nothing it finds is written back to the tier
+list unless you separately make the same change yourself (Chapter 8).</li>
+<li><strong>A catalog row's stone effects are not remembered.</strong> The Stone tab's effects
+(Inclusion Haze, Crystal Axis, Frosted Girdle, Edge Rounding) are saved
+with a design open in the editor. A library design shown view-only (while the
+open design has unsaved changes, or while an Optimize, Deep Solve or Angle Sweep
+runs) shows them without saving: they start from the defaults for every row and
+are lost when you open another (Chapter 2).</li>
+<li><strong>Material effects and the stone width come from the design only.</strong> The old
+app-wide values for them are applied once, to the first design you open after
+updating, and are ignored afterwards; a design file saved by an older version has no
+effects and opens with all of them off (Chapter 11).</li>
+<li><strong>The picture shows a generic placeholder for a brand-new, empty
+design.</strong> It reads &quot;Solve to preview&quot; / &quot;Select a design to preview&quot;
+rather than a message that names New Design.../Open as the next
+step -- only the start cards over the picture and the tier table itself
+carry that friendlier empty-state text (Chapter 3).</li>
+<li><strong>Titanite (Sphene) and Rutile are extreme cases.</strong> Both carry birefringence and
+dispersion far beyond the other built-in render materials. They are in the Stone
+tab's material lists like every other built-in (Appendix C).</li>
+<li><strong>The two render paths agree on the daylight spectrum and on Quartz.</strong> The
+&quot;D65 Daylight&quot; lighting presets use the tabulated measured daylight
+spectrum on the graphics card as well as on the CPU, and the one built-in
+material with a genuinely wavelength-dependent birefringence curve
+(Quartz, and by extension Amethyst and Citrine, which share its optics)
+traces that curve for the extraordinary ray on both paths. A picture
+routed to the graphics card therefore differs from the CPU one only by
+sampling noise (Appendix C).</li>
+<li><strong>The app talks to exactly one remote.</strong> Spreading work over several
+machines is the coordinator's job: let them join it and point the app at
+the coordinator (Chapter 10).</li>
+<li><strong>&quot;Final Picture&quot; transfer does not combine with your own samples.</strong> The
+remote renders the whole image; your own CPU/GPU sit that image out. If a
+remote ever answers that it cannot send finished pictures, the app falls
+back to full data once, with a note (Chapter 10).</li>
+<li><strong>Loading a remote design into the editor needs a real attached <code>.asc</code>
+file on the worker's side.</strong> Clicking a remote design (or &quot;Load Selected&quot;) fetches its
+original cutting-instructions file over the network and loads it exactly
+like a local one (Chapter 10). A design with no <code>.asc</code> ever attached on
+the worker has nothing genuine to fetch, so this fails with a clear
+error message; a <em>local</em> design in the same situation instead loads a
+reconstructed placeholder schedule (every mast at <code>0.0</code>, with its own
+warning) since the angle table alone is available for that reconstruction
+without a network round trip.</li>
+<li><strong>Render jobs run one at a time, and only start when you press Start Queue.</strong>
+A picture or video you start directly from a dialog can render beside a
+queued job, and both are then slower (Chapter 23).</li>
+<li><strong>A render job uses the remote worker set up in the Remote Coordinator dialog when it runs,</strong> not
+the one that was set up when you added it (Chapter 23).</li>
+<li><strong>A paused still picture starts again from the beginning.</strong> A paused tilt
+video keeps its frames, which can take many gigabytes at large sizes, until
+it finishes or you delete the folder (Chapter 23).</li>
+<li><strong>Hybrid and remote renders of the same job are only statistically the same.</strong>
+A fixed CPU-only or GPU-only split gives the same picture every time
+(Chapter 23).</li>
+<li><strong>The Rough Planner hands the editor a convex piece, without the inclusions.</strong>
+<strong>Open in Editor</strong> gives the design the planned stone's sawn piece as its
+preform. That piece is convex: for a scanned rough it follows the rough's
+outline, not its true surface, so a notch in the scan is not in the piece.
+Inclusions you modelled in the planner are not drawn or checked in the editor.
+A design file saved with a planned piece needs this build or a newer one, and an
+older build refuses it as an unsupported version. To hand
+such a design to someone with an older build, press <strong>Apply Preform</strong> first, which
+replaces the piece with a Block or Cylinder (Chapter 15).</li>
+</ul>
+
+  </section>
+  <section id="next-steps">
+    <h2><span class="sec-num">12.7</span> Next Steps</h2>
+<p>Appendix A collects the faceting and optics terms used throughout this
+manual; Appendix B lists every keyboard shortcut this app actually has;
+Appendix C tables every built-in render material's optical properties.</p>
+
+  </section>
+  <nav class="manual-pn" aria-label="Chapter navigation"><a class="card pn-prev" href="11-saving-and-file-formats.html"><p class="pn-kind">← Previous</p><h3>Chapter 11: Saving and File Formats</h3></a><a class="card pn-next" href="13-solid-inspection-view.html"><p class="pn-kind">Next →</p><h3>Chapter 13: The Solid Inspection View</h3></a></nav>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Pleochroma Gem Design Suite · &copy; 2026 suitable-name · <a href="https://github.com/suitable-name/pleochroma/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/suitable-name/pleochroma">Source on GitHub</a> · <a href="https://crates.io/crates/pleochroma">crates.io</a> · <a href="https://docs.rs/pleochroma">docs.rs</a> · <a href="https://www.youtube.com/@Pleochroma">YouTube</a> · <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a></p>
+    <p><a href="../">Overview</a> · <a href="../physics.html">Physics</a> · <a href="../web.html">Web app</a> · <a href="../mobile.html">Mobile app</a> · <a href="../materials.html">Materials</a> · <a href="../designs.html">Designs</a> · <a href="../comparison.html">Comparison</a> · <a href="../distributed.html">Distributed</a> · <a href="../gallery.html">Figures</a> · <a href="../project.html">Project</a> · <a href="../privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

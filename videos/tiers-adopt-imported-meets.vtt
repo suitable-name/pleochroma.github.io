@@ -1,0 +1,53 @@
+WEBVTT
+
+00:00:01.000 --> 00:00:07.400
+Create a design to work on: File, New Design, a template, Create.
+
+00:00:24.333 --> 00:00:25.933
+Open an imported design
+Adopt works on a design imported from a GemCad .asc file. Import pins every tier
+
+00:00:25.933 --> 00:00:27.533
+to its depth and keeps the file's own meet instruction aside.
+1. Open a .asc file with File > Open, or load an imported design from the
+
+00:00:27.533 --> 00:00:29.133
+library.
+2. Open the … menu (Actions for Tier N) at the end of a tier row, or right-click
+
+00:00:29.133 --> 00:00:30.733
+the row: it offers Adopt. In the Tier tab, a cyan line starting File says stands
+under Solved.
+
+00:00:30.733 --> 00:00:45.733
+Look for: Adopt in the … menu of a tier row.
+
+00:00:45.733 --> 00:00:48.400
+Adopt one tier
+Adopt switches a tier from a fixed number to the instruction its file stated.
+
+00:00:48.400 --> 00:00:51.067
+1. Open the … menu of one row of the tier table and click Adopt.
+Look for: that row's detail line changes from a pinned scale value to a meet,
+
+00:00:51.067 --> 00:01:01.767
+and its menu no longer offers Adopt.
+
+00:01:01.767 --> 00:01:05.767
+Adopt the rest at once
+Adopt All does every remaining tier in one go.
+
+00:01:05.767 --> 00:01:15.833
+1. Open the Tier List Menu above the tier list and click Adopt All.
+Look for: no row's … menu offers Adopt any more.
+
+00:01:15.833 --> 00:01:18.500
+Adopt and Pin
+Adopt and Pin are opposites: Adopt trades a pinned depth for a meet, Pin trades
+
+00:01:18.500 --> 00:01:21.167
+a meet for a pinned depth.
+1. Adopt Sel. in the multi-select bar adopts only the ticked tiers.
+
+00:01:21.167 --> 00:01:25.433
+2. Continue with Pin to Mast.

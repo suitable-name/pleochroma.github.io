@@ -1,0 +1,137 @@
+WEBVTT
+
+00:00:09.267 --> 00:00:10.600
+Silk is a set of needles
+The fine needles a sapphire grows are called silk. They lie in a fixed direction
+
+00:00:10.600 --> 00:00:11.933
+in the crystal, and that direction decides how the stone glints.
+1. In corundum (sapphire and ruby) the needles lie flat in the plane across the
+
+00:00:11.933 --> 00:00:13.267
+Crystal Axis, in three directions 60 degrees apart. That is why a star stone
+shows six rays.
+
+00:00:13.267 --> 00:00:14.600
+2. Inclusions, in the Clarity card of the Stone tab, draws a preset of such
+needles inside the stone. Density says how many, Sheen how widely they spread
+
+00:00:14.600 --> 00:00:15.933
+the light, and Silk Color what color the light has.
+3. Silk Turn turns the needles about the Crystal Axis, so the glints land where
+
+00:00:15.933 --> 00:00:27.233
+you want them.
+
+00:00:27.233 --> 00:00:29.900
+Choose Sapphire
+Inclusions offers the presets of the material, so start with the Sapphire.
+
+00:00:29.900 --> 00:00:32.567
+1. Open the Stone tab of the side panel (View > Stone Properties, or
+Ctrl+Alt+1).
+
+00:00:32.567 --> 00:00:39.933
+2. Set Material to Sapphire. It applies at once.
+Look for: The Stone tab shows Sapphire.
+
+00:00:39.933 --> 00:00:41.933
+Look at it in Path-Traced
+Silk glints where light travels through the stone, so the Path-Traced view is
+
+00:00:41.933 --> 00:00:43.933
+where to look.
+1. Click Path-Traced in the row of view pills above the picture (it reads Path
+
+00:00:43.933 --> 00:00:45.933
+in a narrow window), and give the picture a moment to settle.
+Look for: The picture shows the stone lit with traced light, and the pills show
+
+00:00:45.933 --> 00:00:56.533
+Path-Traced as chosen, with Solid chosen as well or on its own.
+
+00:00:56.533 --> 00:00:58.533
+Set the axis for this stone
+The needles are placed with respect to the Crystal Axis, so this stone needs one
+
+00:00:58.533 --> 00:01:00.533
+of its own.
+1. In the Stone tab, open the Crystal Axis card and click Set for This Stone.
+
+00:01:00.533 --> 00:01:02.533
+2. Click Through the Table under the presets, so the axis stands straight up and
+the needles lie flat in the plane of the table.
+
+00:01:02.533 --> 00:01:23.300
+Look for: Tilt and Azimuth sliders appear under the presets, and the axis reads
+0 degrees from the table normal.
+
+00:01:23.300 --> 00:01:25.300
+Choose a silk preset
+A preset is one click.
+
+00:01:25.300 --> 00:01:27.300
+1. In the Stone tab, open the Clarity card and find Inclusions.
+2. Click Star Silk. Fine Silk and Rutile Silk are the other two presets of a
+
+00:01:27.300 --> 00:01:29.300
+sapphire.
+Look for: The preset is lit, Density, Silk Turn, Sheen and Silk Color appear
+
+00:01:29.300 --> 00:01:46.833
+under it, and the picture shows glints inside the stone.
+
+00:01:46.833 --> 00:01:48.833
+Turn the silk
+Silk Turn turns the needles about the Crystal Axis.
+
+00:01:48.833 --> 00:01:50.833
+1. Click Set Silk Turn, then drag the Silk Turn slider a little. It runs from 0
+to 180 degrees.
+
+00:01:50.833 --> 00:01:52.833
+2. Switch Show Silk Directions on to draw the directions of the needles over the
+stone as lines. It is a view aid and is not saved.
+
+00:01:52.833 --> 00:02:25.933
+Look for: The glints move as you drag, and with Show Silk Directions on, amber
+lines turn with them.
+
+00:02:25.933 --> 00:02:27.533
+A Cat's-Eye needs a Second Axis
+Some silk lies along one direction in the crystal that is not the Crystal Axis.
+
+00:02:27.533 --> 00:02:29.133
+A chrysoberyl cat's-eye is the example.
+1. In the Stone tab, set Material to Chrysoberyl (Yellow).
+
+00:02:29.133 --> 00:02:30.733
+2. Under Inclusions, Cat's-Eye Silk is grayed out, with a note that it needs a
+Second Axis.
+
+00:02:30.733 --> 00:02:32.333
+3. Under Crystal Axis, click Set for This Stone. Under Second Axis, click Set.
+4. Now click Cat's-Eye Silk.
+
+00:02:32.333 --> 00:03:02.267
+Look for: Cat's-Eye Silk is lit and the picture shows a bright band across the
+stone, at right angles to the needles.
+
+00:03:02.267 --> 00:03:03.867
+Facets and cabochons
+The same needles look different in a faceted stone and in a cabochon.
+
+00:03:03.867 --> 00:03:05.467
+1. A cabochon has one smooth curved top, so the needles throw one star or one
+band across it.
+
+00:03:05.467 --> 00:03:07.067
+2. A faceted stone breaks the picture into flat facets. Each facet shows a
+bright sheen only when its angle lines up with the needles, so the sheen moves
+
+00:03:07.067 --> 00:03:08.667
+from facet to facet as you turn the stone.
+3. Click Undo to take back a choice, or None under Inclusions to go back to the
+
+00:03:08.667 --> 00:03:12.967
+plain stone.

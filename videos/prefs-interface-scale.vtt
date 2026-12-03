@@ -1,0 +1,36 @@
+WEBVTT
+
+00:00:10.367 --> 00:00:12.367
+How the scale works
+Interface Scale makes everything in the windows larger or smaller.
+
+00:00:12.367 --> 00:00:14.367
+1. The choices are Automatic, which follows your system's display scaling, and
+75, 90, 100, 110, 125, 150, 175 and 200 percent.
+
+00:00:14.367 --> 00:00:16.367
+2. The scale is applied when the program starts, so a change takes effect after
+a restart.
+
+00:00:16.367 --> 00:00:20.000
+3. Picking and dragging in the viewport use the same scale, so a scaled window
+still hits what it shows.
+
+00:00:20.000 --> 00:00:22.000
+Choose a scale
+The setting is in the Preferences dialog, which opens over the window.
+
+00:00:22.000 --> 00:00:24.000
+1. Choose Edit, then Preferences... (or press Ctrl+,).
+2. In Appearance, open Interface Scale and choose a value.
+
+00:00:24.000 --> 00:00:26.000
+3. Choose Automatic again if you do not want the new size at the next start,
+then click Done.
+
+00:00:26.000 --> 00:00:32.033
+Look for: A note under the drop-down says it takes effect after a restart.
+
+00:00:32.033 --> 00:00:37.233
+Done
+Close and reopen the program to see a new scale.

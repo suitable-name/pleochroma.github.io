@@ -1,0 +1,80 @@
+WEBVTT
+
+00:00:10.500 --> 00:00:13.167
+Typing eight numbers is slow
+On a 96-tooth gear with 8-fold symmetry a ring has a facet every 12 teeth: 0,
+
+00:00:13.167 --> 00:00:15.833
+12, 24 and so on up to 84. Two shorthands in the Indices field write that list
+for you.
+
+00:00:15.833 --> 00:00:35.100
+1. Look at the Indices row of the Tier tab, and hover over its label.
+2. The next steps use each shorthand once.
+
+00:00:35.100 --> 00:00:37.100
+Count with start:step:stop
+A range counts up from the start in steps and stops before the end, like a loop.
+
+00:00:37.100 --> 00:00:39.100
+1. Click + Add Tier.
+2. Click Girdle Facet Preset (90°, Scale = 1).
+
+00:00:39.100 --> 00:00:41.100
+3. Name: G1
+4. Indices: 0:12:96
+
+00:00:41.100 --> 00:01:10.833
+5. Click Add This Tier.
+Look for: the G1 row lists the indices 0, 12, 24, 36, 48, 60, 72, 84.
+
+00:01:10.833 --> 00:01:12.433
+Repeat with a fold count
+A position and a fold count, like 12 x8, spread that many facets evenly around
+
+00:01:12.433 --> 00:01:14.033
+the gear.
+1. Click + Add Tier.
+
+00:01:14.033 --> 00:01:15.633
+2. Angle (deg): 41
+3. Meets: Named Facet(s) (Facets segment), Facet Names: G1
+
+00:01:15.633 --> 00:01:17.233
+4. Name: P1
+5. Indices: 12 x8
+
+00:01:17.233 --> 00:01:46.767
+6. Click Add This Tier.
+Look for: P1 lists the same eight positions as G1.
+
+00:01:46.767 --> 00:01:48.367
+Start a ring anywhere
+The same shorthand starts a ring at any position, so a ring half way between the
+
+00:01:48.367 --> 00:01:49.967
+mains is just as short to type.
+1. Click + Add Tier.
+
+00:01:49.967 --> 00:01:51.567
+2. Angle (deg): 34.5
+3. Meets: Named Facet(s) (Facets segment), Facet Names: G1
+
+00:01:51.567 --> 00:01:53.167
+4. Name: C1
+5. Indices: 6 x8
+
+00:01:53.167 --> 00:02:23.133
+6. Click Add This Tier.
+Look for: C1 lists 6, 18, 30, 42, 54, 66, 78, 90.
+
+00:02:23.133 --> 00:02:25.800
+Mix them freely
+Shorthands and plain numbers can share one field, separated by commas or spaces.
+
+00:02:25.800 --> 00:02:28.467
+1. For example, 0:24:96 6 x4 lists 0, 24, 48, 72 and 6, 30, 54, 78.
+2. A position off the gear, or one listed twice, is refused with the reason
+
+00:02:28.467 --> 00:02:32.733
+under the field.

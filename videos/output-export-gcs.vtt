@@ -1,0 +1,51 @@
+WEBVTT
+
+00:00:11.400 --> 00:00:13.400
+Gem Cut Studio files
+The .gcs export writes the same cutting instructions as Export .asc, in the file
+
+00:00:13.400 --> 00:00:15.400
+format Gem Cut Studio reads.
+1. The app computes every facet's polygon from the facet planes and rescales the
+
+00:00:15.400 --> 00:00:17.400
+stone the way Gem Cut Studio does.
+2. It is marked experimental: it follows the published Gem Cut Studio 1.1 file
+
+00:00:17.400 --> 00:00:30.033
+description and reads back correctly here, but it has not yet been checked in
+Gem Cut Studio itself.
+
+00:00:30.033 --> 00:00:32.033
+Export it
+The export sits in the command bar's File menu and in the File menu at the top
+
+00:00:32.033 --> 00:00:34.033
+of the window.
+1. Click File in the command bar, then Export as Gem Cut Studio (.gcs)...
+
+00:00:34.033 --> 00:00:36.033
+2. In the Save dialog choose a folder and a name, then click Save.
+Look for: A toast names the file and reminds you to check it in Gem Cut Studio
+
+00:00:36.033 --> 00:00:43.800
+before cutting from it.
+
+00:00:43.800 --> 00:00:46.467
+Check it before cutting
+An experimental file deserves a look before it goes near a machine.
+
+00:00:46.467 --> 00:00:49.133
+1. Open the file in Gem Cut Studio and compare it with the faceting diagram.
+2. This app also opens .gcs and GemCAD .gem files with Open: they are converted
+
+00:00:49.133 --> 00:00:51.800
+to .asc cutting instructions.
+
+00:00:51.800 --> 00:00:59.467
+Next: check in Gem Cut Studio before cutting
+Next, open the .gcs file in Gem Cut Studio and compare it with the faceting
+
+00:00:59.467 --> 00:01:06.633
+diagram. Check it in Gem Cut Studio before cutting; that validation is outside
+this recording.

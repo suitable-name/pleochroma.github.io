@@ -1,0 +1,71 @@
+WEBVTT
+
+00:00:10.300 --> 00:00:11.633
+One step per page
+Cutting Mode is the cutting instructions made for the bench: one step on each
+
+00:00:11.633 --> 00:00:12.967
+page, large enough to read from your lap.
+1. Each page shows the tier, its angle in large figures, the indices to cut as
+
+00:00:12.967 --> 00:00:14.300
+chips and a large index wheel. A strip of named steps runs along the page
+(windowed when there are more than 20), and a Next preview shows the step after
+
+00:00:14.300 --> 00:00:15.633
+this one.
+2. Right arrow or Page Down goes to the next step, left arrow or Page Up to the
+
+00:00:15.633 --> 00:00:16.967
+one before. Looking never marks anything.
+3. Space or D marks the step done and goes on: the button reads like P3 Done ·
+
+00:00:16.967 --> 00:00:28.900
+Next. Esc closes cutting mode.
+
+00:00:28.900 --> 00:00:30.500
+Open it and mark a step
+Cutting Mode covers the whole window, so this step carries everything you need
+
+00:00:30.500 --> 00:00:32.100
+to do in it.
+1. Click Cut Mode in the command bar (or choose Edit, Cutting Mode..., or press
+
+00:00:32.100 --> 00:00:33.700
+Ctrl+K and type cutting).
+2. Read the first page.
+
+00:00:33.700 --> 00:00:35.300
+3. Press Space or D, or click the button that reads like P1 Done · Next, to mark
+the step done. The page goes on to the next step.
+
+00:00:35.300 --> 00:00:42.967
+4. Press Esc to close cutting mode and come back to this panel.
+Look for: The progress line at the bottom of the page reads 1 of 4 steps done.
+
+00:00:42.967 --> 00:00:44.100
+Index ticks and changed steps
+Two kinds of mark follow each other, and both are kept for the design.
+
+00:00:44.100 --> 00:00:45.267
+1. Click an index chip to tick that one index; click it again to take the tick
+back. Ticks help when a step has many indices that you cut over several
+
+00:00:45.267 --> 00:00:46.400
+sittings.
+2. Ticking the last index of a step marks the step done. Taking the done mark
+
+00:00:46.400 --> 00:00:47.533
+back from a step clears its ticks.
+3. If you change a step's angle, indices, depth or cheater offset after marking
+
+00:00:47.533 --> 00:00:48.667
+it, the page shows Changed since you marked it and the step no longer counts as
+done. Names, notes and Meets wording do not change the cut, so they do not
+
+00:00:48.667 --> 00:00:49.833
+count.
+4. Reset Progress, at the bottom of the screen, removes every mark of this
+
+00:00:49.833 --> 00:01:06.567
+design after asking.

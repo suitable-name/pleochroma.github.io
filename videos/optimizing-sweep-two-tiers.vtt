@@ -1,0 +1,92 @@
+WEBVTT
+
+00:00:09.100 --> 00:00:10.700
+Why two tiers
+The pavilion angle that is best for one crown angle is not best for another, so
+
+00:00:10.700 --> 00:00:12.300
+two tiers are worth trying together.
+1. Two Tiers sweeps the angles of two tiers over a grid. Every angle pair is
+
+00:00:12.300 --> 00:00:13.900
+solved and scored on a private copy of the design, so your design does not
+change while it runs.
+
+00:00:13.900 --> 00:00:15.500
+2. The result is a heat map: one block for every pair, bright where the figure
+is good. A ring marks your design's own pair and a star marks the best pair of
+
+00:00:15.500 --> 00:00:19.033
+the figure.
+3. Only Use These Angles changes the design, as one step that Undo takes back.
+
+00:00:19.033 --> 00:00:19.833
+Run a two-tier sweep and use a pair
+Sweep the crown and the pavilion mains together, then make a good pair the real
+
+00:00:19.833 --> 00:00:20.633
+one.
+1. Choose Edit > Angle Sweep... (or press Ctrl+K and type sweep).
+
+00:00:20.633 --> 00:00:21.433
+2. Click Two Tiers at the top of the dialog. The form starts with Crown Main as
+the Across Tier and Pavilion Main as the Down Tier, each two degrees either side
+
+00:00:21.433 --> 00:00:22.233
+of its angle in half-degree steps. The line under the form says how many pairs
+it tries and about how long.
+
+00:00:22.233 --> 00:00:23.033
+3. Click Run. A bar shows how many pairs are done. Cancel keeps the pairs
+already finished.
+
+00:00:23.033 --> 00:00:23.833
+4. Read the heat map. Move the pointer over it to read off a pair: the readout
+under the map names both angles and gives the figures. The Figure list chooses
+
+00:00:23.833 --> 00:00:24.633
+what the map shows.
+5. Click a block that is not the ringed one, for example the one with the star,
+
+00:00:24.633 --> 00:00:25.433
+then click Use These Angles.
+6. This lesson goes on when the two tiers have their new angles. Then press
+
+00:00:25.433 --> 00:00:26.233
+Close (or Esc) to leave the dialog.
+Look for: a toast names both tiers and their new angles, and the tier table
+
+00:00:26.233 --> 00:00:44.967
+shows them.
+
+00:00:44.967 --> 00:00:48.967
+Undo it
+Using a pair is one undo step, however many tiers it moves.
+
+00:00:48.967 --> 00:00:57.567
+1. Press Ctrl+Z, or click Undo on the command bar.
+Look for: Crown Main and Pavilion Main are back at their first angles.
+
+00:00:57.567 --> 00:00:58.900
+The map, the plateau and the CSV
+The same run gives you more than the best block.
+
+00:00:58.900 --> 00:01:00.233
+1. The Figure list chooses what the map shows: brilliance, windowing, extinction
+and the other figures. Bright blocks are the best values of the figure.
+
+00:01:00.233 --> 00:01:01.567
+2. Outline the Best Cells draws a line round every pair that is as good as the
+best, within the noise of the figure: the plateau you can choose from. A pair in
+
+00:01:01.567 --> 00:01:02.900
+the middle of the plateau is the safest to cut.
+3. Refine Around This sweeps a finer grid around the block you picked, with
+
+00:01:02.900 --> 00:01:04.233
+about the same number of pairs, and runs it at once.
+4. Also Average the Tilt Performance (Slower) adds the tilt figures to every
+
+00:01:04.233 --> 00:01:07.133
+pair. A long sweep with it asks before it runs. Copy CSV and Save CSV... take
+every pair and its figures to a spreadsheet.

@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 10: Remote Worker Setup — Pleochroma user manual</title>
+<meta name="description" content="Certificates, the remote coordinator, transfer modes and troubleshooting.">
+<!-- seo:start -->
+<link rel="canonical" href="https://pleochroma.com/manual/10-remote-worker-setup.html">
+<meta name="theme-color" content="#16171a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pleochroma">
+<meta property="og:title" content="Chapter 10: Remote Worker Setup — Pleochroma user manual">
+<meta property="og:description" content="Certificates, the remote coordinator, transfer modes and troubleshooting.">
+<meta property="og:url" content="https://pleochroma.com/manual/10-remote-worker-setup.html">
+<meta property="og:image" content="https://pleochroma.com/assets/images/fig_distributed_live.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="manual">
+<header class="masthead">
+  <div class="container">
+    <a href="../" class="brand"><img src="../assets/images/icon.png" width="256" height="256" alt="">Pleochroma</a>
+    <nav>
+      <a href="../">Overview</a>
+      <a href="../physics.html">Physics</a>
+      <a href="../editor.html">Studio &amp; CAD</a>
+      <a href="../web.html">Web app</a>
+      <a href="../mobile.html">Mobile app</a>
+      <a href="../materials.html">Materials</a>
+      <a href="../designs.html">Designs</a>
+      <a href="../comparison.html">Comparison</a>
+      <a href="../distributed.html">Distributed</a>
+      <a href="../gallery.html">Figures</a>
+      <a href="../project.html">Project</a>
+    </nav>
+    <a href="https://github.com/suitable-name/pleochroma" class="gh-link">GitHub</a>
+  </div>
+</header>
+
+<main class="container manual-main">
+  <div class="page-head">
+    <p class="crumbs"><a href="index.html">User manual</a> › Render and look</p>
+    <span class="tag">Chapter 10</span>
+    <h1>Remote Worker Setup</h1>
+    <p class="subtitle">Certificates, the remote coordinator, transfer modes and troubleshooting.</p>
+    <details class="manual-chapters"><summary>All chapters</summary><div class="ch-parts"><div class="ch-part"><p class="ch-part-name">Start here</p><ul><li><a href="01-getting-started.html"><span class="ch-num">1</span>Getting Started</a></li><li><a href="02-catalogue-and-viewing.html"><span class="ch-num">2</span>Browsing the Catalog and Viewing a Design</a></li><li><a href="22-tutorials.html"><span class="ch-num">22</span>Tutorials and the Welcome Tour</a></li><li><a href="17-preferences-and-accessibility.html"><span class="ch-num">17</span>Preferences and Accessibility</a></li><li><a href="19-command-palette-and-keyboard.html"><span class="ch-num">19</span>The Command Palette and the Keyboard</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Design</p><ul><li><a href="03-loading-and-tier-list.html"><span class="ch-num">3</span>Loading a Design and the Tier List</a></li><li><a href="04-editing-tiers.html"><span class="ch-num">4</span>Editing Tiers</a></li><li><a href="07-new-design-worked-example.html"><span class="ch-num">7</span>A New Design from Scratch: A Worked Example</a></li><li><a href="16-concave-tiers.html"><span class="ch-num">16</span>Concave Tiers</a></li><li><a href="13-solid-inspection-view.html"><span class="ch-num">13</span>The Solid Inspection View</a></li><li><a href="18-history-and-variants.html"><span class="ch-num">18</span>History and Variants</a></li><li><a href="20-cutting-mode.html"><span class="ch-num">20</span>Cutting Mode</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Solve and improve</p><ul><li><a href="05-solving.html"><span class="ch-num">5</span>Solving</a></li><li><a href="08-deep-solve-optimize-adopt.html"><span class="ch-num">8</span>Deep Solve, Optimize, Adopt and Apply</a></li><li><a href="31-design-paths.html"><span class="ch-num">31</span>Design Paths</a></li><li><a href="06-materials-and-refractive-index.html"><span class="ch-num">6</span>Adapting a Design for Another Material</a></li><li><a href="14-retarget-snapshot-compare-tilt-curves.html"><span class="ch-num">14</span>Retarget, Baseline, Compare and Tilt Curves</a></li><li><a href="21-angle-sweeps.html"><span class="ch-num">21</span>Angle Sweeps</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Render and look</p><ul><li><a href="09-rendering-and-export.html"><span class="ch-num">9</span>Rendering and Export</a></li><li><a href="23-render-jobs.html"><span class="ch-num">23</span>Render Jobs</a></li><li><a href="10-remote-worker-setup.html" aria-current="page"><span class="ch-num">10</span>Remote Worker Setup</a></li><li><a href="30-the-coordinator-window.html"><span class="ch-num">30</span>The Coordinator Window</a></li><li><a href="25-crystal-axis.html"><span class="ch-num">25</span>Crystal Axis</a></li><li><a href="26-surface-finish.html"><span class="ch-num">26</span>Surface Finish</a></li><li><a href="27-inclusions-and-silk.html"><span class="ch-num">27</span>Inclusions and Silk</a></li><li><a href="28-play-of-color-and-schiller.html"><span class="ch-num">28</span>Play-of-Color and Schiller</a></li><li><a href="29-custom-materials-and-color-patterns.html"><span class="ch-num">29</span>Custom Materials and Color Patterns</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Plan the rough</p><ul><li><a href="15-planning-a-rough.html"><span class="ch-num">15</span>Planning a Rough</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Files and help</p><ul><li><a href="11-saving-and-file-formats.html"><span class="ch-num">11</span>Saving and File Formats</a></li><li><a href="12-troubleshooting-and-limitations.html"><span class="ch-num">12</span>Troubleshooting and Limitations</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Appendices</p><ul><li><a href="appendix-a-glossary.html"><span class="ch-num">A</span>Appendix A: Glossary</a></li><li><a href="appendix-b-keyboard-shortcuts.html"><span class="ch-num">B</span>Appendix B: Keyboard Shortcuts</a></li><li><a href="appendix-c-render-materials.html"><span class="ch-num">C</span>Appendix C: Built-in Render Materials</a></li></ul></div></div></details>
+  </div>
+  <section id="what-you-will-do">
+    <h2><span class="sec-num">10.1</span> What You Will Do</h2>
+<p>This chapter covers connecting the app to its one remote: a <strong>coordinator</strong>
+(<code>pleochroma-worker serve</code>, a server that other machines — &quot;workers&quot; — join,
+and that renders on its own hardware too when started with <code>--render</code>). You
+will get certificates, set up the remote, test the connection, choose how
+results travel home (full data or final picture), choose how many pictures a
+catalog batch keeps in flight on it, browse its design library, and
+troubleshoot a connection that has gone quiet.</p>
+<p>The coordinator's operator sets it up with the worker software's own README
+(<code>apps/pleochroma-worker/README.md</code>: &quot;Setting up a coordinator with joined
+workers&quot;). The coordinator also has a window of its own, with a wizard,
+pairing by QR code or link and remote administration; Chapter 30 covers it. The app connects to the coordinator's <strong>viewer</strong> port — 7878 unless
+the operator chose another — never to the workers themselves.</p>
+<p>The app talks to exactly <strong>one</strong> remote. If you have several render
+machines, let them join a coordinator and point the app at the
+coordinator; it spreads the work over them. (Settings saved by an older
+version that listed several workers keep the <strong>first</strong> one — the one the
+app was already rendering with — and drop the rest; the log names what was
+dropped.)</p>
+
+  </section>
+  <section id="update-the-app-and-every-worker-together">
+    <h2><span class="sec-num">10.2</span> Update the App and Every Worker Together</h2>
+<p>The app and its workers must run the same version. The current version of the wire protocol
+is 46, which carries the coordinator roles for remote administration, Stone Shadow, Tray Reflection, the HDR map's turn, the stone estimator, the stone's place in the picture, its Stone Pose (Chapter 2) and the request that lets a render server rate the finalists of Design Paths (Chapter 31). Each worker builds its own map: a Preview map for the live
+viewport, a Final map for everything else (exports, jobs, final images, batches and adaptive
+passes); map bytes are never sent over the wire. The Tray Reflection travels as one number
+(the surface's head-on reflectance), and each worker builds the mirror from the stone itself. A worker can render whole beam tiles of a
+beam-traced stone (Chapter 9), and the finished tiles come back to the app; this
+needs protocol 38 or later. A worker on an older version, such as one
+still running protocol 44, is <strong>refused</strong> when the app connects, for every remote render
+whether beam tracing is on or not. After you update the app, update every worker (and every
+coordinator that workers join) to the same release and restart them, then use <strong>Test
+Connection</strong> to check each one.</p>
+<p>Every worker must be on protocol 46. The app sends the estimator with the scene
+(Chapter 9, &quot;Exit Collection&quot;), and a worker renders with the estimator the app sends, never
+with one of its own, so a picture shared between this computer and the workers is drawn with
+one estimator.</p>
+<p>Beam tracing is retired and is an optional build feature (<code>beam</code>). A worker or coordinator
+built without it answers every beam-tile request with &quot;unsupported request&quot; (code 5) and
+keeps the connection; a standard coordinator does not forward beam tiles. A beam build of
+the app then draws those tiles on this computer or on another worker, as it does for a lost
+worker (Chapter 9), and with Remote Only the export fails.
+A beam build and a standard build of one version still pair at the handshake (protocol 46).</p>
+<p>Adaptive sampling is an optional build feature too (<code>adaptive-sampling</code>, which a <code>beam</code> build
+includes). A worker or coordinator built without it answers every adaptive live-pass request
+with &quot;unsupported request&quot; (code 5) and keeps the connection; a standard coordinator does not
+forward live passes. A viewer then traces those tiles on this computer when Compute is Local +
+Remote, and with Remote Only the export reports the failure. The request stays in the wire
+protocol of every build, so an adaptive build and a standard build of one version still pair.</p>
+
+  </section>
+  <section id="why-use-a-remote-worker">
+    <h2><span class="sec-num">10.3</span> Why Use a Remote Worker</h2>
+<p>Both Path-Traced and Ray-Traced images can be sent to protocol-46 peers. Ray-Traced
+work carries its engine, AA count and Fire option with the resolved scene; tap ranges
+travel as sample ranges and are never merged with Path-Traced samples. Display-only
+Ray-Traced pictures are tone-mapped without the spectral denoiser. Older peers are
+refused during the handshake; update the viewer, coordinator and joined workers together.
+A peer that renders the backdrop by an older rule (a lit tray seen through the
+stone's windows, Chapter 2) would produce samples that cannot be merged with new ones,
+so it is refused the same way.</p>
+<p>Rendering — especially a high-resolution export, or a live view with many
+samples per pixel — is faster on a more powerful machine. A remote worker
+lets you point this app at another computer (or a render server) on your
+network and have it do some or all of the rendering work, while you keep
+working here.</p>
+<figure class="fig">
+  <a href="../assets/images/fig_distributed_live.jpg"><img src="../assets/images/fig_distributed_live.jpg" width="1800" height="1002" loading="lazy" alt="An export running with the Final Picture Only transfer, next to the load graphs of the remote machine that renders it."></a>
+  <figcaption>Fig. 10.1 — An export running with the Final Picture Only transfer, next to the load graphs of the remote machine that renders it.</figcaption>
+</figure>
+
+  </section>
+  <section id="certificates">
+    <h2><span class="sec-num">10.4</span> Certificates</h2>
+<p>A remote worker requires a certificate bundle: a folder containing exactly
+three files — <code>ca.pem</code>, <code>client.pem</code>, <code>client.key</code>. This is exactly what
+the worker software's own certificate-issuing command produces; you cannot
+substitute other certificate files. There are two ways to get this folder
+into the app.</p>
+<h3 id="option-a-enter-the-folder-manually">Option A: Enter the Folder Manually<a class="anchor" href="#option-a-enter-the-folder-manually" aria-label="Link to this section">#</a></h3>
+<p>If you already have a bundle folder (someone gave it to you, or you
+generated it yourself on the worker side), type or paste its path into the
+<strong>Certificate bundle folder</strong> field, or click <strong>Browse...</strong> to pick it
+with a folder dialog.</p>
+<h3 id="option-b-redeem-an-enrollment-token">Option B: Redeem an Enrollment Token<a class="anchor" href="#option-b-redeem-an-enrollment-token" aria-label="Link to this section">#</a></h3>
+<p>If instead you have an <strong>enrollment address</strong> and a short-lived <strong>token</strong>
+(starting <code>GW1-...</code>) from whoever manages the worker:</p>
+<ol>
+<li>Choose <strong>File &gt; Remote Rendering...</strong> to open the <strong>Remote Coordinator</strong>
+panel, then <strong>Set Up Remote Coordinator</strong> (or the edit icon of the one
+already configured).</li>
+<li>Paste the enrollment address into <strong>Enrollment address (host:port, from
+&quot;cert issue-token&quot;)</strong>.</li>
+<li>Paste the token into <strong>Token (GW1-...)</strong>.</li>
+<li>Click <strong>Redeem</strong>.</li>
+</ol>
+<p>On success you'll see &quot;Token redeemed -- certificate folder filled in,&quot;
+and the Certificate bundle folder field fills in automatically — you never
+need to find or type that folder yourself. Tokens are single-use and
+expire 180 seconds after being issued, so redeem one promptly; if you see
+&quot;This token was not accepted -- it may be mistyped, already used, or
+expired... Ask for a fresh one and try again,&quot; that's what happened.</p>
+<p><strong>If you ever see a security warning during enrollment</strong> — text along the
+lines of &quot;did not present the certificate authority this token was issued
+for... this is not an ordinary connection problem&quot; — stop and do not
+retry against a different address on your own judgement. This specific
+message means the worker you reached is not the one your token was issued
+for, which could mean a wrong address, or something intercepting the
+connection. Confirm the correct address with whoever gave you the token
+before trying again.</p>
+
+  </section>
+  <section id="setting-up-the-remote-coordinator">
+    <h2><span class="sec-num">10.5</span> Setting Up the Remote Coordinator</h2>
+<figure class="fig fig-portrait" style="--fig-max: 592px">
+  <a href="../assets/images/fig_remote_coordinator.png"><img src="../assets/images/fig_remote_coordinator.png" width="840" height="1036" loading="lazy" alt="The Remote Coordinator dialog with an endpoint entered."></a>
+  <figcaption>Fig. 10.2 — The Remote Coordinator dialog with an endpoint entered.</figcaption>
+</figure>
+<p><strong>The quick way: a pairing link.</strong> If the coordinator has a window, this needs no
+address and no certificate folder. On the coordinator choose <strong>Connect a computer</strong>
+(Chapter 30, &quot;Pairing Another Computer&quot;) and copy the link it shows. In the app open
+<strong>File &gt; Remote Rendering...</strong>, which opens the <strong>Remote Coordinator</strong> dialog. Under
+<strong>Connect with a Pairing Link</strong> paste the link into <strong>Paste pairing link</strong> and press
+Enter or <strong>Review</strong>. Nothing connects yet: the dialog shows &quot;Pair with <em>name</em>?&quot; with the
+coordinator's address, and, if a coordinator is already set up here, an amber line &quot;This
+replaces <em>the old one</em>&quot;. <strong>Pair</strong> (or <strong>Replace and Pair</strong>) connects; <strong>Cancel</strong> forgets
+the link. The link works once and for three minutes, it is used once and is not kept, and
+the certificates arrive with the pairing. A coordinator paired this way reads &quot;Paired with
+a pairing link. It is found again if its address changes.&quot;; after a search for a moved
+coordinator the dialog says, for example, &quot;Studio PC moved to 192.168.1.40.&quot;. Both
+computers must be on the same network.</p>
+<p><strong>By hand.</strong> Without a link, fill in the form in the <strong>Remote Coordinator</strong> panel:</p>
+<ul>
+<li><strong>Name</strong> — a label for your own reference (e.g. &quot;Office coordinator&quot;).</li>
+<li><strong>Address (host:port)</strong> — the coordinator's viewer port, e.g.
+<code>render-server:7878</code>.</li>
+<li><strong>Certificate bundle folder</strong> (see above).</li>
+<li><strong>Live Transfer</strong> — one choice for how the remote's share comes back while you look
+at the stone: <strong>Progressive (Full Data)</strong> streams improving previews,
+<strong>Full Data, When Finished</strong> waits for the finished samples, and <strong>Final Picture
+(Denoised)</strong> sends only finished, denoised frames. The Render &amp; Output tab shows it
+read-only in its Compute section, with an <strong>Open Remote Settings...</strong> link to this form.</li>
+<li><strong>Cadence (ms)</strong> — how often the remote sends an updated preview during
+a live render (default 500ms; the remote may enforce a slower floor than
+you ask for).</li>
+<li><strong>Preview Scale</strong> — Full, Half, Quarter (the default), or a custom
+percentage, for how large a preview image the remote streams back while
+you're actively moving the camera.</li>
+<li><strong>Export Transfer (Default)</strong> — Full Data or Final Picture Only; the
+starting choice of the export dialog's and the tilt video's <strong>Transfer</strong>
+row (see below).</li>
+</ul>
+<p>Click <strong>Save</strong>. The panel then shows the configured remote with <strong>Test
+Connection</strong>, <strong>Mirror Library to Local</strong>, an edit icon and a remove
+(<strong>×</strong>) button. Removing it makes every render local again.</p>
+
+  </section>
+  <section id="transfer-full-data-or-final-picture">
+    <h2><span class="sec-num">10.6</span> Transfer: Full Data or Final Picture</h2>
+<p>How the remote's result travels back to you is a separate choice from
+<em>where</em> the rendering happens:</p>
+<ul>
+<li><strong>Full Data</strong> (the default) — the remote sends raw radiance, and your own
+CPU/GPU keep contributing samples to the same image (Local + Remote).
+This works with every remote.</li>
+<li><strong>Final Picture Only</strong> — the remote renders the whole image, tone-maps
+and (live view) denoises it itself — with the same denoiser and tone curve
+this app uses — and sends finished pictures: far less data over a slow home
+link. For a still export or tilt video (not the live view), your own CPU/GPU
+can still pitch in: <strong>Final-Picture Exports: This Machine Renders a Share
+Too</strong>, in the Render &amp; Output tab's Compute section next to Live Compute (on by default, grayed
+out without a remote configured), has your computer trace a reserved tail
+of the sample budget alongside the remote — but only when that export's
+Compute choice is Local + Remote — and upload its share for the coordinator
+to fold in before tone-mapping. If your share doesn't arrive in time, the
+coordinator quietly renders that tail itself instead, so a slow or
+interrupted local machine never stalls or breaks the export. Every current
+coordinator offers Final Picture Only, whether it renders itself or through
+joined workers. If a remote answers that it cannot, the app falls back to
+full data once, with a note, and does not ask that remote again until you
+reconnect or re-save it.</li>
+</ul>
+<p>Either way the data is compressed losslessly on the wire when both sides
+support it (they negotiate this themselves; there is nothing to set).</p>
+<p>Where the choice lives:</p>
+<ul>
+<li><strong>Export dialog</strong> and <strong>tilt video</strong> — a <strong>Transfer</strong> row (shown when a
+remote is available and the Compute choice includes it). Each exported
+PNG (or video frame) is written by this app, with the same color
+profile an all-local export would carry. If the final picture fails
+under Local + Remote, the image is rendered with full data instead; under
+Remote only it fails.</li>
+<li><strong>Live view</strong> — the remote's <strong>Live transfer</strong> (above), shown in the Render &amp; Output
+tab next to Live Compute. With <strong>Final picture</strong> the settled image is the remote's alone:
+your own GPU/CPU pause after the handoff (as with Remote only), because
+finished 8-bit frames cannot be combined with your own samples.</li>
+</ul>
+
+  </section>
+  <section id="testing-the-connection">
+    <h2><span class="sec-num">10.7</span> Testing the Connection</h2>
+<p>Click <strong>Test Connection</strong>. While it runs, the button shows &quot;Testing...&quot;.
+On success you'll see something like &quot;Compatible -- coordinator (3
+workers) (protocol v46)&quot; (or &quot;CPU, 16 threads&quot; / a GPU description for a
+coordinator that renders on its own with <code>--render</code> and has no workers
+joined yet, or &quot;library only (no render capacity)&quot; if the remote only
+serves the design library — a coordinator with no joined workers and no
+<code>--render</code> lane). The &quot;Last frame rendered by&quot; line names
+the coordinator the same way, and keeps up when workers join or leave it.
+On failure, the message explains why — a TLS/certificate problem, a
+connection failure, an invalid address, or that the remote cannot render
+at all.</p>
+<p><strong>A worker at capacity.</strong> Every <code>pleochroma-worker serve</code> process caps how many
+connections it will handle at once (<code>--max-connections</code>, default 64 — an
+operator setting, not something this app exposes). A connection past that
+cap is not left to hang: the worker still accepts it and immediately sends
+back a clear refusal, which shows up here as a failure message naming that
+the worker is already at capacity. This is unrelated to a worker &quot;going
+silent&quot; (see below) — a capacity refusal is immediate and definitive, not a
+timeout. If you see it, either wait for one of the worker's existing
+connections to finish, or ask whoever manages the worker to raise
+<code>--max-connections</code>.</p>
+<p>A coordinator also caps the memory its in-progress jobs may use
+(<code>--max-job-memory-mib</code>). A render refused for that reason reports
+&quot;coordinator busy&quot; and is handled like any other failed remote request:
+with Local + Remote it finishes on your own computer.</p>
+
+  </section>
+  <section id="browsing-the-remotes-library-and-mirroring-it-locally">
+    <h2><span class="sec-num">10.8</span> Browsing the Remote's Library, and Mirroring It Locally</h2>
+<p>The panel's <strong>Library</strong> row switches between <strong>Local</strong> and <strong>Remote</strong>:</p>
+<ul>
+<li><strong>Remote</strong> switches the catalog panel (Chapter 2) to show the remote's
+design library instead of your own local one. A badge next to the status
+line always shows which library you're currently browsing.</li>
+<li><strong>Mirror Library to Local</strong> pulls the remote's entire design library
+down into your own local database, with its own progress bar and a
+<strong>Cancel Mirror</strong> button while it runs.</li>
+</ul>
+<p>While browsing a remote library, clicking a design (or <strong>Load Selected</strong>,
+Chapter 3) fetches
+that design's original <code>.asc</code> cutting-instructions file straight from the
+worker and opens it in the editor, the same as a local design — you do not
+need to mirror it locally first just to open it for editing. This
+only works for a design that actually has a <code>.asc</code> file attached on the
+worker's side; one that doesn't (nothing was ever uploaded for it) shows
+an error explaining there is nothing to load rather than silently loading
+a placeholder. Mirroring to local first is still worthwhile if you want an
+offline copy or plan to edit the same design repeatedly without a network
+round trip each time.</p>
+
+  </section>
+  <section id="catalog-batches-on-the-remote">
+    <h2><span class="sec-num">10.9</span> Catalog Batches on the Remote</h2>
+<p>The catalog's batch tools — <strong>Generate Previews</strong> (one design, a filtered
+set or the whole library), <strong>Compute Tilt Curves</strong> (Chapters 2 and 14) and
+<strong>Compute RI Ranges</strong> (the Library menu) — send their work to the remote too,
+whenever Live Compute is <strong>Remote Only</strong> or <strong>Local + Remote</strong>. A preview is
+one small picture per view, and a tilt sweep or an RI range is one request per
+design. A remote renders one of them in a fraction of
+the time the request needs to travel there and back. So the app does not send
+one and wait for the answer before the next: it keeps <strong>several pictures in
+flight on the remote at once</strong>, each rendered whole by one of the
+coordinator's machines, and writes each as it arrives.</p>
+<p>How many is the <strong>Remote Lanes for Batches</strong> setting in the Remote
+Coordinator panel (1 to 32, default 4). It is saved the moment you change it
+and read when a batch starts, so a batch already running keeps the count it
+began with. A coordinator with several joined workers wants more lanes than
+one with a single machine; beyond roughly one lane per worker slot a higher
+number only queues pictures on the coordinator. If the remote fails pictures
+repeatedly, each lane backs off on its own (and with <strong>Local + Remote</strong> your
+own computer renders the pictures the remote could not, exactly as before).
+A request the coordinator merely cannot place, because every joined worker is busy
+just now, goes to your own computer without counting as a failure. With
+<strong>Local Only</strong>, no lane is used.</p>
+<p><strong>Batched previews.</strong> Against a single worker (not a coordinator), Generate
+Previews does not send one picture per request. Each lane keeps one connection
+open for the whole run and sends the pictures in <strong>requests of several at once</strong>
+(both views of a design together), and sends the next request while the current
+one is still rendering, so the worker's graphics card always has work queued
+instead of idling between pictures. The worker returns each finished picture
+(the same picture your own computer would have made), and the app saves it as it
+arrives. <strong>Pictures per Preview Request</strong> in the same panel sets the request size
+(1 to 32, default 10). Because the batching already keeps a graphics card busy,
+a worker with a graphics card uses <strong>2 lanes</strong> unless you have set the lane count
+yourself; a CPU worker or a coordinator keeps the default of 4. A coordinator
+does not take batches: against one, previews are sent one picture at a time as
+before. Tilt-curve and RI range batches are not batched.</p>
+
+  </section>
+  <section id="denoise-and-sample-budget">
+    <h2><span class="sec-num">10.10</span> Denoise and Sample Budget</h2>
+<p>One setting applies to remote rendering generally, not per-worker:</p>
+<ul>
+<li><strong>Denoise Merged Image</strong> — a toggle for whether the combined
+local+remote image gets denoised (grain removed) before display. With
+a <strong>Live Transfer</strong> of <strong>Final Picture</strong> the remote denoises its pictures itself,
+the same way.</li>
+</ul>
+<p>There is no separate remote sample budget any more: the live view's
+<strong>Target Samples</strong> (Chapter 9) is the one target for the whole settled
+image. With <strong>Local + Remote</strong>, your computer and the worker split that
+budget between them as they go — each takes the next free batch of
+samples, so a fast worker simply does more of the work — and the image
+is finished once the two together reach the target.</p>
+<p><strong>HDR environments.</strong> A scene lit by an HDR environment map renders
+remotely when the remote says it supports HDR scenes: the app sends the
+map's file once (the remote keeps a copy on disk and asks again only if it
+has lost it), and the remote lights the stone with exactly the same map. A
+map that was not loaded from a file, or is larger than 256 MiB, is never
+sent. If the remote does not support HDR — for example because its operator
+has no working asset cache (see the worker README's &quot;HDR environment maps&quot;)
+— the live view renders that scene on your own computer (a one-time note
+says so), and exports do the same, so the whole image is always lit by one
+environment.</p>
+<p><strong>One remote.</strong> Load-balancing over several machines is the
+coordinator's job: add workers to the coordinator, not to this app. By
+default the coordinator spreads exports over all its idle workers but keeps
+the live view on a single lane for the quickest response; its operator can
+change that.</p>
+
+  </section>
+  <section id="when-a-worker-goes-silent">
+    <h2><span class="sec-num">10.11</span> When a Worker &quot;Goes Silent&quot;</h2>
+<p>If the app sends work to your remote worker and gets no response at all —
+not even a routine status update — for too long, you'll see a message
+mentioning &quot;worker silent for &lt;N&gt;s.&quot; The wait allowed is 8 seconds for an
+ordinary render already underway, or a more generous 30 seconds for the
+very first response of a brand-new job (to allow for a slow warm-up on a
+busy or newly started machine). While a large finished picture is on its way
+over a slow link, the app adds the time that picture needs at about 4 MiB per
+second, so a big frame in flight is not counted as silence.</p>
+<p>A coordinator that loses every worker able to finish a job reports &quot;All
+remote workers were lost&quot;; the app treats that exactly like a silent
+remote.</p>
+<p>This does not necessarily mean anything is broken:</p>
+<ul>
+<li>With <strong>Local + Remote</strong> selected (Chapter 9), the app automatically
+finishes the job locally and tells you it happened, keeping every sample
+the remote worker had already completed.</li>
+<li>With <strong>Remote Only</strong> selected, there is no local fallback — the render
+or export simply fails, and you'll need to either fix the worker or
+switch to a mode that includes local computation.</li>
+</ul>
+<p><strong>What to check</strong> if this keeps happening:</p>
+<ol>
+<li>Is the worker machine turned on and awake (not asleep/hibernating)?</li>
+<li>Is it still reachable on your network (same network, VPN still
+connected, no firewall change)?</li>
+<li>Is the worker's serving process still running there?</li>
+</ol>
+<p>Once you've confirmed the worker is reachable again, just retry — with
+Local + Remote selected, the app will pick it back up on the next attempt
+without any further configuration.</p>
+
+  </section>
+  <section id="running-the-coordinator-or-a-render-computer-as-a-linux-service">
+    <h2><span class="sec-num">10.12</span> Running the Coordinator or a Render Computer as a Linux Service</h2>
+<p>A coordinator or a render computer that stays on all the time should start by
+itself at boot and run under its own user, not under your login. This section
+sets that up on Linux, with <strong>systemd</strong> (most distributions) or <strong>OpenRC</strong>
+(Gentoo). The templates are in the worker's folder
+<code>apps/pleochroma-worker/packaging/</code>; its <code>README.md</code> lists every file and where
+it goes. Run the commands as root, or put <code>sudo</code> in front of them.</p>
+<p>The service runs the program with <code>--headless</code>, so it never opens a window. A
+program built with the window needs that flag; without it the program prints a
+deprecation warning. Use the flag in every command that a service runs.</p>
+<h3 id="1-create-the-service-user-and-its-folders">1. Create the Service User and Its Folders<a class="anchor" href="#1-create-the-service-user-and-its-folders" aria-label="Link to this section">#</a></h3>
+<p>On most distributions:</p>
+<div class="code-block">
+  <div class="code-block-head"><span>text</span><button class="copy-btn">Copy</button></div>
+  <pre><code>useradd --system --user-group --home-dir /var/lib/pleochroma --shell /usr/sbin/nologin pleochroma</code></pre>
+</div>
+<p>On Gentoo the login-less shell is <code>/sbin/nologin</code>:</p>
+<div class="code-block">
+  <div class="code-block-head"><span>text</span><button class="copy-btn">Copy</button></div>
+  <pre><code>useradd --system --user-group --home-dir /var/lib/pleochroma --shell /sbin/nologin pleochroma</code></pre>
+</div>
+<p>Then make the folders. Only the service user may read them, because the
+certificate authority's private key lives there:</p>
+<div class="code-block">
+  <div class="code-block-head"><span>text</span><button class="copy-btn">Copy</button></div>
+  <pre><code>install -d -o pleochroma -g pleochroma -m 0700 /var/lib/pleochroma
+install -d -o pleochroma -g pleochroma -m 0700 /var/lib/pleochroma/pki
+install -d -o pleochroma -g pleochroma -m 0700 /var/lib/pleochroma/worker-cert</code></pre>
+</div>
+<p>Use <code>pki</code> on a coordinator and <code>worker-cert</code> on a render computer; a computer
+that does both makes both. The coordinator keeps its design library
+(<code>facet_diagrams.sqlite</code>, or the file you name with <code>--db</code>), its <code>jobs</code> folder and
+its <code>asset-cache</code> folder next to the library, so put the library file into
+<code>/var/lib/pleochroma</code> too and let the service user own it:</p>
+<div class="code-block">
+  <div class="code-block-head"><span>text</span><button class="copy-btn">Copy</button></div>
+  <pre><code>install -o pleochroma -g pleochroma -m 0600 facet_diagrams.sqlite /var/lib/pleochroma/</code></pre>
+</div>
+<h3 id="2-install-the-program">2. Install the Program<a class="anchor" href="#2-install-the-program" aria-label="Link to this section">#</a></h3>
+<p>Copy the program you built (<code>cargo build -p pleochroma-worker --release</code>, with
+<code>--features gpu</code> to render on a graphics card) to <code>/usr/local/bin</code>:</p>
+<div class="code-block">
+  <div class="code-block-head"><span>text</span><button class="copy-btn">Copy</button></div>
+  <pre><code>install -m 0755 pleochroma-worker /usr/local/bin/pleochroma-worker</code></pre>
+</div>
+<p>A coordinator that does not render itself needs no <code>worker</code> feature. A render
+computer (<code>join</code>) and a coordinator started with <code>--render</code> need it.</p>
+<h3 id="3-set-up-the-certificates-as-the-service-user">3. Set Up the Certificates as the Service User<a class="anchor" href="#3-set-up-the-certificates-as-the-service-user" aria-label="Link to this section">#</a></h3>
+<p>Run the certificate commands as the service user, so every file belongs to it.
+<code>-H</code> sets its home folder; the full paths make the starting folder irrelevant.</p>
+<p>On a coordinator, create the certificate authority and the server certificate.
+Give the server certificate every name or address that the app and the workers
+will use:</p>
+<div class="code-block">
+  <div class="code-block-head"><span>text</span><button class="copy-btn">Copy</button></div>
+  <pre><code>sudo -H -u pleochroma pleochroma-worker --headless cert init --dir /var/lib/pleochroma/pki
+sudo -H -u pleochroma pleochroma-worker --headless cert issue-server --dir /var/lib/pleochroma/pki --host render-server --ip 192.168.1.20</code></pre>
+</div>
+<p>While the coordinator runs with TLS, it issues the server certificate again by
+itself when the computer's network addresses change, so a new address from DHCP
+does not need a new <code>issue-server</code>.</p>
+<p>On a render computer, get a worker certificate once. On the coordinator,
+request a token (see &quot;Pairing a Phone or Another Computer&quot; below, with
+<code>--role worker</code> and <code>--admin-addr 127.0.0.1:7881</code>), then on the render computer
+redeem it within 180 seconds:</p>
+<div class="code-block">
+  <div class="code-block-head"><span>text</span><button class="copy-btn">Copy</button></div>
+  <pre><code>sudo -H -u pleochroma pleochroma-worker --headless cert claim --token GW1-XXXXX-XXXXX-... --addr render-server:7881 --out /var/lib/pleochroma/worker-cert</code></pre>
+</div>
+<p>Instead of a token you can copy a bundle made on the coordinator with
+<code>cert issue-client --role worker</code>; its three files (<code>ca.pem</code>, <code>client.pem</code>,
+<code>client.key</code>) go into <code>/var/lib/pleochroma/worker-cert</code>, owned by <code>pleochroma</code>.</p>
+<h3 id="4-graphics-card-access">4. Graphics Card Access<a class="anchor" href="#4-graphics-card-access" aria-label="Link to this section">#</a></h3>
+<p>To render on a graphics card the service user needs the device files in
+<code>/dev/dri</code>. Look at their groups, then add the user to them:</p>
+<div class="code-block">
+  <div class="code-block-head"><span>text</span><button class="copy-btn">Copy</button></div>
+  <pre><code>ls -l /dev/dri
+usermod -aG video,render pleochroma</code></pre>
+</div>
+<p>Some systems have only <code>video</code>; use the groups that <code>ls -l</code> shows. A service
+reads its groups when it starts, so restart it after the change. The systemd
+templates have the matching line <code>SupplementaryGroups=video render</code>, commented
+out; remove the <code>#</code> if you use it. A program built without the <code>gpu</code> feature
+needs none of this.</p>
+<p>On a computer with an AMD graphics card the program switches on its workaround
+for Mesa's RADV driver by itself (about 10 % slower, correct pictures), and
+leaves NVIDIA and Intel cards alone. To force it on or off, uncomment the
+<code>PLEOCHROMA_RADV_WORKAROUND</code> line in the template and set it to <code>on</code> or <code>off</code>.</p>
+<h3 id="5-install-and-start-the-service">5. Install and Start the Service<a class="anchor" href="#5-install-and-start-the-service" aria-label="Link to this section">#</a></h3>
+<p>Edit the placeholders first: the address (<code>--bind</code> for a coordinator, the
+coordinator's worker address for a render computer) and the certificate folders.
+A coordinator uses the ports 7878 (viewers), 7879 (viewer enrollment), 7880
+(joining workers) and 7881 (worker enrollment); open them in the firewall as
+far as you need them. A render computer opens no port, because <code>join</code> dials out.</p>
+<p><strong>systemd:</strong></p>
+<div class="code-block">
+  <div class="code-block-head"><span>text</span><button class="copy-btn">Copy</button></div>
+  <pre><code>cp pleochroma-coordinator.service /etc/systemd/system/
+systemctl daemon-reload
+systemctl enable --now pleochroma-coordinator
+systemctl status pleochroma-coordinator</code></pre>
+</div>
+<p>For a render computer use <code>pleochroma-worker.service</code> and the name
+<code>pleochroma-worker</code>.</p>
+<p><strong>OpenRC:</strong></p>
+<div class="code-block">
+  <div class="code-block-head"><span>text</span><button class="copy-btn">Copy</button></div>
+  <pre><code>install -m 0755 pleochroma-coordinator /etc/init.d/pleochroma-coordinator
+install -m 0644 pleochroma-coordinator.confd /etc/conf.d/pleochroma-coordinator
+rc-update add pleochroma-coordinator default
+rc-service pleochroma-coordinator start</code></pre>
+</div>
+<p>For a render computer use <code>pleochroma-worker</code> and <code>pleochroma-worker.confd</code>. In
+OpenRC the arguments are in the file in <code>/etc/conf.d</code>, not in the init script.</p>
+<p>When you stop the coordinator, it shuts down cleanly and exits with status 0. A
+render computer's <code>join</code> has no shutdown step of its own: the stop signal ends
+it at once. Both start again at boot, and a render computer reconnects by itself
+when the coordinator restarts.</p>
+<h3 id="6-read-the-logs">6. Read the Logs<a class="anchor" href="#6-read-the-logs" aria-label="Link to this section">#</a></h3>
+<p>systemd keeps them in the journal:</p>
+<div class="code-block">
+  <div class="code-block-head"><span>text</span><button class="copy-btn">Copy</button></div>
+  <pre><code>journalctl -u pleochroma-coordinator -f</code></pre>
+</div>
+<p>OpenRC writes files into <code>/var/log/pleochroma/</code>: <code>coordinator.log</code> and
+<code>coordinator.err</code> (<code>worker.log</code> and <code>worker.err</code> for a render computer).</p>
+<div class="code-block">
+  <div class="code-block-head"><span>text</span><button class="copy-btn">Copy</button></div>
+  <pre><code>tail -f /var/log/pleochroma/coordinator.log</code></pre>
+</div>
+<p>The default level is <code>info</code>. For more detail set <code>RUST_LOG=debug</code> in the
+template, as the commented line shows. The program also logs the addresses it
+listens on, including the enrollment ports.</p>
+<h3 id="pairing-a-phone-or-another-computer">Pairing a Phone or Another Computer<a class="anchor" href="#pairing-a-phone-or-another-computer" aria-label="Link to this section">#</a></h3>
+<p>A server with a screen can show the coordinator window instead, which pairs by QR code
+or link without any command line (Chapter 30). A server with no screen cannot show a
+pairing window, so make a one-time token
+with the command line, on the server itself, as the service user. The command
+reads a secret file in the certificate folder that only that user can read, and
+the coordinator accepts the request only from the same computer:</p>
+<div class="code-block">
+  <div class="code-block-head"><span>text</span><button class="copy-btn">Copy</button></div>
+  <pre><code>sudo -H -u pleochroma pleochroma-worker --headless cert issue-token --ca /var/lib/pleochroma/pki/ca.pem --admin-addr 127.0.0.1:7879 --name my-phone</code></pre>
+</div>
+<p>The command prints a token that starts <code>GW1-</code>. It works once and for 180
+seconds. In the app, use Option B above (&quot;Redeem an Enrollment Token&quot;): the
+enrollment address is the server's own address with port 7879, for example
+<code>render-server:7879</code>. For a render computer use <code>--role worker</code> and port 7881,
+and redeem the token as shown in step 3.</p>
+<p>To take a device's access away, delete its line from <code>allowlist-viewers.txt</code> (or
+<code>allowlist-workers.txt</code>) in <code>/var/lib/pleochroma/pki</code>; no restart is needed.</p>
+<h3 id="updating">Updating<a class="anchor" href="#updating" aria-label="Link to this section">#</a></h3>
+<p>The app, the coordinator and every render computer must run the same version
+(see &quot;Update the App and Every Worker Together&quot;). To update a computer:</p>
+<ol>
+<li>stop the service (<code>systemctl stop pleochroma-coordinator</code> or
+<code>rc-service pleochroma-coordinator stop</code>);</li>
+<li>replace the program (<code>install -m 0755 pleochroma-worker /usr/local/bin/pleochroma-worker</code>);</li>
+<li>start the service (<code>systemctl start pleochroma-coordinator</code> or
+<code>rc-service pleochroma-coordinator start</code>).</li>
+</ol>
+<p>Update the coordinator and its render computers together, then use <strong>Test
+Connection</strong> in the app. A computer on another version is refused when it
+connects.</p>
+
+  </section>
+  <section id="next-steps">
+    <h2><span class="sec-num">10.13</span> Next Steps</h2>
+<p>Continue to Chapter 30 for the coordinator's own window, its pairing and its remote
+administration, to Chapter 11 for how the app saves your work and the file
+formats it uses, or to Chapter 12 for a consolidated troubleshooting list.</p>
+
+  </section>
+  <nav class="manual-pn" aria-label="Chapter navigation"><a class="card pn-prev" href="09-rendering-and-export.html"><p class="pn-kind">← Previous</p><h3>Chapter 9: Rendering and Export</h3></a><a class="card pn-next" href="11-saving-and-file-formats.html"><p class="pn-kind">Next →</p><h3>Chapter 11: Saving and File Formats</h3></a></nav>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Pleochroma Gem Design Suite · &copy; 2026 suitable-name · <a href="https://github.com/suitable-name/pleochroma/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/suitable-name/pleochroma">Source on GitHub</a> · <a href="https://crates.io/crates/pleochroma">crates.io</a> · <a href="https://docs.rs/pleochroma">docs.rs</a> · <a href="https://www.youtube.com/@Pleochroma">YouTube</a> · <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a></p>
+    <p><a href="../">Overview</a> · <a href="../physics.html">Physics</a> · <a href="../web.html">Web app</a> · <a href="../mobile.html">Mobile app</a> · <a href="../materials.html">Materials</a> · <a href="../designs.html">Designs</a> · <a href="../comparison.html">Comparison</a> · <a href="../distributed.html">Distributed</a> · <a href="../gallery.html">Figures</a> · <a href="../project.html">Project</a> · <a href="../privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

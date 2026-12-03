@@ -1,0 +1,63 @@
+WEBVTT
+
+00:00:10.333 --> 00:00:12.333
+Make a change
+A saved design has a change worth saving, and the program shows you when it has
+
+00:00:12.333 --> 00:00:14.333
+not been.
+1. Click the Crown Main row in the tier list.
+
+00:00:14.333 --> 00:00:16.333
+2. Change Angle to 35 in the Tier tab and press Enter.
+Look for: The row reads 35.0, the window title starts with an asterisk and the
+
+00:00:16.333 --> 00:00:27.600
+status strip shows an amber UNSAVED badge.
+
+00:00:27.600 --> 00:00:29.600
+Save the design
+Save writes the whole design into one .psdd file.
+
+00:00:29.600 --> 00:00:31.600
+1. Choose File > Save in the command bar (or press Ctrl+S).
+2. The first time, a Save As dialog offers a name; choose a folder and click
+
+00:00:31.600 --> 00:00:33.600
+Save.
+Look for: A toast names the file, and the UNSAVED badge and the asterisk go
+
+00:00:33.600 --> 00:00:41.233
+away.
+
+00:00:41.233 --> 00:00:43.233
+Save again, and Save As
+After the first Save, the file belongs to the design.
+
+00:00:43.233 --> 00:00:45.233
+1. Save now writes straight to the same file, and keeps the previous version
+beside it as a .bak, one generation back.
+
+00:00:45.233 --> 00:00:47.233
+2. Save As (File menu, or Ctrl+Shift+S) always asks for a file, and the design
+belongs to the new file from then on.
+
+00:00:47.233 --> 00:00:51.000
+3. A design that does not solve can still be saved: it is written as a draft,
+and opens again with every tier as you left it.
+
+00:00:51.000 --> 00:00:53.000
+If the program closes first
+You do not have to save every minute.
+
+00:00:53.000 --> 00:00:55.000
+1. While there are unsaved changes the program writes an autosave every two
+minutes, to its own folder, never over your design.
+
+00:00:55.000 --> 00:00:57.000
+2. After an unclean exit, the next start asks Recover Unsaved Work? with
+Recover, Not Now and Delete.
+
+00:00:57.000 --> 00:01:00.400
+3. A recovered design is never written back by Save: the first Save asks for a
+file name.

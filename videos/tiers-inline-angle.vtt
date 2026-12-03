@@ -1,0 +1,49 @@
+WEBVTT
+
+00:00:10.967 --> 00:00:13.633
+Edit an angle in the table
+The angle of a tier row is editable in place, with no trip to the Tier tab.
+
+00:00:13.633 --> 00:00:16.300
+1. Double-click the angle of the Pavilion Main row, or pick the row and press
+F2.
+
+00:00:16.300 --> 00:00:27.733
+2. Type 41 and press Enter.
+Look for: the Pavilion Main row shows 41.00.
+
+00:00:27.733 --> 00:00:29.733
+Nudge with the keys
+While a cell is open for editing, the arrow keys change the angle a little at a
+
+00:00:29.733 --> 00:00:31.733
+time.
+1. Double-click the ANGLE cell of the Crown Main row.
+
+00:00:31.733 --> 00:00:33.733
+2. Press Up a few times: each press adds 0.1 degrees. Shift adds 1, Ctrl adds
+0.01.
+
+00:00:33.733 --> 00:00:51.133
+3. Press Enter.
+Look for: the Crown Main angle is at least 0.2 degrees above 34.50.
+
+00:00:51.133 --> 00:00:53.800
+Nudge with the mouse wheel
+Scrolling over an ANGLE cell nudges it too, with Ctrl held when the cell is not
+
+00:00:53.800 --> 00:00:56.467
+open.
+1. Hold Ctrl and scroll over the Crown Main ANGLE cell.
+
+00:00:56.467 --> 00:01:05.867
+2. Each notch moves it by 0.1 degrees. Scroll until it reads 34.50 again.
+Look for: the Crown Main angle reads 34.50.
+
+00:01:05.867 --> 00:01:09.867
+Undo a run of nudges
+Nudges that follow each other quickly merge into one Undo step.
+
+00:01:09.867 --> 00:01:16.667
+1. Press Ctrl+Z once to step back through a run of nudges in one go.
+2. Press Ctrl+Y to put it back.

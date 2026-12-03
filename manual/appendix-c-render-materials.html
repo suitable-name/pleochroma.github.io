@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Appendix C: Built-in Render Materials — Pleochroma user manual</title>
+<meta name="description" content="Every built-in material&#x27;s refractive index, birefringence, dispersion and color.">
+<!-- seo:start -->
+<link rel="canonical" href="https://pleochroma.com/manual/appendix-c-render-materials.html">
+<meta name="theme-color" content="#16171a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pleochroma">
+<meta property="og:title" content="Appendix C: Built-in Render Materials — Pleochroma user manual">
+<meta property="og:description" content="Every built-in material&#x27;s refractive index, birefringence, dispersion and color.">
+<meta property="og:url" content="https://pleochroma.com/manual/appendix-c-render-materials.html">
+<meta property="og:image" content="https://pleochroma.com/assets/images/fig_fvs_sapphire.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="manual">
+<header class="masthead">
+  <div class="container">
+    <a href="../" class="brand"><img src="../assets/images/icon.png" width="256" height="256" alt="">Pleochroma</a>
+    <nav>
+      <a href="../">Overview</a>
+      <a href="../physics.html">Physics</a>
+      <a href="../editor.html">Studio &amp; CAD</a>
+      <a href="../web.html">Web app</a>
+      <a href="../mobile.html">Mobile app</a>
+      <a href="../materials.html">Materials</a>
+      <a href="../designs.html">Designs</a>
+      <a href="../comparison.html">Comparison</a>
+      <a href="../distributed.html">Distributed</a>
+      <a href="../gallery.html">Figures</a>
+      <a href="../project.html">Project</a>
+    </nav>
+    <a href="https://github.com/suitable-name/pleochroma" class="gh-link">GitHub</a>
+  </div>
+</header>
+
+<main class="container manual-main">
+  <div class="page-head">
+    <p class="crumbs"><a href="index.html">User manual</a> › Appendices</p>
+    <span class="tag">Appendix C</span>
+    <h1>Built-in Render Materials</h1>
+    <p class="subtitle">Every built-in material&#x27;s refractive index, birefringence, dispersion and color.</p>
+    <details class="manual-chapters"><summary>All chapters</summary><div class="ch-parts"><div class="ch-part"><p class="ch-part-name">Start here</p><ul><li><a href="01-getting-started.html"><span class="ch-num">1</span>Getting Started</a></li><li><a href="02-catalogue-and-viewing.html"><span class="ch-num">2</span>Browsing the Catalog and Viewing a Design</a></li><li><a href="22-tutorials.html"><span class="ch-num">22</span>Tutorials and the Welcome Tour</a></li><li><a href="17-preferences-and-accessibility.html"><span class="ch-num">17</span>Preferences and Accessibility</a></li><li><a href="19-command-palette-and-keyboard.html"><span class="ch-num">19</span>The Command Palette and the Keyboard</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Design</p><ul><li><a href="03-loading-and-tier-list.html"><span class="ch-num">3</span>Loading a Design and the Tier List</a></li><li><a href="04-editing-tiers.html"><span class="ch-num">4</span>Editing Tiers</a></li><li><a href="07-new-design-worked-example.html"><span class="ch-num">7</span>A New Design from Scratch: A Worked Example</a></li><li><a href="16-concave-tiers.html"><span class="ch-num">16</span>Concave Tiers</a></li><li><a href="13-solid-inspection-view.html"><span class="ch-num">13</span>The Solid Inspection View</a></li><li><a href="18-history-and-variants.html"><span class="ch-num">18</span>History and Variants</a></li><li><a href="20-cutting-mode.html"><span class="ch-num">20</span>Cutting Mode</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Solve and improve</p><ul><li><a href="05-solving.html"><span class="ch-num">5</span>Solving</a></li><li><a href="08-deep-solve-optimize-adopt.html"><span class="ch-num">8</span>Deep Solve, Optimize, Adopt and Apply</a></li><li><a href="31-design-paths.html"><span class="ch-num">31</span>Design Paths</a></li><li><a href="06-materials-and-refractive-index.html"><span class="ch-num">6</span>Adapting a Design for Another Material</a></li><li><a href="14-retarget-snapshot-compare-tilt-curves.html"><span class="ch-num">14</span>Retarget, Baseline, Compare and Tilt Curves</a></li><li><a href="21-angle-sweeps.html"><span class="ch-num">21</span>Angle Sweeps</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Render and look</p><ul><li><a href="09-rendering-and-export.html"><span class="ch-num">9</span>Rendering and Export</a></li><li><a href="23-render-jobs.html"><span class="ch-num">23</span>Render Jobs</a></li><li><a href="10-remote-worker-setup.html"><span class="ch-num">10</span>Remote Worker Setup</a></li><li><a href="30-the-coordinator-window.html"><span class="ch-num">30</span>The Coordinator Window</a></li><li><a href="25-crystal-axis.html"><span class="ch-num">25</span>Crystal Axis</a></li><li><a href="26-surface-finish.html"><span class="ch-num">26</span>Surface Finish</a></li><li><a href="27-inclusions-and-silk.html"><span class="ch-num">27</span>Inclusions and Silk</a></li><li><a href="28-play-of-color-and-schiller.html"><span class="ch-num">28</span>Play-of-Color and Schiller</a></li><li><a href="29-custom-materials-and-color-patterns.html"><span class="ch-num">29</span>Custom Materials and Color Patterns</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Plan the rough</p><ul><li><a href="15-planning-a-rough.html"><span class="ch-num">15</span>Planning a Rough</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Files and help</p><ul><li><a href="11-saving-and-file-formats.html"><span class="ch-num">11</span>Saving and File Formats</a></li><li><a href="12-troubleshooting-and-limitations.html"><span class="ch-num">12</span>Troubleshooting and Limitations</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Appendices</p><ul><li><a href="appendix-a-glossary.html"><span class="ch-num">A</span>Appendix A: Glossary</a></li><li><a href="appendix-b-keyboard-shortcuts.html"><span class="ch-num">B</span>Appendix B: Keyboard Shortcuts</a></li><li><a href="appendix-c-render-materials.html" aria-current="page"><span class="ch-num">C</span>Appendix C: Built-in Render Materials</a></li></ul></div></div></details>
+  </div>
+  <div class="chapter-intro">
+<p>This table lists every one of the app's 40 built-in render materials (Ametrine is the zoned one), as
+used by the spectral renderer (Chapter 2) and the Material Editor's
+templates. n_D is the refractive index at the sodium D line (589.3nm).
+Birefringence (Δn) is the difference between a material's fast and slow
+rays at that same wavelength; isotropic materials have none. For a two-axis
+material n_D is the middle index (nβ), which is the base curve.</p>
+<p><strong>Dispersion is given as B–G</strong>, the difference between the index at 430.8 nm
+(the Fraunhofer G line) and at 686.7 nm (the B line), to four places. That is the figure
+gemological references print, and the one the app shows wherever a dispersion is
+read-only (the Stone tab, the Material Reference, the command line). The <strong>Abbe
+number</strong> V_d beside it is built on the F–C interval (486.1 to 656.3 nm), which the
+Material Editor takes as its input: V_d = (n_D − 1) / (n_F − n_C). A lower V_d means
+more dispersive, i.e. more &quot;fire&quot;. Every figure comes from the material's own index
+curve, so it is the program's model value, not a literature value; the published
+figures are listed under &quot;Model Values and Published Figures&quot; below. A dash in the
+Abbe column means the figure is not printed here; <code>pleochroma-cli materials --markdown optics</code> prints this table with every Abbe number.</p>
+<p>All 40 are reachable from the Stone tab's <strong>Material</strong> and <strong>Preview As...</strong> combos
+(Chapter 2), listed alphabetically, and in the <strong>Material Reference</strong> window (Chapter 6),
+which also shows each one's hardness, toughness, cleavage, specific gravity and curves.
+The entries marked with <code>*</code> are also the Material Editor's base templates.</p>
+
+  </div>
+  <section id="optics-and-color">
+    <h2><span class="sec-num">C.1</span> Optics and Color</h2>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Material</th>
+<th>Optical character</th>
+<th>n_D</th>
+<th>Birefringence (Δn)</th>
+<th>Dispersion (B–G)</th>
+<th>Abbe V_d</th>
+<th>Color</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diamond*</td>
+<td>Isotropic</td>
+<td>2.417</td>
+<td>—</td>
+<td>0.0444</td>
+<td>55.3</td>
+<td>colorless</td>
+</tr>
+<tr>
+<td>Sapphire*</td>
+<td>Uniaxial (−)</td>
+<td>1.768</td>
+<td>−0.0081</td>
+<td>0.0181</td>
+<td>72.3</td>
+<td>Royal blue (Fe²⁺–Ti⁴⁺ charge transfer, GIA cross sections, 12.5 ppma·cm); a 7 mm stone face-up is a vivid, slightly violetish medium-dark blue, the o-ray darker than the greenish e-ray. The lighter Medium Blue is a Color Variant</td>
+</tr>
+<tr>
+<td>Ruby*</td>
+<td>Uniaxial (−)</td>
+<td>1.768</td>
+<td>−0.0081</td>
+<td>0.0181</td>
+<td>72.3</td>
+<td>Red (Cr³⁺ and Fe³⁺, GIA cross sections at about 400 and 1000 ppma·cm, a typical Mozambique-type ruby); a 7 mm stone is a dark red, the o-ray absorbs more than the e-ray</td>
+</tr>
+<tr>
+<td>Emerald*</td>
+<td>Uniaxial (−)</td>
+<td>1.579</td>
+<td>−0.0060</td>
+<td>0.0140</td>
+<td>70.9</td>
+<td>Green (Cr³⁺/V³⁺), narrow green transmission window</td>
+</tr>
+<tr>
+<td>Zircon*</td>
+<td>Uniaxial (+)</td>
+<td>1.925</td>
+<td>+0.0590</td>
+<td>0.0386</td>
+<td>41.0</td>
+<td>Colorless (trace U⁴⁺ lines, as in a low-uranium gem zircon)</td>
+</tr>
+<tr>
+<td>Alexandrite</td>
+<td>Biaxial (+)</td>
+<td>1.743</td>
+<td>+0.0076</td>
+<td>0.0171</td>
+<td>73.9</td>
+<td>color-change: bluish green in daylight, purplish red in incandescent light (Cr³⁺; measured rays of a Tanzanian alexandrite, the red ray estimated)</td>
+</tr>
+<tr>
+<td>Topaz*</td>
+<td>Biaxial (+)</td>
+<td>1.627</td>
+<td>+0.0080</td>
+<td>0.0140</td>
+<td>76.8</td>
+<td>Blue (the Swiss and sky blue of electron-irradiated, heated topaz; measured spectrum, one ray estimated)</td>
+</tr>
+<tr>
+<td>Spinel*</td>
+<td>Isotropic</td>
+<td>1.716</td>
+<td>—</td>
+<td>0.0202</td>
+<td>60.6</td>
+<td>Red (Cr³⁺)</td>
+</tr>
+<tr>
+<td>Quartz*</td>
+<td>Uniaxial (+)</td>
+<td>1.544</td>
+<td>+0.0091</td>
+<td>0.0133</td>
+<td>69.7</td>
+<td>colorless (rock crystal)</td>
+</tr>
+<tr>
+<td>Tourmaline</td>
+<td>Uniaxial (−)</td>
+<td>1.639</td>
+<td>−0.0210</td>
+<td>0.0169</td>
+<td>64.6</td>
+<td>Light bluish green (the measured green elbaite crystal of Caltech GRR 1935 at about a third of its strength), strongly dichroic in the ultraviolet and blue edge — the &quot;dark ray&quot; runs along the c-axis</td>
+</tr>
+<tr>
+<td>Tanzanite*</td>
+<td>Biaxial (+)</td>
+<td>1.694 (nβ, model value)</td>
+<td>+0.0090 (model value)</td>
+<td>0.0298</td>
+<td>39.9</td>
+<td>Models the heat-treated commercial stone: violet-blue, trichroic: deepest and most purplish along the alpha axis, blue along beta, lighter blue along gamma (fitted to the Caltech spectra of zoisite GRR 2292, a naturally blue crystal without the band that heating removes)</td>
+</tr>
+<tr>
+<td>Synthetic Moissanite*</td>
+<td>Uniaxial (+)</td>
+<td>2.647</td>
+<td>+0.0415</td>
+<td>0.1117</td>
+<td>25.9</td>
+<td>colorless</td>
+</tr>
+<tr>
+<td>Cubic Zirconia*</td>
+<td>Isotropic</td>
+<td>2.158</td>
+<td>—</td>
+<td>0.0604</td>
+<td>33.5</td>
+<td>colorless</td>
+</tr>
+<tr>
+<td>Aquamarine</td>
+<td>Uniaxial (−)</td>
+<td>1.577</td>
+<td>−0.0060</td>
+<td>0.0140</td>
+<td>70.7</td>
+<td>Pale blue, as most cut aquamarines are (Fe²⁺–Fe³⁺ intervalence band at about 600–680 nm along the c axis, Fe²⁺ at about 830 nm): the e-ray (along c) is a deep violet-blue, the o-ray nearly colorless; fitted to the Caltech spectra of aquamarine GRR 1488, with some Fe³⁺ for the slightly greenish blue of most stones. The stone is oriented with the c axis in the table plane (as for Tourmaline), so the face-up view shows the blue ray</td>
+</tr>
+<tr>
+<td>Morganite</td>
+<td>Uniaxial (−)</td>
+<td>1.577</td>
+<td>−0.0060</td>
+<td>0.0140</td>
+<td>70.7</td>
+<td>Pale salmon pink (Mn³⁺ with some Fe³⁺)</td>
+</tr>
+<tr>
+<td>Chrysoberyl (Yellow)</td>
+<td>Biaxial (+)</td>
+<td>1.746</td>
+<td>+0.0076</td>
+<td>0.0171</td>
+<td>74.2</td>
+<td>Greenish yellow (Fe³⁺ with a trace of Cr³⁺)</td>
+</tr>
+<tr>
+<td>Amethyst</td>
+<td>Uniaxial (+)</td>
+<td>1.544</td>
+<td>+0.0091</td>
+<td>0.0133</td>
+<td>69.7</td>
+<td>Purple/violet (irradiation-induced iron color center)</td>
+</tr>
+<tr>
+<td>Citrine</td>
+<td>Uniaxial (+)</td>
+<td>1.544</td>
+<td>+0.0091</td>
+<td>0.0133</td>
+<td>69.7</td>
+<td>Pale yellow (Fe³⁺ absorption edge rising through the blue)</td>
+</tr>
+<tr>
+<td>Ametrine</td>
+<td>Uniaxial (+)</td>
+<td>1.544</td>
+<td>+0.0091</td>
+<td>0.0133</td>
+<td>69.7</td>
+<td>Bicolor quartz: amethyst purple on one side of a plane through the stone's center, citrine yellow-orange on the other</td>
+</tr>
+<tr>
+<td>Pyrope Garnet</td>
+<td>Isotropic</td>
+<td>1.714</td>
+<td>—</td>
+<td>0.0218</td>
+<td>56.1</td>
+<td>Medium red (Cr³⁺/Fe²⁺ with some Mn²⁺, measured spectra)</td>
+</tr>
+<tr>
+<td>Almandine Garnet</td>
+<td>Isotropic</td>
+<td>1.790</td>
+<td>—</td>
+<td>0.0238</td>
+<td>56.9</td>
+<td>Deep red, slightly orange (Fe²⁺ triplet over a blue edge with some Mn²⁺, measured spectra)</td>
+</tr>
+<tr>
+<td>Spessartine Garnet</td>
+<td>Isotropic</td>
+<td>1.800</td>
+<td>—</td>
+<td>0.0267</td>
+<td>51.2</td>
+<td>Light vivid orange (Mn²⁺ lines at 411, 421 and 429 nm plus a charge-transfer edge; fitted to the Caltech spectrum of spessartine GRR 43)</td>
+</tr>
+<tr>
+<td>Color-Change Garnet (Pyrope-Spessartine)</td>
+<td>Isotropic</td>
+<td>1.760</td>
+<td>—</td>
+<td>0.0248</td>
+<td>52.5</td>
+<td>Tanzanian color-change garnet, the common type: khaki yellow in daylight, turning orange to salmon pink under incandescent light (the measured Tunduru spectrum with a weaker V³⁺/Cr³⁺ band at 581 nm: the Mn²⁺ edge closes the violet and blue). The rare blue-to-purple stones are the Tunduru and Stronger Change variants</td>
+</tr>
+<tr>
+<td>Grossular Garnet (Tsavorite)</td>
+<td>Isotropic</td>
+<td>1.734</td>
+<td>—</td>
+<td>0.0277</td>
+<td>45.7</td>
+<td>Vivid green (V³⁺ at 436 and 606 nm), transmission windows at 520 nm and beyond 700 nm; fitted to the Caltech spectrum of tsavorite GRR 229</td>
+</tr>
+<tr>
+<td>Andradite Garnet (Demantoid)</td>
+<td>Isotropic</td>
+<td>1.887</td>
+<td>—</td>
+<td>0.0565</td>
+<td>26.9</td>
+<td>Yellow-green, midway between the deep green of the Russian slab and the light green of today's dealer stones (Fe³⁺ edge and Cr³⁺ at 615–650 nm, with one tuned band that sets the saturation); built from the Caltech spectra of demantoid GIA 2952 and andradite GRR 48 — the most dispersive of the garnets here</td>
+</tr>
+<tr>
+<td>Peridot</td>
+<td>Biaxial (+)</td>
+<td>1.669 (nβ, model value)</td>
+<td>+0.0360 (model value)</td>
+<td>0.0198</td>
+<td>56.5</td>
+<td>Yellow-green, trichroic (Fe²⁺, fitted to the Caltech olivine spectra)</td>
+</tr>
+<tr>
+<td>YAG</td>
+<td>Isotropic</td>
+<td>1.833</td>
+<td>—</td>
+<td>0.0272</td>
+<td>52.0</td>
+<td>colorless synthetic</td>
+</tr>
+<tr>
+<td>GGG</td>
+<td>Isotropic</td>
+<td>1.970</td>
+<td>—</td>
+<td>0.0445</td>
+<td>—</td>
+<td>colorless synthetic (historic diamond simulant)</td>
+</tr>
+<tr>
+<td>Benitoite</td>
+<td>Uniaxial (+)</td>
+<td>1.757</td>
+<td>+0.0470</td>
+<td>0.0390</td>
+<td>29.1</td>
+<td>Strongly dichroic: sapphire-blue one way, near-colorless the other (Ti/Fe)</td>
+</tr>
+<tr>
+<td>Andalusite</td>
+<td>Biaxial (−)</td>
+<td>1.634</td>
+<td>−0.0100</td>
+<td>0.0158</td>
+<td>68.5</td>
+<td>Trichroic: red-brown along one direction, pale yellow-green along the other two; face-up a brownish olive</td>
+</tr>
+<tr>
+<td>Opal</td>
+<td>Isotropic</td>
+<td>1.450</td>
+<td>—</td>
+<td>0.0017</td>
+<td>—</td>
+<td>colorless body opal with no play-of-color; for the flashes of a precious opal use Precious Opal (White) or (Black) below</td>
+</tr>
+<tr>
+<td>Glass (N-BK7)</td>
+<td>Isotropic</td>
+<td>1.517</td>
+<td>—</td>
+<td>0.0138</td>
+<td>64.0</td>
+<td>colorless reference crown glass</td>
+</tr>
+<tr>
+<td>Glass (F2)</td>
+<td>Isotropic</td>
+<td>1.620</td>
+<td>—</td>
+<td>0.0300</td>
+<td>36.4</td>
+<td>colorless reference dense flint glass</td>
+</tr>
+<tr>
+<td>Rutile</td>
+<td>Uniaxial (+)</td>
+<td>2.613</td>
+<td>+0.2957</td>
+<td>0.3123</td>
+<td>8.5</td>
+<td>Pale straw yellow, as lab-grown rutile is (absorption edge at the violet end of the spectrum); this renderer's most extreme birefringence built-in</td>
+</tr>
+<tr>
+<td>Precious Opal (White)</td>
+<td>Isotropic</td>
+<td>1.450</td>
+<td>—</td>
+<td>0.0017</td>
+<td>—</td>
+<td>milky, translucent cream-white body (its haze is switched on with the material); the play-of-color of its patches is a choice of the design (Chapter 28)</td>
+</tr>
+<tr>
+<td>Precious Opal (Black)</td>
+<td>Isotropic</td>
+<td>1.450</td>
+<td>—</td>
+<td>0.0017</td>
+<td>—</td>
+<td>dark neutral body, which makes the play-of-color stand out (Chapter 28)</td>
+</tr>
+<tr>
+<td>Labradorite</td>
+<td>Biaxial (+)</td>
+<td>1.5625 (indices 1.559, 1.5625, 1.567)</td>
+<td>+0.0080</td>
+<td>0.012 (by construction)</td>
+<td>—</td>
+<td>translucent olive-gray body (its light haze is switched on with the material), lamellae parallel to the table by default; the schiller, blue with some green, is a choice of the design, fixed in the crystal (Chapter 28)</td>
+</tr>
+<tr>
+<td>Moonstone</td>
+<td>Biaxial (−)</td>
+<td>1.523 (indices 1.518, 1.523, 1.526)</td>
+<td>−0.0080</td>
+<td>0.012 (by construction)</td>
+<td>—</td>
+<td>colorless body; the adularescence is the Adularescence inclusion preset (Chapter 27)</td>
+</tr>
+<tr>
+<td>Titanite (Sphene)</td>
+<td>Biaxial (+), 2V 27°</td>
+<td>1.894 (indices 1.888, 1.894, 2.011)</td>
+<td>+0.1226</td>
+<td>0.0577 (nβ)</td>
+<td>—</td>
+<td>yellow-green; trichroic: X nearly colorless, Y yellow-green, Z golden; Z lies in the table</td>
+</tr>
+<tr>
+<td>Nanosital</td>
+<td>Isotropic</td>
+<td>1.620</td>
+<td>—</td>
+<td>0.0149</td>
+<td>71.4</td>
+<td>Cobalt blue (Co²⁺ bands at 545, 585 and 625 nm, the positions GIA measured in blue glass-ceramics; widths and strength estimated), a sapphire imitation. A manufactured glass-ceramic, not a mineral. Color Variants: Ni Green, Mn Yellow, Mn Orange, Au Red, Nd-Er Pink, Pr Yellow-Green, Colorless</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Notes</strong></p>
+<ul>
+<li>Sapphire and Ruby share the same host-mineral optics (dispersion and
+birefringence), differing only in color. The same is true for
+Aquamarine and Morganite (both beryl; Aquamarine additionally carries the
+c-axis-in-the-table-plane orientation its row describes, Morganite the
+default orientation), and for Quartz, Amethyst, Citrine, and Ametrine (all
+the same silica host).</li>
+<li>Quartz (and, sharing its optics, Amethyst, Citrine and
+Ametrine) and Rutile have a wavelength-dependent curve for the
+extraordinary ray, and so do Sapphire, Ruby (Malitson and Dodge), Synthetic
+Moissanite (Wang) and Benitoite (a Cauchy curve for each ray). Alexandrite and
+Chrysoberyl (Yellow) have curves for the alpha and gamma rays (Walling).
+Every other birefringent built-in uses a constant offset. Both the CPU tracer
+and the GPU kernels evaluate the curves (Chapter 29, &quot;Curves for the
+Extraordinary Ray&quot;).</li>
+<li>Chrysoberyl (Yellow) takes the published curves of Alexandrite, which gives
+it a total birefringence of 0.0076.</li>
+<li>Labradorite's B–G of 0.012 is a placeholder borrowed from moonstone; no measured value was found.
+Both entries are built from that figure. Titanite's
+0.0577 is its nβ curve (0.064 for nγ). The three opals' F–C figure is 0.0010, deliberately
+minimal.</li>
+<li>Titanite (Sphene) and Rutile carry birefringence and dispersion far beyond
+the other built-ins: Titanite uses measured indices and Rutile a Fresnel
+solve (see the <code>built_in_material_rutile</code> doc comment in
+<code>crates/pleochroma/src/optics/materials/rutile.rs</code>).</li>
+<li>Nanosital is a glass-ceramic: spinel-to-gahnite nanocrystals in an aluminosilicate glass. Its
+n_D of 1.620 is the middle of the 1.60–1.63 GIA measured on 60 stones (Gems &amp; Gemology,
+Summer 2026). Its B–G of 0.015 is the maker's figure, the only one published; it gives an Abbe
+number of 71, high for a glass of this index, so the fire may be understated. The maker's RI of
+1.65–1.70 lies above every GIA measurement and is not used. Its colors take their band positions
+from GIA's spectra; their strengths are estimates until calibrated.</li>
+<li>The body-color strengths follow photographs of cut stones of the kind sold
+today. Aquamarine, Morganite, Topaz, Tanzanite, Peridot, Tsavorite, Demantoid,
+Pyrope and Spinel are lighter and less saturated than the measured crystals
+they were fitted to; Tourmaline and Citrine keep the measured crystal's color
+at the strength of the 2026-10-27 defaults. Several richer colors remain
+available as Color Variants, for example Aquamarine's Santa Maria, Topaz's
+Swiss and London and Peridot's Deep Green.</li>
+</ul>
+<div class="fig-grid manual-gallery" style="--fig-cols: repeat(2, minmax(0, 1fr))">
+<figure class="fig">
+  <a href="../assets/images/fig_fvs_diamond.jpg"><img src="../assets/images/fig_fvs_diamond.jpg" width="900" height="600" loading="lazy" alt="Diamond."></a>
+  <figcaption>Fig. C.1 — Diamond.</figcaption>
+</figure>
+<figure class="fig">
+  <a href="../assets/images/fig_fvs_sapphire.jpg"><img src="../assets/images/fig_fvs_sapphire.jpg" width="900" height="600" loading="lazy" alt="Sapphire."></a>
+  <figcaption>Fig. C.2 — Sapphire.</figcaption>
+</figure>
+</div>
+<div class="fig-grid manual-gallery" style="--fig-cols: repeat(2, minmax(0, 1fr))">
+<figure class="fig">
+  <a href="../assets/images/fig_fvs_emerald.jpg"><img src="../assets/images/fig_fvs_emerald.jpg" width="900" height="600" loading="lazy" alt="Emerald."></a>
+  <figcaption>Fig. C.3 — Emerald.</figcaption>
+</figure>
+<figure class="fig">
+  <a href="../assets/images/fig_fvs_tanzanite.jpg"><img src="../assets/images/fig_fvs_tanzanite.jpg" width="900" height="600" loading="lazy" alt="Tanzanite."></a>
+  <figcaption>Fig. C.4 — Tanzanite.</figcaption>
+</figure>
+</div>
+<div class="fig-grid manual-gallery" style="--fig-cols: repeat(2, minmax(0, 1fr))">
+<figure class="fig">
+  <a href="../assets/images/fig_fvs_ruby.jpg"><img src="../assets/images/fig_fvs_ruby.jpg" width="900" height="600" loading="lazy" alt="Ruby."></a>
+  <figcaption>Fig. C.5 — Ruby.</figcaption>
+</figure>
+<figure class="fig">
+  <a href="../assets/images/fig_fvs_rutile.jpg"><img src="../assets/images/fig_fvs_rutile.jpg" width="900" height="600" loading="lazy" alt="Rutile."></a>
+  <figcaption>Fig. C.6 — Rutile.</figcaption>
+</figure>
+</div>
+<div class="fig-grid manual-gallery" style="--fig-cols: repeat(2, minmax(0, 1fr))">
+<figure class="fig">
+  <a href="../assets/images/fig_fvs_alexandrite_day.jpg"><img src="../assets/images/fig_fvs_alexandrite_day.jpg" width="900" height="600" loading="lazy" alt="Alexandrite in daylight."></a>
+  <figcaption>Fig. C.7 — Alexandrite in daylight.</figcaption>
+</figure>
+<figure class="fig">
+  <a href="../assets/images/fig_fvs_alexandrite_warm.jpg"><img src="../assets/images/fig_fvs_alexandrite_warm.jpg" width="900" height="600" loading="lazy" alt="Alexandrite in incandescent light."></a>
+  <figcaption>Fig. C.8 — Alexandrite in incandescent light.</figcaption>
+</figure>
+</div>
+  </section>
+  <section id="gem-data">
+    <h2><span class="sec-num">C.2</span> Gem Data</h2>
+<p>Typical values for each species, as the Stone tab's identity card (SG, Mohs and Toughness chips and
+the cleavage line) and the <strong>Material Reference</strong> window (Chapter 6) show them. Mohs is the hardness range; Toughness is GIA's word for resistance to
+breaking; Cleavage, Parting and Fracture are given with Miller indices where the Handbook of
+Mineralogy gives them; SG is the representative specific gravity with the range in brackets (a single
+published figure has no range). &quot;not recorded&quot; means no gemological source gives the value, and
+&quot;not graded&quot; means no published toughness grade exists for the material; the program leaves both
+empty rather than guess. The three SG figures marked &quot;derived&quot; are computed from cited figures; see
+&quot;The Derived Basis&quot; below. <code>pleochroma-cli materials --markdown gem-data</code> prints this table
+from the program's own data.</p>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Material</th>
+<th>Mohs</th>
+<th>Toughness</th>
+<th>Cleavage</th>
+<th>Parting</th>
+<th>Fracture</th>
+<th>SG (range)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diamond</td>
+<td>10</td>
+<td>Good to exceptional (by direction)</td>
+<td>Perfect octahedral {111}, 4 dir.</td>
+<td>—</td>
+<td>Conchoidal</td>
+<td>3.52 (3.50–3.53)</td>
+</tr>
+<tr>
+<td>Sapphire</td>
+<td>9</td>
+<td>Excellent</td>
+<td>None</td>
+<td>Basal {0001}, rhombohedral {10-11}</td>
+<td>Uneven to conchoidal</td>
+<td>4.00 (3.99–4.10)</td>
+</tr>
+<tr>
+<td>Ruby</td>
+<td>9</td>
+<td>Excellent</td>
+<td>None</td>
+<td>Basal {0001}, rhombohedral {10-11}</td>
+<td>Uneven to conchoidal</td>
+<td>4.00 (3.99–4.10)</td>
+</tr>
+<tr>
+<td>Emerald</td>
+<td>7.5–8</td>
+<td>Fair to good</td>
+<td>Imperfect basal {0001}</td>
+<td>—</td>
+<td>Conchoidal to uneven</td>
+<td>2.76 (2.67–2.78)</td>
+</tr>
+<tr>
+<td>Zircon</td>
+<td>6–7.5</td>
+<td>Fair to good</td>
+<td>Indistinct {110}, {111}</td>
+<td>—</td>
+<td>Conchoidal</td>
+<td>4.65 (3.90–4.73)</td>
+</tr>
+<tr>
+<td>Alexandrite</td>
+<td>8.5</td>
+<td>Excellent</td>
+<td>Distinct {110}, imperfect {010}, poor {001}</td>
+<td>—</td>
+<td>Uneven to conchoidal</td>
+<td>3.73 (3.68–3.78)</td>
+</tr>
+<tr>
+<td>Topaz</td>
+<td>8</td>
+<td>Poor</td>
+<td>Perfect basal {001}</td>
+<td>—</td>
+<td>Subconchoidal to uneven</td>
+<td>3.53 (3.49–3.57)</td>
+</tr>
+<tr>
+<td>Spinel</td>
+<td>7.5–8</td>
+<td>Good</td>
+<td>None</td>
+<td>Octahedral {111}</td>
+<td>Conchoidal, uneven to splintery</td>
+<td>3.60 (3.58–3.61)</td>
+</tr>
+<tr>
+<td>Quartz</td>
+<td>7</td>
+<td>Good</td>
+<td>Poor rhombohedral {10-11}, rarely seen</td>
+<td>Rhombohedral</td>
+<td>Conchoidal</td>
+<td>2.65 (2.65–2.66)</td>
+</tr>
+<tr>
+<td>Tourmaline</td>
+<td>7–7.5</td>
+<td>Fair</td>
+<td>Very poor {11-20}, {10-11}</td>
+<td>—</td>
+<td>Uneven to conchoidal</td>
+<td>3.06 (2.82–3.32)</td>
+</tr>
+<tr>
+<td>Tanzanite</td>
+<td>6–7</td>
+<td>Poor to fair</td>
+<td>Perfect {010}, imperfect {100}</td>
+<td>—</td>
+<td>Uneven to conchoidal</td>
+<td>3.35 (3.15–3.36)</td>
+</tr>
+<tr>
+<td>Synthetic Moissanite</td>
+<td>9.25</td>
+<td>Excellent</td>
+<td>Poor {0001}</td>
+<td>—</td>
+<td>Conchoidal</td>
+<td>3.22 (3.21–3.22)</td>
+</tr>
+<tr>
+<td>Cubic Zirconia</td>
+<td>8–8.5</td>
+<td>Good</td>
+<td>None</td>
+<td>—</td>
+<td>Conchoidal</td>
+<td>5.80 (5.60–6.00)</td>
+</tr>
+<tr>
+<td>Aquamarine</td>
+<td>7.5–8</td>
+<td>Good</td>
+<td>Imperfect basal {0001}</td>
+<td>—</td>
+<td>Conchoidal to uneven</td>
+<td>2.72 (2.68–2.74)</td>
+</tr>
+<tr>
+<td>Morganite</td>
+<td>7.5–8</td>
+<td>Good</td>
+<td>Imperfect basal {0001}</td>
+<td>—</td>
+<td>Conchoidal to uneven</td>
+<td>2.86 (2.80–2.91), derived</td>
+</tr>
+<tr>
+<td>Chrysoberyl (Yellow)</td>
+<td>8.5</td>
+<td>Good to excellent</td>
+<td>Distinct {110}, imperfect {010}, poor {001}</td>
+<td>—</td>
+<td>Uneven to conchoidal</td>
+<td>3.73 (3.70–3.78)</td>
+</tr>
+<tr>
+<td>Amethyst</td>
+<td>7</td>
+<td>Good</td>
+<td>Poor rhombohedral {10-11}</td>
+<td>Rhombohedral</td>
+<td>Conchoidal</td>
+<td>2.65 (2.65–2.66)</td>
+</tr>
+<tr>
+<td>Citrine</td>
+<td>7</td>
+<td>Good</td>
+<td>Poor rhombohedral {10-11}</td>
+<td>Rhombohedral</td>
+<td>Conchoidal</td>
+<td>2.65 (2.65–2.66)</td>
+</tr>
+<tr>
+<td>Ametrine</td>
+<td>7</td>
+<td>Good</td>
+<td>Poor rhombohedral {10-11}</td>
+<td>Rhombohedral</td>
+<td>Conchoidal</td>
+<td>2.65 (2.65–2.66)</td>
+</tr>
+<tr>
+<td>Pyrope Garnet</td>
+<td>7–7.5</td>
+<td>Fair to good</td>
+<td>None</td>
+<td>—</td>
+<td>Conchoidal</td>
+<td>3.74 (3.65–3.87)</td>
+</tr>
+<tr>
+<td>Almandine Garnet</td>
+<td>7–7.5</td>
+<td>Fair to good</td>
+<td>None</td>
+<td>{110}</td>
+<td>Subconchoidal</td>
+<td>4.19 (3.95–4.30)</td>
+</tr>
+<tr>
+<td>Spessartine Garnet</td>
+<td>7–7.5</td>
+<td>Fair to good</td>
+<td>None</td>
+<td>—</td>
+<td>Uneven to conchoidal</td>
+<td>4.18 (4.12–4.20)</td>
+</tr>
+<tr>
+<td>Color-Change Garnet (Pyrope-Spessartine)</td>
+<td>7–7.5</td>
+<td>Fair to good</td>
+<td>None</td>
+<td>—</td>
+<td>Conchoidal to uneven</td>
+<td>3.92 (3.83–4.00), derived</td>
+</tr>
+<tr>
+<td>Grossular Garnet (Tsavorite)</td>
+<td>6.5–7.5</td>
+<td>Fair to good</td>
+<td>None</td>
+<td>{110}, rarely seen</td>
+<td>Uneven to conchoidal</td>
+<td>3.61 (3.55–3.73)</td>
+</tr>
+<tr>
+<td>Andradite Garnet (Demantoid)</td>
+<td>6.5–7</td>
+<td>Fair to good</td>
+<td>None</td>
+<td>—</td>
+<td>Uneven to conchoidal</td>
+<td>3.86 (3.80–3.90)</td>
+</tr>
+<tr>
+<td>Peridot</td>
+<td>6.5–7</td>
+<td>Fair to good</td>
+<td>Imperfect {010}, {100}</td>
+<td>—</td>
+<td>Conchoidal</td>
+<td>3.34</td>
+</tr>
+<tr>
+<td>YAG</td>
+<td>8.25</td>
+<td>Good</td>
+<td>None</td>
+<td>—</td>
+<td>Conchoidal to uneven</td>
+<td>4.55 (4.55–4.65)</td>
+</tr>
+<tr>
+<td>GGG</td>
+<td>6.5</td>
+<td>Fair to good</td>
+<td>not recorded</td>
+<td>—</td>
+<td>not recorded</td>
+<td>7.05 (7.00–7.09)</td>
+</tr>
+<tr>
+<td>Benitoite</td>
+<td>6–6.5</td>
+<td>not graded</td>
+<td>Poor {10-11}</td>
+<td>—</td>
+<td>Conchoidal</td>
+<td>3.65 (3.65–3.68)</td>
+</tr>
+<tr>
+<td>Andalusite</td>
+<td>6.5–7.5</td>
+<td>Fair to good</td>
+<td>Good {110}, poor {100}</td>
+<td>—</td>
+<td>Uneven to subconchoidal</td>
+<td>3.15 (3.13–3.16)</td>
+</tr>
+<tr>
+<td>Opal</td>
+<td>5–6.5</td>
+<td>Very poor to fair</td>
+<td>None (amorphous)</td>
+<td>—</td>
+<td>Conchoidal</td>
+<td>2.09 (1.90–2.30)</td>
+</tr>
+<tr>
+<td>Glass (N-BK7)</td>
+<td>about 5.5; HK 610 (Knoop)</td>
+<td>not graded</td>
+<td>None (amorphous)</td>
+<td>—</td>
+<td>Conchoidal</td>
+<td>2.51</td>
+</tr>
+<tr>
+<td>Glass (F2)</td>
+<td>about 5.5; HK 420 (Knoop)</td>
+<td>not graded</td>
+<td>None (amorphous)</td>
+<td>—</td>
+<td>Conchoidal</td>
+<td>3.60</td>
+</tr>
+<tr>
+<td>Rutile</td>
+<td>6–6.5</td>
+<td>Poor to fair</td>
+<td>Good {110}, moderate {100}</td>
+<td>—</td>
+<td>Conchoidal to uneven</td>
+<td>4.25</td>
+</tr>
+<tr>
+<td>Precious Opal (White)</td>
+<td>5–6.5</td>
+<td>Very poor to fair</td>
+<td>None</td>
+<td>—</td>
+<td>Conchoidal</td>
+<td>2.09 (1.90–2.30)</td>
+</tr>
+<tr>
+<td>Precious Opal (Black)</td>
+<td>5–6.5</td>
+<td>Very poor to fair</td>
+<td>None</td>
+<td>—</td>
+<td>Conchoidal</td>
+<td>2.09 (1.90–2.30)</td>
+</tr>
+<tr>
+<td>Labradorite</td>
+<td>6–6.5</td>
+<td>Poor</td>
+<td>Perfect {001}, good {010} (about 90°), distinct {110}</td>
+<td>—</td>
+<td>Uneven to conchoidal</td>
+<td>2.69 (2.68–2.71)</td>
+</tr>
+<tr>
+<td>Moonstone</td>
+<td>6–6.5</td>
+<td>Poor</td>
+<td>Perfect {001} and {010}</td>
+<td>{100}, {110}, {1-10}, {-201}</td>
+<td>Conchoidal to uneven</td>
+<td>2.58 (2.56–2.59)</td>
+</tr>
+<tr>
+<td>Titanite (Sphene)</td>
+<td>5–5.5</td>
+<td>not graded</td>
+<td>Good {110}</td>
+<td>{221} (twinning)</td>
+<td>Subconchoidal</td>
+<td>3.53 (3.48–3.60)</td>
+</tr>
+<tr>
+<td>Nanosital</td>
+<td>7</td>
+<td>not graded</td>
+<td>not recorded</td>
+<td>—</td>
+<td>Conchoidal</td>
+<td>3.00 (2.85–3.42), derived</td>
+</tr>
+</tbody>
+</table></div>
+<p>The care notes of each material are on the Material Reference's details page and in <code>pleochroma-cli materials NAME</code>;
+they are not repeated here.</p>
+
+  </section>
+  <section id="model-values-and-published-figures">
+    <h2><span class="sec-num">C.3</span> Model Values and Published Figures</h2>
+<p>The optics table above prints the program's model values: n_D and the dispersion come from each
+material's own index curve. Three entries are marked so, because the figure shown is the model's and a
+published range or figure differs from it.</p>
+<ul>
+<li><strong>Tanzanite.</strong> The model's middle index is <strong>nβ 1.694</strong> (model value). A value of 1.701
+would lie above GIA's measured range and is not used. GIA gives a refractive index of
+<strong>1.691–1.700</strong> and a birefringence of <strong>0.008–0.013</strong> for gem tanzanite. One measured stone, in
+GIA's Gübelin collection (no. 34129), reads <strong>1.690 / 1.702</strong>, biaxial positive, birefringence
+<strong>0.012</strong>. The three principal indices of gem tanzanite are not given by any source this appendix can
+cite, so none is printed as a literature value. The model's birefringence (γ − α) is 0.0090, inside
+GIA's range. The model's dispersion is B–G 0.0298 and F–C 0.0174; no F–C figure for tanzanite is citable.</li>
+<li><strong>Peridot.</strong> The model's middle index is <strong>nβ 1.669</strong> (model value). The model's α index is
+1.654; no source gives the three indices of gem peridot, so it is not used as n_D. GIA gives a
+refractive index of <strong>1.65–1.69</strong> and a birefringence of <strong>0.035–0.038</strong> for gem peridot; the model's
+0.0360 lies inside it. The Handbook of Mineralogy's indices for forsterite (1.635 / 1.651 / 1.670) are
+those of the magnesium end-member, and are not cited for gem peridot. The model's dispersion is B–G
+0.0198 and F–C 0.0116; no F–C figure for peridot is citable.</li>
+<li><strong>GGG.</strong> n_D <strong>1.970</strong> (Gems &amp; Gemology 1997, Table 1; the model gives 1.9701). That table's dispersion
+for GGG, <strong>0.045</strong>, is not an F–C figure: the model's curve gives <strong>B–G 0.0445</strong> and F–C 0.0255.</li>
+</ul>
+<p><strong>Published dispersion values.</strong> Gems &amp; Gemology 1997, Table 1 (see Sources) prints a dispersion for
+three of the synthetics, beside the model's B–G value:</p>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Material</th>
+<th>Table 1</th>
+<th>Model B–G</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diamond</td>
+<td>0.044</td>
+<td>0.0444</td>
+</tr>
+<tr>
+<td>Synthetic Moissanite</td>
+<td>0.104</td>
+<td>0.1117</td>
+</tr>
+<tr>
+<td>Synthetic Rutile</td>
+<td>0.330</td>
+<td>0.3123</td>
+</tr>
+</tbody>
+</table></div>
+<p>Table 1 does not name the line pair for its &quot;Dispersion&quot; column. This appendix <strong>assumes it is B–G</strong>,
+which is how every other gemological reference prints 0.044 for diamond; it is an assumption, not a
+statement of the source. The same table's figures for synthetic corundum (0.018, the model's Sapphire
+0.0181), synthetic spinel (0.020, the model's Spinel 0.0202), YAG (0.028, 0.0272) and GGG (0.045, 0.0445)
+agree with the model within 0.001, and cubic zirconia's 0.058–0.066 brackets the model's 0.0604.
+Synthetic moissanite and rutile are the two entries whose curve is farther from the printed figure.</p>
+
+  </section>
+  <section id="the-derived-basis">
+    <h2><span class="sec-num">C.4</span> The Derived Basis</h2>
+<p>A figure is <strong>cited</strong> when a source prints it. It is <strong>derived</strong> when the program computed it from
+cited figures, and then it is shown with the word &quot;Derived&quot; and its working, never as a source's own
+number. Three specific gravities are derived, and every input of each is cited:</p>
+<ul>
+<li><strong>Morganite 2.86.</strong> GIA prints only a range, 2.80 to 2.91. The representative is the midpoint of
+that range: &quot;Derived: midpoint of the cited range 2.80-2.91.&quot;</li>
+<li><strong>Color-Change Garnet 3.92 (3.83–4.00).</strong> Two Gems &amp; Gemology studies of color-change
+pyrope-spessartine give 3.83–3.88 and 3.93–4.00. The range is the two merged and the representative
+is its midpoint: &quot;Derived: range merged from two Gems &amp; Gemology studies (3.83-3.88 and 3.93-4.00);
+representative is its midpoint.&quot;</li>
+<li><strong>Nanosital 3.00 (2.85–3.42).</strong> Gems &amp; Gemology (Summer 2026) measured 2.85–3.42 over 60
+glass-ceramics and prints no single figure. The representative is the mean of its three faceted
+stones in Table 2 (3.06, 2.93, 2.97): &quot;Derived: mean of the three faceted glass-ceramics in Gems &amp;
+Gemology 62(2), 2026 (3.06, 2.93, 2.97), 2.99, rounded to 3.0; the study measured 2.85-3.42.&quot;</li>
+</ul>
+<p>A value taken over from the species or from the end-members of a mixed stone carries a basis note
+instead: &quot;Taken from the end-members pyrope and spessartine.&quot; (Color-Change Garnet), &quot;Values of the
+opal species.&quot; (the two Precious Opals) and &quot;Values of the chrysoberyl species (from alexandrite).&quot;
+(Chrysoberyl, Yellow).</p>
+
+  </section>
+  <section id="sources">
+    <h2><span class="sec-num">C.5</span> Sources</h2>
+<p>Every Gem Data value names its source. A value that only a retail page, a hobbyist table or a search
+snippet gives is not stored. The sources are:</p>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Source</th>
+<th>Address or location</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GIA gem encyclopedia care page of each gem (sapphire, ruby, emerald, zircon, alexandrite, topaz, spinel, tourmaline, tanzanite, aquamarine, morganite, amethyst, citrine, ametrine, garnet, peridot, opal, moonstone)</td>
+<td><code>https://www.gia.edu/&lt;gem&gt;-care-cleaning</code></td>
+</tr>
+<tr>
+<td>GIA gem encyclopedia page of a gem (specific gravity, refractive index and Mohs of aquamarine, morganite, peridot, moonstone, tanzanite, garnet)</td>
+<td><code>https://www.gia.edu/&lt;gem&gt;</code></td>
+</tr>
+<tr>
+<td>GIA, Gem Cleaning and Display Chart, revised October 2018 (GCC1018)</td>
+<td><code>https://store.gia.edu/products/gem-cleaning-and-display-chart</code></td>
+</tr>
+<tr>
+<td>Nassau, McClure, Elen and Shigley, &quot;Synthetic Moissanite: A New Diamond Substitute&quot;, Gems &amp; Gemology, Winter 1997, pp. 260–275, Table 1 (GG97). The table cites the GIA Gem Reference Guide (1988), which was not available and is cited only through this paper.</td>
+<td>Gems &amp; Gemology, Winter 1997</td>
+</tr>
+<tr>
+<td>Anthony, Bideaux, Bladh and Nichols, Handbook of Mineralogy, one page for each mineral (HoM)</td>
+<td><code>https://www.handbookofmineralogy.org/pdfs/&lt;mineral&gt;.pdf</code></td>
+</tr>
+<tr>
+<td>webmineral.com, one page for each mineral (WM)</td>
+<td><code>http://webmineral.com/data/&lt;Mineral&gt;.shtml</code></td>
+</tr>
+<tr>
+<td>International Gem Society, gem articles (IGS), for care where GIA has no page and for specific gravity</td>
+<td><code>https://www.gemsociety.org/article/&lt;gem&gt;-jewelry-and-gemstone-information/</code> and the pages for moonstone, pyrope, almandine, spessartine, tsavorite, grossular and color-change garnet</td>
+</tr>
+<tr>
+<td>International Gem Society, &quot;Specific Gravity Values of Selected Gems&quot; (IGS-T)</td>
+<td><code>https://www.gemsociety.org/article/select-gems-ordered-density/</code></td>
+</tr>
+<tr>
+<td>Schott, optical glass datasheets (2023); the F2 values come from the F2HT sheet, which has the same n_d and V_d</td>
+<td><code>https://media.schott.com/api/public/content/38cbbe876d324e03b1881d33f3d26635</code></td>
+</tr>
+<tr>
+<td>Wikipedia, as a last resort and for synthetics only</td>
+<td><code>https://en.wikipedia.org/wiki/&lt;page&gt;</code></td>
+</tr>
+<tr>
+<td>Soonthorntantikul, Vertriest and Avakyan, &quot;Glass-ceramics as imitation gemstones: a study on a silicon-aluminum-magnesium-zinc system&quot;, Gems &amp; Gemology, Summer 2026, pp. 164–176 (GG26), for Nanosital's refractive index, specific gravity, fracture and care</td>
+<td><code>https://doi.org/10.5741/GEMS.62.2.164</code></td>
+</tr>
+<tr>
+<td>The maker's text on Nanosital, Russian Jeweller, 13 July 2016, for its Mohs hardness and dispersion</td>
+<td><code>https://russianjeweller.ru/2/8/8822</code></td>
+</tr>
+<tr>
+<td>GIA, gem encyclopedia pages &quot;Tanzanite&quot; and &quot;Peridot&quot;, and the GIA Gübelin collection record for the tanzanite no. 34129 (refractive index and birefringence ranges above)</td>
+<td><code>https://www.gia.edu/tanzanite</code>, <code>https://www.gia.edu/peridot</code>, <code>https://gia.edu/doc/zoisite-tanzanite-34129.pdf</code></td>
+</tr>
+</tbody>
+</table></div>
+<p><code>pleochroma-cli materials --markdown sources</code> prints the list of the sources each of the 40 entries cites,
+with its address, and the notes below.</p>
+<p><strong>Which source wins when they differ.</strong> Mohs: the GIA care page, widened by the Handbook of Mineralogy
+where it differs (spinel: GIA 8, Handbook 7.5–8, shown 7.5–8); for a synthetic, GG97; a lone outlier
+is not used. Toughness: the GIA care page, otherwise the GIA chart, otherwise GG97 for a synthetic,
+otherwise &quot;not graded&quot;. Cleavage, parting and fracture: the Handbook of Mineralogy, with webmineral or
+Wikipedia only where the Handbook has no page (opal, labradorite, the synthetics). Care: GIA.</p>
+<p><strong>Notes where sources differ.</strong></p>
+<ul>
+<li><strong>Emerald, Zircon:</strong> the GIA chart's toughness range is wider (emerald poor to good; heat-treated
+zircon poor to fair); the care page's grade is shown.</li>
+<li><strong>Alexandrite:</strong> GIA reports no cleavage; the Handbook's cleavage of chrysoberyl is shown. The GIA chart
+grades chrysoberyl good to excellent.</li>
+<li><strong>Tanzanite, Peridot:</strong> webmineral indexes the cleavage on a different axis setting ({001} for tanzanite;
+{001} and {010} for peridot); the Handbook's setting is shown.</li>
+<li><strong>Synthetic Moissanite:</strong> GG97 found no cleavage in a hammer test; the Handbook's poor {0001} is shown.
+The Handbook gives a Mohs of 9.5 for the natural mineral; the table shows GG97's 9.25.</li>
+<li><strong>YAG:</strong> Wikipedia gives a Mohs of 8.5; GG97's 8.25 is shown.</li>
+<li><strong>Opal:</strong> GIA's chart grades opal poor to fair with a Mohs of 4.5–6; the care page's very poor to fair
+and 5–6.5 govern. The specific gravity of 2.09 (1.90–2.30) is webmineral's; IGS-T prints 1.25–2.23 for
+porous material and is not used.</li>
+<li><strong>Labradorite:</strong> webmineral's Mohs of 7 is a lone outlier against 6–6.5 everywhere else and is not used.</li>
+<li><strong>Pyrope, Almandine:</strong> the Handbook's densities (3.582 and 4.318) are those of the pure end-members and
+are not representative of a gem; the gem values 3.74 and 4.19 are shown.</li>
+<li><strong>Aquamarine, Morganite, Moonstone, Spessartine, Peridot:</strong> wider or whole-species ranges
+(the beryl species 2.63–2.97; IGS's morganite 2.71–2.90 and aquamarine 2.66–2.80; orthoclase 2.55–2.63;
+the whole spessartine species 3.80–4.25; the olivine series up to fayalite for peridot) are notes, not
+the figures shown.</li>
+<li><strong>Chrysoberyl (Yellow):</strong> the Alexandrite row keeps its own 3.68–3.78; 3.68 is in neither the Handbook nor
+IGS-T, so the Chrysoberyl row uses 3.70–3.78.</li>
+<li><strong>Glass (F2):</strong> the Schott catalog has no plain F2 sheet, and its N-F2 is a different, lead-free glass,
+so the F2HT sheet (n_d 1.62004, V_d 36.37) is the one used.</li>
+<li><strong>Nanosital:</strong> the maker's figures (RI 1.65–1.70, SG 3.5–4.0) lie above every GIA measurement (RI
+1.60–1.63, SG 2.85–3.42) and are not used; GIA's are shown. The Mohs 7 is the maker's alone, and the
+note says so. Sellers also quote 7.5 and 8; those are not used.</li>
+</ul>
+
+  </section>
+  <section id="next-steps">
+    <h2><span class="sec-num">C.6</span> Next Steps</h2>
+<p>This is the final appendix. Return to the manual's <a href="index.html">overview</a> to
+find any other chapter.</p>
+
+  </section>
+  <nav class="manual-pn" aria-label="Chapter navigation"><a class="card pn-prev" href="appendix-b-keyboard-shortcuts.html"><p class="pn-kind">← Previous</p><h3>Appendix B: Keyboard Shortcuts</h3></a><span></span></nav>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Pleochroma Gem Design Suite · &copy; 2026 suitable-name · <a href="https://github.com/suitable-name/pleochroma/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/suitable-name/pleochroma">Source on GitHub</a> · <a href="https://crates.io/crates/pleochroma">crates.io</a> · <a href="https://docs.rs/pleochroma">docs.rs</a> · <a href="https://www.youtube.com/@Pleochroma">YouTube</a> · <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a></p>
+    <p><a href="../">Overview</a> · <a href="../physics.html">Physics</a> · <a href="../web.html">Web app</a> · <a href="../mobile.html">Mobile app</a> · <a href="../materials.html">Materials</a> · <a href="../designs.html">Designs</a> · <a href="../comparison.html">Comparison</a> · <a href="../distributed.html">Distributed</a> · <a href="../gallery.html">Figures</a> · <a href="../project.html">Project</a> · <a href="../privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:10.300 --> 00:00:12.967
+Select a tier
+Three handles grow out of the selected tier's facet, so start by selecting one.
+
+00:00:12.967 --> 00:00:15.633
+1. Click a facet of the ring around the table (Crown Main).
+Look for: Three handles appear on the facet: A (a cyan circle), D (a blue
+
+00:00:15.633 --> 00:00:50.800
+square) and I (an amber diamond).
+
+00:00:50.800 --> 00:00:53.467
+Drag the angle handle
+A tilts the tier: steeper one way, shallower the other.
+
+00:00:53.467 --> 00:00:56.133
+1. Press on A, the cyan circle, and drag it along its line.
+2. Watch the line under the toolbar: it names the tier and its new angle while
+
+00:00:56.133 --> 00:01:10.233
+you drag.
+Look for: The tier list shows a new angle for the tier.
+
+00:01:10.233 --> 00:01:12.900
+One drag, one undo
+However long you dragged, the whole gesture is a single step in the undo
+
+00:01:12.900 --> 00:01:15.567
+history.
+1. Press Ctrl+Z, or click Undo.
+
+00:01:15.567 --> 00:01:23.367
+Look for: The tier is back at the angle it had before you pressed.
+
+00:01:23.367 --> 00:01:26.033
+Drag the depth handle
+D moves the tier in or out along its own normal, which changes its depth.
+
+00:01:26.033 --> 00:01:28.700
+1. Press on D, the blue square, and drag it along its line.
+2. Let go, and read the toast under the picture.
+
+00:01:28.700 --> 00:01:43.433
+Look for: The tier list shows a new depth (mast) for the tier.
+
+00:01:43.433 --> 00:01:46.100
+Turn the tier with the index handle
+The index handle, marked I, turns the tier round the index wheel, a whole number
+
+00:01:46.100 --> 00:01:48.767
+of teeth at a time.
+1. Press on I, the amber diamond, and drag it a few teeth round.
+
+00:01:48.767 --> 00:02:03.267
+2. The line under the toolbar counts the teeth.
+Look for: The tier's facets sit at new index positions.
+
+00:02:03.267 --> 00:02:05.267
+Switch snapping off
+By default an angle snaps to 0.1 degrees and a depth to 0.01. Snap turns that
+
+00:02:05.267 --> 00:02:07.267
+off, and a free angle still holds to 0.01 degrees.
+1. Click Snap in the toolbar above the picture. In a narrow view it is in the
+
+00:02:07.267 --> 00:02:09.267
+Show menu under the view pills: click Show, then Snap.
+2. Hold Shift while you drag A or D to move in fine steps instead (0.01 degrees
+
+00:02:09.267 --> 00:02:24.833
+and 0.001).
+Look for: Snap is no longer lit.
+
+00:02:24.833 --> 00:02:28.833
+Switch snapping back on
+Free dragging is for fine work; coarse snapping is easier for everything else.
+
+00:02:28.833 --> 00:02:37.367
+1. Click Snap again, in the toolbar or in the Show menu.
+Look for: Snap is lit.
+
+00:02:37.367 --> 00:02:40.033
+Cancel a drag
+A drag you do not like never has to be undone.
+
+00:02:40.033 --> 00:02:42.700
+1. Press Escape while you are still holding the mouse button: the design goes
+back exactly as it was when you pressed.
+
+00:02:42.700 --> 00:03:01.000
+2. Escape with nothing being dragged clears the selection.
+3. Press Ctrl+Z to put back anything you changed in this lesson.

@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 8: Deep Solve, Optimize, Adopt and Apply — Pleochroma user manual</title>
+<meta name="description" content="Verify a solve, search for better angles, adopt pinned tiers and tune by hand.">
+<!-- seo:start -->
+<link rel="canonical" href="https://pleochroma.com/manual/08-deep-solve-optimize-adopt.html">
+<meta name="theme-color" content="#16171a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pleochroma">
+<meta property="og:title" content="Chapter 8: Deep Solve, Optimize, Adopt and Apply — Pleochroma user manual">
+<meta property="og:description" content="Verify a solve, search for better angles, adopt pinned tiers and tune by hand.">
+<meta property="og:url" content="https://pleochroma.com/manual/08-deep-solve-optimize-adopt.html">
+<meta property="og:image" content="https://pleochroma.com/assets/images/fig_optimizer_result.png">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="manual">
+<header class="masthead">
+  <div class="container">
+    <a href="../" class="brand"><img src="../assets/images/icon.png" width="256" height="256" alt="">Pleochroma</a>
+    <nav>
+      <a href="../">Overview</a>
+      <a href="../physics.html">Physics</a>
+      <a href="../editor.html">Studio &amp; CAD</a>
+      <a href="../web.html">Web app</a>
+      <a href="../mobile.html">Mobile app</a>
+      <a href="../materials.html">Materials</a>
+      <a href="../designs.html">Designs</a>
+      <a href="../comparison.html">Comparison</a>
+      <a href="../distributed.html">Distributed</a>
+      <a href="../gallery.html">Figures</a>
+      <a href="../project.html">Project</a>
+    </nav>
+    <a href="https://github.com/suitable-name/pleochroma" class="gh-link">GitHub</a>
+  </div>
+</header>
+
+<main class="container manual-main">
+  <div class="page-head">
+    <p class="crumbs"><a href="index.html">User manual</a> › Solve and improve</p>
+    <span class="tag">Chapter 8</span>
+    <h1>Deep Solve, Optimize, Adopt and Apply</h1>
+    <p class="subtitle">Verify a solve, search for better angles, adopt pinned tiers and tune by hand.</p>
+    <details class="manual-chapters"><summary>All chapters</summary><div class="ch-parts"><div class="ch-part"><p class="ch-part-name">Start here</p><ul><li><a href="01-getting-started.html"><span class="ch-num">1</span>Getting Started</a></li><li><a href="02-catalogue-and-viewing.html"><span class="ch-num">2</span>Browsing the Catalog and Viewing a Design</a></li><li><a href="22-tutorials.html"><span class="ch-num">22</span>Tutorials and the Welcome Tour</a></li><li><a href="17-preferences-and-accessibility.html"><span class="ch-num">17</span>Preferences and Accessibility</a></li><li><a href="19-command-palette-and-keyboard.html"><span class="ch-num">19</span>The Command Palette and the Keyboard</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Design</p><ul><li><a href="03-loading-and-tier-list.html"><span class="ch-num">3</span>Loading a Design and the Tier List</a></li><li><a href="04-editing-tiers.html"><span class="ch-num">4</span>Editing Tiers</a></li><li><a href="07-new-design-worked-example.html"><span class="ch-num">7</span>A New Design from Scratch: A Worked Example</a></li><li><a href="16-concave-tiers.html"><span class="ch-num">16</span>Concave Tiers</a></li><li><a href="13-solid-inspection-view.html"><span class="ch-num">13</span>The Solid Inspection View</a></li><li><a href="18-history-and-variants.html"><span class="ch-num">18</span>History and Variants</a></li><li><a href="20-cutting-mode.html"><span class="ch-num">20</span>Cutting Mode</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Solve and improve</p><ul><li><a href="05-solving.html"><span class="ch-num">5</span>Solving</a></li><li><a href="08-deep-solve-optimize-adopt.html" aria-current="page"><span class="ch-num">8</span>Deep Solve, Optimize, Adopt and Apply</a></li><li><a href="31-design-paths.html"><span class="ch-num">31</span>Design Paths</a></li><li><a href="06-materials-and-refractive-index.html"><span class="ch-num">6</span>Adapting a Design for Another Material</a></li><li><a href="14-retarget-snapshot-compare-tilt-curves.html"><span class="ch-num">14</span>Retarget, Baseline, Compare and Tilt Curves</a></li><li><a href="21-angle-sweeps.html"><span class="ch-num">21</span>Angle Sweeps</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Render and look</p><ul><li><a href="09-rendering-and-export.html"><span class="ch-num">9</span>Rendering and Export</a></li><li><a href="23-render-jobs.html"><span class="ch-num">23</span>Render Jobs</a></li><li><a href="10-remote-worker-setup.html"><span class="ch-num">10</span>Remote Worker Setup</a></li><li><a href="30-the-coordinator-window.html"><span class="ch-num">30</span>The Coordinator Window</a></li><li><a href="25-crystal-axis.html"><span class="ch-num">25</span>Crystal Axis</a></li><li><a href="26-surface-finish.html"><span class="ch-num">26</span>Surface Finish</a></li><li><a href="27-inclusions-and-silk.html"><span class="ch-num">27</span>Inclusions and Silk</a></li><li><a href="28-play-of-color-and-schiller.html"><span class="ch-num">28</span>Play-of-Color and Schiller</a></li><li><a href="29-custom-materials-and-color-patterns.html"><span class="ch-num">29</span>Custom Materials and Color Patterns</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Plan the rough</p><ul><li><a href="15-planning-a-rough.html"><span class="ch-num">15</span>Planning a Rough</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Files and help</p><ul><li><a href="11-saving-and-file-formats.html"><span class="ch-num">11</span>Saving and File Formats</a></li><li><a href="12-troubleshooting-and-limitations.html"><span class="ch-num">12</span>Troubleshooting and Limitations</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Appendices</p><ul><li><a href="appendix-a-glossary.html"><span class="ch-num">A</span>Appendix A: Glossary</a></li><li><a href="appendix-b-keyboard-shortcuts.html"><span class="ch-num">B</span>Appendix B: Keyboard Shortcuts</a></li><li><a href="appendix-c-render-materials.html"><span class="ch-num">C</span>Appendix C: Built-in Render Materials</a></li></ul></div></div></details>
+  </div>
+  <section id="what-you-will-do">
+    <h2><span class="sec-num">8.1</span> What You Will Do</h2>
+<p>This chapter covers the editor's four more advanced tools: verifying a
+solve against the catalog's own printed proportions (Deep Solve),
+searching for better tier angles (Optimize), converting an imported tier
+back to real meet geometry (Adopt), and committing an Optimize result
+(Apply). It also covers why an imported tier's &quot;mast error&quot; blocks
+Optimize, and how to fix it.</p>
+
+  </section>
+  <section id="why-every-imported-tier-starts-pinned">
+    <h2><span class="sec-num">8.2</span> Why Every Imported Tier Starts Pinned</h2>
+<p>When you load a real <code>.asc</code> file into the editor (Chapter 3), the app pins
+<strong>every</strong> tier to its exact recorded depth — even a tier whose file
+actually said &quot;meets facets P1, P2.&quot; This is deliberate: it reproduces the
+source file's geometry exactly, with no risk of a re-solve drifting from
+the original the moment you open it. Trusting meet-point geometry alone would move the geometry of roughly nine
+designs in ten on the first Solve (only about 11% of designs have every
+meet-derived tier within 10% of its recorded mast), so pinning avoids that
+risk. The cost is that a freshly loaded
+design has <strong>zero free tiers</strong> — nothing the solver derives, and nothing
+Optimize can move on its own — until you tell the app to trust a tier's
+real geometric meaning instead of its pinned number. That is what Adopt is
+for. (Optimize can also turn pinned tiers about their girdle edges when you
+tick <strong>Vary Anchored Tiers</strong>; see &quot;Optimize,&quot; below.)</p>
+
+  </section>
+  <section id="adopt">
+    <h2><span class="sec-num">8.3</span> Adopt</h2>
+<p>The <strong>Adopt</strong> button in the ACTIONS group at the end of a tier's row
+(Chapter 3) appears whenever
+the source file's meet instruction is still recoverable and the tier is not
+the last one of its block that is pinned to a depth (see &quot;One Fixed Depth
+for Every Block&quot; below). The app keeps that
+instruction (internally <code>imported_meet</code>) next to the pinned value, so it can
+be offered back one tier at a time. Click it to convert that one tier from
+&quot;pinned depth&quot; back to the file's actual geometric intent (for example,
+&quot;meets P1, P2&quot; instead of an exact number). Its tooltip reads: &quot;File says
+this tier ‹meets ...›. Click Adopt to switch to it so the solver and
+Optimize can move this facet. A message then says how far the meet lands
+from the pinned depth.&quot;</p>
+<p>Two more buttons adopt several tiers at once, both as a single Undo step:</p>
+<ul>
+<li><strong>Adopt All</strong> — adopts every tier in the design that still has a
+recoverable imported meet. Tooltip: &quot;Adopt every tier's imported meet at
+once, as one Undo step.&quot;</li>
+<li><strong>Adopt Sel.</strong> — adopts only the tiers currently selected (Ctrl-click or
+Shift-click, Chapter 4). Tooltip: &quot;Adopt the imported meet of every
+selected tier, as one Undo step.&quot;</li>
+</ul>
+<p><strong>Adopt solves the design again.</strong> Every adopted tier gets its depth from
+its meet instead of from the pinned number, so each of the three Adopt
+actions starts a solve right away, in the background for a design too large
+to solve at once. The status strip shows the result.</p>
+<h3 id="one-fixed-depth-for-every-block">One Fixed Depth for Every Block<a class="anchor" href="#one-fixed-depth-for-every-block" aria-label="Link to this section">#</a></h3>
+<p>The solver needs one tier with an exact depth in each block (crown,
+pavilion and girdle) to hang the other depths on; a block without one does
+not solve (Chapter 5). Adopt trades pinned depths for meets, so it never
+takes the last one:</p>
+<ul>
+<li>A row offers <strong>Adopt</strong> only while another tier of its block is still
+pinned. The last pinned tier of a block has no Adopt button, and a block
+with a single tier never has one.</li>
+<li><strong>Adopt All</strong> and <strong>Adopt Sel.</strong> leave the first tier of a block pinned
+where they would otherwise switch every pinned tier of that block. The
+message after adopting names the tiers that stayed pinned.</li>
+</ul>
+<p>To adopt the meet of a tier that stayed pinned, pin another tier of the
+same block first (<strong>Pin</strong>, Chapter 3): its Adopt button comes back.</p>
+<h3 id="the-message-after-adopting">The Message After Adopting<a class="anchor" href="#the-message-after-adopting" aria-label="Link to this section">#</a></h3>
+<p>When that solve is in, a message says how far each adopted tier's meet
+lands from the depth the tier was pinned to:</p>
+<ul>
+<li>One tier: &quot;P3's meet lands on its pinned depth.&quot; or &quot;P3's meet lands
+0.31 mm deeper than its pinned depth.&quot;</li>
+<li>Several tiers, after &quot;Adopted 12 imported meets.&quot;: &quot;All 12 meets land on
+their pinned depths.&quot; or &quot;2 of 12 meets land off their pinned depths: P3
+0.31 mm deeper, C2 0.050 mm shallower.&quot; At most three tiers are named,
+the largest move first; the rest are counted.</li>
+<li>Tiers that stayed pinned as the fixed depth of their block: &quot;P1, G1 and
+C1 stay pinned, because every block needs one fixed depth.&quot;</li>
+</ul>
+<p>Lengths are in millimetres when the design has a girdle diameter, otherwise
+a percentage of the stone's size. A move within the tolerance of a meet
+(0.005 % of the stone's size, half a micrometre at 10 mm) counts as &quot;on&quot;:
+the five decimals of a file's depths round within it. The message is amber
+when a tier moved by more than 0.1 % of the stone's size (0.01 mm at
+10 mm), or when an adopted tier has no exact solve.</p>
+<p>A tier that lands off its pinned depth means the file's meet text and the
+file's depth do not describe the same stone, or the solver chose another
+corner than the designer did. Nothing is corrected silently: Undo brings
+the pinned depth back, and Pick Meet lets you choose the corner the tier is
+cut to.</p>
+<h3 id="why-a-mast-may-differ-from-the-files-after-adopting">Why a Mast May Differ from the File's After Adopting<a class="anchor" href="#why-a-mast-may-differ-from-the-files-after-adopting" aria-label="Link to this section">#</a></h3>
+<p>Before you adopt a tier, its mast is a stored number — read straight from
+the file, byte for byte. The moment you adopt it, that number stops being
+authoritative: the tier's constraint becomes a real meet (&quot;meets P1, P2&quot;
+or an unspecified vertex), so the solver derives its mast
+from where that facet's plane actually meets its neighbours,
+the same as any other free tier. Three things follow from that:</p>
+<ul>
+<li><strong>Another meet point.</strong> A meet instruction names facets, not a point.
+Where several corners fit it, the solver takes the shallowest one, which
+need not be the corner the file's depth was cut to. The message after
+adopting gives the difference.</li>
+<li><strong>Floating-point differences.</strong> A freshly solved meet-vertex value is a
+different numeric pathway than reading the file's own recorded mast
+field verbatim, so the two can differ at the level of rounding even when
+nothing else about the design has changed.</li>
+<li><strong>Genuine geometric drift.</strong> Because the adopted tier's mast is
+derived from its neighbours rather than pinned, any later edit to a
+neighbouring tier's angle, indices, or constraint — including adopting
+or optimizing a <em>different</em> nearby tier — can change where that meet
+vertex actually lands, and so change the adopted tier's live mast. This
+is real geometry moving, not noise: it is the whole point of adopting a
+tier, so the solver and Optimize are free to move it.</li>
+</ul>
+<p>If you want a tier to stop moving again once you like where it landed,
+use <strong>Pin</strong> (Chapter 3) to freeze its current solved mast back into an
+exact scale-reference anchor — the reverse of Adopt.</p>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/tiers-adopt-imported-meets.jpg"><source src="../videos/tiers-adopt-imported-meets.mp4" type="video/mp4"><track kind="subtitles" src="../videos/tiers-adopt-imported-meets.vtt" srclang="en" label="Lesson steps" default><a href="../videos/tiers-adopt-imported-meets.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Adopt Imported Meets</strong> · 1:27</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="trusting-the-solve-column-and-fixing-mast-errors">
+    <h2><span class="sec-num">8.4</span> Trusting the SOLVE Column, and Fixing &quot;Mast Errors&quot;</h2>
+<p>Chapter 3's &quot;Trusting the SOLVE Column&quot; table lists every label this
+column can show. Two of them —<strong>Least-squares est.</strong> and <strong>FAILED
+(untrusted)</strong>, both shown in bold amber — are what this chapter means by a
+tier having a &quot;mast error&quot;: the solver either had to fall back to a
+per-block estimate because no real meet-vertex candidate existed, or could
+not produce even that. A tier in either state, or still showing <strong>not
+solved</strong> / <strong>blocked</strong> / <strong>no anchor yet</strong>, has an <em>uncertain</em> solve
+strategy, and Optimize will not move it (see below) until it is fixed.</p>
+<p>To fix an uncertain tier:</p>
+<ul>
+<li><strong>No anchor yet</strong> — its own block has no anchor tier at all. For a crown or
+a pavilion, set one of its tiers to <strong>Center Point</strong> (Chapter 4), which
+needs no number. Otherwise use the row's <strong>Add Anchor</strong> button (Chapter 3)
+or Chapter 4's Girdle Facet Preset, then Solve.</li>
+<li><strong>Blocked</strong> — a <em>different</em> block is missing its anchor. Fix that block
+first; this tier needs nothing done to it directly.</li>
+<li><strong>Least-squares est. / FAILED</strong> — the tier's own <strong>Meets</strong> constraint
+does not resolve to a real vertex: a <strong>Named Facet(s)</strong> reference names
+a facet that does not actually intersect this one where you expect, or
+the tier's angle/indices put its plane somewhere with no usable meet at
+all. Open the Tier tab (Chapter 4), check the facet names and angle, and
+correct them — or, if you are confident in the current solved position,
+<strong>Pin</strong> it as an exact anchor instead of chasing a meet.</li>
+</ul>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/tiers-pin-to-mast.jpg"><source src="../videos/tiers-pin-to-mast.mp4" type="video/mp4"><track kind="subtitles" src="../videos/tiers-pin-to-mast.vtt" srclang="en" label="Lesson steps" default><a href="../videos/tiers-pin-to-mast.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Pin to Mast</strong> · 1:05</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="deep-solve">
+    <h2><span class="sec-num">8.5</span> Deep Solve</h2>
+<p><strong>Deep Solve</strong> is a separate, much slower, external verification pass — it
+answers &quot;does this design's geometry actually reproduce the proportions
+printed in the catalog?&quot; rather than &quot;does this design close?&quot;</p>
+<ul>
+<li>
+<p>It compares candidate mast solutions against the design's own printed
+proportions from the catalog: <strong>Vol/W³</strong> (volume over width cubed),
+<strong>L/W</strong> (length/width), <strong>C/W</strong> (crown/width), <strong>P/W</strong> (pavilion/width),
+and <strong>H/W</strong> (height/width) — the same five figures a Deep Solve run's
+own log prints, e.g. &quot;Vol/W3 0.6013&quot;.</p>
+</li>
+<li>
+<p>It reports a verdict plus a report of exactly what it changed:</p>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Initial score</td>
+<td>Combined deviation from the printed proportions before any repair.</td>
+</tr>
+<tr>
+<td>Score after calibration</td>
+<td>Deviation after a coarse anchor-calibration pass (equal to the initial score if nothing adjustable was found).</td>
+</tr>
+<tr>
+<td>Final score</td>
+<td>Deviation of the configuration actually returned.</td>
+</tr>
+<tr>
+<td>Accepted</td>
+<td>Whether the final score is within verification tolerance — a real pass/fail.</td>
+</tr>
+<tr>
+<td>Overrides applied</td>
+<td>How many individual vertex-level decisions the search changed.</td>
+</tr>
+<tr>
+<td>Anchor moves applied</td>
+<td>How many anchor (scale-reference) values the search adjusted, counted separately from overrides.</td>
+</tr>
+<tr>
+<td>Pipeline runs</td>
+<td>How many full solves the search tried in total (1 means the plain solve was already accepted, or nothing was found worth trying).</td>
+</tr>
+</tbody>
+</table></div>
+<p>The verdict line itself reads either &quot;<strong>ACCEPTED</strong> — reproduces the
+printed figures to verification accuracy (not a correctness proof, only
+a strong external signal)&quot; or &quot;<strong>not accepted</strong> — still deviates from
+the printed figures.&quot;</p>
+</li>
+<li>
+<p><strong>It never changes the design on its own.</strong> Deep Solve is a read-only
+diagnostic; it reports and suggests, and nothing it finds is written
+back to the tier list unless you separately make the same change
+yourself, or use Pin (below).</p>
+</li>
+<li>
+<p>It runs off the main thread and can take real time — a mean of roughly
+68 solves per design on the app's own reference corpus, which can mean
+minutes on a large design.</p>
+</li>
+<li>
+<p><strong>Clicking Cancel abandons only the on-screen wait.</strong> The background
+computation keeps running to completion regardless; you simply stop
+waiting for its result, which is then discarded rather than shown.</p>
+</li>
+<li>
+<p><strong>The traced picture holds still while it runs.</strong> The status pill of a
+Path-Traced or Ray-Traced picture reads &quot;Paused while Deep Solve runs&quot; and the
+render goes on when the run ends.</p>
+</li>
+</ul>
+<p>Deep Solve grays itself out, with the specific reason shown right on the
+button when you hover it, in these four cases:</p>
+<ol>
+<li><strong>No printed proportions to check against</strong> — a brand-new design, or
+one loaded from a reconstructed schedule with no catalog proportions:
+&quot;Deep Solve needs this design's printed proportions. Enter the figures
+from its published source.&quot;</li>
+<li><strong>No usable figure</strong> — the printed proportions are all empty, or one of
+them is not a finite positive number: &quot;Enter at least one finite
+positive printed proportion from the source.&quot;</li>
+<li><strong>No valid schedule</strong> — the design has no tiers or no positive index
+gear: &quot;Add valid tiers and a positive index gear before Deep Solve.&quot;</li>
+<li><strong>Nothing to repair</strong> — every tier is already pinned to its recorded
+mast (nothing has been Adopted yet): &quot;Every tier is pinned. Use Adopt on
+an imported meet before Deep Solve has anything to repair.&quot;</li>
+</ol>
+<p>A design with <strong>concave tiers</strong> is not one of these cases. Deep Solve
+verifies the <strong>flat stone</strong> (the planar solve from the flat tiers): that is
+what printed proportions describe, and the concave tools are not part of
+them. The hint says so, and the verdict line adds &quot;(flat stone; N concave
+tiers are not part of the printed proportions)&quot; (or &quot;tier is&quot; for a single one). A pass therefore says
+the flat facets reproduce the printed figures; it does not check the
+carved stone. If you type figures you measured on the carved stone into
+the Printed Proportions form, Deep Solve will report &quot;not accepted&quot; for a
+correct design, because it compares them with the flat stone.</p>
+<p>If the design was edited since it was loaded, the log also appends a
+caveat that the printed-proportion targets &quot;may no longer describe the
+design you are holding&quot; — worth rereading before trusting an old verdict
+against a design you have since changed.</p>
+<h3 id="pin-to-verified-mast">Pin to Verified Mast<a class="anchor" href="#pin-to-verified-mast" aria-label="Link to this section">#</a></h3>
+<p>Once Deep Solve has run, its Details popup lists any tier whose mast it
+adjusted, each with its own small <strong>Pin</strong> button. Clicking it converts
+that one tier's constraint to an exact scale-reference anchor at Deep
+Solve's own verified mast value — a real, undoable edit, and the tooltip
+says so plainly: &quot;Pin this tier to Deep Solve's verified mast, as an exact
+scale-reference constraint. A no-op (with an explanatory toast) once this
+run is stale.&quot; If the design has changed since that Deep Solve run
+finished, clicking Pin does nothing but tell you to re-run Deep Solve
+first — it never pins a value that might no longer be the right one.</p>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/optimizing-deep-solve.jpg"><source src="../videos/optimizing-deep-solve.mp4" type="video/mp4"><track kind="subtitles" src="../videos/optimizing-deep-solve.vtt" srclang="en" label="Lesson steps" default><a href="../videos/optimizing-deep-solve.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Deep Solve</strong> · 1:11</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="optimize">
+    <h2><span class="sec-num">8.6</span> Optimize</h2>
+<figure class="fig">
+  <a href="../assets/images/fig_optimizer_setup.png"><img src="../assets/images/fig_optimizer_setup.png" width="1280" height="984" loading="lazy" alt="The Optimize tab with the Objective list open."></a>
+  <figcaption>Fig. 8.1 — The Optimize tab with the Objective list open.</figcaption>
+</figure>
+<p><strong>Optimize</strong> is a coordinate search over the angles of the tiers it is
+allowed to move. It looks for a few different good designs, ranks them, and
+shows you each one next to the design you started with. Nothing changes in
+your design until you click <strong>Apply</strong>.</p>
+<p>Everything is on the inspector's own <strong>Optimize</strong> tab, from top to bottom:
+choose what to favor, say what may change, run, and pick a result. A small
+<strong>?</strong> button at the right of the tab row opens this section.</p>
+<p><strong>In the Simple interface</strong> (Chapter 17) the tab shows only what most designs
+need: the <strong>Objective</strong> list (the seven presets and <strong>Lively</strong>; <strong>Custom</strong> appears only when it
+is already chosen), the <strong>Optimize</strong> and <strong>Cancel</strong> buttons with the time
+estimate and progress bar, and the whole candidate list with <strong>Preview</strong>,
+<strong>Compare</strong> and <strong>Apply</strong>. The &quot;What May Change&quot; ticks, the angle ranges, the
+Budget, Starts, Seed and Candidates fields and Polish are hidden, not removed: they
+keep their values, the search uses them, and nothing about a run changes. When
+any of them is not at its default, the tab says &quot;Some advanced settings are in
+use. Switch to Advanced to see them.&quot; The rest of this section describes the
+Advanced tab. The switch <strong>Keep the Design's Look (Angles Only)</strong>, described
+next, is shown in both interfaces: in Simple it is a row of its own above the
+<strong>Optimize</strong> button.</p>
+<h3 id="keep-the-designs-look">Keep the Design's Look<a class="anchor" href="#keep-the-designs-look" aria-label="Link to this section">#</a></h3>
+<p><strong>Keep the Design's Look</strong> makes Optimize fine-tune the angles only. Every
+facet keeps its place and its size within a fifth, the rows keep their order,
+and the table, the crown and the pavilion stay close to the design. The search
+may still turn a tier a little, but it never reshapes the stone. Turn the
+switch off to let Optimize reshape the design.</p>
+<ul>
+<li><strong>Share</strong> is how much of the stone's surface one tier covers: its facets'
+area as a fraction of the crown, the pavilion or the girdle zone it belongs
+to. The crown and the pavilion are measured as seen from the top, the way the
+stone looks face-up; the girdle uses its true area. A tier's share may change
+by at most a fifth of itself, with a small allowance for tiers that cover very
+little.</li>
+<li><strong>Row order</strong> is which of two tiers of a zone is the steeper. Two tiers that
+differ by more than a twentieth of a degree must stay in the same order;
+tiers that are equal must stay equal.</li>
+</ul>
+<p>The switch starts <strong>on</strong> in the Simple interface and <strong>off</strong> in the Advanced
+interface, and it is <strong>on</strong> in the browser and on Android. It keeps its setting
+for the rest of the session. With it on, a candidate that breaks any of these
+limits is thrown away before it can be ranked, and the search does not relax a
+meet to find one.</p>
+<h3 id="objective">Objective<a class="anchor" href="#objective" aria-label="Link to this section">#</a></h3>
+<p>The <strong>Objective</strong> list picks what the search should favor. Each choice sets
+the same four weights; they only differ in which one counts most. One line
+under the list says what the chosen entry favors.</p>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Objective</th>
+<th>Windowing</th>
+<th>Extinction</th>
+<th>Tilt Brilliance</th>
+<th>Yield</th>
+<th>Tone</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Balanced</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Brilliance</td>
+<td>1</td>
+<td>1</td>
+<td>4</td>
+<td>0</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Low Windowing</td>
+<td>4</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Low Extinction</td>
+<td>1</td>
+<td>4</td>
+<td>1</td>
+<td>0</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Keep Weight</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>3</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Lighten Dark Rough</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>3 lighter</td>
+</tr>
+<tr>
+<td>Intensify Pale Rough</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>3 deeper</td>
+</tr>
+</tbody>
+</table></div>
+<p>Windowing and extinction score lower-is-better; tilt brilliance scores
+higher-is-better. The blended <strong>Score</strong> the candidate lists show is
+higher-is-better too: it is 100 minus the weighted windowing, extinction,
+brilliance and yield shortfall, so 100 is best and 0 is worst. <strong>Keep
+Weight</strong> also makes the weight of the finished stone count, so the search prefers angles that leave less of the rough
+behind (the same &quot;how much of the preform is being thrown away&quot; figure the
+Preform tab's Volumetric Yield reports).</p>
+<p>The last entry, <strong>Custom</strong>, shows the three weight fields, the <strong>Yield
+Weight</strong> slider (<code>0</code> to <code>3</code>) and the <strong>Tone</strong> slider (<code>-3</code> to <code>3</code>: left pulls
+the face-up color lighter, right deeper and stronger, <code>0</code> leaves the color
+out) so you can set them yourself. A weight is any
+positive number, and higher matters more relative to the others. The fields
+accept a calculation such as <code>1 + 0.5</code>. Choosing a preset first and then
+<strong>Custom</strong> starts you from that preset's numbers.</p>
+<h4 id="lively">Lively<a class="anchor" href="#lively" aria-label="Link to this section">#</a></h4>
+<p><strong>Lively</strong> is the Balanced objective plus one more term, which looks at the pattern of the face and not only at the three figures. It keeps the center from going flat or mirroring the viewer: while the search tries angles, each try is also rocked a few degrees, and a try that leaves the center mirroring the viewer, one-note, static or short of sparkle scores worse (the weaknesses of Chapter 31, &quot;What the App Sees&quot;). Its hint reads &quot;Keeps the center from going flat or mirroring the viewer. Slower: each try also rocks the stone.&quot; The line under the list says &quot;Lively: Balanced, plus a pattern term: keeps the center from going flat or mirroring the viewer.&quot;</p>
+<p>Because every try is also rocked, a Lively run takes longer than the other objectives. The estimate says so: &quot;Estimated time: about 40 seconds (each try also rocks the stone).&quot; Like every other term it is rated under the Grading tray. It is in the Objective list in the Simple and the Advanced interface. In <strong>Custom</strong> it is one more weight, <strong>Lively</strong> (a slider; 0 leaves the pattern out and is the same as not using the term). Retarget's objective list has no Lively, and the Android app does not list it.</p>
+<h4 id="lightening-dark-rough-and-intensifying-pale-rough">Lightening Dark Rough and Intensifying Pale Rough<a class="anchor" href="#lightening-dark-rough-and-intensifying-pale-rough" aria-label="Link to this section">#</a></h4>
+<p>The face-up <strong>tone</strong> is the color of the light that comes back out of the
+table, looking straight down at the stone. It is worked out from the body
+color in the Stone tab and how far the light travels through it, under the
+<strong>Grading tray</strong>, the light every optimization rates with (whatever rig the
+picture shows). The swatch is that light's color as your screen shows it.</p>
+<ul>
+<li><strong>Lighten Dark Rough</strong> looks for the angles that return the lightest color
+(higher <code>L*</code>). Pick it when the rough is so dark that the stone looks black.</li>
+<li><strong>Intensify Pale Rough</strong> looks for the angles that return the strongest
+color (higher <code>C*</code>). Pick it for pale material such as aquamarine.</li>
+<li>In <strong>Custom</strong>, the <strong>Tone</strong> slider mixes either goal in with the other
+weights.</li>
+</ul>
+<p>A stone's color depends on its size, so set the <strong>girdle diameter</strong> in
+Design settings: the search sizes the body color by it, like the traced
+picture does. A line under the objective says which size is used, or that none is set
+(the color is then worked out for a 7 mm stone). A material with no body color gives the objective nothing to do, and the same
+line says so. Tone does not see color zones yet: on a stone with a
+color pattern the objective rates the base color only, and the note under the
+slider says so.</p>
+<p>The candidate list gains a <strong>Tone</strong> column (a dot in the predicted color and
+the lightness <code>L*</code>), and the picked candidate shows two tone rows and a before
+and after swatch pair. Green marks the figure the chosen goal pulls on. The
+limits: the tone is measured table-up only, and the physical color editor's
+recipes work the same way but are not needed.</p>
+<h3 id="what-may-change">What May Change<a class="anchor" href="#what-may-change" aria-label="Link to this section">#</a></h3>
+<p>Four tick boxes decide what the search may move and how far.</p>
+<ul>
+<li><strong>Keep the Design's Look (Angles Only)</strong> — the first tick; see &quot;Keep the
+Design's Look,&quot; above. With it on, the search fine-tunes the angles and
+leaves the shape of the stone alone.</li>
+<li><strong>Vary Anchored Tiers (Keeps Each Facet's Girdle Edge)</strong> — a tier pinned
+to a scale value normally stays put (Chapter 3). With this ticked, the
+search may turn a pinned tier too, about the edge where that facet meets
+the girdle, so the girdle outline stays the same while the angle
+changes. The tick starts <strong>on</strong> for a design where every tier is pinned,
+which is every freshly imported design, and <strong>off</strong> for a design that
+already has free tiers. Once you tick or untick it yourself, the app
+stops choosing for you.</li>
+<li><strong>Keep the Girdle (at Least Half Its Thickness)</strong> — on by default. A
+candidate whose girdle would become thinner than half of the girdle you
+started with, or that would lose the table facet, is thrown away before
+it can be ranked.</li>
+<li><strong>Only Selected Tiers</strong> — off by default. When it is on <em>and</em> at least
+one tier is selected in the tier list, only the selected tiers may move.
+With the box ticked but nothing selected, Optimize moves every tier it
+could move, the same as with the box unticked.</li>
+</ul>
+<p>A tier whose angle follows a relation (Chapter 4, &quot;Relations Between
+Tiers,&quot; for example <code>P1 - 2</code>) is never moved by the search itself. It goes
+along with the tier it follows: every candidate is scored with the relations
+worked out, and applying a candidate moves the followers too.</p>
+<p>A horizontal tier (the table, the culet) and a vertical one (the girdle) are
+never moved: at or beyond about 89.5° a facet is vertical by definition, so
+there is nothing to optimize on it.</p>
+<h3 id="angle-ranges">Angle Ranges<a class="anchor" href="#angle-ranges" aria-label="Link to this section">#</a></h3>
+<p>Each tier the search may move can change by <code>5°</code> either way, never past
+<code>0.5°</code> or <code>89.5°</code>. Press <strong>Angle Ranges...</strong> (it reads <strong>Hide Angle Ranges</strong> while the table is open) to see them. The table lists
+the tier number, its name, its current angle and two fields, <strong>MIN</strong> and
+<strong>MAX</strong>. Type your own limits to make a range narrower or wider; <strong>Reset
+Ranges</strong> puts the defaults back.</p>
+<ul>
+<li>Write the angles the way the tier list shows them: plain positive numbers,
+flattest first (<code>36</code> to <code>46</code> for a pavilion tier at 41°, which is also how
+the table starts). The sign is optional, because a tier stays on its side
+of the girdle: <code>40</code> and <code>-40</code> mean the same for a pavilion tier.</li>
+<li>The fields accept a calculation such as <code>41.5 + 0.5</code>. Text that is not a
+number stops the run with a message naming the tier and the field.</li>
+<li>The two ends may be typed in either order. A range that would leave the
+tier's current angle outside it is widened to include it.</li>
+<li>A tier that follows a relation is listed with &quot;follows a relation&quot; and no
+fields. The line above the table counts how many tiers can change and
+how many follow a relation.</li>
+<li>The ranges you typed belong to the tiers shown. If the list of tiers the
+search may move changes (you tick <strong>Vary Anchored Tiers</strong>, add a tier, or
+load another design), the table starts again from the defaults.</li>
+</ul>
+<h3 id="run">Run<a class="anchor" href="#run" aria-label="Link to this section">#</a></h3>
+<ul>
+<li><strong>Budget</strong> — the evaluation budget, <code>800</code> by default. A blank field means
+<code>800</code>. It accepts a calculation such as <code>100 * 4</code>, and the largest budget
+is <code>100000</code>.</li>
+<li><strong>Starts</strong> — how many different starting arrangements the search tries,
+<code>1</code> to <code>32</code>, <code>8</code> by default. A blank field means <code>8</code>; <code>1</code> is the plain
+single search. See &quot;Several Starting Points,&quot; below.</li>
+<li><strong>Seed</strong> — the search seed, <code>0</code> by default, for a reproducible run: the
+same seed on the same design gives the same result. A blank field means
+<code>0</code>. It must be a whole number, <code>0</code> or more.</li>
+<li><strong>Candidates</strong> — how many different good designs to keep, <code>1</code> to <code>5</code>,
+<code>3</code> by default. Each extra candidate costs one more full-fidelity scoring
+at the end (see &quot;How Fast Is It,&quot; below).</li>
+<li><strong>Polish</strong> — a checkbox, on by default. Leaves the search's second
+(simplex) stage enabled; see &quot;How the Search Runs,&quot; below. Turning it
+off disables that stage entirely.</li>
+</ul>
+<p>Under the fields a line gives <strong>Estimated time</strong>. Before your first run on a
+design it is a rough guess from the number of tiers; after a run it is
+worked out from how fast that run actually went, so the next estimate gets
+better.</p>
+<p><strong>Optimize</strong> starts the run and <strong>Cancel</strong> appears beside it while it
+goes. A thin bar under the buttons shows how far the search has got. A text
+in a budget, seed or range field that cannot be read stops the run before it
+starts, with a message naming the field.</p>
+<p>While a run with several starts goes, the status line says which start it is
+on and the best score so far, for example &quot;start 3 of 8, best 87.59, 412 of
+~983 evaluations&quot;. While the app is choosing its starting points it says
+&quot;screening starting points&quot; first. When the run ends, the status line names
+how many starts ran and which one gave the best result (&quot;across 8 starts (the
+best came from start 4)&quot;); start 1 is the search from your own design.</p>
+<p><strong>There is no Fast/Full &quot;fidelity&quot; control in the UI.</strong> The search always
+uses a fast, single-pose evaluation internally while it searches, and
+always brackets the whole run with one slow, full-fidelity evaluation
+before and one after — see &quot;How Fast Is It,&quot; below. This split is fixed
+and not something you choose.</p>
+<h3 id="how-the-search-runs">How the Search Runs<a class="anchor" href="#how-the-search-runs" aria-label="Link to this section">#</a></h3>
+<p>The first stage is a coordinate search: it moves one free tier's angle at
+a time, scored under a fixed canonical light pose (not necessarily the
+light pose the viewport currently shows — drag the light and these
+figures can disagree with what you see until you re-run Optimize).
+Every optimization rates under the same light: the <strong>Grading tray</strong> (the
+evenly lit hemisphere with a head shadow), the standard light-return definition:
+brilliance counts every direction the sky lights, whatever the design. Optimize,
+Retarget and Angle Sweep all use it, whatever lighting rig the picture shows,
+so their figures compare directly. Some
+designs have a ridge where two angles (a crown break and a pavilion main,
+say) have to move <em>together</em> to hold a critical-angle relation — a search
+that only ever moves one angle at a time can grind to a halt on a ridge
+like that without reaching the real best point. Once the coordinate
+search's own step has shrunk small enough that it's clearly grinding
+rather than improving, and <strong>Polish</strong> is checked, a second, deterministic
+simplex pass takes over and moves every free tier's angle at once,
+following exactly that kind of ridge. The polish pass never discards a
+genuine improvement from the first stage — it only replaces the result if
+it actually finds something better — and it never touches a pinned tier
+either, same as the coordinate search.</p>
+<h3 id="several-starting-points">Several Starting Points<a class="anchor" href="#several-starting-points" aria-label="Link to this section">#</a></h3>
+<p>A coordinate search walks downhill from where it starts, so it can settle in
+a good-but-not-best arrangement. With <strong>Starts</strong> above 1 the search first
+tries a spread of trial arrangements (a quick screening, counted in the
+budget), keeps the best of them that differ clearly from each other, and runs
+the same search from each. Your own design is always start 1, so the result is
+never worse than a single search from it. The starts share the budget, and
+the run stops early when extra rounds stop improving anything. Only the
+best few starts (as many as <strong>Candidates</strong>) get the polish stage and the
+full-fidelity scoring. The starts run side by side on several processor
+cores, and the result does not depend on how many cores your computer has: the
+same design, settings and seed give the same options. A budget too small to
+give every start a few sweeps of the free tiers quietly uses fewer starts;
+with <strong>Starts</strong> at 1 the search is exactly the single search, as before. The
+web app always runs a single start.</p>
+<h3 id="how-fast-is-it">How Fast Is It<a class="anchor" href="#how-fast-is-it" aria-label="Link to this section">#</a></h3>
+<p>Every candidate evaluated during the search itself is scored at a single,
+canonical camera pose (table-up) — about 2 ms on a small design. The
+report you see before and after the run, by contrast, is always scored at
+full fidelity: the same 4-axis, 181-point tilt sweep the Tilt Performance
+dialog uses (724 sample points total, all tilts to ±90°), which takes over a second on its
+own. The Tilt Average Range preference (Chapter 17) does not change it: Optimize always
+rates all tilts to ±90°. On a small 12-tier fixture an evaluation takes about 7 ms, so a
+200-evaluation budget finishes in roughly a second and a half, plus the two
+full-fidelity report evaluations bracketing it. With the default budget of
+800, and the evaluations of several starts running side by side, a default
+run takes a few seconds on that fixture. On a large, heavily
+meet-derived design (over a
+hundred tiers), each evaluation re-solves the whole schedule and can cost
+several seconds, so a 200-evaluation budget can take minutes — 200
+evaluations at roughly 6 seconds each is on the order of twenty minutes on
+the app's own large reference fixture; with the default budget, lower
+<strong>Budget</strong> or <strong>Starts</strong> for such a design. There is no cheap incremental
+resolve to fall back on once tiers are genuinely free; every evaluation
+pays for a real solve.</p>
+<p>Each candidate you ask for adds one more full-fidelity scoring (about 1.3
+seconds), once, at the end of the run. The <strong>Estimated time</strong> line under
+the run fields adds all of this up: the budget, the size of the design, the
+candidates and the two bracketing scorings. It starts as a rough guess and
+is replaced by the speed of your last run on the same design.</p>
+<p>Optimize runs off the main thread with real progress and a real Cancel —
+unlike Deep Solve's Cancel, this one really does stop the search close to
+mid-run (within about one evaluation's latency), and a cancelled run still
+shows the best partial result found up to that point, clearly marked as
+partial. While it runs, the status line names whichever phase is actually
+underway: &quot;scoring the starting point at full fidelity&quot; before the search
+proper begins, &quot;screening starting points&quot; while a several-start run chooses
+its starts, &quot;N of ~M evaluations&quot; during the coordinate search (with &quot;start
+K of S, best X&quot; in front when there are several starts),
+&quot;(polish) N of ~M evaluations&quot; during the polish pass, and &quot;scoring the
+result at full fidelity&quot; at the very end. The traced picture holds still while the run
+lasts, so the search has the processor: its status pill reads &quot;Paused while Optimize
+runs&quot;, and the render goes on when the run ends. The Angle Sweep holds the render
+the same way (&quot;Paused while the Angle Sweep runs&quot;).</p>
+<h3 id="why-optimize-can-be-disabled-outright-and-what-nothing-free-to-move-means">Why Optimize Can Be Disabled Outright, and What &quot;Nothing Free to Move&quot; Means<a class="anchor" href="#why-optimize-can-be-disabled-outright-and-what-nothing-free-to-move-means" aria-label="Link to this section">#</a></h3>
+<p>Unlike Deep Solve, which stays clickable with a caveat, Optimize's button
+is genuinely disabled the moment there is nothing for it to do: with zero
+free tiers, a run would move nothing and use zero evaluations. Hovering
+the disabled button explains why, in these words (the app's own
+<code>optimize_hint</code>, roughly quoted):</p>
+<aside class="note">
+<p>Every tier is currently pinned as a scale reference -- a freshly
+imported design starts this way, and that is correct, not broken.
+Optimize has nothing free to move until you adopt at least one tier's
+real meet constraint (the tier list's Adopt action) or author one by
+hand.</p>
+</aside>
+<p>This is the same situation &quot;Why Every Imported Tier Starts Pinned&quot; (above)
+describes: nothing is wrong with the design, it simply has not had any
+tier Adopted yet. There are two ways out. Adopt at least one tier, or tick
+<strong>Vary Anchored Tiers</strong> on the Optimize tab to let the search turn the
+pinned tiers about their girdle edges instead; with that box ticked the
+button is available, and its hint says how many tiers it will turn. (For an
+imported design the box starts ticked.) Once at least one tier can move, the
+button explains what it <em>will</em> do — the number of tiers it can move, the
+per-evaluation cost estimate above, and that it runs off the UI thread and
+can be cancelled.</p>
+<p>If a run starts and no tier turns out to be free, the status line says
+&quot;Nothing could be changed with these settings&quot; and suggests checking <strong>Only
+Selected Tiers</strong> and the angle ranges, rather than reporting an empty
+result.</p>
+<h3 id="reading-the-candidates">Reading the Candidates<a class="anchor" href="#reading-the-candidates" aria-label="Link to this section">#</a></h3>
+<figure class="fig fig-portrait" style="--fig-max: 592px">
+  <a href="../assets/images/fig_optimizer_result.png"><img src="../assets/images/fig_optimizer_result.png" width="1256" height="1820" loading="lazy" alt="The Optimize tab after a run, with the best candidate picked."></a>
+  <figcaption>Fig. 8.2 — The Optimize tab after a run, with the best candidate picked.</figcaption>
+</figure>
+<p>When a run finishes, the status line says what it found, and the
+<strong>Candidates</strong> list shows the results ranked best first. The first row,
+<strong>Start</strong>, is the design you started with, so you always have something to
+compare against. Each candidate row shows:</p>
+<ul>
+<li><strong>#</strong> — the rank, 1 for the best.</li>
+<li><strong>Score</strong> — the blended score of the four weights, from 0 (worst) to 100
+(best). Higher is better.</li>
+<li><strong>Wind.</strong>, <strong>Bril.</strong>, <strong>Ext.</strong> — windowing, tilt brilliance and extinction
+as percentages.</li>
+<li><strong>Yield</strong> — the share of the rough that is thrown away.</li>
+<li><strong>Tone</strong> — the face-up lightness <code>L*</code> of the light the stone returns, with a
+dot in its predicted color. 100 is colorless.</li>
+<li><strong>Tiers</strong> — how many tiers the candidate changes. A tier that follows a
+relation counts when it moves along.</li>
+</ul>
+<p>A figure is <strong>green</strong> when it beats the starting design's and <strong>red</strong> when it
+is worse, so a trade-off (better windowing for a little less brilliance, say)
+is visible at a glance instead of being hidden in one number. The candidates
+are kept apart on purpose: each differs from the others by at least half a
+degree on some tier, so a later row is not just the first one with a tier
+nudged slightly.</p>
+<p>Click a row to pick it. The picked candidate's before and after figures
+(each of the three objective components, the yield and the combined score)
+appear under the list, followed by a &quot;Tiers This Would Change&quot; table that
+names each tier with its from and to angles. Picking a row also turns on
+<strong>Preview</strong>, which shows that candidate in the main editor renderer
+without touching the real design; clicking <strong>Start</strong>, or unticking
+<strong>Preview</strong>, goes back to the live design. <strong>Compare...</strong> shows the
+before/after comparison in the main viewport (Chapter 14), with the Optimize
+controls still beside it. Close returns to the renderer; Discard Preview also
+turns the candidate preview off. Neither action applies the candidate.</p>
+<p>The candidate list is <strong>one Tab stop</strong>. With it focused, <strong>Up</strong> and <strong>Down</strong> move
+through <strong>Start</strong> and the candidates, and the row you land on is picked and
+previewed exactly as if you had clicked it. A colored frame shows the row the
+keyboard is on, and a screen reader announces each row as &quot;Starting stone&quot; or
+&quot;Candidate 2&quot; with its score.</p>
+<p>If nothing could be improved, the status line says so plainly (&quot;No better
+arrangement found ... nothing was changed&quot;), the list shows only the <strong>Start</strong>
+row, and there is nothing to apply. With <strong>Keep the Design's Look</strong> on, the line
+reads &quot;No better design keeps this look&quot; instead, with the number of
+evaluations, and says to turn the switch off to let Optimize reshape the
+design; no meets were relaxed. When it does find something, the line ends
+&quot;The best changes 3 tiers and keeps the design's look.&quot; A run that was
+cancelled still lists the best candidates found up to that point, and the
+status line says the result is partial.</p>
+<p><strong>The look badge.</strong> A run with the switch off judges every candidate against
+the same limits and marks it with a small badge in its row. <strong>Look kept</strong> means
+every facet keeps its share within a fifth and the rows keep their order.
+<strong>Look changed</strong> means something moved further; hover the badge for the
+largest changes, at most three, the worst first:</p>
+<ul>
+<li>a tier whose share changed, for example &quot;Girdle Main: share +46 %&quot;;</li>
+<li>two tiers that swapped order, &quot;Rows reordered: Break and Main&quot;;</li>
+<li>the table, the crown, the pavilion or the girdle moved more than the
+limit, for example &quot;Table +9 points&quot; or &quot;Crown height +6.1 % of width&quot;;</li>
+<li>the length-to-width ratio, &quot;Length/width ratio +0.08&quot;, or the meets moving,
+&quot;Meets moved 8 % of the stone&quot;.</li>
+</ul>
+<p>The badge is a report, not a rule: a candidate marked <strong>Look changed</strong> can
+still be picked, previewed and applied. A run with the switch on shows no
+badges, because every candidate in it already keeps the look.</p>
+<h3 id="pattern-rows">Pattern Rows<a class="anchor" href="#pattern-rows" aria-label="Link to this section">#</a></h3>
+<p>A run can raise brilliance by flattening the pattern of the face, so the picked candidate also shows four rows, under the figures and the tone rows, each with the starting value, the value for the candidate, the change and a word (better, worse or same):</p>
+<ul>
+<li><strong>Contrast</strong> — the face's Contrast (Chapter 2, &quot;How the Face-Up Figures Are Measured&quot;).</li>
+<li><strong>Viewer's reflection (center)</strong> — the share of the center that mirrors the viewer. Lower is better.</li>
+<li><strong>Static area (center)</strong> — the share of the center that looks the same in every pose of a small rock. Lower is better.</li>
+<li><strong>Light mix (center)</strong> — how many different directions the center returns light from, 0 (one) to 100 (even). Higher is better.</li>
+</ul>
+<p>Under the rows a line reads &quot;Pattern rows are rated table up and rocked under the grading tray.&quot; They are measured after you pick a candidate, a moment later than the other figures and off the main thread, once for the starting design and once for each candidate you pick. The row's own change is read as &quot;same&quot; inside a small band. A design whose material is a custom one from your library gets no pattern rows. The tilt rows of the result do not change: they stay the mean over every tilt to ±90°.</p>
+<h3 id="the-explore-paths-offer">The Explore Paths Offer<a class="anchor" href="#the-explore-paths-offer" aria-label="Link to this section">#</a></h3>
+<p>When a run ends with no better angles, with a best candidate that changes no tier by much, or with only a small gain, the result ends in a box that says so (&quot;Optimize found no better angles.&quot; or &quot;Optimize found only a small gain: 0.20 points.&quot;) with a link, <strong>Explore Paths</strong>. Its tooltip reads &quot;Tries structural changes the Optimize search cannot make, and keeps the ones that can be cut.&quot; The link opens the Paths view (Chapter 31). A cancelled run and a stale result show no offer.</p>
+<h3 id="a-result-is-only-a-report-until-you-click-apply">A Result Is Only a Report Until You Click Apply<a class="anchor" href="#a-result-is-only-a-report-until-you-click-apply" aria-label="Link to this section">#</a></h3>
+<p>Nothing in the list changes the design on its own. Click <strong>Apply This
+Candidate</strong> to commit the picked candidate as one real, undoable edit — this
+is the only thing that turns an Optimize run into an actual change. The edit
+sets the new angles, moves each turned tier's mast, and re-works every
+relation, so tiers that follow a changed tier move with it, all in the same
+undo step. One <strong>Undo</strong> puts the whole design back.</p>
+<p>Apply is only available while:</p>
+<ul>
+<li>you have picked a candidate, and</li>
+<li>the design has not been edited since that result was computed. If it has,
+the list stays on screen for reference with a note (&quot;The design changed
+after this run. Run Optimize again to apply a candidate.&quot;), and Apply
+stays off. Nothing is applied against a design the result no longer
+describes.</li>
+</ul>
+<p>Applying clears the list, because it described the design as it was before.
+Run Optimize again if you want a fresh search from the new design.</p>
+<p>After Apply, treat the design as any other edit: click <strong>Solve</strong> again to
+confirm it still closes, and check the manufacturability warnings.</p>
+<p>Retarget's own Optimize stage (Chapter 6) runs this exact same search, seeded
+from a material-shifted starting point, so everything above about staging,
+free tiers, and the two-stage search applies there too.</p>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/optimizing-optimize.jpg"><source src="../videos/optimizing-optimize.mp4" type="video/mp4"><track kind="subtitles" src="../videos/optimizing-optimize.vtt" srclang="en" label="Lesson steps" default><a href="../videos/optimizing-optimize.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Optimize</strong> · 2:59</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="tune-improving-a-design-by-hand">
+    <h2><span class="sec-num">8.7</span> Tune: Improving a Design by Hand</h2>
+<p>At the top of the Optimize tab two pills read <strong>Search | Tune</strong>. <strong>Search</strong> is
+everything above: the automatic search. <strong>Tune</strong> is its hand-driven partner. It
+takes the tiers one at a time, in the order an experienced cutter would work, and
+keeps the figures in front of you while you move each angle. Nothing is searched
+for you; every change is yours, and every change is a normal, undoable edit.</p>
+<p>The top of the Tune view shows the same <strong>Baseline</strong> label and <strong>Set as Baseline</strong>
+button as the strip under the tabs (Chapter 5), so you can see what the figures are
+measured against and set a new starting point where you work. Watch the strip under
+the tabs while you tune: it shows the change of every figure, in gray when the
+change is within the noise threshold.</p>
+<p><strong>Tiers (Tuning Order).</strong> The list holds every tier with an angle, in the order a
+cutter usually works: the pavilion main first, then the crown main, then the other
+crown tiers, then the other pavilion tiers, then the girdle tiers. Each row shows the
+tier's code and name, its angle, and, when it differs from the Baseline, the change
+(&quot;40.75 -&gt; 41.25&quot;). A tick marks a tier you have accepted this session. A tier whose
+angle follows another one (a relation such as P2 = P1 - 2) and a girdle tier are listed
+grayed with a note and cannot be picked; change the tier they follow instead. In the
+Advanced interface <strong>Up</strong> and <strong>Dn</strong> on a row change the tuning order; the order is
+kept for the session.</p>
+<p><strong>The selected tier.</strong> Click a tier. The panel names it (&quot;PAVILION MAIN (P1) 41.25°&quot;)
+and offers, under <strong>Angle (Degrees)</strong>:</p>
+<ul>
+<li><strong>-0.5</strong>, <strong>-0.1</strong>, <strong>+0.1</strong>, <strong>+0.5</strong> nudge the angle (negative is flatter,
+positive is steeper) and the angle box takes a typed value. Each is one undo step.</li>
+<li>The <strong>strip</strong> under the tabs updates a moment after the design is solved again.</li>
+</ul>
+<p><strong>The mini sweep (Advanced interface).</strong> When a tier is selected, a small chart is
+drawn in the background: that one tier's angle over a stretch of about two degrees
+either side of where it is now, in steps of a quarter of a degree, with every other
+tier left as it is. Choose the figure to optimize in the <strong>Objective</strong> list. Colored
+toggles show or hide Brilliance, Windowing, Extinction, Fire and Scintillation together,
+so a proposed angle's effects on other figures are visible. Each curve is independently
+scaled to its measured range, shown with its units in the legend: compare their shapes,
+not their heights. Hover readouts give the actual values. Visibility changes reuse the
+same sweep and do not change the objective or the design. The chart marks
+the current angle with a ring and the best angle with a star, and shades the
+stretches whose angles are as good as the best one within that figure's noise
+threshold (the plateau, Chapter 14): anywhere in the shaded stretch is as good as
+the star. Move the pointer over the chart to read an angle off; a <strong>click sets that
+angle on the tier</strong>, as one undo step. The chart carries <strong>Out of Date</strong> when another
+tier has changed since it was drawn; it is drawn again when the design settles, or
+press <strong>Recompute</strong>. If no angle in the range gives a stone, the chart says so.
+<strong>Jump to Best</strong> sets the best angle on the chart (one undo step).</p>
+<p><strong>Pair With (Advanced interface).</strong> Two tiers often interact, so the best angle for
+one depends on the other. <strong>Pair With...</strong> lists the other tiers; choose one and the
+Angle Sweep opens in Two Tiers mode, already filled in for the two tiers around their
+current angles (Chapter 21).</p>
+<p><strong>Accept, Revert This Tier and Next Tier.</strong></p>
+<ul>
+<li><strong>Accept</strong> keeps the design as it is now as a trial (see the History tab's
+Trials view, Chapter 18) and ticks this tier as tuned.</li>
+<li><strong>Revert This Tier</strong> puts the tier back to the angle it has in the Baseline, as one
+undo step.</li>
+<li><strong>Next Tier</strong> selects the next tier in the tuning order that is not accepted yet.</li>
+</ul>
+<p><strong>Simple and Advanced.</strong> The Simple interface shows the tier list, the nudges, the
+angle box, the Baseline label with Set as Baseline, and Accept, Revert This Tier and
+Next Tier. The mini sweep, Figure, Jump to Best, Pair With and the order buttons are
+Advanced. If the order was changed or the chart shows a figure other than Brilliance
+while you are in Simple, the tab says &quot;Some advanced settings are in use. Switch to
+Advanced to see them.&quot;</p>
+<p>A sensible hand-tuning session: set the Baseline (it is set for you when the design
+opens), start with the pavilion main, read the chart for the plateau, move the angle to
+the middle of it, <strong>Accept</strong>, and go to the next tier. If the star moved after you
+changed another tier, redraw it. Use Pair With when two tiers seem to fight. The chart
+and the strip use the same scoring as Optimize and the Angle Sweep, under the Grading
+tray lighting, so their numbers agree.</p>
+<figure class="fig fig-portrait" style="--fig-max: 592px">
+  <a href="../assets/images/manual_optimizer_tune.png"><img src="../assets/images/manual_optimizer_tune.png" width="1256" height="1624" loading="lazy" alt="Tune: the hand-driven mode of the Optimize tab, one tier at a time."></a>
+  <figcaption>Fig. 8.3 — Tune: the hand-driven mode of the Optimize tab, one tier at a time.</figcaption>
+</figure><div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/optimizing-tune-by-hand.jpg"><source src="../videos/optimizing-tune-by-hand.mp4" type="video/mp4"><track kind="subtitles" src="../videos/optimizing-tune-by-hand.vtt" srclang="en" label="Lesson steps" default><a href="../videos/optimizing-tune-by-hand.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Tune by Hand</strong> · 2:28</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="putting-it-together">
+    <h2><span class="sec-num">8.8</span> Putting It Together</h2>
+<p>A typical improvement workflow after loading a catalog design:</p>
+<ol>
+<li><strong>Load</strong> the design (Chapter 3) — everything starts pinned.</li>
+<li><strong>Adopt</strong> the tiers you want the solver (and Optimize) to be free to
+move — typically the ones you actually intend to refine. Use <strong>Adopt
+All</strong> or <strong>Adopt Sel.</strong> if you want several at once.</li>
+<li><strong>Solve</strong> to confirm it still closes with those tiers meet-derived.</li>
+<li>Optionally run <strong>Deep Solve</strong> to check the result still matches the
+catalog's printed proportions, and <strong>Pin</strong> any tier it corrects.</li>
+<li>Run <strong>Optimize</strong> with the Objective that reflects what you care about
+most.</li>
+<li>Compare the candidates with the <strong>Start</strong> row, then <strong>Apply</strong> the one
+that looks like a real improvement.</li>
+<li><strong>Solve</strong> once more and re-check manufacturability warnings before
+exporting.</li>
+</ol>
+
+  </section>
+  <section id="next-steps">
+    <h2><span class="sec-num">8.9</span> Next Steps</h2>
+<p>Chapter 31 covers Design Paths, which tries the changes that Optimize cannot make. Continue to Chapter 9 for rendering and export, Chapter 11 for saving and
+file formats, or Chapter 14 for the Baseline, Compare to Baseline and the
+tilt-curve persistence rule.</p>
+
+  </section>
+  <nav class="manual-pn" aria-label="Chapter navigation"><a class="card pn-prev" href="07-new-design-worked-example.html"><p class="pn-kind">← Previous</p><h3>Chapter 7: A New Design from Scratch: A Worked Example</h3></a><a class="card pn-next" href="09-rendering-and-export.html"><p class="pn-kind">Next →</p><h3>Chapter 9: Rendering and Export</h3></a></nav>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Pleochroma Gem Design Suite · &copy; 2026 suitable-name · <a href="https://github.com/suitable-name/pleochroma/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/suitable-name/pleochroma">Source on GitHub</a> · <a href="https://crates.io/crates/pleochroma">crates.io</a> · <a href="https://docs.rs/pleochroma">docs.rs</a> · <a href="https://www.youtube.com/@Pleochroma">YouTube</a> · <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a></p>
+    <p><a href="../">Overview</a> · <a href="../physics.html">Physics</a> · <a href="../web.html">Web app</a> · <a href="../mobile.html">Mobile app</a> · <a href="../materials.html">Materials</a> · <a href="../designs.html">Designs</a> · <a href="../comparison.html">Comparison</a> · <a href="../distributed.html">Distributed</a> · <a href="../gallery.html">Figures</a> · <a href="../project.html">Project</a> · <a href="../privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

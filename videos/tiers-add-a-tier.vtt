@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:08.267 --> 00:00:10.933
+What a tier is
+A tier is one ring of facets that share an angle and a depth. The Indices say
+
+00:00:10.933 --> 00:00:13.600
+where around the stone each facet sits.
+1. Look at the Tier tab in the inspector: Angle, Meets, Name and Indices.
+
+00:00:13.600 --> 00:00:26.767
+2. On a 96-tooth gear with 8-fold symmetry a ring has a facet every 12 teeth: 0,
+12, 24 and so on up to 84.
+
+00:00:26.767 --> 00:00:28.367
+Add the girdle
+The girdle gives the crown and the pavilion something to meet, so it goes in
+
+00:00:28.367 --> 00:00:29.967
+first.
+1. Click + Add Tier.
+
+00:00:29.967 --> 00:00:31.567
+2. Click Girdle Facet Preset (90°, Scale = 1).
+3. Name: G1
+
+00:00:31.567 --> 00:00:33.167
+4. Indices: 0, 12, 24, 36, 48, 60, 72, 84
+5. Click Add This Tier.
+
+00:00:33.167 --> 00:01:03.733
+Look for: a G1 row in the tier list: its code, G1, stands before the angle.
+
+00:01:03.733 --> 00:01:05.033
+Add a pavilion tier
+A pavilion tier goes below the girdle. You type its angle as a plain number; the
+
+00:01:05.033 --> 00:01:06.367
+P in its name puts it on the pavilion side.
+1. Click + Add Tier.
+
+00:01:06.367 --> 00:01:07.700
+2. Angle (deg): 41
+3. Meets: Named Facet(s) (Facets segment), Facet Names: G1
+
+00:01:07.700 --> 00:01:09.033
+4. Name: P1
+5. Indices: 0, 12, 24, 36, 48, 60, 72, 84
+
+00:01:09.033 --> 00:01:10.367
+6. Click Add This Tier.
+Look for: a P1 row with the code P1, and meets G1 in the detail line under its
+
+00:01:10.367 --> 00:01:40.967
+indices.
+
+00:01:40.967 --> 00:01:42.567
+Add a crown tier
+A crown tier goes above the girdle. You type its angle as a plain number, and
+
+00:01:42.567 --> 00:01:44.167
+its name starts with C.
+1. Click + Add Tier.
+
+00:01:44.167 --> 00:01:45.767
+2. Angle (deg): 34.5
+3. Meets: Named Facet(s) (Facets segment), Facet Names: G1
+
+00:01:45.767 --> 00:01:47.367
+4. Name: C1
+5. Indices: 0, 12, 24, 36, 48, 60, 72, 84
+
+00:01:47.367 --> 00:02:18.700
+6. Click Add This Tier.
+Look for: a C1 row with the code C1.
+
+00:02:18.700 --> 00:02:20.300
+Your first three tiers
+A girdle, a pavilion and a crown: the frame of a round brilliant.
+
+00:02:20.300 --> 00:02:21.900
+1. Add This Tier writes a new row; when you pick an existing row, a change
+applies as you press Enter or leave the field.
+
+00:02:21.900 --> 00:02:23.500
+2. Press Ctrl+Z to undo a tier you did not mean to add.
+3. The design does not solve yet, so a red Does not solve banner and a Failed
+
+00:02:23.500 --> 00:02:25.100
+pill are expected: the pavilion and the crown each still need a tier with an
+exact scale value to anchor them.
+
+00:02:25.100 --> 00:02:28.267
+4. Continue with Edit a tier, Index Shorthands and Quick Add.

@@ -1,0 +1,105 @@
+WEBVTT
+
+00:00:11.600 --> 00:00:13.200
+Render now or render later
+A render job is a picture that waits in a list until you start it, so you can
+
+00:00:13.200 --> 00:00:14.800
+keep working, or leave the program rendering overnight.
+1. Start Export in the export dialog renders at once. Add to Queue next to it
+
+00:00:14.800 --> 00:00:16.400
+saves the same settings as a job and renders nothing yet.
+2. A job keeps a frozen copy of everything it needs: the finished stone, its
+
+00:00:16.400 --> 00:00:18.000
+material and color, the lighting, the camera, the size and the samples. Changing
+the design afterwards does not change a job that was added before.
+
+00:00:18.000 --> 00:00:28.500
+3. The same button sits in the Export Tilt Video section of the Tilt Performance
+dialog.
+
+00:00:28.500 --> 00:00:30.500
+Open the export dialog
+The export dialog holds every setting of a picture: the folder and name, the
+
+00:00:30.500 --> 00:00:32.500
+size and the samples. A job renders the finished stone under the lighting and
+material you see in the picture.
+
+00:00:32.500 --> 00:00:34.500
+1. Click Export at the top right of the picture, then choose Picture… in its
+menu.
+
+00:00:34.500 --> 00:00:42.733
+Look for: The Export High-Resolution Render dialog opens, with Close, Add to
+Queue and Start Export at the bottom.
+
+00:00:42.733 --> 00:00:45.367
+Add it to the queue
+Add to Queue saves the picture as a job instead of rendering it.
+
+00:00:45.367 --> 00:00:48.033
+1. Keep the settings as they are, or change the size and the samples.
+2. Click Add to Queue, not Start Export.
+
+00:00:48.033 --> 00:00:55.433
+Look for: A message says Added 1 render job to the queue, and the Jobs button
+appears at the top of the window.
+
+00:00:55.433 --> 00:00:57.433
+Open the Render Jobs window
+Every job you add waits in the Render Jobs window. It opens over the picture,
+
+00:00:57.433 --> 00:00:59.433
+beside this panel.
+1. Close the export dialog with its Close button if it is still open.
+
+00:00:59.433 --> 00:01:01.433
+2. Click the Jobs button at the top of the window. It reads Jobs: 1 waiting.
+File, Render Jobs... and Render Jobs… in the Export menu of the picture open the
+
+00:01:01.433 --> 00:01:10.067
+same window.
+Look for: A window titled Render Jobs lists your picture with the state Queued.
+
+00:01:10.067 --> 00:01:10.867
+Read the queue
+Each row of the list is one job.
+
+00:01:10.867 --> 00:01:11.667
+1. A row shows the job's number, its name, a badge for where it renders (Local
+Only, Remote Only or Local + Remote) and a badge for its state, then what it
+
+00:01:11.667 --> 00:01:12.467
+renders and its progress. The states are Queued, Running, Paused, Done, Failed
+and Cancelled.
+
+00:01:12.467 --> 00:01:13.267
+2. Under each row are the buttons that make sense for the job's state: Pause,
+Resume, Show or Restart, Cancel while it renders, and Edit... for a job that is
+
+00:01:13.267 --> 00:01:14.067
+not rendering. Edit... changes the job's size, quality, compute, material and
+output.
+
+00:01:14.067 --> 00:01:14.867
+3. The ... button at the end of the row opens a menu with the rest: Run Next,
+Move Up, Move Down, Duplicate, Copy to Materials..., Load Job View, and Restart,
+
+00:01:14.867 --> 00:01:15.667
+Cancel and Delete when they are not already on the row. Only the entries that
+fit the job's state are listed.
+
+00:01:15.667 --> 00:01:16.467
+4. Compute, at the top of the window, sets where every waiting, paused or failed
+job renders: Local Only, Remote Only or Local + Remote. Ray-Traced jobs always
+
+00:01:16.467 --> 00:01:17.267
+stay on this computer.
+5. Delete and Clear Finished remove only the list entry. The pictures and videos
+
+00:01:17.267 --> 00:01:19.700
+they wrote stay on disk.
+6. Close, or Esc, closes the window. A job that is rendering goes on.

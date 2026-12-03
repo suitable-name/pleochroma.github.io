@@ -1,0 +1,57 @@
+WEBVTT
+
+00:00:10.533 --> 00:00:12.533
+Two interfaces
+The program can show every control, or only the ones most designs need.
+
+00:00:12.533 --> 00:00:14.533
+1. Simple shows the controls most designs need. Advanced shows every control.
+2. It is one switch with two places to change it: the Simple | Advanced pill at
+
+00:00:14.533 --> 00:00:16.533
+the top left of the window, and the two choices at the top of the Preferences
+dialog.
+
+00:00:16.533 --> 00:00:21.967
+3. Switching hides or shows controls and nothing else. Your designs, your
+settings and your files are never affected.
+
+00:00:21.967 --> 00:00:25.967
+Switch the interface
+The pill at the top of the window changes it at once.
+
+00:00:25.967 --> 00:00:34.200
+1. Click the half of the Simple | Advanced pill that is not lit.
+Look for: The other half is lit.
+
+00:00:34.200 --> 00:00:38.200
+Switch back
+Change it again whenever you like.
+
+00:00:38.200 --> 00:00:46.033
+1. Click the other half of the pill.
+Look for: The half you started with is lit again.
+
+00:00:46.033 --> 00:00:47.367
+What Simple hides
+A hidden setting keeps its value and still applies.
+
+00:00:47.367 --> 00:00:48.700
+1. Simple hides the Tilt Curve button, the RI Override and Preview As... of the
+Stone tab, the Viewer card and the Tilt, Turn and Spin rows of the Lighting tab,
+
+00:00:48.700 --> 00:00:50.033
+and the advanced rows of the Render tab: library thumbnails, motion preview
+resolution, live and local compute and max ray bounces. In the tier editor it
+
+00:00:50.033 --> 00:00:51.367
+also hides the Tune, Run, Trials and Variants parts of the Optimize and History
+tabs.
+
+00:00:51.367 --> 00:00:52.700
+2. When one of those settings is not at its default, the tab says Some advanced
+settings are in use.
+
+00:00:52.700 --> 00:00:55.800
+3. The command palette has Use the Simple Interface and Use the Advanced
+Interface as well.

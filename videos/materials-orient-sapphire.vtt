@@ -1,0 +1,112 @@
+WEBVTT
+
+00:00:09.200 --> 00:00:10.533
+One special direction
+A sapphire has one special direction, its crystal axis, and the stone looks
+
+00:00:10.533 --> 00:00:11.867
+different depending on how that axis lies in the cut stone.
+1. The axis is a line through the stone, not an arrow: it has no front and no
+
+00:00:11.867 --> 00:00:13.200
+back.
+2. Tilt is how far the axis leans away from the straight-up direction through
+
+00:00:13.200 --> 00:00:14.533
+the table, from 0 to 90 degrees. Azimuth is the direction it leans toward,
+around the table, from 0 to 360 degrees.
+
+00:00:14.533 --> 00:00:15.867
+3. Light is split in two inside the stone, so the color you see and the doubling
+of the facets seen through the table depend on the axis. The Stone tab lets you
+
+00:00:15.867 --> 00:00:27.200
+choose its direction for one stone.
+
+00:00:27.200 --> 00:00:29.200
+Choose Sapphire
+The Crystal Axis section of the Stone tab belongs to a material that has an
+
+00:00:29.200 --> 00:00:31.200
+axis, so start with the Sapphire.
+1. Open the Stone tab of the side panel (View > Stone Properties, or
+
+00:00:31.200 --> 00:00:33.200
+Ctrl+Alt+1).
+2. Set Material to Sapphire. It applies at once.
+
+00:00:33.200 --> 00:00:39.900
+Look for: The Stone tab shows Sapphire.
+
+00:00:39.900 --> 00:00:41.900
+Look at it in Path-Traced
+The color and the doubling show where light travels through the stone, so the
+
+00:00:41.900 --> 00:00:43.900
+Path-Traced view is where to look.
+1. Click Path-Traced in the row of view pills above the picture (it reads Path
+
+00:00:43.900 --> 00:00:45.900
+in a narrow window), and give the picture a moment to settle.
+Look for: The picture shows the stone lit with traced light, and the pills show
+
+00:00:45.900 --> 00:00:56.500
+Path-Traced as chosen, with Solid chosen as well or on its own.
+
+00:00:56.500 --> 00:00:58.500
+Show the Crystal Axis
+A line over the stone shows where its axis lies.
+
+00:00:58.500 --> 00:01:00.500
+1. Click Crystal Axis in the toolbar above the picture. In a narrow view it is
+in the Show menu under the view pills: click Show, then Crystal Axis. If the
+
+00:01:00.500 --> 00:01:02.500
+line is already showing, click it twice.
+Look for: A purple line crosses the stone with a round handle marked Axis at its
+
+00:01:02.500 --> 00:01:09.333
+upper end, and Crystal Axis is lit.
+
+00:01:09.333 --> 00:01:12.000
+Set the axis for this stone
+Set for This Stone saves a direction of your own in the design.
+
+00:01:12.000 --> 00:01:14.667
+1. In the Stone tab, find Crystal Axis.
+2. Click Set for This Stone.
+
+00:01:14.667 --> 00:01:30.467
+Look for: Tilt and Azimuth sliders appear under the presets, set to the
+material's own axis, so the picture does not jump.
+
+00:01:30.467 --> 00:01:33.133
+Look through the table
+The presets turn the axis to a direction that is useful to cut for.
+
+00:01:33.133 --> 00:01:35.800
+1. Under the presets, click Through the Table.
+Look for: The preset is lit, Tilt reads 0 degrees and the axis line stands
+
+00:01:35.800 --> 00:01:54.767
+straight up through the table.
+
+00:01:54.767 --> 00:01:56.367
+Read the Doubling
+Two more numbers join the FACE-UP card over the picture once a stone has an
+
+00:01:56.367 --> 00:01:57.967
+axis.
+1. If the FACE-UP card over the picture shows only one short line, click its
+
+00:01:57.967 --> 00:01:59.567
+arrow to open it. Axis and Doubling are in the open card only.
+2. In the open card, after Extinction, Axis is the angle between the crystal
+
+00:01:59.567 --> 00:02:01.167
+axis and the table normal. It reads 0 degrees now.
+3. Doubling is how far apart, in arc-minutes, the two images of the stone fall.
+
+00:02:01.167 --> 00:02:05.467
+Looking straight along the axis it is close to zero. Choose In the Table Plane
+in the Stone tab and watch it grow.

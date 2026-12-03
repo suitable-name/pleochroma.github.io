@@ -1,0 +1,137 @@
+WEBVTT
+
+00:00:11.067 --> 00:00:12.667
+What a Color Pattern is
+A Color Pattern gives one material zones of different colors, the way a
+
+00:00:12.667 --> 00:00:14.267
+watermelon tourmaline has a green rim around a pink core.
+1. A pattern belongs to a saved custom material that has a body color. This
+
+00:00:14.267 --> 00:00:15.867
+lesson makes one, adds the Watermelon template to it and looks at the stone.
+2. Templates start you off: Uniform, Bicolor, Tricolor, Banded, Watermelon,
+
+00:00:15.867 --> 00:00:17.467
+Reverse Watermelon, Core and Rim, Split and Sectors. Every zone can be changed
+afterward.
+
+00:00:17.467 --> 00:00:29.433
+3. The zones show in the Path-Traced views, where light travels through the
+stone. The Solid view and Ray-Traced show the base color.
+
+00:00:29.433 --> 00:00:30.567
+Make a material with a color
+The Material Editor opens over the window, so this step carries everything you
+
+00:00:30.567 --> 00:00:31.700
+need.
+1. Open the Stone tab of the side panel (View > Stone Properties, or
+
+00:00:31.700 --> 00:00:32.833
+Ctrl+Alt+1), open the Material Menu (the … button on the material card) and
+click New/Edit Material... to open the Material Editor.
+
+00:00:32.833 --> 00:00:34.000
+2. Pick a Load Preset Template, for example Quartz, and type a Material Name
+that no built-in material uses, for example Tutorial tourmaline.
+
+00:00:34.000 --> 00:00:35.133
+3. Under Color, click Pick..., set a color with Tone, Saturation and Hue (a
+Saturation of about 40 gives a visible color), wait for Matching... to end and
+
+00:00:35.133 --> 00:00:36.267
+click Apply Color.
+4. Click Save &amp; Apply. The material becomes the design's material.
+
+00:00:36.267 --> 00:00:52.000
+Look for: A toast says Saved custom material with the name you typed.
+
+00:00:52.000 --> 00:00:53.000
+Add the Watermelon pattern
+The Color Pattern window opens over the editor too, so this step carries
+
+00:00:53.000 --> 00:00:54.000
+everything you need.
+1. In the Stone tab open the Material Menu and click New/Edit Material... again.
+
+00:00:54.000 --> 00:00:55.000
+The editor shows your material and its Color Pattern section.
+2. Click Add Pattern... and the Color Pattern window opens.
+
+00:00:55.000 --> 00:00:56.000
+3. Click Start From... in the header. In the gallery under Templates click
+Watermelon, and wait for Solving colors... to end.
+
+00:00:56.000 --> 00:00:57.000
+4. Above the stage click Slice in the Stone | Slice | Crystal switch: a slice of
+the stone shows the green Rim around the pink Core.
+
+00:00:57.000 --> 00:00:58.000
+5. In the Layers panel click the Core card, then move its Size slider to make
+the core larger or smaller. In the Advanced interface the Shape and its numbers
+
+00:00:58.000 --> 00:00:59.000
+take the place of the Size slider.
+6. Click Save to Material. The window closes.
+
+00:00:59.000 --> 00:01:08.300
+Look for: A toast says Saved the color pattern of your material, and the Color
+Pattern section shows a strip of two colors.
+
+00:01:08.300 --> 00:01:15.600
+Give the material zones of different colors.
+
+00:01:18.333 --> 00:01:20.333
+Look at it in Path-Traced
+The zones show where light travels through the stone, so the Path-Traced view is
+
+00:01:20.333 --> 00:01:22.333
+where to look.
+1. Close the Material Editor if it is still open.
+
+00:01:22.333 --> 00:01:24.333
+2. Click Path-Traced in the mode segment at the top left of the picture (it
+reads Path in a narrow window), and give the picture a moment to settle.
+
+00:01:24.333 --> 00:01:35.900
+Look for: The picture shows a green rim around a pink core.
+
+00:01:35.900 --> 00:01:36.700
+Change or remove the pattern
+A pattern can be edited again at any time.
+
+00:01:36.700 --> 00:01:37.500
+1. Open New/Edit Material... from the Stone tab's Material Menu and click Edit
+Pattern... to change the zones. Remove Pattern takes the zones away and keeps
+
+00:01:37.500 --> 00:01:38.300
+the base color.
+2. Start From... in the Color Pattern window opens the gallery. Its Save
+
+00:01:38.300 --> 00:01:39.100
+Current... tile keeps a pattern under a name, and the tile then sits under My
+Presets and loads it again for another material. The x on a preset tile deletes
+
+00:01:39.100 --> 00:01:39.900
+it.
+3. Add in the Layers panel puts up to four layers on top of the base layer.
+
+00:01:39.900 --> 00:01:40.700
+Upper layers cover lower ones, and the top layer is listed first.
+4. A stone of a species known for its zoning, such as a sapphire or a
+
+00:01:40.700 --> 00:01:41.500
+tourmaline, also offers Typical Zoning in one click: open the Color pill above
+the picture (or look in the Stone tab, below the Color Pattern card) and pick a
+
+00:01:41.500 --> 00:01:42.300
+pattern. It uses the stone's own color, or the material's color variants where
+it has them.
+
+00:01:42.300 --> 00:01:43.100
+5. A zone can also take its color from a color variant of the material: pick one
+in the From variant list of the layer. The Zone Colors From Variants lesson
+
+00:01:43.100 --> 00:01:45.700
+shows it.

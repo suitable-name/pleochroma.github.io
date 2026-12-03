@@ -1,0 +1,107 @@
+WEBVTT
+
+00:00:09.267 --> 00:00:10.600
+Patches of flashing color
+A precious opal is made of tiny spheres stacked in orderly patches. Each patch
+
+00:00:10.600 --> 00:00:11.933
+reflects one color of light, and the color changes as the stone or the light
+moves.
+
+00:00:11.933 --> 00:00:13.267
+1. The Play-of-Color card of the Stone tab draws such patches. Pattern sets how
+large they are: Pinfire is many tiny points, Harlequin medium patches and Broad
+
+00:00:13.267 --> 00:00:14.600
+Flash a few large ones.
+2. Color Range is the span of colors the patches reflect, Purity how pure each
+
+00:00:14.600 --> 00:00:15.933
+color is, and Coverage how much of the stone flashes.
+3. The Seed fixes which patches flash. Reseed draws a new arrangement with the
+
+00:00:15.933 --> 00:00:27.233
+same settings.
+
+00:00:27.233 --> 00:00:29.233
+Choose Precious Opal (White)
+The Play-of-Color card belongs to a material that has the structure, so start
+
+00:00:29.233 --> 00:00:31.233
+with the white opal.
+1. Open the Stone tab of the side panel (View > Stone Properties, or
+
+00:00:31.233 --> 00:00:33.233
+Ctrl+Alt+1).
+2. Set Material to Precious Opal (White). It applies at once.
+
+00:00:33.233 --> 00:00:39.933
+Look for: The Stone tab shows Precious Opal (White).
+
+00:00:39.933 --> 00:00:41.933
+Look at it in Path-Traced
+The flashes show where light travels through the stone, so the Path-Traced view
+
+00:00:41.933 --> 00:00:43.933
+is where to look.
+1. Click Path-Traced in the row of view pills above the picture (it reads Path
+
+00:00:43.933 --> 00:00:45.933
+in a narrow window), and give the picture a moment to settle.
+Look for: The picture shows the stone lit with traced light, and the pills show
+
+00:00:45.933 --> 00:00:56.533
+Path-Traced as chosen, with Solid chosen as well or on its own.
+
+00:00:56.533 --> 00:00:58.533
+The flashes are on
+Choosing a precious opal switches its Play-of-Color on, with the pattern the
+
+00:00:58.533 --> 00:01:00.533
+material usually shows.
+1. In the Stone tab, open the Play-of-Color card: Show Play-of-Color is on.
+
+00:01:00.533 --> 00:01:02.533
+2. Under the switch are Pattern, Color Range, Purity, Coverage and a Seed
+number.
+
+00:01:02.533 --> 00:01:17.300
+Look for: Patches of color flash across the stone.
+
+00:01:17.300 --> 00:01:21.300
+Choose Pinfire
+The pattern decides how big the patches are.
+
+00:01:21.300 --> 00:01:33.433
+1. Under Pattern, click Pinfire.
+Look for: Pinfire is lit and the picture breaks into many tiny points of color.
+
+00:01:33.433 --> 00:01:36.100
+Move the color range
+Color Range names the colors the patches can show, as wavelengths in nanometers.
+
+00:01:36.100 --> 00:01:38.767
+1. Drag Color Range, Low End to the right.
+Look for: The patches lose their bluest colors and lean toward green and red as
+
+00:01:38.767 --> 00:01:57.133
+you drag.
+
+00:01:57.133 --> 00:02:01.133
+Draw the patches again
+Reseed keeps every setting and changes the places.
+
+00:02:01.133 --> 00:02:14.067
+1. Click Reseed, beside the Seed number.
+Look for: The Seed number changes and the patches flash in other places.
+
+00:02:14.067 --> 00:02:16.733
+Try a black opal
+A black opal has a dark body, so its flashes stand out more.
+
+00:02:16.733 --> 00:02:19.400
+1. In the Stone tab, set Material to Precious Opal (Black).
+2. If the flashes are off, switch Show Play-of-Color on again.
+
+00:02:19.400 --> 00:02:27.500
+Look for: The stone is dark and the patches of color shine against it.

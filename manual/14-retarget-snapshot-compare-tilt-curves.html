@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 14: Retarget, Baseline, Compare and Tilt Curves — Pleochroma user manual</title>
+<meta name="description" content="Four tools that compare two things, and what survives when you close the design.">
+<!-- seo:start -->
+<link rel="canonical" href="https://pleochroma.com/manual/14-retarget-snapshot-compare-tilt-curves.html">
+<meta name="theme-color" content="#16171a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pleochroma">
+<meta property="og:title" content="Chapter 14: Retarget, Baseline, Compare and Tilt Curves — Pleochroma user manual">
+<meta property="og:description" content="Four tools that compare two things, and what survives when you close the design.">
+<meta property="og:url" content="https://pleochroma.com/manual/14-retarget-snapshot-compare-tilt-curves.html">
+<meta property="og:image" content="https://pleochroma.com/assets/images/fig_tilt_in_editor.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="manual">
+<header class="masthead">
+  <div class="container">
+    <a href="../" class="brand"><img src="../assets/images/icon.png" width="256" height="256" alt="">Pleochroma</a>
+    <nav>
+      <a href="../">Overview</a>
+      <a href="../physics.html">Physics</a>
+      <a href="../editor.html">Studio &amp; CAD</a>
+      <a href="../web.html">Web app</a>
+      <a href="../mobile.html">Mobile app</a>
+      <a href="../materials.html">Materials</a>
+      <a href="../designs.html">Designs</a>
+      <a href="../comparison.html">Comparison</a>
+      <a href="../distributed.html">Distributed</a>
+      <a href="../gallery.html">Figures</a>
+      <a href="../project.html">Project</a>
+    </nav>
+    <a href="https://github.com/suitable-name/pleochroma" class="gh-link">GitHub</a>
+  </div>
+</header>
+
+<main class="container manual-main">
+  <div class="page-head">
+    <p class="crumbs"><a href="index.html">User manual</a> › Solve and improve</p>
+    <span class="tag">Chapter 14</span>
+    <h1>Retarget, Baseline, Compare and Tilt Curves</h1>
+    <p class="subtitle">Four tools that compare two things, and what survives when you close the design.</p>
+    <details class="manual-chapters"><summary>All chapters</summary><div class="ch-parts"><div class="ch-part"><p class="ch-part-name">Start here</p><ul><li><a href="01-getting-started.html"><span class="ch-num">1</span>Getting Started</a></li><li><a href="02-catalogue-and-viewing.html"><span class="ch-num">2</span>Browsing the Catalog and Viewing a Design</a></li><li><a href="22-tutorials.html"><span class="ch-num">22</span>Tutorials and the Welcome Tour</a></li><li><a href="17-preferences-and-accessibility.html"><span class="ch-num">17</span>Preferences and Accessibility</a></li><li><a href="19-command-palette-and-keyboard.html"><span class="ch-num">19</span>The Command Palette and the Keyboard</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Design</p><ul><li><a href="03-loading-and-tier-list.html"><span class="ch-num">3</span>Loading a Design and the Tier List</a></li><li><a href="04-editing-tiers.html"><span class="ch-num">4</span>Editing Tiers</a></li><li><a href="07-new-design-worked-example.html"><span class="ch-num">7</span>A New Design from Scratch: A Worked Example</a></li><li><a href="16-concave-tiers.html"><span class="ch-num">16</span>Concave Tiers</a></li><li><a href="13-solid-inspection-view.html"><span class="ch-num">13</span>The Solid Inspection View</a></li><li><a href="18-history-and-variants.html"><span class="ch-num">18</span>History and Variants</a></li><li><a href="20-cutting-mode.html"><span class="ch-num">20</span>Cutting Mode</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Solve and improve</p><ul><li><a href="05-solving.html"><span class="ch-num">5</span>Solving</a></li><li><a href="08-deep-solve-optimize-adopt.html"><span class="ch-num">8</span>Deep Solve, Optimize, Adopt and Apply</a></li><li><a href="31-design-paths.html"><span class="ch-num">31</span>Design Paths</a></li><li><a href="06-materials-and-refractive-index.html"><span class="ch-num">6</span>Adapting a Design for Another Material</a></li><li><a href="14-retarget-snapshot-compare-tilt-curves.html" aria-current="page"><span class="ch-num">14</span>Retarget, Baseline, Compare and Tilt Curves</a></li><li><a href="21-angle-sweeps.html"><span class="ch-num">21</span>Angle Sweeps</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Render and look</p><ul><li><a href="09-rendering-and-export.html"><span class="ch-num">9</span>Rendering and Export</a></li><li><a href="23-render-jobs.html"><span class="ch-num">23</span>Render Jobs</a></li><li><a href="10-remote-worker-setup.html"><span class="ch-num">10</span>Remote Worker Setup</a></li><li><a href="30-the-coordinator-window.html"><span class="ch-num">30</span>The Coordinator Window</a></li><li><a href="25-crystal-axis.html"><span class="ch-num">25</span>Crystal Axis</a></li><li><a href="26-surface-finish.html"><span class="ch-num">26</span>Surface Finish</a></li><li><a href="27-inclusions-and-silk.html"><span class="ch-num">27</span>Inclusions and Silk</a></li><li><a href="28-play-of-color-and-schiller.html"><span class="ch-num">28</span>Play-of-Color and Schiller</a></li><li><a href="29-custom-materials-and-color-patterns.html"><span class="ch-num">29</span>Custom Materials and Color Patterns</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Plan the rough</p><ul><li><a href="15-planning-a-rough.html"><span class="ch-num">15</span>Planning a Rough</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Files and help</p><ul><li><a href="11-saving-and-file-formats.html"><span class="ch-num">11</span>Saving and File Formats</a></li><li><a href="12-troubleshooting-and-limitations.html"><span class="ch-num">12</span>Troubleshooting and Limitations</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Appendices</p><ul><li><a href="appendix-a-glossary.html"><span class="ch-num">A</span>Appendix A: Glossary</a></li><li><a href="appendix-b-keyboard-shortcuts.html"><span class="ch-num">B</span>Appendix B: Keyboard Shortcuts</a></li><li><a href="appendix-c-render-materials.html"><span class="ch-num">C</span>Appendix C: Built-in Render Materials</a></li></ul></div></div></details>
+  </div>
+  <section id="what-you-will-do">
+    <h2><span class="sec-num">14.1</span> What You Will Do</h2>
+<p>This chapter is a quick map of four related &quot;compare two things&quot; tools
+scattered across the editor, plus one rule worth knowing before you rely
+on any of them: which results actually survive after you close the
+design.</p>
+
+  </section>
+  <section id="retarget">
+    <h2><span class="sec-num">14.2</span> Retarget</h2>
+<p>Covered fully in Chapter 6. In one line: <strong>Retarget...</strong> proposes new
+crown/pavilion angles for a different material and shows you a table of
+what would change before you apply anything. It compares your current
+design against a <em>hypothetical</em> re-angled version of itself, not against
+another design or an earlier state.</p>
+<figure class="fig">
+  <a href="../assets/images/fig_retarget.jpg"><img src="../assets/images/fig_retarget.jpg" width="1800" height="1153" loading="lazy" alt="The Retarget for Material dialog with the proposal compared side by side, path traced."></a>
+  <figcaption>Fig. 14.1 — The Retarget for Material dialog with the proposal compared side by side, path traced.</figcaption>
+</figure>
+<p>Three things from that chapter matter when you compare. The table, the
+culet and the girdle keep their angles (the table and culet are listed
+grayed as <strong>Not changed</strong>); with <strong>Allow a Thicker Girdle (up to +10 %)</strong> on,
+the girdle band may grow in thickness (never in outline) when a change would
+otherwise pinch it, and the result text says so. The retargeted stone is judged before you can
+apply it: the dialog shows <strong>Checking...</strong>, then <strong>Valid: ...</strong> with the
+girdle and table figures and the stone's total depth (<strong>depth 61 % (was
+58 %)</strong>), or <strong>Not valid: ...</strong> with the reasons and Apply
+disabled. And the comparison pane beside the table keeps working on a change that
+is not valid, so the visual comparison below is the quickest way to see what goes
+wrong; it only waits while the check is still running.</p>
+<figure class="fig">
+  <a href="../assets/images/fig_retarget_overlay.jpg"><img src="../assets/images/fig_retarget_overlay.jpg" width="1800" height="1153" loading="lazy" alt="Retarget with the Overlay view: the crown before and after."></a>
+  <figcaption>Fig. 14.2 — Retarget with the Overlay view: the crown before and after.</figcaption>
+</figure>
+  </section>
+  <section id="the-baseline-set-baseline-and-compare-to-baseline">
+    <h2><span class="sec-num">14.3</span> The Baseline: Set Baseline and Compare to Baseline</h2>
+<p>The <strong>Baseline</strong> is the copy of the design that every later change is read against. It
+feeds the strip under the Inspector's tabs (Chapter 5), the Trials table (Chapter 18)
+and the Compare dialog described here. You do not have to set it: the program does it
+for you.</p>
+<p><strong>When the Baseline is set.</strong></p>
+<ul>
+<li><strong>When a design opens</strong>, the Baseline is the design as it opened. The strip's label
+says so: &quot;Baseline: opened 4 min ago&quot;.</li>
+<li><strong>After Optimize or Retarget is applied</strong>, the Baseline becomes the applied design, so
+hand work starts from the result (&quot;Baseline: after Optimize 2 min ago&quot;). The design as
+it was just before is kept as a trial, <strong>Before Optimize</strong> or <strong>Before Retarget</strong>
+(Chapter 18), one click away.</li>
+<li><strong>By you</strong>: <strong>Set Baseline</strong> in the command bar's <strong>Baseline</strong> menu (Advanced interface), <strong>Set as
+Baseline</strong> on the strip and in the Tune view (both interfaces), <strong>Set as Baseline</strong>
+on a trial, or <strong>Set Baseline</strong> in the command palette. Each keeps the design as it is
+now, with its solved masts. Hover hint: &quot;Keep the design as it is now as the Baseline,
+to compare with a later version. Not saved to disk.&quot;</li>
+<li>Opening another design, or a new one, replaces the Baseline with that design.</li>
+</ul>
+<p><strong>Compare to Baseline</strong> (command bar, Advanced interface; also <strong>Compare...</strong> on the
+strip and in the command palette) opens a dialog of that name, listing one row per tier
+with its name, its angle in the Baseline versus now, the signed change in solved mast,
+and a status badge: <strong>Same</strong>, <strong>Changed</strong>, <strong>Added</strong> (a tier that did not exist in the
+Baseline), or <strong>Removed</strong> (a tier the Baseline had that is now gone). Click <strong>Done</strong> to
+close it. Because a Baseline exists from the moment a design opens, Compare to Baseline
+is normally ready at once.</p>
+<p><strong>The Baseline is not saved anywhere.</strong> It lives only in memory for the rest of this
+session: closing the design or the app loses it. It is not written to the <code>.psdd</code>
+file, and it is not the same thing as Deep Solve's comparison against the catalog's
+printed proportions (Chapter 8): the Baseline only ever compares the current design
+against your own earlier state, never against catalog data.</p>
+<p><strong>What counts as a change.</strong> The strip and the tables color a change green, red or
+gray by the noise threshold of each figure; the thresholds are listed under &quot;The
+Numbers Under the Pictures&quot; below.</p>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/solving-snapshot-compare.jpg"><source src="../videos/solving-snapshot-compare.mp4" type="video/mp4"><track kind="subtitles" src="../videos/solving-snapshot-compare.vtt" srclang="en" label="Lesson steps" default><a href="../videos/solving-snapshot-compare.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Baseline and Compare</strong> · 2:08</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="visual-beforeafter-comparison">
+    <h2><span class="sec-num">14.4</span> Visual Before/After Comparison</h2>
+<p>The tables above tell you which angles move; the visual comparison shows
+what the stone looks like before and after. Retarget shows the comparison inline,
+in a pane beside the proposal, with its layouts, renderers, figures and tilt controls.
+<strong>1. Shift</strong> compares the original with the shift. <strong>2. Optimize</strong> keeps the
+shifted design on the left and shows the selected candidate on the right;
+until one is selected, the right side says it is waiting. A shift that cannot
+be rendered gets an explicit unavailable message, never an unrelated reference.</p>
+<p><strong>Compare…</strong> next to Preview in the automatic Optimize tab shows comparison
+in the main editor viewport. The candidate list stays accessible alongside it,
+and choosing another candidate updates the comparison. <strong>Preview</strong> itself uses
+the ordinary main renderer. Neither optimizer opens a separate Compare popup.</p>
+<p><strong>Compare Visually…</strong> in the Compare to Baseline table still opens a separate
+window for that independent Baseline comparison. Both sides are solved when a
+comparison opens, so a large design may read &quot;Solving both sides…&quot; for a moment.</p>
+<figure class="fig">
+  <a href="../assets/images/fig_compare_overlay.png"><img src="../assets/images/fig_compare_overlay.png" width="1748" height="1924" loading="lazy" alt="The Optimize comparison in the editor viewport, in Overlay mode with Solid shading."></a>
+  <figcaption>Fig. 14.3 — The Optimize comparison in the editor viewport, in Overlay mode with Solid shading.</figcaption>
+</figure>
+<p>Two layouts sit at the top left. <strong>Side by Side</strong> shows the two stones next
+to each other; <strong>Split Slider</strong> shows one stone with a draggable divider,
+the &quot;before&quot; design to its left and the &quot;after&quot; design to its right, both
+rendered at exactly the same pose and size. Dragging in either image (or
+anywhere in the split view) turns both stones together, the mouse wheel
+zooms both, and a double-click resets them to the front view. <strong>Solid</strong>
+(the default) is the picture's flat gray Solid view and updates instantly;
+<strong>Path-Traced</strong> runs the path tracer at a modest fixed quality in the design's
+own material (for Retarget, the &quot;after&quot; side uses the target material) and
+starts once you stop turning the stone, showing the solid view meanwhile —
+the status line reads &quot;Tracing… 1 of 2&quot; while it works. A side that does
+not solve shows a hatched placeholder and the status line says why.</p>
+<p><strong>Ray-Traced</strong> uses eight deterministic AA taps with Fire for the same two designs
+and materials. These are fixed for Compare: the tap count and Fire switch you chose
+in Settings for the Ray-Traced view do not apply here, so both sides are always
+drawn with identical options and the status line reads &quot;Ray-Traced (8 taps)&quot;. It
+needs no denoiser. Its color and frost are approximate; it omits
+polarization, birefringent doubling, haze, zoning and edge rounding.
+The optical numbers and tilt comparison still use
+their own analytic tracer, regardless of the image renderer you choose.</p>
+<p>Concave tiers (Chapter 16) are part of the stone: Compare draws and traces
+the grooves and dimples of both sides, and the optical figures and the tilt
+average are measured on the stone with its tools, so a groove can change a
+figure. A concave stone traces more slowly than a flat one; if one concave
+side takes more than 3 seconds, its next trace uses half the samples and the
+status line names the side and the lower count. If a side's concave tiers
+cannot be placed, the status line says so and the flat stone is shown and
+measured instead.</p>
+<p><strong>Apply This Candidate</strong> in the automatic optimizer comparison and <strong>Apply</strong> in
+Retarget commit the inspected change as one undo step through the same validation
+as their ordinary Apply controls. A missing, invalid or stale candidate cannot be
+applied. The shifted reference in stage two is never itself an optimized selection.</p>
+<p>In automatic Optimize, <strong>Discard Preview</strong> closes comparison and restores the
+current design in the main renderer while leaving the candidate available.
+<strong>Close</strong> returns to the main renderer without changing whether Preview is enabled.
+Retarget's <strong>Cancel</strong> closes its dialog without changing the design (while a search
+runs, Cancel stops that search first). A separate Baseline comparison only offers Close.</p>
+<h3 id="compare-against-the-current-design-or-the-original">Compare Against: The Current Design or the Original<a class="anchor" href="#compare-against-the-current-design-or-the-original" aria-label="Link to this section">#</a></h3>
+<p>When the comparison is opened from the Optimize tab, a <strong>Compare Against:</strong>
+list in its header picks the &quot;before&quot; side: <strong>Current design</strong> (the default,
+the design as it is now) or <strong>Original (before retarget)</strong>. The second entry
+is offered only after you applied a Retarget in this session; it is the design
+as it was just before that Retarget, held in memory for the session (applying
+another Retarget replaces it). It lets you judge an optimized, retargeted stone
+against the stone you started with, each side in its own material. Opening
+Compare again always starts on Current design. The Optimize tab's own starting
+design and its accept gate stay tied to the design the search started from; only the
+inline comparison changes sides. The Retarget dialog's own comparison has no
+such list.</p>
+<h3 id="the-numbers-under-the-pictures">The Numbers Under the Pictures<a class="anchor" href="#the-numbers-under-the-pictures" aria-label="Link to this section">#</a></h3>
+<p>Under the two stones the comparison shows a small table with the optical
+figures of both sides, and a few sentences that say in words what changed.
+This strip is available in the inline optimizer comparisons too, once both
+sides are present.</p>
+<p>The figures are measured <strong>table up</strong>, which means looking straight down at the
+table, with each side in its <strong>own material</strong> (for Retarget, the &quot;after&quot; side uses
+the target material) and under the <strong>lighting that was selected on the Lighting tab when
+you opened Compare</strong>. If you change the lighting, open Compare again to measure
+again. They are the same quick figures Optimize and the Angle Sweep use, so the
+numbers agree with theirs. One difference: this table uses the viewport's
+lighting, while the Baseline strip (Chapter 5), the Trials table and the Angle Sweep
+always score under the Grading tray, so their numbers can differ a little from this
+table's.</p>
+<p>The figures describe a clear, polished stone. When either side has Inclusions (Chapter 27), a Surface Finish or Abraded Edges (Chapter 26) or Play-of-Color (Chapter 28), the header of the window adds the line &quot;Figures ignore ...&quot;, naming everything that is on for either side (Chapter 5, &quot;What the Figures Ignore&quot;). The pictures show the effects; the table does not count them.</p>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Figure</th>
+<th>What it tells you</th>
+<th>Better is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Brilliance</strong></td>
+<td>The share of the light that comes back to your eye</td>
+<td>Higher</td>
+</tr>
+<tr>
+<td><strong>Windowing</strong></td>
+<td>The share of the light that leaks out through the pavilion (the see-through look)</td>
+<td>Lower</td>
+</tr>
+<tr>
+<td><strong>Extinction</strong></td>
+<td>The share of the light that is lost or trapped (the dark look)</td>
+<td>Lower</td>
+</tr>
+<tr>
+<td><strong>Fire</strong></td>
+<td>How strongly the stone splits white light into colors (an index, not a percent)</td>
+<td>Higher</td>
+</tr>
+<tr>
+<td><strong>Scintillation</strong></td>
+<td>How much the stone flashes on and off as it moves</td>
+<td>Higher</td>
+</tr>
+<tr>
+<td><strong>Contrast</strong></td>
+<td>How finely the viewer's own shadow is broken up across the face, 0 to 100. Pleochroma's own measure, not an AGS or GIA figure; a high value means finely broken-up shadow, not a better grade (Chapter 2, &quot;How the Face-Up Figures Are Measured&quot;)</td>
+<td>Higher</td>
+</tr>
+</tbody>
+</table></div>
+<p>For each figure the table shows the value before, the value after, the change, and
+a word: <strong>better</strong>, <strong>worse</strong> or <strong>same</strong>. The change is green when it helps and red
+when it hurts, and which way helps depends on the figure: less windowing is better,
+more brilliance is better. The change in brilliance, windowing, extinction and
+scintillation is in <strong>percentage points</strong> (62 % to 66 % is +4). The change in fire
+is <strong>relative</strong> (an index of 20 going to 21.2 is +6 %).</p>
+<p><strong>What counts as the same.</strong> Two stones are never measured to the last digit. The
+measurement sends a grid of rays through the stone, and a single grid cell is worth
+about half a point (180 spots, 0.56), so a facet edge sliding across a few rays moves a figure a
+little without any difference you could see. A change smaller than the threshold
+below is reported as &quot;about the same&quot; instead of as a gain or a loss.</p>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Figure</th>
+<th>Reads &quot;same&quot; when it moved by less than</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Brilliance, windowing, extinction</td>
+<td>2 points</td>
+</tr>
+<tr>
+<td>Scintillation</td>
+<td>3 points (it is a contrast figure and jumps more)</td>
+</tr>
+<tr>
+<td>Contrast</td>
+<td>4 points</td>
+</tr>
+<tr>
+<td>Fire</td>
+<td>5 % of the before value, and at least half an index point</td>
+</tr>
+<tr>
+<td>Yield</td>
+<td>0.1 points (a volume ratio, so only float noise in the carved volume)</td>
+</tr>
+<tr>
+<td>Tilt averages (below)</td>
+<td>1 point (an average of 724 poses is much steadier; fewer with a narrower range)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The sentences</strong> run from the most important change to the least: first brilliance,
+windowing and extinction (&quot;The after design is brighter face-up (+4 %) and shows
+less windowing (-3 %).&quot;), then fire and scintillation (&quot;It also shows more fire
+(+8 %).&quot;), then contrast (&quot;The after design has more contrast (+9).&quot; or &quot;has less contrast (-12).&quot;), then the figures that stayed the same (&quot;Extinction is about the same.&quot;).
+When nothing moved beyond its threshold the strip says &quot;No clear optical
+difference.&quot; If a side does not solve into a closed stone there is nothing to
+measure, and the strip says which side it is. In the Compare to Baseline dialog the
+same sentences appear under the title, with &quot;the current design&quot; as the subject.</p>
+<p><strong>Zones (ASET-style).</strong> Under the table a row of its own shows the stacked bar of Red,
+Green, Blue and Dark for both sides (the left bar is before, the right bar after), and the
+change in words: the two largest moves among the four, with a real minus sign and a middle
+dot between them, for example &quot;Blue −12 · Dark +11&quot;, or &quot;about the same&quot; when none moved by
+2 points or more. A one-line legend under the row names the four colors (Red, Green, Blue
+and Dark), so the bars read without a tooltip. This row has no better or worse word: where the light
+leaves the stone is not good or bad by itself. The zones and Contrast are defined in
+Chapter 2 (&quot;How the Face-Up Figures Are Measured&quot;). The window's footnote adds: &quot;The
+zones and Contrast do not depend on the lighting.&quot; (Contrast and the zones come from
+the same face-up pass as the other figures, but they stay the same under every rig.)
+A Retarget or Optimize that keeps brilliance can still lose contrast; the Contrast row
+shows it.</p>
+<p><strong>Tilt Average.</strong> The button next to the sentences measures four directions and 181
+tilt angles for both stones (1,448 measurements, a few seconds) and averages them.
+It runs in the background; the button turns into <strong>Cancel</strong> with the percent done,
+and closing the window or opening another comparison stops it. When it finishes,
+a caption, &quot;Tilt average to ±90°&quot;, and three rows under it are added (tilt brilliance,
+windowing and extinction), and one more sentence, &quot;Averaged over all tilts, ...&quot;.
+Fire, scintillation and contrast are not part of a tilt sweep. Like every tilt curve,
+these averages are scored under the Grading tray with a 16° head shadow, whatever the
+viewport shows, so they match the Tilt Performance dialog for the same stone. The
+table-up rows above them keep the viewport lighting.</p>
+<p>The range of the average is the <strong>Tilt Average Range</strong> preference (Chapter 17). It starts
+at ±90°, which is every tilt, tilted up to 90° each way. A narrower choice changes the
+caption, for example &quot;Tilt average to ±30°&quot;, and the sentence, which then reads
+&quot;Averaged over tilts up to 30°, ...&quot;. Changing the preference applies at once to the
+rows on screen, in every open Compare window; nothing is measured again, because the
+measurement always covers every tilt and only the averaging changes. Retarget and
+Tune rate all tilts to ±90°, whatever the preference says.</p>
+<p><strong>The Pattern.</strong> Under the Zones row the table has one more row with a button, <strong>Rate the
+Pattern</strong>. It rates both stones for the pattern of the face (Chapter 31, &quot;What the App
+Sees&quot;): the stone is traced table up and rocked by up to 6° in two directions, in each
+side's own material and under the Grading tray, whatever the viewport shows. It takes a
+few seconds, never starts by itself, and the button is dimmed and reads &quot;Rating…&quot; while it
+runs. Until then the row says that neither side has pattern figures. When it ends, the
+button is replaced by three rows with before, after, change and a word, like the others:</p>
+<ul>
+<li><strong>Viewer's reflection (center)</strong>, the share of the center that mirrors the viewer (lower
+is better);</li>
+<li><strong>Static area (center)</strong>, the share of the center that looks the same in every pose of
+the rock (lower is better);</li>
+<li><strong>Light mix (center)</strong>, 0 to 100, how many directions the center returns light from
+(higher is better).</li>
+</ul>
+<p>A sentence above the maps says in words what moved (&quot;The pattern of the center is about
+the same.&quot; when nothing did), and a pair of maps of the face shows your two stones, with a
+choice <strong>Static When Rocked | Viewer's Reflection</strong>: a cell is filled where the stone is
+static when rocked, or where it shows the viewer's reflection table up. Before the rating
+the place of the maps holds a frame with the line &quot;The maps show when both sides are
+rated.&quot; The footnote of the window then names both lightings: &quot;Table up under the viewport
+lighting. Tilt rows are means over four axes, tilted up to 90° each way. The pattern rows
+and maps are rated table up and rocked by up to 6° under the grading tray. The zones and
+Contrast do not depend on the lighting.&quot; (The words &quot;up to 90°&quot; follow the Tilt Average
+Range preference.)</p>
+
+  </section>
+  <section id="tilt-curves-when-a-computed-result-actually-persists">
+    <h2><span class="sec-num">14.5</span> Tilt Curves: When a Computed Result Actually Persists</h2>
+<p>The <strong>Compute Tilt Curves</strong> button (and the catalog-wide batch tool in
+Chapter 2's Advanced Filters panel) always computes the full sweep and
+shows it to you regardless of whether the design is saved. Whether that
+result is then <strong>kept</strong> depends on one thing: does this design already
+have a row in your catalog?</p>
+<figure class="fig">
+  <a href="../assets/images/fig_tilt_in_editor.jpg"><img src="../assets/images/fig_tilt_in_editor.jpg" width="1800" height="1080" loading="lazy" alt="The Tilt Performance dialog opened from the Diagram view."></a>
+  <figcaption>Fig. 14.4 — The Tilt Performance dialog opened from the Diagram view.</figcaption>
+</figure>
+<ul>
+<li><strong>Design already in the catalog</strong> (you loaded it from there, or have
+already run Save at least once): the curves are written back to
+that catalog row, and you get a success toast, e.g. &quot;Saved
+tilt-performance curves for this design.&quot; A later Tilt Performance
+filter (Chapter 2) can then use them without recomputing.</li>
+<li><strong>Design not yet in the catalog</strong> (a brand-new design, or one loaded
+as a placeholder reconstruction with no attached file): the curves are
+computed and shown in the dialog, but nothing is written anywhere. The
+toast says so directly: &quot;Computed tilt-performance curves -- save this
+design to the catalog to keep them.&quot;</li>
+<li><strong>Design edited while the sweep was running</strong>: the result is discarded
+either way, with an info toast asking you to re-run it: &quot;The design
+changed while computing tilt curves -- re-run to save an up-to-date
+result.&quot;</li>
+</ul>
+<p>In short: compute tilt curves on a design you intend to keep only after
+you have saved it into your catalog at least once (Chapter 11), or plan
+to recompute them once you have.</p>
+<p>The catalog-wide batch is different from the single-design button: it does
+not show a result, it computes and saves the sweep of every design you chose.
+With a remote coordinator configured and Live Compute including it, the batch
+sends several designs to the remote at once (one request per design, so a
+design's four axes are never split) — <strong>Remote Lanes for Batches</strong>, Chapter
+10 — while your own computer works through the rest. A design the remote could
+not sweep is computed on your own computer under <strong>Local + Remote</strong>, and
+counted as failed under <strong>Remote Only</strong>.</p>
+
+  </section>
+  <section id="exporting-a-tilt-performance-video">
+    <h2><span class="sec-num">14.6</span> Exporting a Tilt Performance Video</h2>
+<p>The Tilt Performance dialog's <strong>Export Tilt Video</strong> section renders one
+high-quality frame per swept angle (posed exactly like the dialog's own
+hover preview), optionally overlays the swept brilliance/windowing/
+extinction/angle values into each frame, then muxes the numbered PNG
+sequence into an MP4 (or an animated GIF if <code>ffmpeg</code> is not on your PATH).
+The <strong>Tilt Video…</strong> entry of the picture's <strong>Export</strong> menu opens the dialog, as does the
+<strong>Tilt Curve</strong> button on the picture's toolbar and the editor's command bar.</p>
+<figure class="fig">
+  <a href="../assets/images/fig_tilt_video_export.jpg"><img src="../assets/images/fig_tilt_video_export.jpg" width="1800" height="1350" loading="lazy" alt="The Tilt Performance dialog with the Export Tilt Video section unfolded."></a>
+  <figcaption>Fig. 14.5 — The Tilt Performance dialog with the Export Tilt Video section unfolded.</figcaption>
+</figure>
+<p><strong>Axes.</strong> The chips at the top of the section choose which of the chart's four
+axes (0° length, 45°, 90° width, 135°) the video shows. With none chosen, the
+video follows the axis selected in the chart, as one pass from <strong>Start</strong> to <strong>End</strong>.
+With two or more, the video shows them one after the other, and each one rocks through
+face-up: 0° → End → Start → 0°. Every change of axis happens with the table facing
+the camera, and the picture is turned so the stone keeps the same orientation on
+screen for every axis, so the video has no cut: the stone tilts one way, comes back
+table-up, then tilts the next way. Rocking shows each angle twice, so a multi-axis
+video has roughly twice as many frames per axis as a single pass, but each picture is
+rendered only once: a frame that repeats an earlier one (the way back, and face-up
+between the legs) is a copy of it. The line below the step field gives the frame count
+and how many of them are rendered, and the time estimate counts only those. With Keep
+PNG Frames on, a repeated frame is a link to the first one where the drive allows it,
+so it takes no extra space.</p>
+<p><strong>Order of the axes.</strong> No chip is clicked at first; the video then follows the chart's
+axis. The axes play in the order you click them: the first one clicked plays first, the
+second one second, and each clicked chip shows its place, such as <strong>1 · 90°</strong> and
+<strong>2 · 0°</strong>. Click a chip again to take it out: the ones after it move up, so if you take
+out the first, the second becomes the first. To move an axis to the end, click it off and
+on again. The Start and End pictures, the <code>{axis}</code> part of the folder name (for example
+<code>90+0</code>) and a job added to the queue all follow the order, and it is remembered with the
+other video settings.</p>
+<p><strong>Turn Stone 90°.</strong> The video shows the stone the way the live view does, turned for
+each axis as described above. Switch on <strong>Turn Stone 90°</strong> below the axis chips to turn
+every frame a quarter turn: a long stone, such as an oval or an emerald cut, then lies
+upright instead of across the picture, or the other way round. The Start and End
+pictures show the turned stone. For an upright stone in a tall picture, choose a custom
+resolution that is higher than wide.</p>
+<p><strong>Stone Shadow and Tray Reflection.</strong> Under <strong>Stone on the Tray</strong> the section has two switches,
+both off by default, so a video is the stone as designed on the lit tray, as it has always
+been. <strong>Stone Shadow</strong> lets the stone cast its shadow and colored light onto the tray in every
+frame, and <strong>Tray Reflection</strong> shows the stone mirrored in a glossy tray. The Lighting tab
+decides how: the video uses its Stone Shadow settings and the strength of its Tray Reflection,
+and a Tray Reflection that is Off there is drawn at 4 %. As in the Path-Traced picture, both need a studio
+light with a backdrop; with an HDR map, As Lit or &quot;Contrast view (ASET-style)&quot; the video is drawn without
+them. The stone itself is never posed in a video: a Stone Pose is left out
+and the stone is tipped about its own axes as designed; only the shadow and the mirror image
+are added. They also go to a remote worker. A video added to the queue freezes the choice
+(the job is then format 3 with the shadow and format 4 with the reflection, like a still),
+and <code>pleochroma-cli tilt-video</code> draws what the job holds. The Start and End pictures do not show
+the shadow or the mirror image.</p>
+<p><strong>Start and End pictures.</strong> Below the frame count the section draws the stone at the
+Start and the End angle of every chosen axis, with the solid renderer and the same
+camera, framing and picture shape as the video's frames. They update as you change
+the angles, the axes or the resolution, so you can see which way a negative or a
+positive angle tips the stone before rendering anything. They show the stone the
+viewport holds; the video itself always draws the finished gem.</p>
+<p><strong>Adaptive Sampling.</strong> In a build with the optional <code>adaptive-sampling</code> feature (Chapter 9;
+the standard build does not show the box and keeps the saved choice), under the samples slider the section has the same <strong>Adaptive
+Sampling</strong> check box and <strong>Target Noise</strong> list as the export dialog (Fine, Standard, Draft;
+Chapter 9). Adaptive sampling stops each part of a frame once it is clean enough; the
+samples setting becomes the most any part gets. Every frame decides this for itself, so a
+frame with a calm background and a sparkling stone saves most of its time on the
+background. Frames that repeat an earlier pose are still copies. The box is grayed out for
+the Ray-Traced renderer, and a video drawn this way renders on this computer only for
+now, so choose <strong>Local Only</strong> under Compute.</p>
+<p><strong>Path Cache.</strong> Below it the section has the <strong>Path Cache</strong> check box of the export dialog
+(Chapter 9), a preview that reuses the stone's light paths. For a video it is used only
+together with <strong>Keep Path Cache for This Video</strong>, which writes the cache of every frame to
+disk, so that drawing the same video again with other lighting starts from them; the first
+run takes longer than a video without the cache. With <strong>Path Cache</strong> ticked alone the video
+is drawn as without it and a line says so. Kept caches take disk space: the cache folder and
+its size limit are in <strong>Preferences</strong> (Chapter 17). The boxes are grayed out for the
+Ray-Traced renderer. They are shown only when the path cache can be used, so they are not
+shown while the app renders with exit collection (Chapter 9, &quot;Exit Collection&quot;), which does
+not use it; the saved choices stay as they are.</p>
+<p><strong>Beam Tracing (Faceted Stones).</strong> The section also has the <strong>Beam Tracing (Faceted
+Stones)</strong> check box of the export dialog (Chapter 9). It follows the light through each
+frame's stone as beams instead of single rays, so a faceted stone settles much faster, and
+the frames equal the path-traced ones within noise. It applies to a convex stone with
+flat, polished facets and sharp edges; for any other stone, for example one whose material
+rounds its edges, the frame is drawn as it would be without the box and a note names the
+reason. Every frame is a new pose of the stone, so every frame builds its own beams and
+nothing is reused between frames; resuming a video works per frame as always. With Beam
+Tracing ticked, <strong>Keep Path Cache for This Video</strong> also appears, and it keeps the beams of
+every frame on disk as well (there is no separate box for beams here). The box is grayed
+out for the Ray-Traced renderer. Remote workers draw the beam tiles of the frames too
+(Chapter 9), except for frames whose beams are being kept, which are drawn on this computer
+(&quot;Keeping the beams renders on this computer.&quot;); every worker must run the same version as
+the app (Chapter 10).</p>
+<p>Beam tracing is retired. This box exists only in a build with the <code>beam</code> feature
+(<code>cargo build -p pleochroma-cut --features beam</code>); the standard build does not show it, so
+<strong>Keep Path Cache for This Video</strong> appears there only with <strong>Path Cache</strong> ticked, and a remembered
+Beam Tracing choice has no effect. The beam note above, the beams kept per frame and the
+remote beam tiles all apply to a build with the feature only (Chapter 9).</p>
+<p>The section opens with the settings you left it with, also after the program was
+closed: the axes, Turn Stone 90°, Stone Shadow, Tray Reflection, the angle range and step, the frame rate, resolution,
+samples, Adaptive Sampling and its Target Noise (in a build with the <code>adaptive-sampling</code> feature), Path Cache and Keep Path Cache for This Video, Beam Tracing (in a build with the <code>beam</code> feature), bounces, color space, transfer, the
+folder-name template, the performance values on the frames and Keep PNG Frames. Starting a video, adding it to the queue or closing
+the dialog remembers them (the tilt video's <em>output defaults</em>, Chapter 2). The video is
+saved in the same export folder as still pictures; <strong>Change...</strong> next to it picks
+another one, and a folder chosen here is remembered for both. A line in the section
+names the material the frames will be drawn in; during a &quot;Preview As...&quot; session the
+amber <strong>Previewing</strong> badge appears there too (Chapter 6).</p>
+<p>Every frame renders through the SAME compute setup as a still-image export
+(Chapter 9): whichever local CPU / CPU+GPU / GPU mode you have chosen in
+the Render &amp; Output tab, plus the remote coordinator if one is configured. With a remote
+configured the section shows the same <strong>Compute</strong> pills as the export dialog
+(Local Only, Remote Only, Local + Remote; the starting choice is Local +
+Remote, with the usual graceful fallback to local-only rendering if the remote
+is unreachable). <strong>Remote Only</strong> keeps this computer free: nothing is traced
+here, no GPU is used, and the program only receives and saves the frames and
+encodes the video, so you can keep working. Because there is nothing to fall
+back to, a remote that is missing or stops answering stops the video with a
+message; the frames already written stay, and a queued video continues with its
+first missing frame when you resume it. Without a remote the video renders
+locally and the Compute pills are not shown. The section also shows the same
+<strong>Transfer</strong> row as the export dialog (Full Data, or Final Picture Only: one
+finished PNG per frame from the remote -- Chapter 10), unless Compute is Local Only.
+Because a video shares the app's single GPU adapter and the remote
+with the rest of the app, the live viewport pauses for the whole
+video's duration — exactly as it does during a still-image export — and
+resumes automatically once the video finishes, is cancelled, or fails.</p>
+<p>A video always draws the finished gem, even while the picture's Cut slider is on an
+earlier step (Chapter 9).</p>
+<p>While the video renders, <strong>Run in Background</strong> closes the dialog and lets the export
+go on. The header shows a chip such as &quot;Exporting video -- frame 37 of 181 · about 2
+min left&quot;, with a progress bar and a cross that cancels. Under Local Only and Local +
+Remote it also says that the live view is paused while exporting. Click the chip to
+open the dialog again with its live progress. When the video is finished, cancelled or
+fails, a message appears even if the dialog is closed. The still-image export dialog
+works the same way: clicking its chip opens the dialog again on whatever page you are on. Only one export runs at a time: while one is running, every
+button that would start another (Export, Start Video Export, the Jobs window's Start
+Queue) is grayed out, and its hover note says so. <strong>Add to Queue</strong> stays available,
+because it only saves a job. If you close the program while an export runs, it asks
+first.</p>
+<p>Next to <strong>Start Video Export</strong> sits <strong>Add to Queue</strong>. It saves the video as a render
+job instead of rendering it now. A queued video can be paused, and when you resume it,
+it continues with its first missing frame in the same folder. See Chapter 23.</p>
+<p>In Simple mode (Chapter 17) the section hides Max Ray Bounces, Color Space, the remote
+Transfer row and the folder-name template. They keep their saved values and still
+apply, and the <strong>Resolves to</strong> line under the folder shows the name they produce.
+Switch to Advanced to change them. The round <strong>?</strong> in the dialog's title bar opens the
+manual page about the graph, and every chip and button in the dialog has a hover note.</p>
+
+  </section>
+  <section id="stale-results">
+    <h2><span class="sec-num">14.7</span> Stale Results</h2>
+<p>Retarget's held proposal and the Tilt Performance curves both carry a small
+amber <strong>Stale: Design Changed</strong> badge whenever the result on screen no
+longer matches what the design currently looks like:</p>
+<ul>
+<li><strong>Retarget</strong>: badged the instant a further edit lands on top of an
+already-built proposal (Shift mode's own rebuild, or a finished Optimize
+search) — the table stays visible (it is still useful context), but the
+badge says plainly that it may no longer describe the design you are
+holding. Click <strong>Recompute</strong> on the badge to rebuild the proposal against
+the mode/crown/target controls exactly as they stand now, the same as
+changing any of those controls does.</li>
+<li><strong>Tilt curves</strong>: badged whenever the geometry or material the
+curves were swept against has moved since the last sweep actually
+finished. The lighting does not count: the curves are always scored under
+the same standard. Click <strong>Recompute</strong> to re-sweep against the current inputs —
+the same action the existing &quot;this curve was rendered with a different
+material&quot; prompt already offers for a material change specifically; this
+badge also catches a geometry edit, which that one does not.</li>
+</ul>
+<p>Deep Solve and Optimize carry the identical badge and Recompute action in
+their own panels and in the status strip's Details popup — see Chapter 8.
+The path-traced viewport (Chapter 5) carries the same badge too, over the
+live render, with its &quot;Recompute&quot; action running a full Solve — the only
+thing that can ever refresh a trace.</p>
+
+  </section>
+  <section id="next-steps">
+    <h2><span class="sec-num">14.8</span> Next Steps</h2>
+<p>Chapter 6 covers Retarget in full; Chapter 8 covers Deep Solve's own,
+catalog-proportion-based comparison; Chapter 11 covers Save and
+what putting a design in your catalog actually means.</p>
+
+  </section>
+  <section id="inspect-optical-paths-at-a-tilt-angle">
+    <h2><span class="sec-num">14.9</span> Inspect optical paths at a tilt angle</h2>
+<p>Tilt Performance uses the finished stone, even while the picture's Cut slider shows an earlier cutting stage. Its curves are scored under one standard: the Grading tray at a fixed light position, with the observer's head shadow at 16°. Your lighting, light position, Head Shadow setting and HDR map never change them, so they are the same as Optimize scores, as the curves the library stores for a design, as the Compare window's tilt averages and as a tilt video's printed curves. The head shadow is part of the figures: a ray that leaves the stone inside it counts as extinction, as it does for a real viewer. The hover preview is a picture, so it shows the stone under your current lighting.</p>
+<p>The tilt curves also follow the stone's frosting: frosted facets (the Frosted Girdle switch and any tier you frosted) scatter light, so a frosted design's curves differ from its polished ones, and a design without frosting is swept exactly as before. Changing the frosting makes stored curves stale, and the next Tilt Curves batch recomputes them. The live Checks numbers and the optimizer's scores still treat every facet as polished.</p>
+<p>Enable <strong>Optical Diagnostics at Hovered Pose</strong> to classify the preview at the same angle. <strong>Inspect This Angle</strong> opens the larger 360-pixel view; close it to return to the chart layout. Moving across the chart never changes the main camera. Each image and map are produced together by one cancellable latest-request worker. Status distinguishes an updating, ready draft or unavailable preview; outdated thumbnails are hidden.</p>
+<p>Positive and negative tilt look at the stone from opposite sides of the sweep axis, at 90 degrees minus the absolute tilt above the girdle plane. The camera moves over table-up in one continuous arc, so a video that sweeps through face-up shows one fluid motion without the picture turning. All four axes and fractional video angles use the same camera helper. The preview is labelled as a draft analytical model; its Fire overlay does not add Fire tracing to every curve point.</p>
+<p>Tilt-video export has its own <strong>Include Optical Diagnostics and Model Caption (4 Samples/Pixel)</strong> checkbox. Direct and queued videos freeze this option and presentation with the finished scene. Every frame traces its exact pose at output resolution, using the same fixed Fire transfer range. A bottom caption identifies optical diagnostics model 1 and Fire as dispersion potential. One <code>optical.txt</code> file in the frame folder records the model, material, lighting, selection and the sweep (axis, start, end, step); the pose of each frame follows from the sweep. Existing performance-value rows remain at the top. With the checkbox clear, a video has no caption and no diagnostic layer. Within a frame, the beauty render fills the first half of the progress and the diagnostic pass the second half. Cancellation is checked during the diagnostic tiles as well as the frame pipeline.</p>
+<p>A paused or interrupted diagnostic video resumes only when its <code>optical.txt</code> is unchanged. If the diagnostic settings (or the sweep) changed since the frames on disk were rendered, or the frames were rendered without diagnostics, the resume stops with a message; restart the video to render every frame again. A video that is restarted without diagnostics removes the old <code>optical.txt</code>.</p>
+
+  </section>
+  <nav class="manual-pn" aria-label="Chapter navigation"><a class="card pn-prev" href="13-solid-inspection-view.html"><p class="pn-kind">← Previous</p><h3>Chapter 13: The Solid Inspection View</h3></a><a class="card pn-next" href="15-planning-a-rough.html"><p class="pn-kind">Next →</p><h3>Chapter 15: Planning a Rough</h3></a></nav>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Pleochroma Gem Design Suite · &copy; 2026 suitable-name · <a href="https://github.com/suitable-name/pleochroma/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/suitable-name/pleochroma">Source on GitHub</a> · <a href="https://crates.io/crates/pleochroma">crates.io</a> · <a href="https://docs.rs/pleochroma">docs.rs</a> · <a href="https://www.youtube.com/@Pleochroma">YouTube</a> · <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a></p>
+    <p><a href="../">Overview</a> · <a href="../physics.html">Physics</a> · <a href="../web.html">Web app</a> · <a href="../mobile.html">Mobile app</a> · <a href="../materials.html">Materials</a> · <a href="../designs.html">Designs</a> · <a href="../comparison.html">Comparison</a> · <a href="../distributed.html">Distributed</a> · <a href="../gallery.html">Figures</a> · <a href="../project.html">Project</a> · <a href="../privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

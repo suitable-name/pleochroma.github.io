@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 17: Preferences and Accessibility — Pleochroma user manual</title>
+<meta name="description" content="Simple and Advanced interface, UI scale, high contrast, larger handles for touch screens and pens.">
+<!-- seo:start -->
+<link rel="canonical" href="https://pleochroma.com/manual/17-preferences-and-accessibility.html">
+<meta name="theme-color" content="#16171a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pleochroma">
+<meta property="og:title" content="Chapter 17: Preferences and Accessibility — Pleochroma user manual">
+<meta property="og:description" content="Simple and Advanced interface, UI scale, high contrast, larger handles for touch screens and pens.">
+<meta property="og:url" content="https://pleochroma.com/manual/17-preferences-and-accessibility.html">
+<meta property="og:image" content="https://pleochroma.com/assets/images/fig_preferences.png">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="manual">
+<header class="masthead">
+  <div class="container">
+    <a href="../" class="brand"><img src="../assets/images/icon.png" width="256" height="256" alt="">Pleochroma</a>
+    <nav>
+      <a href="../">Overview</a>
+      <a href="../physics.html">Physics</a>
+      <a href="../editor.html">Studio &amp; CAD</a>
+      <a href="../web.html">Web app</a>
+      <a href="../mobile.html">Mobile app</a>
+      <a href="../materials.html">Materials</a>
+      <a href="../designs.html">Designs</a>
+      <a href="../comparison.html">Comparison</a>
+      <a href="../distributed.html">Distributed</a>
+      <a href="../gallery.html">Figures</a>
+      <a href="../project.html">Project</a>
+    </nav>
+    <a href="https://github.com/suitable-name/pleochroma" class="gh-link">GitHub</a>
+  </div>
+</header>
+
+<main class="container manual-main">
+  <div class="page-head">
+    <p class="crumbs"><a href="index.html">User manual</a> › Start here</p>
+    <span class="tag">Chapter 17</span>
+    <h1>Preferences and Accessibility</h1>
+    <p class="subtitle">Simple and Advanced interface, UI scale, high contrast, larger handles for touch screens and pens.</p>
+    <details class="manual-chapters"><summary>All chapters</summary><div class="ch-parts"><div class="ch-part"><p class="ch-part-name">Start here</p><ul><li><a href="01-getting-started.html"><span class="ch-num">1</span>Getting Started</a></li><li><a href="02-catalogue-and-viewing.html"><span class="ch-num">2</span>Browsing the Catalog and Viewing a Design</a></li><li><a href="22-tutorials.html"><span class="ch-num">22</span>Tutorials and the Welcome Tour</a></li><li><a href="17-preferences-and-accessibility.html" aria-current="page"><span class="ch-num">17</span>Preferences and Accessibility</a></li><li><a href="19-command-palette-and-keyboard.html"><span class="ch-num">19</span>The Command Palette and the Keyboard</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Design</p><ul><li><a href="03-loading-and-tier-list.html"><span class="ch-num">3</span>Loading a Design and the Tier List</a></li><li><a href="04-editing-tiers.html"><span class="ch-num">4</span>Editing Tiers</a></li><li><a href="07-new-design-worked-example.html"><span class="ch-num">7</span>A New Design from Scratch: A Worked Example</a></li><li><a href="16-concave-tiers.html"><span class="ch-num">16</span>Concave Tiers</a></li><li><a href="13-solid-inspection-view.html"><span class="ch-num">13</span>The Solid Inspection View</a></li><li><a href="18-history-and-variants.html"><span class="ch-num">18</span>History and Variants</a></li><li><a href="20-cutting-mode.html"><span class="ch-num">20</span>Cutting Mode</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Solve and improve</p><ul><li><a href="05-solving.html"><span class="ch-num">5</span>Solving</a></li><li><a href="08-deep-solve-optimize-adopt.html"><span class="ch-num">8</span>Deep Solve, Optimize, Adopt and Apply</a></li><li><a href="31-design-paths.html"><span class="ch-num">31</span>Design Paths</a></li><li><a href="06-materials-and-refractive-index.html"><span class="ch-num">6</span>Adapting a Design for Another Material</a></li><li><a href="14-retarget-snapshot-compare-tilt-curves.html"><span class="ch-num">14</span>Retarget, Baseline, Compare and Tilt Curves</a></li><li><a href="21-angle-sweeps.html"><span class="ch-num">21</span>Angle Sweeps</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Render and look</p><ul><li><a href="09-rendering-and-export.html"><span class="ch-num">9</span>Rendering and Export</a></li><li><a href="23-render-jobs.html"><span class="ch-num">23</span>Render Jobs</a></li><li><a href="10-remote-worker-setup.html"><span class="ch-num">10</span>Remote Worker Setup</a></li><li><a href="30-the-coordinator-window.html"><span class="ch-num">30</span>The Coordinator Window</a></li><li><a href="25-crystal-axis.html"><span class="ch-num">25</span>Crystal Axis</a></li><li><a href="26-surface-finish.html"><span class="ch-num">26</span>Surface Finish</a></li><li><a href="27-inclusions-and-silk.html"><span class="ch-num">27</span>Inclusions and Silk</a></li><li><a href="28-play-of-color-and-schiller.html"><span class="ch-num">28</span>Play-of-Color and Schiller</a></li><li><a href="29-custom-materials-and-color-patterns.html"><span class="ch-num">29</span>Custom Materials and Color Patterns</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Plan the rough</p><ul><li><a href="15-planning-a-rough.html"><span class="ch-num">15</span>Planning a Rough</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Files and help</p><ul><li><a href="11-saving-and-file-formats.html"><span class="ch-num">11</span>Saving and File Formats</a></li><li><a href="12-troubleshooting-and-limitations.html"><span class="ch-num">12</span>Troubleshooting and Limitations</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Appendices</p><ul><li><a href="appendix-a-glossary.html"><span class="ch-num">A</span>Appendix A: Glossary</a></li><li><a href="appendix-b-keyboard-shortcuts.html"><span class="ch-num">B</span>Appendix B: Keyboard Shortcuts</a></li><li><a href="appendix-c-render-materials.html"><span class="ch-num">C</span>Appendix C: Built-in Render Materials</a></li></ul></div></div></details>
+  </div>
+  <section id="what-you-will-do">
+    <h2><span class="sec-num">17.1</span> What You Will Do</h2>
+<p>Some choices are about you and your screen, not about one design: how many controls
+you want to see, how big everything is, whether the colors are easy to read, and
+whether the drag handles are easy to grab with a finger or a pen. They all live in
+one place, the <strong>Preferences</strong> dialog. This chapter covers each one, and the two
+picture buttons the app remembers between sessions. Every choice is saved
+automatically and comes back the next time you start the app.</p>
+
+  </section>
+  <section id="opening-preferences">
+    <h2><span class="sec-num">17.2</span> Opening Preferences</h2>
+<p>Choose <strong>Edit → Preferences...</strong>, or press <strong>Ctrl+,</strong> (Ctrl and the comma key). The
+dialog has these sections: Interface, Appearance, Figures, Rendering, Direct Manipulation, Faceting
+Machine, Updates, Graphics Driver (Linux only) and Tutorials.
+Press <strong>Escape</strong>, click <strong>Done</strong>, click the × in the corner, or click outside the
+dialog to close it. The shortcut does nothing while you are typing in a text field,
+so a comma in a name stays a comma.</p>
+<figure class="fig fig-portrait" style="--fig-max: 592px">
+  <a href="../assets/images/fig_preferences.png"><img src="../assets/images/fig_preferences.png" width="960" height="1200" loading="lazy" alt="The Preferences dialog."></a>
+  <figcaption>Fig. 17.1 — The Preferences dialog.</figcaption>
+</figure>
+<p>While a guide or tutorial step has locked them (the worked example in Chapter 7, the
+tutorials in Chapter 22), the menu item, the shortcut and the Simple | Advanced pill
+are locked, because a step locks the controls it does not need. A step about the
+Simple | Advanced switch or about Preferences unlocks its own control; otherwise close
+the guide first.</p>
+
+  </section>
+  <section id="simple-and-advanced">
+    <h2><span class="sec-num">17.3</span> Simple and Advanced</h2>
+<p>The app can show every control, or only the ones most designs need.</p>
+<ul>
+<li><strong>Simple</strong> shows the controls most designs need.</li>
+<li><strong>Advanced</strong> shows every control.</li>
+</ul>
+<p>There are two ways to switch, and they are the same switch: the small
+<strong>Simple | Advanced</strong> pill at the top left of the window, next to the library
+badge, and the two choices at the top of the Preferences dialog. Hover the pill to
+see a reminder. You can change it at any time; switching hides or shows controls and
+nothing else, so your designs, your settings and your files are never affected.</p>
+<p>A brand-new installation starts in <strong>Simple</strong>. An installation that already has saved
+settings starts in <strong>Advanced</strong>, with every control shown.</p>
+<p>On the picture of the Design place and in its dialogs, Simple mode hides the <strong>Tilt Curve</strong> button;
+in the side panel's Render tab, the Library Thumbnails card (Preview Image Size and
+Preview Samples), Motion Preview Resolution, the Compute card (Live Compute with its live
+transfer, Local Compute), the Ray-Traced View card and Max Ray Bounces (Chapter 2); the two Library Thumbnails sliders
+also appear as Picture Quality in the preview question, in both modes (Chapter 2); in
+the Stone tab, the RI Override and <strong>Preview As...</strong> (which shows the stone in another
+material without changing the design; a preview that is running keeps its badge with
+<strong>Back to design</strong> on the picture in both interfaces); in
+the Lighting tab, the <strong>Viewer</strong> block (Surface Glare, Head Shadow) and the three pose
+rows of Stone Pose (Tilt, Turn and Spin; Reset, <strong>Face the Camera</strong>, <strong>Product Shot</strong> and
+the Alt+drag stay);
+and in the tilt video export, Max Ray Bounces, Color Space, Transfer and the
+folder-name template (Chapter 14). The <strong>Diagnostics</strong> button and the Ray-Traced view
+are shown in both interfaces. A hidden setting keeps its value and still
+applies. When one of the hidden render or lighting settings is not at its default, the tab says
+&quot;Some advanced settings are in use. Switch to Advanced to see them.&quot; The Reset This
+Tab button restores a tab's defaults in both modes, hidden settings included.</p>
+<p>In the editor, Simple mode hides these (each one is listed again in the chapter
+where it is described):</p>
+<ul>
+<li>
+<p><strong>Tier table and Tier tab</strong> (Chapters 3 and 4): the Adopt, Pin,
+Complete Orbit and Detach / Reattach items of a row's &quot;...&quot; menu; Adopt All; Steps and Mirror; the
+table filter; the imported-meet line; and &quot;Exact Scale Value&quot; in the Meets list
+(it is shown when the tier already uses it; &quot;Center Point&quot; shows in both interfaces). The Optimize tab's advanced controls
+are hidden too. In History and Variants, the per-row save-as-variant icon and
+&quot;Compare Text&quot; are hidden. The figures card of the picture (Chapter 5) reads FACE-UP and shows the figures
+alone in Simple; in Advanced it reads VS BASELINE and adds the changes and Keep as Trial. The Optimize
+tab hides its Tune view, Run settings, Trials and Variants (Chapter 8). The Angle Sweep's Two Tiers mode is in the Angle Sweep dialog, which
+is itself Advanced (Edit &gt; Angle Sweep). The Tier tab's &quot;+ Add Concave Tier&quot; and Offset stay
+visible.</p>
+</li>
+<li>
+<p><strong>Command bar</strong> (Chapter 3): Deep Solve, the Baseline menu, Tilt Batch... and Tilt Chart.
+The File menu drops its Gem Cut Studio (.gcs) entry.</p>
+</li>
+<li>
+<p><strong>Design settings panel</strong> (Chapter 6): Symmetry Order, Mirror and
+Apply Symmetry, Extra Header Lines, Footnotes, Gear Ref. Angle and the
+printed-proportions row; in the gear remap dialog, Rounding. When a hidden control
+holds a value, the panel says &quot;Some advanced settings are in use. Switch to
+Advanced to see them.&quot;</p>
+</li>
+<li>
+<p><strong>Status strip</strong> (Chapter 5): the solve-duration figure, and the Pin column of
+Deep Solve's results.</p>
+</li>
+<li>
+<p><strong>Menus</strong>: File &gt; Export Gem Cut Studio (.gcs); Edit &gt; Edit as Text and Angle
+Sweep; and the three Regenerate entries of the Library menu.</p>
+</li>
+<li>
+<p><strong>Library</strong> (Chapter 2): the Advanced Filters panel's &quot;Compute Missing Tilt
+Curves&quot; button and its &quot;Regenerate for Filtered Set&quot; section, and the detail
+header's Export .gcs button.</p>
+</li>
+<li>
+<p><strong>Dialogs</strong>: the Export Render Image dialog (Chapter 9) leaves out Compute, Max Ray
+Bounces, Color Space, Transfer and the saved-lighting fan-out. The remote worker
+dialog (Chapter 10) leaves out the live transfer, the update interval, the
+preview scale, the default export transfer and the number of lanes a batch keeps
+busy. Retarget (Chapter 14) leaves out Crown Handling and the Optimize objective,
+range and effort. The material editor (Chapter 29) leaves out the birefringence
+slider, the crystal system and optical character lists, and the coefficients
+switch (it stays when the material already uses coefficients). When a hidden
+setting is not at its default, the dialog says &quot;Some advanced settings are in use.
+Switch to Advanced to see them.&quot; New Design, the Compare window, Edit as Text, Angle
+Sweep, Cutting Mode and the Rough Planner show everything in both modes; the Edit as
+Text and Angle Sweep commands themselves are hidden from the menus and the command
+bar in Simple mode.</p>
+</li>
+</ul>
+<p>All of these only hide the control. A tier, setting or file that already uses one
+keeps working exactly as before.</p>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/prefs-interface-mode.jpg"><source src="../videos/prefs-interface-mode.mp4" type="video/mp4"><track kind="subtitles" src="../videos/prefs-interface-mode.vtt" srclang="en" label="Lesson steps" default><a href="../videos/prefs-interface-mode.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Simple or Advanced</strong> · 0:58</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="tilt-average-range">
+    <h2><span class="sec-num">17.4</span> Tilt Average Range</h2>
+<p>The <strong>Figures</strong> section, directly under Appearance, holds one row, <strong>Tilt Average
+Range</strong>. A tilt average is the mean of a figure over the tilts of the stone from table
+up, on each of the four tilt axes. The row says how far from table up that average
+reaches. The choices are <strong>±15°</strong>, <strong>±20°</strong>, <strong>±30°</strong>, <strong>±45°</strong>, <strong>±60°</strong> and
+<strong>±90° (all tilts)</strong>. The default is <strong>±90°</strong>, which covers every tilt down to edge-on:
+4 axes × 181 tilt angles, 724 entries. It is the figure the app has always shown. A
+narrower choice averages fewer tilts: ±30° is 4 × 61 = 244 entries. The row is shown in
+the Simple and in the Advanced interface.</p>
+<p>The choice follows the tilt average wherever the app shows one for a design you are
+looking at:</p>
+<ul>
+<li>the <strong>Tilt Average</strong> rows and the summary sentence of the Compare window (Chapter 14);</li>
+<li>the Measure Tilt cells of the Baseline figures card on the picture (Chapter 5).</li>
+</ul>
+<p>Each of these prints its range in a caption, for example &quot;Tilt average to ±90°&quot;, so a
+figure is never read under the wrong range. A change applies at once to the rows that
+are on screen, in the main window and in every open Compare window. Nothing is measured
+again: the app keeps the tilt measurements of the last run and only averages them
+differently. A measurement that is still running is averaged with the range you have
+when it ends.</p>
+<p>Some tools rate the design itself, so they never follow the choice. Optimize, Angle
+Sweep, Retarget and Tune always rate all tilts to ±90°, whatever this row says (Chapters
+8, 14 and 21). The Tilt Performance graph and the tilt video draw their own full
+curves and are not changed either. The 10° tilt behind the windowing Check (Chapter 12)
+and the RI range (Chapter 6) is a separate figure and is not offered here. The
+command-line report takes the range as a flag instead of reading the settings file
+(<code>metrics --tilt --tilt-range 30</code>; the default is all tilts to ±90°).</p>
+<p>The choice is saved with the other preferences (<code>tilt_average_range_deg</code> in
+<a href="#">settings.md</a>); a missing or unknown value in the file counts as ±90°.</p>
+
+  </section>
+  <section id="denoise-live-view">
+    <h2><span class="sec-num">17.5</span> Denoise Live View</h2>
+<p>The Advanced <strong>Render &amp; Output</strong> tab also has <strong>Ray-Traced View</strong> settings:
+Anti-Aliasing (Off, 4×, 8×, 16×) and Fire. They are saved independently from the
+Path-Traced target samples. Ray-Traced finishes after its fixed taps and bypasses
+the live denoiser. Its approximation note lists the omitted optical effects.
+The selected view is saved but startup still opens Solid.</p>
+<p>The <strong>Denoise Live View</strong> switch (on by default) is not in the Preferences dialog: it
+sits in the side panel's Render tab. It smooths the grain out of the
+live picture while it builds up, and it is the same switch as <strong>Denoise Merged Image</strong>
+in the remote worker dialog (Chapter 10), so changing one changes the other. It is
+saved with your settings like the choices above (<code>denoise_enabled</code> in
+<a href="#">settings.md</a>).</p>
+
+  </section>
+  <section id="interface-scale">
+    <h2><span class="sec-num">17.6</span> Interface Scale</h2>
+<p><strong>Interface Scale</strong> makes everything in the windows larger or smaller. The choices
+are <strong>Automatic</strong> (follow your operating system's display scaling), 75 %, 90 %, 100 %, 110 %, 125 %, 150 %, 175 % and 200 %.</p>
+<p>The scale is applied when the app starts, so a change <strong>takes effect after a
+restart</strong>. Close and reopen the app to see it. Picking and dragging in the viewport
+uses the same scale, so a scaled window still hits what it shows.</p>
+<p>If you have set the <code>SLINT_SCALE_FACTOR</code> environment variable yourself, your value is
+used and this choice is ignored.</p>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/prefs-interface-scale.jpg"><source src="../videos/prefs-interface-scale.mp4" type="video/mp4"><track kind="subtitles" src="../videos/prefs-interface-scale.vtt" srclang="en" label="Lesson steps" default><a href="../videos/prefs-interface-scale.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Interface Scale</strong> · 0:39</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="high-contrast">
+    <h2><span class="sec-num">17.7</span> High Contrast</h2>
+<p>The <strong>High Contrast</strong> switch changes the colors to near-black backgrounds, white text,
+clearly visible borders and bright accent colors, for easier reading in bright rooms
+or with low vision. It takes effect <strong>immediately</strong>, in the main window and in the
+Compare and Rough Planner windows, including ones you open later.</p>
+<p>Everything the app draws itself follows the switch: panels, dialogs, chips, toggles,
+the tilt graph with its grid and hover card, the hint badges over the
+picture and the warning banners. The standard buttons, text boxes, drop-down lists,
+sliders, number boxes and scroll bars are always drawn in the dark look with white
+text, in normal mode and in high contrast, whatever your system theme is (the app
+has no light theme, so a light system theme does not turn them light). In high
+contrast their borders stay thin and subtle, because the app cannot change how those
+controls draw them; the controls the app draws itself get strong borders and a clear
+focus ring.</p>
+<p>A few colors keep their own value on purpose, because they stand for something:</p>
+<ul>
+<li>the curve colors of the tilt graph (cyan for brilliance, amber for windowing, red for
+extinction) and the red and green of the Compare overlay legend;</li>
+<li>color swatches that show a real color, such as the material colors and the gem
+colors in the material editor;</li>
+<li>the rendered pictures themselves. The picture in the Compare window and the Rough
+Planner keeps its own dark background and edge colors; the frame around it follows
+the switch.</li>
+</ul>
+<p>The backgrounds and labels around these colors do follow the switch.</p>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/prefs-high-contrast.jpg"><source src="../videos/prefs-high-contrast.mp4" type="video/mp4"><track kind="subtitles" src="../videos/prefs-high-contrast.vtt" srclang="en" label="Lesson steps" default><a href="../videos/prefs-high-contrast.mp4">Download the video (MP4)</a></video></div><figcaption><strong>High Contrast</strong> · 0:38</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="adaptive-sampling-in-the-viewport">
+    <h2><span class="sec-num">17.8</span> Adaptive Sampling in the Viewport</h2>
+<p><strong>Adaptive Sampling in the Viewport</strong> (Rendering, off by default; shown only in a build with
+the optional <code>adaptive-sampling</code> feature, Chapter 9) stops refining the
+parts of the live picture that are already clean. While the stone stands still, the
+picture normally gives every pixel the same number of samples until it reaches the
+sample count of the Render &amp; Output tab. With the switch on, the viewport checks the
+picture in small tiles from 32 samples on, stops the tiles whose noise is below the
+Standard target (the same one the export dialog's Target Noise offers), and spends the
+samples on the noisy tiles instead, so the picture cleans up sooner. The progress bar
+shows the samples the still-active tiles have, and reads Complete when every tile has
+stopped. It applies to the Path-Traced renderer on this computer, with a sample count
+of 64 or more; a remote worker, the Ray-Traced renderer and the reduced-resolution
+picture while you move the stone are not affected. Any change of the stone, the
+lighting or the size starts the picture over, as it always did, and switching the
+setting off gives back the usual picture exactly. The standard build does not show the
+switch and does not use it; it keeps the saved choice unchanged.</p>
+
+  </section>
+  <section id="the-path-cache">
+    <h2><span class="sec-num">17.9</span> The Path Cache</h2>
+<p>The Rendering section also holds the path cache's settings (Chapter 9 explains the cache
+itself). The path cache switch, the folder, the disk limit, <strong>Open Folder</strong> and <strong>Clear Path
+Cache</strong> are shown only when the path cache can be used.</p>
+<p><strong>Speed Up Still Views With a Path Cache</strong> (off by default) lets the live viewport reuse
+the stone's light paths. Once the stone has stood still for a while, the viewport works
+out the paths of the current view, keeps them in memory only, and shades the stone from
+them for the rest of the refinement, so the picture cleans up sooner. Moving the stone, or
+changing the design, the material or the size, drops the cache at once. It is never written
+to disk, and it applies to the Path-Traced renderer. It combines with Adaptive Sampling in
+the Viewport. While the app renders with exit collection (Chapter 9), which does not use the
+path cache, the switch is not shown; the saved choice stays as it is.</p>
+<p><strong>Instant Lighting Changes in the Ray-Traced View</strong> (off by default) re-lights a still
+stone instantly from its stored light paths. Once a Ray-Traced view has stood still and
+finished, the viewport keeps the stone's light paths in memory only (never on disk, and
+within the same 4 GB limit as the cache above). Changing the lighting preset, the light
+direction, the exposure, the backdrop or the HDR map then shows the re-lit stone at once,
+without the small preview picture and without tracing again. Moving the stone, or changing
+the design, the material or the size, drops the paths and the view is drawn as usual. The
+re-lit stone follows the path tracer's physics, so it can differ slightly from the
+Ray-Traced look; the background and a stone that cannot use the paths (see Chapter 9) are
+still drawn by the Ray-Traced renderer. Switching the setting off gives back the usual
+Ray-Traced view exactly.</p>
+<p><strong>Beam Tracing in Still Views</strong> (off by default; shown only in a build with the <code>beam</code> feature) lets the live viewport use beams (Chapter 9)
+for a faceted stone. While the app renders with exit collection the Path-Traced view does not
+beam trace, and the switch's line says so; it still feeds Instant Lighting Changes With Beams
+in the Ray-Traced view. Once the Path-Traced view has stood still for a while, the viewport
+follows the light through the stone as beams in the background, tile by tile. The finished
+tiles show the beam picture, finished with a small share of ordinary samples, and the rest of
+the view keeps refining as usual, so a faceted stone settles much sooner. Moving the stone,
+or changing the design, the material, the size or the renderer, stops the work at once and
+the view goes back to the ordinary refinement. A stone that cannot use beams (rounded edges,
+tools, frosted facets, a hazy body; Chapter 9 lists them) stays with the ordinary picture.
+The beams are kept in memory only, never on disk, within the same 4 GB limit as the
+caches above, and the work shares the processor with the live view, so the view stays
+responsive. It applies to the Path-Traced renderer, on this computer. It combines with
+Adaptive Sampling in the Viewport, and where beams apply they win over the path cache.
+Switching the setting off gives back the usual picture exactly.</p>
+<p><strong>Instant Lighting Changes With Beams</strong> (off by default) works only while Beam Tracing in
+Still Views is on; until then the switch is grayed out and its hint says so. The still view
+then keeps the stone's beams in memory, and changing the lighting preset, the light
+direction, the exposure or the head shadow re-lights the stone at once, without tracing the
+beams again. The re-lit stone equals a fresh beam picture under the new lighting. Moving
+the stone, or changing the design, the material or the size, drops the beams. The name
+differs from the Ray-Traced switch above on purpose: that one is for the Ray-Traced view and
+its stored light paths, this one is for the beams. In the Ray-Traced view the same switch makes
+a still stone come from beams as well (Chapter 9): the stone is drawn from the beams without
+noise, and the background and outline stay with the Ray-Traced renderer. Your choice is
+kept when you turn Beam Tracing in Still Views off, and takes effect again when you turn it
+back on.</p>
+<p>Beam tracing is retired, and the two beam switches above are shown only in a build with the
+<code>beam</code> feature (<code>cargo build -p pleochroma-cut --features beam</code>). The standard build does not
+show them. It still keeps your saved beam choices: it reads them and writes them back
+unchanged, but never uses them.</p>
+<p><strong>Path Cache Folder</strong> shows where kept caches live (in a build with the <code>beam</code> feature, kept
+beams too), and <strong>Open Folder</strong> shows it in your file manager. The standard build never reads
+kept beams. They share this folder and its disk limit, so the standard build's limit and
+<strong>Clear Path Cache</strong> can delete them. <strong>Path Cache Disk Limit (GB)</strong> is the most space kept
+caches may use; it starts at 50. When the folder grows past it, the caches used longest ago
+are deleted first. Lowering the limit deletes the extra caches right away.</p>
+<p><strong>Clear Path Cache</strong> deletes every kept cache. It asks first, and a line under the buttons
+tells how many it cleared. Nothing is lost but the time they took to build: the next render
+that needs a cache builds it again. Your designs, pictures and settings are not touched.</p>
+
+  </section>
+  <section id="direct-manipulation">
+    <h2><span class="sec-num">17.10</span> Direct Manipulation</h2>
+<p><strong>Larger Handles</strong> makes the angle, depth and index handles on the picture
+(Chapter 13) about 60 % bigger, and makes the area you can grab around each one just
+as much bigger. It is meant for touch screens and pens, where a fingertip is far
+less precise than a mouse. A touch screen also has no &quot;hover&quot;, so with larger
+handles on, the line under the toolbar tells you what the three handles do as soon
+as you select a facet, instead of waiting for you to point at one.</p>
+<p><strong>Snap to Gear Steps When Dragging</strong> is the same setting as the <strong>Snap</strong> button in the
+Solid view's toolbar: when it is on, dragging the angle and depth handles snaps to
+round steps, and when it is off the handles move freely. Change it in either place
+and the other follows.</p>
+<h3 id="what-the-app-remembers">What the App Remembers<a class="anchor" href="#what-the-app-remembers" aria-label="Link to this section">#</a></h3>
+<ul>
+<li><strong>Snap</strong> (above) is remembered, so a session starts the way you left it.</li>
+<li>The Slice tool's <strong>Symmetric</strong> button is remembered: whether a new facet is
+repeated around the whole symmetric set or is a single index.</li>
+<li>The Slice tool itself is <strong>not</strong> remembered. While it is on, a left drag draws a
+line instead of turning the stone, so every session starts with it off.</li>
+<li>The picture's <strong>Crystal Axis</strong> toggle, which draws the stone's crystal axis over it
+(Chapter 25), is remembered too. It also switches itself on for the rest of a session
+the first time you set an axis.</li>
+</ul>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/prefs-larger-handles.jpg"><source src="../videos/prefs-larger-handles.mp4" type="video/mp4"><track kind="subtitles" src="../videos/prefs-larger-handles.vtt" srclang="en" label="Lesson steps" default><a href="../videos/prefs-larger-handles.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Larger Handles</strong> · 1:16</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="faceting-machine">
+    <h2><span class="sec-num">17.11</span> Faceting Machine</h2>
+<p>The <strong>Faceting Machine</strong> section describes how your machine moves the stone over the lap, which decides which way the polishing scratches of a Surface Finish point (Chapter 26). It holds the choice between <strong>Arm Points at the Lap Center</strong> and <strong>Mast to the Side</strong>, the <strong>Arm Offset</strong>, the <strong>Lap Radius</strong>, the <strong>Mast Position</strong>, the <strong>Sweep Range</strong> (<strong>Narrow</strong>, <strong>Typical</strong>, <strong>Wide</strong> or <strong>Custom</strong> with an <strong>Inner Radius</strong> and an <strong>Outer Radius</strong>) and a <strong>Reset to the Plain Machine</strong> button. A small figure shows the lap from above with the swept band, the dop arm and the scratches, and a sentence states the range of scratch angles. The setting is yours: it is kept in the settings file and never saved in a design, so the same design shows each cutter's own scratches. A change redraws the render only when a tier has a surface finish.</p>
+
+  </section>
+  <section id="updates">
+    <h2><span class="sec-num">17.12</span> Updates</h2>
+<p>The first time the app is idle, it asks once whether it may
+check for new versions. If you choose <strong>Check Daily</strong>, the app asks GitHub's public release
+list at most once a day, when it starts, whether a newer release than yours exists. The
+only thing sent is the request itself (it names the app and its version, as every web
+request names its program); no design, setting or personal data is sent. Nothing is
+downloaded or installed: a newer release shows a slim notice under the header with <strong>View
+Release</strong> (opens the release page in your browser), <strong>Skip This Version</strong> and <strong>Later</strong>. If
+GitHub cannot be reached, the daily check says nothing. <strong>Don't Check</strong> never contacts
+GitHub. Preferences has a <strong>Check for New Versions</strong> switch to change your mind and a
+<strong>Check Now</strong> button that checks at once and tells you the result, including &quot;up to date&quot; or
+why it failed.</p>
+
+  </section>
+  <section id="graphics-driver">
+    <h2><span class="sec-num">17.13</span> Graphics Driver</h2>
+<p>On Linux, where Mesa's AMD driver (RADV) can be used, the <strong>Graphics Driver</strong> section holds
+the <strong>RADV Shader Workaround</strong> switch. It turns off one optimization of the AMD shader
+compiler, which renders some stones with color zones, play-of-color structure or oriented
+inclusions correctly, at about 10 % less GPU speed. Other graphics drivers are not
+affected. The choice takes effect after a restart; <strong>Restart Now</strong> restarts the program,
+asking first about unsaved changes. The section is hidden where the driver cannot be used.</p>
+
+  </section>
+  <section id="tutorials">
+    <h2><span class="sec-num">17.14</span> Tutorials</h2>
+<ul>
+<li><strong>Reset Tutorial Progress</strong> forgets which tutorials you have already finished, so
+they offer themselves again.</li>
+<li><strong>Show the Welcome Tour Again</strong> brings back the first-run tour that new
+installations get once.</li>
+</ul>
+<p>Each button confirms what it did with a short line under it.</p>
+
+  </section>
+  <section id="keyboard-and-screen-readers">
+    <h2><span class="sec-num">17.15</span> Keyboard and Screen Readers</h2>
+<p>Every button, switch, list and field of the dialogs and windows can be reached with
+<strong>Tab</strong> and <strong>Shift+Tab</strong>, and pressed with <strong>Space</strong> or <strong>Enter</strong>; the control that has
+the keyboard shows a bright ring. <strong>Esc</strong> closes the dialog (or backs out of its
+comparison or confirmation first). Hover any control for a one-sentence tooltip that
+says what it does, and the reason when it is grayed out. A round <strong>?</strong> button in the
+header of a dialog opens the manual page for it.</p>
+<ul>
+<li><strong>Lists</strong> (the tutorial browser, Retarget's options, the angle table, the manual's
+contents) are one Tab stop; <strong>Up</strong> and <strong>Down</strong> move through them. The command palette
+keeps the keyboard in its search box, and Up and Down choose a row.</li>
+<li><strong>Pictures you can turn.</strong> In the Compare window and in the Rough Planner's 3D view,
+Tab to the picture, then the <strong>arrow keys</strong> turn it, <strong>+</strong> and <strong>-</strong> zoom and <strong>Home</strong>
+goes back to the starting view. The Compare window's split divider moves with
+<strong>Left</strong> and <strong>Right</strong>. In Angle Sweep, Tab to the chart and use <strong>Left</strong> and
+<strong>Right</strong> to choose an angle; the table follows.</li>
+<li><strong>Cutting mode</strong> is driven by its own keys (Left and Right, Space or D, Esc) and keeps
+Tab out on purpose, so that nothing under the screen can be touched by mistake. Its
+buttons and index tick boxes are reachable by a screen reader's own actions.</li>
+<li>Icon buttons are at least 20 pixels square, and a screen reader hears every button's
+name, whether a switch is on, and which list row is selected.</li>
+</ul>
+
+  </section>
+  <section id="where-your-choices-are-stored">
+    <h2><span class="sec-num">17.16</span> Where Your Choices Are Stored</h2>
+<p>All of these go into the same settings file as your render and remote settings
+(Chapter 1 shows where it lives). The keys are listed in
+<a href="#">settings.md</a>. Deleting the file puts every preference back to its
+default, and the app then treats the next start as a brand-new installation.</p>
+
+  </section>
+  <section id="limitations">
+    <h2><span class="sec-num">17.17</span> Limitations</h2>
+<ul>
+<li>The interface scale needs a restart.</li>
+<li>High contrast leaves the colors that carry meaning and the rendered pictures as they
+are (listed above), and the standard controls keep their own thin borders.</li>
+<li>Simple mode only hides controls; it does not change what a design contains or how
+it is solved, rendered or saved.</li>
+</ul>
+
+  </section>
+  <nav class="manual-pn" aria-label="Chapter navigation"><a class="card pn-prev" href="16-concave-tiers.html"><p class="pn-kind">← Previous</p><h3>Chapter 16: Concave Tiers</h3></a><a class="card pn-next" href="18-history-and-variants.html"><p class="pn-kind">Next →</p><h3>Chapter 18: History and Variants</h3></a></nav>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Pleochroma Gem Design Suite · &copy; 2026 suitable-name · <a href="https://github.com/suitable-name/pleochroma/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/suitable-name/pleochroma">Source on GitHub</a> · <a href="https://crates.io/crates/pleochroma">crates.io</a> · <a href="https://docs.rs/pleochroma">docs.rs</a> · <a href="https://www.youtube.com/@Pleochroma">YouTube</a> · <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a></p>
+    <p><a href="../">Overview</a> · <a href="../physics.html">Physics</a> · <a href="../web.html">Web app</a> · <a href="../mobile.html">Mobile app</a> · <a href="../materials.html">Materials</a> · <a href="../designs.html">Designs</a> · <a href="../comparison.html">Comparison</a> · <a href="../distributed.html">Distributed</a> · <a href="../gallery.html">Figures</a> · <a href="../project.html">Project</a> · <a href="../privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

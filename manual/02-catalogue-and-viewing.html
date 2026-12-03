@@ -1,0 +1,1387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 2: Browsing the Catalog and Viewing a Design — Pleochroma user manual</title>
+<meta name="description" content="Searching and filtering the library, the 3D viewport, lighting and the tilt-performance graph.">
+<!-- seo:start -->
+<link rel="canonical" href="https://pleochroma.com/manual/02-catalogue-and-viewing.html">
+<meta name="theme-color" content="#16171a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pleochroma">
+<meta property="og:title" content="Chapter 2: Browsing the Catalog and Viewing a Design — Pleochroma user manual">
+<meta property="og:description" content="Searching and filtering the library, the 3D viewport, lighting and the tilt-performance graph.">
+<meta property="og:url" content="https://pleochroma.com/manual/02-catalogue-and-viewing.html">
+<meta property="og:image" content="https://pleochroma.com/assets/images/fig_solid_view.png">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="manual">
+<header class="masthead">
+  <div class="container">
+    <a href="../" class="brand"><img src="../assets/images/icon.png" width="256" height="256" alt="">Pleochroma</a>
+    <nav>
+      <a href="../">Overview</a>
+      <a href="../physics.html">Physics</a>
+      <a href="../editor.html">Studio &amp; CAD</a>
+      <a href="../web.html">Web app</a>
+      <a href="../mobile.html">Mobile app</a>
+      <a href="../materials.html">Materials</a>
+      <a href="../designs.html">Designs</a>
+      <a href="../comparison.html">Comparison</a>
+      <a href="../distributed.html">Distributed</a>
+      <a href="../gallery.html">Figures</a>
+      <a href="../project.html">Project</a>
+    </nav>
+    <a href="https://github.com/suitable-name/pleochroma" class="gh-link">GitHub</a>
+  </div>
+</header>
+
+<main class="container manual-main">
+  <div class="page-head">
+    <p class="crumbs"><a href="index.html">User manual</a> › Start here</p>
+    <span class="tag">Chapter 2</span>
+    <h1>Browsing the Catalog and Viewing a Design</h1>
+    <p class="subtitle">Searching and filtering the library, the 3D viewport, lighting and the tilt-performance graph.</p>
+    <details class="manual-chapters"><summary>All chapters</summary><div class="ch-parts"><div class="ch-part"><p class="ch-part-name">Start here</p><ul><li><a href="01-getting-started.html"><span class="ch-num">1</span>Getting Started</a></li><li><a href="02-catalogue-and-viewing.html" aria-current="page"><span class="ch-num">2</span>Browsing the Catalog and Viewing a Design</a></li><li><a href="22-tutorials.html"><span class="ch-num">22</span>Tutorials and the Welcome Tour</a></li><li><a href="17-preferences-and-accessibility.html"><span class="ch-num">17</span>Preferences and Accessibility</a></li><li><a href="19-command-palette-and-keyboard.html"><span class="ch-num">19</span>The Command Palette and the Keyboard</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Design</p><ul><li><a href="03-loading-and-tier-list.html"><span class="ch-num">3</span>Loading a Design and the Tier List</a></li><li><a href="04-editing-tiers.html"><span class="ch-num">4</span>Editing Tiers</a></li><li><a href="07-new-design-worked-example.html"><span class="ch-num">7</span>A New Design from Scratch: A Worked Example</a></li><li><a href="16-concave-tiers.html"><span class="ch-num">16</span>Concave Tiers</a></li><li><a href="13-solid-inspection-view.html"><span class="ch-num">13</span>The Solid Inspection View</a></li><li><a href="18-history-and-variants.html"><span class="ch-num">18</span>History and Variants</a></li><li><a href="20-cutting-mode.html"><span class="ch-num">20</span>Cutting Mode</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Solve and improve</p><ul><li><a href="05-solving.html"><span class="ch-num">5</span>Solving</a></li><li><a href="08-deep-solve-optimize-adopt.html"><span class="ch-num">8</span>Deep Solve, Optimize, Adopt and Apply</a></li><li><a href="31-design-paths.html"><span class="ch-num">31</span>Design Paths</a></li><li><a href="06-materials-and-refractive-index.html"><span class="ch-num">6</span>Adapting a Design for Another Material</a></li><li><a href="14-retarget-snapshot-compare-tilt-curves.html"><span class="ch-num">14</span>Retarget, Baseline, Compare and Tilt Curves</a></li><li><a href="21-angle-sweeps.html"><span class="ch-num">21</span>Angle Sweeps</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Render and look</p><ul><li><a href="09-rendering-and-export.html"><span class="ch-num">9</span>Rendering and Export</a></li><li><a href="23-render-jobs.html"><span class="ch-num">23</span>Render Jobs</a></li><li><a href="10-remote-worker-setup.html"><span class="ch-num">10</span>Remote Worker Setup</a></li><li><a href="30-the-coordinator-window.html"><span class="ch-num">30</span>The Coordinator Window</a></li><li><a href="25-crystal-axis.html"><span class="ch-num">25</span>Crystal Axis</a></li><li><a href="26-surface-finish.html"><span class="ch-num">26</span>Surface Finish</a></li><li><a href="27-inclusions-and-silk.html"><span class="ch-num">27</span>Inclusions and Silk</a></li><li><a href="28-play-of-color-and-schiller.html"><span class="ch-num">28</span>Play-of-Color and Schiller</a></li><li><a href="29-custom-materials-and-color-patterns.html"><span class="ch-num">29</span>Custom Materials and Color Patterns</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Plan the rough</p><ul><li><a href="15-planning-a-rough.html"><span class="ch-num">15</span>Planning a Rough</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Files and help</p><ul><li><a href="11-saving-and-file-formats.html"><span class="ch-num">11</span>Saving and File Formats</a></li><li><a href="12-troubleshooting-and-limitations.html"><span class="ch-num">12</span>Troubleshooting and Limitations</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Appendices</p><ul><li><a href="appendix-a-glossary.html"><span class="ch-num">A</span>Appendix A: Glossary</a></li><li><a href="appendix-b-keyboard-shortcuts.html"><span class="ch-num">B</span>Appendix B: Keyboard Shortcuts</a></li><li><a href="appendix-c-render-materials.html"><span class="ch-num">C</span>Appendix C: Built-in Render Materials</a></li></ul></div></div></details>
+  </div>
+  <section id="what-you-will-do">
+    <h2><span class="sec-num">2.1</span> What You Will Do</h2>
+<p>This chapter covers searching and filtering your design library, selecting
+a design, reading the 3D render viewport and its controls, and using the
+tilt-performance graph to judge how a cut behaves as it tilts.</p>
+
+  </section>
+  <section id="searching-and-filtering">
+    <h2><span class="sec-num">2.2</span> Searching and Filtering</h2>
+<p>The catalog panel on the left lists every design matching your current
+search and filters, and its header reads &quot;Catalog (N of M)&quot; — how many
+match versus how many exist in total. If nothing matches, it shows &quot;No
+diagrams found / Try adjusting your search terms or filters.&quot;</p>
+<ul>
+<li><strong>Search box</strong> (top toolbar): matches against a design's title and
+designer. Its hint text reads &quot;Search title or designer... (Ctrl+F)&quot;, and
+Ctrl+F jumps to it, on every page and in every tab of the side panel (the tier list's own filter
+is Ctrl+Shift+F, Chapter 3). Clicking into the box, Tab or Ctrl+F unfolds the catalog panel if it was folded, so
+typing always shows the rows. A note is not part of the match — see Chapter 12. A small
+&quot;×&quot; appears once you've typed something, to clear it in one click.</li>
+<li><strong>Shape</strong> and <strong>Gear</strong> drop-downs: filter to a specific shape
+classification or index-gear size.</li>
+<li><strong>Filters</strong> button: opens the Advanced Filters panel (below). It turns
+amber with a dot when a filter is active but the panel is closed, so an
+active filter is never invisible.</li>
+</ul>
+<h3 id="advanced-filters-panel">Advanced Filters panel<a class="anchor" href="#advanced-filters-panel" aria-label="Link to this section">#</a></h3>
+<p>Click <strong>Filters</strong> to open it. The panel takes the keyboard focus: Tab walks its
+controls, Escape closes it, and the <strong>?</strong> in its header opens this section. From
+top to bottom:</p>
+<ol>
+<li>A live count: &quot;N of M designs match.&quot;</li>
+<li>Four range sliders, each spanning the <em>actual</em> range present in your
+catalog (not a fixed scale): <strong>Refractive Index</strong>, <strong>L/W Ratio</strong>,
+<strong>Volume (Vol/W³)</strong>, <strong>Facet Count</strong>. Drag either handle; dragging one
+past the other pushes it along.</li>
+<li><strong>RI Match (Current Material)</strong> — a second, independent way to filter
+by refractive index: instead of a min/max range, this centers a
+tolerance band on a chosen value (&quot;Center X ± Y&quot;). The <strong>Use Current
+Material</strong> button snaps the center to whatever material is currently
+loaded in the 3D viewport, so you can quickly ask &quot;what else in my
+library has roughly this stone's RI?&quot;</li>
+<li><strong>Show Ignored Designs</strong> — a toggle to include designs you have marked
+Ignored (see the catalog card's right-click menu, below) in your
+results. Off by default; ignored rows that are shown render visually
+distinct (dimmed, amber-bordered).</li>
+<li><strong>Tilt Performance</strong> filters — narrow the catalog by how a design
+actually performs when tilted, e.g. &quot;Windowing at most 20% (worst,
+±45°).&quot; Build one with the metric drop-down (Brilliance / Extinction /
+Windowing), the &quot;at most&quot; / &quot;at least&quot; choice, a threshold percentage
+slider, a tilt-radius slider, and &quot;worst&quot; or &quot;mean&quot; as the aggregate,
+then click <strong>+ Add Filter</strong>. If any active tilt filter is excluding
+designs that have no computed tilt curve yet, an amber notice tells you
+how many. In the Advanced interface (Chapter 17) it also offers a <strong>Compute
+Missing Tilt Curves</strong> button to fill that gap for the whole catalog in the
+background; in the Simple interface the notice says to switch to Advanced
+for it.</li>
+<li><strong>My Designs Only</strong> and <strong>Tags</strong> — restrict the list to the designs you
+imported yourself, or to one tag (click a tag chip again to stop). <strong>My
+Designs Only</strong> is grayed out while a remote library is showing.</li>
+<li><strong>Reset Filters</strong> — snaps every slider back to its full, unfiltered
+range and clears the toggles above.</li>
+<li><strong>Regenerate for Filtered Set</strong> (Advanced interface only) — <strong>Regenerate
+Previews</strong> and <strong>Regenerate Tilt Curves</strong> redo that work for just the designs
+the filters show now, which is handy after a renderer or material change.</li>
+</ol>
+<p>A slider sitting exactly on its own full range's edge counts as
+unfiltered on that side — this is what makes Reset genuinely clear
+everything, including designs with no recorded value for that attribute.</p>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorials · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/library-search.jpg"><source src="../videos/library-search.mp4" type="video/mp4"><track kind="subtitles" src="../videos/library-search.vtt" srclang="en" label="Lesson steps" default><a href="../videos/library-search.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Search the Library</strong> · 1:15</figcaption></figure><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/library-filters.jpg"><source src="../videos/library-filters.mp4" type="video/mp4"><track kind="subtitles" src="../videos/library-filters.vtt" srclang="en" label="Lesson steps" default><a href="../videos/library-filters.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Filter and Sort the Library</strong> · 1:17</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="selecting-and-inspecting-a-design">
+    <h2><span class="sec-num">2.3</span> Selecting and Inspecting a Design</h2>
+<p>Click a card in the catalog to select it. The picture shows the selected design,
+and, when nothing can be lost, the design opens for editing at once (Chapter 3,
+&quot;Loading a Design from the Catalog&quot;); otherwise it is shown view-only, with the
+reason on the <strong>Tiers</strong> tab. Each card shows two small
+preview thumbnails (front and top view, once generated — otherwise a
+placeholder &quot;F&quot;/&quot;T&quot;), the title, an optional shape badge, the designer, and
+the gear/facet count. <strong>Right-click</strong> a card for:</p>
+<ul>
+<li><strong>Generate Previews</strong> — render this design's own front/top thumbnails.</li>
+<li><strong>Compute Tilt Curves</strong> — compute this one design's tilt-performance data
+(see below) ahead of time.</li>
+<li><strong>Ignore</strong> / <strong>Un-Ignore</strong> — hide a design from ordinary search results
+(still visible in the Advanced Filters &quot;Show Ignored Designs&quot; mode).</li>
+<li><strong>Exclude from Planner</strong> / <strong>Include in Planner</strong> — keep a design out of the
+Rough Planner's candidates (Chapter 15) and nothing else. Unlike <strong>Ignore</strong>, it
+hides nothing: the card stays in the list, marked &quot;Not Planned&quot;, and previews and
+tilt curves are made as usual. It works on the local library only.</li>
+<li><strong>Build This Design</strong> — turn the design into a step-by-step tutorial that
+rebuilds it from an empty design (Chapter 22); the steps button in the detail
+header below does the same.</li>
+<li><strong>Add Tag...</strong> — type a tag to put on the design.</li>
+<li><strong>Delete...</strong> — remove the design and the files attached to it from your
+library. You are asked to confirm first; a delete cannot be undone. It works on
+the local library only. The trash button in the detail header does the same for
+the selected design.</li>
+</ul>
+<p>The same actions are on the three-dot button that appears when you point at a
+card, and in the <strong>Library &gt; Selected Design</strong> menu, which works from the keyboard
+too. To move through the list without the mouse, Tab into it and use Up and Down;
+Enter or Space selects the card.</p>
+<p>Previews and tilt curves are rendered from the design's own design file (its
+<code>.asc</code>, else <code>.gem</code>, else <code>.gcs</code> attachment) when the record has one, and from
+the angle table only when it has none or the file cannot be read.</p>
+<p>The <strong>Library</strong> menu (Advanced interface only) has <strong>Regenerate Preview Images...</strong>,
+<strong>Regenerate Tilt Curves...</strong> and <strong>Regenerate Both...</strong>. Each opens a question first:
+<strong>Missing or Outdated Only</strong> (the default; it shows how many designs that is, after a
+moment of &quot;counting...&quot;) renders just the designs with no picture or curve, a missing
+front or top view, or a result made with other render settings, while <strong>All Designs</strong>
+redoes the whole library. When nothing is missing the first choice reads &quot;All designs
+are up to date&quot; and only <strong>All Designs</strong> can be started. The question also holds the
+<strong>Picture Quality</strong> sliders described below; moving one counts the designs again for the
+new values (the choice reads &quot;counting...&quot; and <strong>Generate</strong> stays off meanwhile). The two
+<strong>Regenerate for Filtered Set</strong> buttons ask the same question about the filtered
+designs. The offer at start-up, and <strong>Compute Missing Tilt Curves</strong>, are the &quot;missing
+or outdated only&quot; choice without the question. Ignored designs are never included.
+While a preview or tilt-curve batch runs, its progress line reads &quot;Completed 37 / 412&quot;
+followed by the time left (&quot;about 6 min left&quot;); it says &quot;estimating...&quot; until a few
+seconds of finished designs give a trustworthy rate, and it counts local and remote
+work together.</p>
+<p>A batch of previews or tilt curves (several designs at once, from the library
+menu or the filter panel) also renders on a configured remote coordinator when
+Live Compute includes it, and keeps several pictures in flight on the remote
+at the same time — how many is <strong>Remote Lanes for Batches</strong> in the Remote
+Coordinator panel (Chapter 10).</p>
+<p>Every preview question (the offer at start-up, the Regenerate entries and the question
+after an import), in the Simple and the Advanced interface alike, has a <strong>Picture
+Quality</strong> block with the two sliders that decide how the pictures look: <strong>Preview Image
+Size</strong> and <strong>Preview Samples</strong>. They are the same sliders as Library Thumbnails in the
+Render &amp; Output tab (below), so a change is saved at once, and a note under them says
+where to change them later (the Advanced interface, Render &amp; Output, Library Thumbnails).
+Changing a slider counts the designs again for the new values. The start-up question then
+reads &quot;Counting...&quot; with <strong>Generate</strong> off, and afterwards shows the new number, or, when
+every design already has a picture at these settings, &quot;All designs already have pictures
+at these settings.&quot; with only <strong>Not Now</strong> left. The Regenerate question counts again the
+same way. The question after an import is never counted again: it keeps the designs it
+was opened for, and the sliders only change how their pictures look.</p>
+<p>After an import you are asked whether to generate previews for the new designs:
+<strong>Full Render</strong> traces them as above, <strong>Quick (Solid)</strong> draws a flat-shaded solid
+picture of each in moments on the CPU, and <strong>Skip</strong> generates nothing. Tick
+<strong>Remember My Choice</strong> to stop being asked (the <code>import_preview_choice</code> setting). A
+solid picture counts as a stand-in: the designs that only have one are offered again for
+full rendering at the next start, from the library menu's regenerate entries, or one at a
+time from a design's context menu.</p>
+<p><strong>Quick (Ray-Traced)</strong> is another import stand-in: eight fixed AA taps with Fire.
+Its draft cache identity differs from a full preview, so a quick draft remains eligible
+for full regeneration. <strong>Render &amp; Output → Library Thumbnails</strong> independently selects
+Path-Traced (the unchanged default) or Ray-Traced for persistent catalog pictures, and
+<strong>Thumbnail Backdrop</strong> the tray they are drawn on: <strong>Gray</strong> by default, so a colorless stone
+stands apart from its background, or <strong>White</strong> or <strong>Black</strong>. It is independent of the live
+view's Backdrop. Changing either setting marks the old pictures outdated once; regenerate
+to replace them.</p>
+<p>When several materials fit a design's refractive index, the one its previews and tilt
+curves use is the one that serves the stone best on windowing, extinction and
+brilliance weighted equally, measured table-up and at two tilts, so a low windowing figure
+that comes with heavy extinction does not win. It is chosen once per design and kept.</p>
+<p>A design whose file names a material, or sets a girdle diameter, is not given that choice
+at all. Its previews are drawn and its tilt curves scored in the file's own material (with
+the refractive index and body color the file sets for it) and at the file's own size, as in
+the editor and in exports, and the detail view's 3D picture shows the same stone. A design
+without a material or a size in its file, including every design built from the angle
+table, keeps the choice above at the default 7 mm.
+Once selected, the detail header above the tabs shows the title, designer,
+and a row of spec chips (Shape, Gear, Facets, L/W, H/W, C/W, P/W, Vol/W³,
+R.I.) — each chip only appears when that value is known, and pointing at one
+says what the figure is. Local designs get an inline pencil to rename, an
+<strong>Edit Metadata</strong> button for the full set of fields, and a <strong>Delete</strong> button
+(with a confirm step: the trash icon becomes &quot;Delete? Yes No&quot;). Every icon of the
+header can be reached with Tab, and a screen reader hears each one by name. The
+<strong>Export .gcs</strong> button (the &quot;gcs&quot; icon) is part of the Advanced interface
+(Chapter 17). The <strong>?</strong> at the right opens this section of the manual. At the right end
+of the header is the places segment: <strong>Design (1)</strong>,
+<strong>Cutting Instructions (2)</strong> and <strong>Files &amp; Downloads (3)</strong> — covered further in Chapters 1 and 3.</p>
+<h3 id="the-cutting-instructions-tab">The Cutting Instructions Tab<a class="anchor" href="#the-cutting-instructions-tab" aria-label="Link to this section">#</a></h3>
+<p>The <strong>Cutting Instructions</strong> page (press 2) lists the selected design's steps as
+cards, one per tier in cutting order: the step number, the facet name, its angle, its
+index positions, and any notes (a note is read-only here and opens the tier in
+the Design place). A concave tier takes two lines, the facet and the tool line under it. From
+1000 px wide a side panel shows the selected step with its index wheel. When the editor
+holds a design, the cards follow that design.</p>
+<figure class="fig">
+  <a href="../assets/images/fig_cutting_schedule.png"><img src="../assets/images/fig_cutting_schedule.png" width="1800" height="758" loading="lazy" alt="The Cutting Instructions tab: the design header above the table of tiers, angles and indices."></a>
+  <figcaption>Fig. 2.1 — The Cutting Instructions tab: the design header above the table of tiers, angles and indices.</figcaption>
+</figure>
+<p>Every angle is a plain positive number; the side of the girdle comes from the
+block the row belongs to, which the <strong>Pavilion</strong> and <strong>Crown</strong> pills below filter
+on. The facet column shows the standard code (<code>P1</code>, <code>G1</code>, <code>C1</code>, <code>T</code>). A design
+cataloged with older labels (<code>1</code>, <code>2</code>, <code>A</code>, <code>B</code>) shows the code with the
+original label beside it in small type, for example <code>P2</code> with &quot;was 3&quot;, so a
+printed sheet that says 3 can still be matched to the row.</p>
+<ul>
+<li>The three pills above the table choose what it shows: <strong>All Steps</strong>,
+<strong>Pavilion</strong> (the steps below the girdle) or <strong>Crown</strong> (the steps above it).
+Each pill carries its own row count.</li>
+<li><strong>Copy as Text</strong> copies the whole list to the clipboard, ready to paste
+into a document; <strong>Print / PDF...</strong> prints it and <strong>Start Cut Mode</strong> opens Cut Mode
+(Chapter 20). A filter box narrows the cards.</li>
+<li>From the keyboard, Tab into the table, then Up and Down move from row to row
+(skipping the rows the pills hide), Home and End jump to the first and last
+row, and Enter or Space copies the row you are on.</li>
+<li>The <strong>?</strong> at the top right opens this section.</li>
+</ul>
+<p>If a design has no recorded cutting instructions, the tab says so.</p>
+
+  </section>
+  <section id="the-3d-viewport">
+    <h2><span class="sec-num">2.4</span> The 3D Viewport</h2>
+<p>Click <strong>Design</strong> in the places segment at the right end of the design header
+(Design, Cutting Instructions, Files &amp; Downloads), or press Ctrl+1. The place has one
+picture of the stone and one side panel (below). The picture shows the design open in
+the editor; with no design open it shows the design selected in the catalog, and with
+neither, the start cards (Chapter 1). While a catalog design is on the picture
+instead of the editor's own, the picture works as described here, but its tier list is
+read-only and the facets cannot be clicked or dragged (Chapter 3).</p>
+<figure class="fig">
+  <a href="../assets/images/fig_solid_view.png"><img src="../assets/images/fig_solid_view.png" width="1748" height="1924" loading="lazy" alt="The picture in Solid shading."></a>
+  <figcaption>Fig. 2.2 — The picture in Solid shading.</figcaption>
+</figure>
+<p><strong>The layout of the view.</strong> The picture fills the whole area, and its border takes
+the color of the render's own edge, so there are no bars beside it. Everything else
+floats over it as glass:</p>
+<ul>
+<li><strong>Top left:</strong> the view switch <strong>Solid</strong>, <strong>Path-Traced</strong>, <strong>Ray-Traced</strong> and, for the
+design open in the editor, <strong>Diagram</strong> (below about 1000 px wide it reads Solid,
+Path and Ray; the full names stay for screen readers). Solid is the flat-shaded
+stone with its handles and tools. Path-Traced and Ray-Traced are the traced
+pictures; keeping <strong>Solid</strong> selected with one of them draws the facet edges over the
+traced picture (click Solid again to leave it). Under the switch, in the Solid view,
+the <strong>Show</strong> group lists the overlays the Solid view has (Preform, Snap, Crystal Axis,
+Surface Finish, Slice and Pick Meet; in a narrow view a <strong>Show</strong> menu button holds
+them). In a traced picture without the Solid layer, Snap, Slice and Pick Meet are
+not listed and the drag handles and the Cut To slider are not drawn, so the picture
+stays clean; a cut that is active shows its Live Cut badge beside Show. The <strong>Previewing</strong> badge and the
+<strong>Color Data Updated</strong> badge sit as chips under the switch.</li>
+<li><strong>Top right</strong>, one toolbar: <strong>View</strong> (a menu with the eight camera poses <strong>Reset
+Camera</strong>, <strong>Front</strong>, <strong>Top</strong>, <strong>Bottom</strong>, <strong>Left</strong>, <strong>Right</strong>, <strong>Fit</strong> and <strong>Turn
+90°</strong> when the picture is under about 1040 px wide, eight buttons above that),
+<strong>Tilt Curve</strong> (Advanced interface), <strong>Diagnostics</strong> (shown while the
+Path-Traced view is on), the accent <strong>Export</strong> button, a menu with <strong>Picture…</strong>,
+<strong>Tilt Video…</strong>, <strong>Cutting Sheet (PDF)…</strong> and <strong>Render Jobs…</strong>, and the <strong>?</strong>
+button. The lighting is not on the picture; it is the <strong>Lighting</strong> tab of the side
+panel.</li>
+<li><strong>Left:</strong> the <strong>FACE-UP</strong> figures card (Brilliance, Fire, Scintillation, Windowing,
+Extinction and <strong>Contrast</strong>, with a bar for each; below them, in the Advanced
+interface, the <strong>Zones (ASET-style)</strong> block: a stacked bar and a legend of four
+cells, Red, Green, Blue and Dark, with a bare number each and the note &quot;% of the
+face&quot; beside the block's title, then the line &quot;Dark = Leak 9 % + Lost 12 %&quot; that splits
+the Dark share; then Axis and Doubling when set). The <strong>?</strong> button in the header opens
+&quot;How the Face-Up Figures Are Measured&quot; (below) as a popover beside the card, with a
+picture of the zones and an <strong>Open in the Manual</strong> link. Click the card to copy the figures
+(<strong>Copy the Face-Up Figures</strong>); the chevron in its
+header folds it to one line such as &quot;Bril 55.7 · Wind 12.1 · Ext 32.2&quot;. It folds by
+itself in a narrow view, and the choice is remembered. A flagged value carries an
+amber dot and is announced as outside the usual range. In the Advanced interface a
+second card, <strong>CENTER</strong>, stands under it once the center of the face has been rated:
+<strong>Reflection</strong> (the share of the center that mirrors the viewer; amber-flagged when high),
+<strong>Static</strong> (the share that looks the same in every pose of a small rock) and <strong>Light mix</strong>
+(0 to 100, how many directions the center returns light from). They are rated on request
+and never per frame, table up and rocked under the Grading tray, whatever the viewport's
+light: press <strong>Look at This Design</strong> in the Optical Diagnostics panel (Chapter 9) or in the
+Paths view (Chapter 31). A change to the design takes the card away until the next look.</li>
+<li><strong>Bottom right</strong>, in a traced view: the <strong>status pill</strong>: a pause or resume button
+and the state (&quot;Live&quot; or &quot;Paused&quot;), the stage, &quot;96 / 256 samples&quot; and the time left. It turns
+amber when the render is paused or held back by an export, a batch, or a long action:
+Optimize, Deep Solve and the Angle Sweep hold the render while they run and the pill
+reads &quot;Paused while Optimize runs&quot;, &quot;Paused while Deep Solve runs&quot; or &quot;Paused while
+the Angle Sweep runs&quot; (the button is then disabled and says why). A muted note
+chip beside it carries the render's notes, and a thin line along the bottom edge
+grows from the left as the samples come in.</li>
+<li><strong>Bottom left:</strong> a <strong>mouse button</strong> that opens the gestures card (below). It opens
+by itself the first time, closes when you first drag in the view and does not
+return by itself.</li>
+<li><strong>Problems</strong> (an out-of-date render with its <strong>Recompute</strong> button, a graphics-card
+status, a refused render) appear as one banner at the top center, under the toolbar,
+which says in words what is wrong and holds its fix. The toolbar itself never
+changes shape.</li>
+</ul>
+<p><strong>Camera and light controls:</strong></p>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Action</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Left-drag</td>
+<td>Orbit the camera around the stone, freely: over the table, under the culet, all the way round</td>
+</tr>
+<tr>
+<td>Middle-drag, or Ctrl + left-drag (Cmd on macOS)</td>
+<td>Move the stone within the picture to frame it, for example together with its reflection; the camera shifts sideways, so the stone is also seen from a slightly different angle. Orbiting, zooming, <strong>Turn 90°</strong> and a restart keep it there; <strong>Reset Camera</strong> and the named views (<strong>Front</strong>, <strong>Top</strong>) center it again</td>
+</tr>
+<tr>
+<td><strong>Front</strong> / <strong>Top</strong> (View)</td>
+<td>Snap to the canonical poses: girdle edge-on with index 0 towards you, or straight down onto the table. Distance and lighting stay as they were</td>
+</tr>
+<tr>
+<td><strong>Turn 90°</strong> button</td>
+<td>Turns the stone a quarter turn about its vertical axis and keeps the viewing angle, distance and lighting: an oval that runs top to bottom then lies across the picture, ready for a landscape export</td>
+</tr>
+<tr>
+<td>Right-drag, or Shift + left-drag (traced views)</td>
+<td>Move the light; with an HDR map loaded, turn the map instead</td>
+</tr>
+<tr>
+<td>Alt + left-drag, or Ctrl + Shift + left-drag</td>
+<td>Turn the stone itself, freely and the same way the orbit does, while the camera, the lights and the tray stay put (Stone Pose, below). <strong>Reset Camera</strong> keeps the pose</td>
+</tr>
+<tr>
+<td>Scroll</td>
+<td>Zoom</td>
+</tr>
+<tr>
+<td>Click the FACE-UP figures card</td>
+<td>Copy the face-up figures to the clipboard: Brilliance, Fire Index, Scintillation, Windowing, Extinction and, when measured, Contrast and the zones</td>
+</tr>
+<tr>
+<td>Mouse button, bottom left</td>
+<td>Show or hide this list of gestures in the view</td>
+</tr>
+</tbody>
+</table></div>
+<p>(Shift + left-drag exists because some laptop trackpads cannot produce a
+genuine right-drag gesture.)</p>
+<p><strong>The controls:</strong></p>
+<ul>
+<li>
+<p><strong>View switch</strong> — Solid, Path-Traced, Ray-Traced or Diagram (Chapter 13 describes
+the Solid view and the Diagram). Ray-Traced carries an
+<strong>Approximate</strong> chip, and its tooltip holds the note that it is an approximation.
+Ray-Traced is deterministic,
+uses the Advanced Render &amp; Output tab's fixed AA taps and Fire, and bypasses denoising.
+It approximates tint and frost and omits polarization, doubling, haze,
+zoning and edge rounding. Its metrics and optical overlay
+are hidden; metrics and tilt curves themselves keep their existing analytic model.</p>
+</li>
+<li>
+<p><strong>Material and the Previewing badge</strong> — the material belongs to the design; you see and
+change it in the <strong>Stone</strong> tab of the side panel (below and Chapter 6). While you look at the stone in another material, an
+amber badge, <strong>Previewing &lt;material&gt;: not the design's material</strong>, shows under the
+view switch and carries a <strong>Back to Design</strong> button. The badge also shows in the
+Design Settings material row, and in the Export and Tilt Video dialogs, so you
+always know which material a picture or a file will use. Nothing starts a
+preview by itself.</p>
+</li>
+<li>
+<p><strong>Side panel</strong> — one panel with four tabs, <strong>Tiers</strong>, <strong>Stone</strong>, <strong>Lighting</strong> and
+<strong>Render</strong> (below). It sits beside the picture; the fold button at the top right of
+its header puts it on a rail of four buttons (tiers, stone, lighting, render), so the
+picture takes the room, and a press on a rail button unfolds the panel on that tab.
+<strong>Ctrl+E</strong> folds and unfolds it.</p>
+</li>
+<li>
+<p><strong>Lighting</strong> — the <strong>Lighting</strong> tab of the side panel holds the lighting: the rig
+card and its gallery, the main light, the surroundings, the saved lightings and <strong>Use
+This Lighting for This Design</strong>. Nothing about lighting sits on the picture; in a
+traced view you move the light by right-dragging in it. The
+thirteen <strong>lighting rigs</strong> are in the Lighting tab's gallery. They are listed
+here in two families:</p>
+<ul>
+<li><strong>Lit models</strong> — what a stone looks like in a real scene. They darken the facets
+that would reflect your own head, the way a face-up stone really shows a dark table
+(the Head Shadow slider below sets how much), and their brilliance, windowing and
+extinction figures count every direction that is really lit, not only the brightest
+lamp:
+<ul>
+<li><strong>Light tent + black cards</strong> — the default. A jewellery light tent: gray walls,
+one broad overhead softbox, three black cards for facet contrast and a small hard
+spark light for scintillation. The softbox follows the light azimuth/elevation
+controls; the cards sit 90°, 180° and 270° around from it.</li>
+<li><strong>Grading tray (D65 hemisphere + head shadow)</strong> — the
+whole sky above the girdle evenly lit, black below. The classic light-return
+model for comparing patterns, and the light the Optimize and Retarget searches
+score under. It is flat by design, so a tilt video under it shows no sparkle.</li>
+<li><strong>White tray (lit from below)</strong> — a bright, perfectly even white surround (the
+walls are the same brightness from the girdle to the zenith) over a bright
+ground, no cards and no spark: a stone on a white grading tray.</li>
+<li><strong>Jewellery shop (diffuse + spots)</strong> — a bright diffuse ceiling (walls about
+three times the tent's), the broad key, and small pinpoint spots, the light of a
+shop window or an office.</li>
+<li><strong>Window daylight</strong> — a dim room lit by one broad window: a single soft key
+light with a low cone and no cards or spark. The built-in view <strong>Window daylight</strong>
+(Views list) selects this light and puts it at 30° elevation, as a real window
+sits; with the default light elevation it would shine from high overhead instead.</li>
+<li><strong>Daylight sky (no sun)</strong> — a clear sky only, brighter towards the horizon, with a
+soft glow around the light direction and dark ground. There is no sun disc in
+it. (Settings saved as &quot;Daylight sky + sun&quot; open as this preset, which is what
+they always drew.)</li>
+<li><strong>Daylight sky + direct sun</strong> — the same sky plus a real sun, a hard-edged disc
+0.27° across. At the default light height it supplies about 82 % of the light,
+the rest is sky. A facet flashes, with fire, whenever it catches the sun; the
+sun follows the light azimuth/elevation controls and goes out when the light is
+below the horizon.</li>
+<li><strong>Contrast view (ASET-style)</strong> — a contrast view in the style of an ASET scope.
+The sky is colored by elevation: <strong>green</strong> from 0° to 45°, <strong>red</strong> from 45°
+to 75° and <strong>blue</strong> from 75° to 90° overhead, <strong>black</strong> below the horizon.
+There is no white balance and no head shadow, so you can see where in the stone
+the light returns from. It is a diagnostic view, not a photograph, and its figures
+are scored as the Grading tray. The FACE-UP card's <strong>Zones (ASET-style)</strong> count
+these same zones, as shares of the face (below).</li>
+</ul>
+</li>
+<li><strong>Studio</strong> (the analytic studio rig): <strong>D65 Daylight (6500K)</strong>, <strong>Incandescent
+(3200K)</strong>, <strong>Incandescent A (2856K)</strong>, <strong>Gem Studio Ring Lights</strong> and <strong>Dramatic
+Dark Spotlight</strong>. A dark velvet backdrop with a key softbox, a fill and sixteen
+ring pinpoints: hard sparkle, clipped highlights, black everywhere else.
+Incandescent A is the standard tungsten lamp (2856 K) with white balance applied.
+The brilliance figures under a Studio rig are measured against that rig's own light
+sources; the Grading tray gives the standard figure.</li>
+</ul>
+<p>The rigs give very different amounts of light: the daylight sky about a fifth of
+the Grading tray's, a Studio key with its ring lights four to nine times as much.
+The app meters every rig the way a camera's light meter does, so at exposure 1×
+white paper under any rig, at any light direction, shows as the same off-white
+sheet the Grading tray gives it. A black velvet stays black and a gray card mid
+gray; only a direct reflection of a light source clips to white.</p>
+</li>
+<li>
+<p><strong>Exposure</strong> (Lighting tab, last row of MAIN LIGHT) — a correction on top of
+the meter reading, a slider from 0.2× to 5× (default 1×, shown next to the label): 1×
+is the metered picture, below is darker, above brighter. It works the same for the lit
+models and the Studio rigs. It does not apply while an HDR environment map is loaded,
+which replaces the exposure and light-position controls (the map brings its own
+brightness and is not metered). A stored value outside 0.2× to 5× is pulled back into
+that range when the settings are read. Exports, render jobs and remote renders use the
+metered exposure too, so they look like the viewport.</p>
+</li>
+<li>
+<p><strong>Main light</strong> (Lighting tab, MAIN LIGHT, above Exposure) — where the main light
+shines from, as two angles, drawn as a <strong>dome seen from above</strong> with rings at 30° and
+60° and 0° marked. Drag the dot, or focus the dome and use the arrow keys (left and
+right turn the azimuth by 5°, up and down change the elevation by 2°; hold Shift for
+finer steps). Beside it two typed fields, <strong>Light Azimuth in Degrees</strong> and <strong>Light
+Elevation in Degrees</strong>, apply on Enter or when you leave them. <strong>Light Azimuth</strong> is the
+angle around the stone, 0° to 360° (default 48°). <strong>Light Elevation</strong> is the height
+above the stone, about 8.6° (low and raking) to about 88.8° (nearly straight overhead)
+(default 72°). You can also move the light in the viewport itself: right-drag, or Shift + left-drag,
+changes both angles at once (the table above). With an HDR map loaded the same drag
+turns the map instead. The direction moves the light tent's
+overhead softbox (the black cards turn with it), the sun of <strong>Daylight sky + direct
+sun</strong>, the glow of <strong>Daylight sky (no sun)</strong>, the window of <strong>Window daylight</strong> and
+the key softbox of the Studio rigs. The <strong>Grading tray</strong> does not depend on it: the
+whole hemisphere is lit evenly, so the light direction changes nothing there. An HDR
+map ignores it too: while a map is loaded the dome becomes the map's rotation dial
+(<strong>Map Rotation</strong>, below).</p>
+</li>
+<li>
+<p><strong>Views</strong> (Lighting tab, SAVED LIGHTINGS) — one-click saved looks.
+A view is a complete look: it stores the lighting rig <em>and</em> the light
+direction (azimuth and elevation), the exposure, the surface glare, the backdrop,
+the head shadow and the HDR environment map if one is loaded; for some views also
+the camera pose and zoom. Click a name to apply the view. Applying it
+sets every one of those values, so a view saved without an HDR map also takes a
+loaded map away and returns to its lighting rig; applying one that stores
+no camera pose leaves the camera alone, its turn around the stone and its zoom
+alike. A camera pose includes where the stone sits in the picture; one saved by an
+older version centers the stone. The built-in <strong>Grading tray</strong> sets its pose and fits the stone in the picture. Eight views come
+with the app and cannot be renamed or deleted:</p>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>View</th>
+<th>Lighting rig</th>
+<th>Light azimuth / elevation</th>
+<th>Exposure</th>
+<th>Backdrop</th>
+<th>Stone Shadow</th>
+<th>Camera</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Studio Softbox</td>
+<td>Gem Studio Ring Lights</td>
+<td>48° / 54°</td>
+<td>1×</td>
+<td>Gray</td>
+<td>on</td>
+<td>not set</td>
+</tr>
+<tr>
+<td>Daylight Bright</td>
+<td>D65 Daylight (6500K)</td>
+<td>30° / 65°</td>
+<td>1.3×</td>
+<td>White</td>
+<td>on</td>
+<td>not set</td>
+</tr>
+<tr>
+<td>Dramatic Spotlight</td>
+<td>Dramatic Dark Spotlight</td>
+<td>300° / 25°</td>
+<td>0.7×</td>
+<td>Black</td>
+<td>off</td>
+<td>not set</td>
+</tr>
+<tr>
+<td>Light Tent</td>
+<td>Light tent + black cards</td>
+<td>48° / 72°</td>
+<td>1×</td>
+<td>White</td>
+<td>on</td>
+<td>not set</td>
+</tr>
+<tr>
+<td>Grading tray</td>
+<td>Grading tray (D65 hemisphere + head shadow)</td>
+<td>48° / 72°</td>
+<td>1×</td>
+<td>White</td>
+<td>off</td>
+<td>azimuth 0°, elevation 85° (looking almost straight down), fitted to the stone</td>
+</tr>
+<tr>
+<td>Daylight Sun</td>
+<td>Daylight sky + direct sun</td>
+<td>30° / 55°</td>
+<td>1.5×</td>
+<td>White</td>
+<td>on</td>
+<td>not set</td>
+</tr>
+<tr>
+<td>Window daylight</td>
+<td>Window daylight</td>
+<td>40° / 30°</td>
+<td>1.2×</td>
+<td>White</td>
+<td>on</td>
+<td>not set</td>
+</tr>
+<tr>
+<td>Presentation</td>
+<td>Gem Studio Ring Lights</td>
+<td>48° / 72°</td>
+<td>1.4×</td>
+<td>Black</td>
+<td>on</td>
+<td>product shot, see below</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first seven are viewing setups to judge a stone by. <strong>Presentation</strong> is the product shot
+of a jeweler's photo: the studio ring lights, raised to 72° so the glossy tray does not mirror
+them, over black velvet, brighter than the meter, for the
+most saturated color and the crispest sparkle when a picture should show the stone off rather
+than measure it. Applying it also lays the stone out like <strong>Product Shot</strong> (see Stone Pose
+below), for the design on screen: the camera drops to 15°, the stone stands facing the camera
+on the tray with its Stone Shadow and a Tray Reflection of 4 %, so the front shows to the
+camera with a mirror image on the floor below it. The pose depends on the design, so it is worked out when you apply the
+lighting, not stored in it; an export that fans out over lightings lays the stone out for the
+export's picture shape the same way. The lighting is still just a lighting afterwards:
+change the Tray Reflection, the Stone Pose or the camera as you like.</p>
+<p>The views on a white or gray tray switch the <strong>Stone Shadow</strong> on, so the stone sits on the
+paper; it shows best from a low angle. On black velvet nothing of it shows, and the
+Grading tray's even dome casts none worth drawing, so those views switch it off; on the
+Presentation view the stone stands on the tray, so it is on there too. Only <strong>Presentation</strong>
+switches on the <strong>Tray Reflection</strong>: on the other views a glossy tray mirrors the studio lamps
+as bright blobs, so add it yourself where it suits the picture.</p>
+<p>Every view uses the 16° head shadow. Under the Grading tray's evenly lit dome that
+shadow is the only thing that draws a face-up pattern; a larger one (Head Shadow, about
+24° for head and shoulders at close inspection) shows more of it, but then the
+brilliance figures do not match the ones Optimize scores with.</p>
+<p><strong>Save Current...</strong> in the title of
+the SAVED LIGHTINGS section opens a name row. It holds a switch <strong>Include the
+camera pose</strong>: off (the default) saves the lighting alone, on also keeps the camera
+pose. The name box opens pre-filled with
+&quot;&lt;rig&gt; – &lt;date&gt;&quot; (for example &quot;Light tent + black cards – 2026-10-12&quot;, numbered
+&quot;(2)&quot;, &quot;(3)&quot; if the name is taken), so a saved lighting never shares a name with a
+rig; press Enter to keep it or type your own. Your own views are added to the same list, after
+the built-in ones, and can be renamed and deleted (the &quot;...&quot; menu of each chip, <strong>Saved Lighting Options</strong>, holds
+Rename, Usable for Export and Delete). The <strong>Usable for Export</strong> entry is the &quot;usable
+for&quot; mark: switch it on and the view is offered in the export dialog's list of lightings, so one export can
+render the stone under several of them (Chapter 9). New views start with it off.
+With the camera pose the view also keeps the Stone Pose (below).</p>
+</li>
+<li>
+<p><strong>Backdrop</strong> (Lighting tab, SURROUNDINGS, a segment with color dots) — the surface the stone
+lies on: a matte tray under the stone, lit by the lighting rig and extending to the
+horizon. It is seen around the stone and through the stone's windows alike, so what
+shows behind a window is what is really there. Four choices: <strong>White</strong> (the default;
+white paper, 90 % reflectance), <strong>Gray</strong> (an 18 % gray card, the photographic
+standard), <strong>Black</strong> (black velvet, 2 %) and <strong>As Lit</strong> (the lighting's own ground; for
+the Grading tray that is nothing below the girdle, the ISO convention for light return,
+so windows look black). The tray is lit, not a light source: its brightness follows the
+lighting rig, the light direction (for the rigs that have one) and the exposure. In a
+view from the side the horizon is where it physically is, sky above and tray below with
+a soft band between. Three built-in looks bring their own tray: <strong>Studio Softbox</strong> sets
+Gray, because under the Studio rigs' ring lights a white tray is very bright, and
+<strong>Dramatic Spotlight</strong> and <strong>Presentation</strong> set Black (you can still pick another pill after
+applying them). An HDR environment
+map ignores the backdrop (the map is the whole world), and the choice grays out while
+one is loaded. The backdrop does not change the numbers: brilliance, extinction,
+windowing and the tilt curves are the same on every choice. Windowing is light that
+leaves through the pavilion; the render shows what that light looks at. Saved settings
+and saved lightings keep their own backdrop choice.</p>
+</li>
+<li>
+<p><strong>Stone Shadow</strong> (Lighting tab, SURROUNDINGS) — off by default; six of the built-in
+views switch it on (see the table above).
+The stone casts its shadow and colored light onto the backdrop, as a stone on paper
+does. A ruby tints its shadow red; a dispersive stone can show rainbow fringes.
+It needs a studio light and a backdrop. The switch dims with an HDR map, As Lit,
+or &quot;Contrast view (ASET-style)&quot;, and a reason chip on the row (for example &quot;not with
+HDR&quot;) explains why. The tray touches the culet.
+Live viewing computes a Preview map in the background. A camera orbit reuses it;
+a change to the light rebuilds it. Exports, jobs, final images and batches compute a
+Final map before tracing. The setting belongs to saved lighting and this design's
+lighting. Tilt views do not show the stone shadow; a tilt video draws it only when its own
+<strong>Stone Shadow</strong> switch is on (Chapter 14). Metrics and catalog previews omit it.</p>
+</li>
+<li>
+<p><strong>Tray Reflection</strong> (Lighting tab, SURROUNDINGS, under Stone Shadow) — a
+0–100 % slider in steps of 1, &quot;Off&quot; at 0 (the default). It turns the tray under the stone into a
+glossy surface; the value is how much light the surface reflects when seen straight on. About
+4 % looks like black acrylic or glass (with the Black backdrop, the classic jewelry-photo look),
+100 % is a mirror, and glancing views reflect more. The stone appears mirrored in it and light
+reaches the pavilion from below; what the surface does not reflect is the ordinary tray,
+including the Stone Shadow when that is on. It needs a studio light with a backdrop, so the
+row dims with an HDR map, As Lit or &quot;Contrast view (ASET-style)&quot;; while it is dimmed the
+row shows its name and the reason chip instead of a slider, as the Stone Shadow row does. The setting belongs to saved lighting and this design's lighting. Tilt views do not show it (&quot;Tilt views don't show the tray
+reflection.&quot;); a tilt video draws it only when its own <strong>Tray Reflection</strong> switch is on
+(Chapter 14). Metrics and catalog previews omit it. The path cache declines it, and so does
+beam tracing (in a build with the <code>beam</code> feature), with a note each; with the Spectral GPU
+renderer, a graphics card that cannot run it leaves the render to the processor.</p>
+</li>
+<li>
+<p><strong>Stone Pose</strong> (Lighting tab, SURROUNDINGS, under Tray Reflection) — stands the stone on the
+tray in another position than the one it was designed in: tipped onto a side, turned towards
+the camera, or lying on its table. The group has three rows and three buttons.
+<strong>Tilt</strong> (0° to 180°) tips the stone away from table-up: 90° stands the table upright and
+180° lays the stone on its table, pavilion up. <strong>Turn</strong> (0° to 360°) swings the tilt
+direction around the stone's vertical axis. <strong>Spin</strong> (0° to 360°) turns the stone about its
+own axis before it is tilted, which decides which girdle point ends up on the tray: for an
+oval, an emerald cut, a pear or a heart it is the difference between standing on the long
+side, the short side or the point. Each row has a slider and a number field (the slider
+updates the picture while you drag it; the field applies on Enter).
+<strong>Face the Camera</strong> sets Turn and Tilt so that the table looks at the camera from where the
+camera is now, taking the camera's height into account (a camera 15° above the tray gives a
+tilt of 75°; a camera below the horizon never lays the stone on its table), and keeps Spin.
+<strong>Product Shot</strong> does that and frames the picture for a product photo: it sets the camera
+pitch to 15° with no roll (the yaw stays), faces the stone to the camera, sets the distance
+to fit twice the stone's radius so the mirror image has room, and moves the stone in the
+picture so the point where it touches the tray sits at the middle (the stone above, its
+reflection below). The lighting is not touched; with the Tray Reflection at 0 a message says
+&quot;Product Shot set the pose and the camera. Turn on the Tray Reflection for the mirror
+image.&quot;, and where the Tray Reflection cannot work (an HDR map, As Lit, &quot;Contrast view
+(ASET-style)&quot;) it says &quot;Product Shot set the pose and the camera. The Tray Reflection needs
+a studio light with a backdrop.&quot; <strong>Reset</strong>, in the group's title row, stands the stone as
+designed.</p>
+<p>The pose belongs to the world, not to the camera: the stone is turned about the middle of the
+stone (the point the camera orbits), and the lights, the HDR map, the tray and the camera stay
+where they were, so orbiting afterwards looks at the posed stone from other sides. The stone
+rests on the tray at its lowest point, so the tray drops as the stone tilts; the Stone Shadow
+and the Tray Reflection follow the posed stone. The crystal axis, the color zones, the
+inclusions and the polishing scratches turn with the stone. A pose is a picture setting: it
+changes nothing about the design.</p>
+<p>While the stone is posed, a chip over the picture reads &quot;Stone Pose · tilted 70°&quot;
+(with the current tilt; &quot;Stone Pose · rotated&quot; for a stone that is only turned or spun). It
+is a button: its note says &quot;Stand the stone as designed&quot;, and a
+click resets the pose. You can also turn the stone freely in the picture itself, in
+every view mode except the Diagram, with <strong>Alt + drag</strong> or <strong>Ctrl + Shift + drag</strong>. In the Solid view the drag has to start
+beside the handles of a selected facet, and the Slice tool keeps drawing its line. The stone moves with the hand, the way the camera
+orbit moves it: dragging down rolls its top towards you, dragging up away from you, and
+dragging sideways turns it about the vertical. The stone never stops at table up or table
+down; it keeps turning over, like the orbit, and the sliders follow. Ctrl + Shift + drag is
+there because some Linux window managers take Alt + drag to move the window. While a drag or a slider is held the Stone Shadow is not
+rebuilt (the picture shows the stone without it) and the shadow comes back a moment after you
+let go; the Tray Reflection stays on, so the mirror image moves while you drag.</p>
+<p>The picture shows the posed stone in every mode: Solid,
+Path-Traced, Solid + Path-Traced and Ray-Traced. The Solid view is turned the same way, so with
+Solid selected over a traced picture its edges lie on the traced picture. Clicking, hovering, the handles and
+slice lines of the Solid view work on the stone as you see it, and an orbit, a pan, a zoom, Fit
+or a named view moves the camera only: the design is never changed by the pose.</p>
+<p>What shows the stone as designed, whatever the pose: the Diagram, tilt views and tilt videos (a
+tilt video can add the Stone Shadow and the Tray Reflection around the stone as options of its
+section; the stone's pose stays as designed), the metrics and figures (the FACE-UP card, the
+tilt curves), the cutting sheet, catalog previews and thumbnails. <strong>Optical Diagnostics</strong> is
+off while the stone is posed and says &quot;Not with a Stone Pose&quot;, because the
+overlay describes the stone as designed. An export or a queued job draws the pose too, also
+when it is started from the Export menu of the picture (Chapter 9).</p>
+<p>The pose is remembered with the other settings. A saved lighting that was saved with
+<strong>Include the camera pose</strong> keeps the stone pose with the camera. Applying a lighting with a
+camera pose that holds no stone pose (the built-in Grading tray, or a view saved by an older
+version) stands the stone as designed, so the picture matches the figures it is there to
+judge; applying a lighting without a camera pose leaves the current pose alone. A design's own
+lighting (<strong>Use This Lighting for This Design</strong>) never carries a pose. <strong>Reset this tab</strong>
+at the bottom of the Lighting tab resets the pose as well; <strong>Reset Camera</strong> keeps it.</p>
+</li>
+<li>
+<p><strong>Surface Glare</strong> (Lighting tab, the Viewer card; Advanced interface) — a 0–100 % slider in steps of 5
+(default 100 %). It scales the white mirror image of the light that a polished
+surface reflects, which is what a cross-polarised photograph removes: at 0 % the
+bright reflection of the light on the table disappears and the inner facets stay
+visible, while the light that entered the stone is untouched. It applies to the
+built-in lighting rigs (Studio and the lit models), not to an HDR environment
+map (the slider grays out while one is loaded), and it follows into the live view,
+remote and hybrid rendering and every export. The brilliance, windowing and
+extinction numbers, tilt curves and catalog previews never use it, and the Solid
+view is unaffected. &quot;Reset to 100 %&quot; restores the default.</p>
+</li>
+<li>
+<p><strong>Head Shadow</strong> (Lighting tab, the Viewer card; Advanced interface) — a 0–30° slider (default 16°,
+0 = Off). On the lit models it is how much of the sky your own head hides: the
+dark table reflections a face-up stone shows. 16° is a head at arm's length. The
+slider also changes the brilliance, windowing and extinction figures under those
+presets, so a wider head shadow lowers the face-up brilliance.
+The Studio rigs (D65 Daylight, Incandescent, Incandescent A, Ring Lights, Dark
+Spotlight) ignore it, and so does an HDR map (the slider grays out
+while one is loaded; with a studio rig it grays out too and says &quot;(not used by studio rigs)&quot;). It follows into the live view, remote and hybrid rendering
+and every export; &quot;Reset to 16°&quot; restores the default.</p>
+</li>
+<li>
+<p><strong>Tilt Curve</strong> and <strong>Diagnostics</strong> — the analysis group of the toolbar (the
+texts drop below about 1000 px). Tilt Curve opens the tilt-performance dialog
+(below); Simple mode hides it (Chapter 17); switch to Advanced to use it. Diagnostics
+(<strong>Optical Diagnostics</strong> to a screen reader) shows while the Path-Traced view is
+on, in both interfaces.</p>
+</li>
+<li>
+<p><strong>View</strong> — <strong>Reset Camera</strong>, <strong>Front</strong>, <strong>Top</strong>, <strong>Bottom</strong>, <strong>Left</strong>, <strong>Right</strong>,
+<strong>Fit</strong> and <strong>Turn 90°</strong> (buttons on a wide picture, a menu on a narrow one), the pause
+and resume button of the status pill, and the <strong>Export</strong> menu (Chapter 9).
+<strong>New/Edit Material...</strong> is in the Stone tab's Material Menu.</p>
+</li>
+<li>
+<p>A round <strong>?</strong> button opens this part of the manual. Every button on the toolbar
+also has a hover note saying what it does, and you can reach each one with the
+Tab key and press it with Space or Enter.</p>
+</li>
+</ul>
+<p><strong>A stone that is cut back.</strong> The picture's Cut To slider (Chapter 13) can show the
+stone part-way through the cutting. The slider shows while Solid is selected; a traced
+picture without Solid follows the cut too and keeps its badge. While it does,
+a small amber badge over the picture says so and names the step, and its <strong>Show
+Finished</strong> button puts the slider back to the finished stone. The badge appears only
+for the design open in the editor: a catalog row you are browsing is always drawn
+whole. Exports, the tilt video and the tilt curves never use the part-cut stone; they
+always draw the finished gem (Chapter 9).</p>
+<p>The material lists (the Stone tab's Material and Preview As combos, the New Design
+dialog and the others) all show the same built-in
+materials (including the zoned Ametrine) in alphabetical order (Diamond, Sapphire, Tourmaline, the
+various garnets, Aquamarine, Morganite, and the rest — see Appendix C's
+materials table for the full list and their optical values), followed by
+any custom materials you create yourself. Saved settings remember the
+material by name, so the ordering never affects what is restored.</p>
+<p><strong>Optical performance readout:</strong> the on-screen metrics are Brilliance
+(percentage of light returned to the eye), Fire (a unitless index of
+spectral flare), Scintillation (percentage), Windowing (percentage of the
+face that reads as see-through rather than reflective — turns red above
+10%), Extinction (percentage of the face that reads as dark shadow
+instead of bright — turns amber above 12%), and Contrast (0 to 100: how finely the
+viewer's own shadow is broken up across the face). The Advanced interface adds the
+Zones (ASET-style) shares. &quot;How the Face-Up Figures Are Measured&quot; (below) defines each one.
+These figures describe a clear stone with polished facets: when the stone has inclusions, a surface finish or play-of-color, the tooltip adds &quot;Figures ignore ...&quot; (Chapters 26 to 28).</p>
+<h3 id="how-the-face-up-figures-are-measured">How the Face-Up Figures Are Measured<a class="anchor" href="#how-the-face-up-figures-are-measured" aria-label="Link to this section">#</a></h3>
+<p>Every figure on the FACE-UP card is counted from the same pass of traced rays, so
+none of them hides a weight or a tuned constant. This section says what is traced,
+what each number counts and how to check one by hand. The card's <strong>?</strong> button opens
+the short version of it, a popover that opens beside the card (its right edge plus a small
+gap, at the card's top) with a side view of the zones: Green 0° to 45°, Red 45° to 75° and
+Blue 75° to 90° above the girdle plane, Dark below it. Escape or <strong>Close</strong> shuts it, and
+<strong>Open in the Manual</strong> in that popover brings you here.</p>
+<p><strong>The rays.</strong> The program looks straight down at the table through a grid of 18 by
+18 spots laid over the stone. The grid is the stone's width across its short axis, and
+only the spots inside a disc that covers about 95 % of that half-width are used: 180
+spots. From each spot it sends five rays, from five slightly different eye
+directions, into the stone, so at most 900 rays are traced. They are traced at one
+wavelength, 589 nm (the sodium d-line), with up to 10 bounces inside the stone. Fire
+is the only figure that also uses other wavelengths. Neighboring spots are about 6.3
+% of the girdle width apart, so a pattern finer than that averages out. On an
+elongated outline (an oval, an emerald) the grid covers the short axis, so the
+far ends of the stone are outside every face-up figure.</p>
+<p><strong>What happens to a ray.</strong> A ray ends in one of four ways, and each way is counted in
+exactly one place:</p>
+<ul>
+<li>It leaves <strong>upward</strong>, toward the viewer's side. Where it goes decides its zone
+(below). If that direction is lit and outside the head shadow, it also counts as
+<strong>Brilliance</strong>; if it is in the head shadow or not lit, it counts as <strong>Extinction</strong>.</li>
+<li>It leaves <strong>through the pavilion</strong>. That is <strong>Windowing</strong>, and it is the <strong>Leak</strong> part
+of Dark.</li>
+<li>It <strong>never leaves</strong>: no exit within the 10 bounces, or it goes out sideways. That
+is <strong>Lost</strong>, the other part of Dark, and it counts as Extinction.</li>
+<li>It does not enter at all (a blocked or invalid entry). It is in no figure.</li>
+</ul>
+<p><strong>Zones (ASET-style).</strong> The block under the bars says, for the whole face, which part
+of the sky the light comes from. The zones are the ones the lighting <strong>Contrast view
+(ASET-style)</strong> paints, measured by the elevation of the direction in which a ray
+leaves the stone, above the girdle plane and with the sky fixed overhead:</p>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Zone</th>
+<th>Elevation of the exit direction</th>
+<th>Reads as</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Green</strong></td>
+<td>0° to 45°</td>
+<td>light from low in the sky</td>
+</tr>
+<tr>
+<td><strong>Red</strong></td>
+<td>45° to 75°</td>
+<td>light from higher up</td>
+</tr>
+<tr>
+<td><strong>Blue</strong></td>
+<td>75° to 90°</td>
+<td>light from where your own head is: the shadow you cast</td>
+</tr>
+<tr>
+<td><strong>Dark</strong></td>
+<td>below the girdle plane, or never out</td>
+<td><strong>Leak</strong> plus <strong>Lost</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Each ray adds one share to the zone of its exit direction, so a share is a percentage
+of the rays that hit the stone, which is an area share of the face. There is no
+weighting by brightness. The sky ranges are the published sharp ones. This program
+blends the zone edges so that a ray near 45° or 75° counts partly in both zones; the
+blend runs from 43.4° to 46.6° around 45° and from 71.1° to 80.4° around 75°. That
+smoothing is the program's own. <strong>Dark</strong> is the <strong>Leak</strong> (the same rays as Windowing,
+and the part that corresponds to ASET's leakage) plus <strong>Lost</strong> (no exit within 10
+bounces, or out sideways). <strong>Lost is not an ASET zone</strong>. Only the refracted light
+counts: the glare from the first surface, which the Contrast view draws, is not in
+the shares.</p>
+<p>The shares do not depend on the lighting. Under any rig they are the same numbers, and
+the zones stay overhead even when the camera tilts away from face-up, as in the
+Contrast view. Face-up they are exactly the viewer's frame. The Baseline strip, Compare
+and the Angle Sweep all measure face-up.</p>
+<p><strong>Contrast.</strong> One number from 0 to 100. It is <strong>Pleochroma's own measure, not an AGS or
+GIA figure</strong>: neither organization publishes a numeric formula. They describe the
+quality in words, as the relative size, arrangement and contrast of bright and dark
+areas seen face-up (Moses, Reinitz, Johnson, King, Shigley, &quot;A foundation for grading
+the overall cut quality of round brilliant-cut diamonds&quot;, Gems &amp; Gemology, Fall 2004,
+40(3), 202-228), and Contrast is one way to put a number to the &quot;pattern&quot; wording of that
+paper. The formula:</p>
+<ul>
+<li>For each spot of the grid, take its <strong>Blue share</strong> <em>b</em>: the part of its rays that leave
+in the blue zone, from 0 to 1 (a spot with no ray that hits the stone has none).</li>
+<li>Take every pair of spots that are <strong>left-right or up-down neighbors</strong> on the grid and
+both on the stone (328 pairs on a full disc).</li>
+<li><strong>Contrast = 100 x the mean of |b(i) - b(j)| over those pairs.</strong> With no pair it is 0.</li>
+</ul>
+<p>Only Blue counts as shadow. Dark (Leak and Lost) is not the viewer's shadow, but an edge
+between a Blue spot and a Dark spot counts as one, like an edge between a Blue spot and
+a bright one; the Dark share beside the figure shows when that matters.</p>
+<p>A worked example on a grid of 3 by 3 spots, with the Blue share of each spot (the
+numbers are 0 or 1 to keep it short):</p>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>There are 12 neighbor pairs (6 left-right, 6 up-down). Only the 3 pairs across the middle
+boundary differ, by 1 each, so Contrast = 100 x 3 / 12 = <strong>25</strong>. A single blue spot in
+the center of an otherwise bright grid differs from its 4 neighbors: 100 x 4 / 12 =
+<strong>33.3</strong>. A checkerboard of blue and bright spots differs in every pair and reads <strong>100</strong>.
+A face that is all bright, all blue, or one smooth blue patch reads low.</p>
+<p>How to read it: a <strong>high</strong> value means finely broken-up shadow, many small patches
+beside bright ones. It is not a better grade, and it does not mean AGS Ideal, which asks
+for contrast distributed evenly. A low value means no shadow or one big smooth shadow. The
+amount of shadow is the Blue share, which is shown beside it. In the comparisons
+(Baseline strip, Compare, Angle Sweep) a <strong>higher</strong> Contrast is counted as better, and a
+change of less than <strong>4 points</strong> reads as &quot;about the same&quot;.</p>
+<p><strong>How steady the numbers are.</strong> The grid is fixed, so Contrast can move a few points when
+the stone is turned a little under it, or when a facet edge slides across a spot. One
+spot changing from bright to Blue moves Contrast by at most about 1.2 points, and the 4
+point threshold allows for a few such spots. Contrast is the noisiest on a frosted
+stone, whose figures are a reproducible random estimate. On a birefringent stone each of
+the two images counts for half, so a doubled facet shows as half-Blue spots. A concave
+tier is handled as the other figures handle it: a ray that leaves through a groove wall
+is scored as having left.</p>
+<p><strong>The two identities.</strong> Because every ray is counted exactly once, these two hold on the
+card under every lighting, within rounding:</p>
+<ul>
+<li><strong>Red + Green + Blue + Leak + Lost = 100 %</strong>, apart from the rare rays that are in no
+class.</li>
+<li><strong>Extinction = Lost + (Red + Green + Blue) - Brilliance.</strong> Red + Green + Blue is all the
+light that leaves upward; Brilliance is the lit part of it outside your head's shadow;
+the rest of it, together with Lost, is Extinction. Dark is also Windowing plus Lost,
+as the card's line &quot;Dark = Leak ... % + Lost ... %&quot; shows.</li>
+</ul>
+<p><strong>Where the figures show.</strong></p>
+<ul>
+<li>The <strong>FACE-UP card</strong> (the card on the picture while it shows a catalog design, and in
+the Simple interface also for the open design): the Contrast row in both interfaces; the <strong>Zones
+(ASET-style)</strong> block (a stacked bar and a legend of four equal cells, Red, Green, Blue and Dark, each
+with its share as a bare number, and the Leak and Lost split of Dark in the line &quot;Dark =
+Leak ... % + Lost ... %&quot;) only in the <strong>Advanced</strong> interface. The block's note reads &quot;%
+of the face&quot;: the numbers are percentages of the face. The shares are the same under every
+lighting.</li>
+<li>The card of the design open in the editor, in the Advanced interface (titled <strong>VS
+BASELINE</strong> once a Baseline is set, otherwise <strong>FIGURES</strong>): the Contrast cell and its
+change since the Baseline (no zones block, to keep the card short).</li>
+<li>The <strong>Baseline strip</strong>, <strong>Compare</strong> and the <strong>Angle Sweep</strong> (Chapters 5, 14 and 21).</li>
+<li>The command line: <code>pleochroma-cli metrics</code> prints Contrast and the six zone figures
+in the &quot;Optics, table up&quot; group, and the flag <code>--aset-grid</code> adds the 18 by 18 grid of
+Blue shares that Contrast is computed from (&quot;.&quot; marks a spot off the stone), with the
+line &quot;Contrast = 100 x mean |difference| over the ... pairs = ...&quot;. The grid is in the
+text report only, so a cutter can recompute the figure with a spreadsheet.</li>
+</ul>
+<p><strong>Copying.</strong> Click the card (its accessible name is <strong>Copy the Face-Up Figures</strong>) and the
+clipboard gets &quot;Optical Metrics:&quot; and one line for each figure: Brilliance, Fire Index,
+Scintillation, Windowing, Extinction, Contrast (for example &quot;Contrast: 27.3&quot;) and, in the
+Advanced interface once measured, &quot;Zones (ASET-style): Red 44.0% · Green 19.0% · Blue 16.1%
+· Dark 20.9% (Leak 9.0%, Lost 11.9%)&quot;.</p>
+<p>ASET is a registered trademark of the Gemological Institute of America, Inc. (GIA). Pleochroma is not affiliated with or endorsed by GIA or the American Gem Society.</p>
+
+  </section>
+  <section id="the-parameters-dock">
+    <h2><span class="sec-num">2.5</span> The Parameters Dock</h2>
+<p>The design's tiers, the stone, its light and the technical render options live in
+one <strong>side panel</strong>, the panel on the right-hand side of the Design place, with four tabs:</p>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Tab</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tiers</strong></td>
+<td>The editor: the command bar, the Design Settings panel, the tier list and the inspector (Chapters 3 to 8). While the picture shows a catalog design instead of the editor's own, the tab holds that design's steps as a read-only list</td>
+</tr>
+<tr>
+<td><strong>Stone</strong></td>
+<td>The design's material and color, the stone width, and the stone's render effects</td>
+</tr>
+<tr>
+<td><strong>Lighting</strong></td>
+<td>The lighting rig, the main light (dome, exposure), the surroundings (backdrop, Stone Shadow, Tray Reflection, HDR map), the viewer (glare, head shadow), saved lightings and this design's lighting</td>
+</tr>
+<tr>
+<td><strong>Render</strong></td>
+<td>Quality presets (Draft, Balanced, High, Custom), live-view details and compute, the Ray-Traced view, library thumbnails, and where exports start from</td>
+</tr>
+</tbody>
+</table></div>
+<p>The four tabs are a segment at the top of the panel (<strong>Tiers</strong>, <strong>Stone</strong>, <strong>Lighting</strong>,
+<strong>Render</strong>). The Render tab's name on screen is &quot;Render&quot;; its accessible name is still Render &amp; Output.</p>
+<p>Open a tab from any of these places; they all lead to the same panel:</p>
+<ul>
+<li>The segment at the top of the panel, and the four buttons of the <strong>rail</strong> the folded
+panel leaves (tiers, stone, lighting, render); the rail lights the open tab's button.
+The fold button at the right end of the panel's header (<strong>Fold the panel away to its
+rail: the picture takes the room</strong>) puts the panel on the rail, and a press on a rail
+button unfolds it on that tab.</li>
+<li>The <strong>View</strong> menu: <strong>Stone Properties...</strong>, <strong>Lighting &amp; Environment...</strong>, <strong>Render &amp;
+Output...</strong>, and <strong>Show the Side Panel</strong> (which reads <strong>Fold the Side Panel
+Away</strong> while the panel is open).</li>
+<li>The keyboard: <strong>Ctrl+Alt+1</strong>, <strong>Ctrl+Alt+2</strong>, <strong>Ctrl+Alt+3</strong> open Stone, Lighting
+and Render; <strong>Ctrl+E</strong> folds and unfolds the panel (Appendix B).</li>
+<li>The command palette (Chapter 19): &quot;Stone Properties...&quot;, &quot;Lighting &amp; Environment...&quot; and
+&quot;Render &amp; Output...&quot;. The &quot;Render Settings...&quot; entry is an alias that opens the
+Render &amp; Output tab.</li>
+</ul>
+<p>The panel belongs to the Design place, so the same controls are within reach while you
+cut. Which tab is open, and whether the panel is folded, is remembered for the next
+start; the first start opens the panel on Tiers. The
+Tiers tab keeps the width you drag it to (600 to 1000 pixels); the Stone, Lighting
+and Render tabs are 360 pixels wide, so the picture stays large while the stone is looked
+at; a folded panel is a 40 pixel rail. Where the window is too narrow for the library, the picture and the
+panel together, the library folds itself to its rail and comes back when the window is
+wide enough for all of them (a library you folded yourself stays folded); the library
+unfolds again whenever you click into its search box. In a narrow window the panel
+lies under the picture at the full width, and in a window under 700 pixels high the
+<strong>3D View | Tier Editor</strong> switch shows one of the two (Chapter 3). F1 with the panel open
+opens the manual at the section of the tab that shows. The round <strong>?</strong> in the header
+of the Stone, Lighting and Render tabs opens that tab's section of the manual.</p>
+<p>At the foot of each tab, <strong>Reset This Tab</strong> (a quiet link) asks for confirmation (press it once to see
+&quot;Reset &lt;tab&gt;?&quot;, then <strong>Confirm</strong>, or <strong>Cancel</strong>). It puts back the defaults of that tab
+only:</p>
+<ul>
+<li><strong>Stone</strong> resets only the stone's render effects (below). It never touches the
+material, the color or the width, because those are edits of the design you can undo.</li>
+<li><strong>Lighting</strong> returns to the default rig, light direction, exposure, glare,
+head shadow and backdrop, and drops a loaded HDR map. Saved lightings are kept.</li>
+<li><strong>Render</strong> puts the quality preset, the live-view, compute and thumbnail values and the
+output defaults back.</li>
+</ul>
+<p>The gestures card and the folded or open state of the figures card and of the tab cards
+are not reset by Reset This Tab.</p>
+
+  </section>
+  <section id="the-stone-tab">
+    <h2><span class="sec-num">2.6</span> The Stone Tab</h2>
+<p>The design is the single source of truth for the stone. Everything here applies at once
+and, except where it says otherwise, is saved in the design and can be undone.</p>
+<figure class="fig fig-portrait" style="--fig-max: 452px">
+  <a href="../assets/images/manual_parameters_stone.png"><img src="../assets/images/manual_parameters_stone.png" width="720" height="1924" loading="lazy" alt="The Stone tab of the Parameters dock."></a>
+  <figcaption>Fig. 2.3 — The Stone tab of the Parameters dock.</figcaption>
+</figure>
+<p><strong>Material and color.</strong> The tab opens with an identity card: the material's name with its
+family line under it, and a <strong>Material Menu</strong> (the &quot;...&quot; button) holding <strong>RI Override</strong>,
+<strong>New/Edit Material...</strong>, <strong>Material Reference...</strong> and, while a preview runs, <strong>Preview
+Color</strong>. Under the name, chips give the material's facts, in this order: <strong>RI</strong> (the
+effective refractive index; a click on it opens the <strong>RI Override</strong> in the Advanced
+interface), <strong>Critical</strong> (the critical angle), <strong>Dispersion</strong> (B–G), <strong>SG</strong> (specific
+gravity), <strong>Mohs</strong> (hardness) and <strong>Toughness</strong> with its grade (for example &quot;Toughness
+Poor&quot; for a topaz).
+A chip is left out when no source gives its value, never filled with &quot;Not recorded&quot;. The
+card's <strong>cleavage line</strong> follows: &quot;Cleavage: ...&quot; in muted text, and in amber with a
+warning mark when the cleavage is a cutting risk (perfect, good or distinct). A custom
+material with no gem data shows &quot;No gem data yet — add it in the Material Editor&quot; there,
+and the link opens the editor. At the card's foot the <strong>Material Details...</strong> button opens
+the Material Reference window on this material, for care, fracture, sources, the weight and
+the curves (Chapter 6). Below the card
+are the <strong>Material</strong> combo (built-in materials, then your own, then &quot;Custom RI...&quot;) and,
+in the Advanced interface, <strong>Preview As...</strong>, then the body color as a list of tiles (one per color of the
+material; a stone with two body colors shows split tiles) plus a <strong>Custom</strong> tile that
+opens the tone/saturation/hue editor, and the Color Pattern card.
+The effects sit in cards that fold (Crystal Axis, Girdle &amp; Edges, Clarity, Play-of-Color
+or Schiller); each card remembers whether it was open.
+Choosing a material or color is an undoable edit of the design; the Design
+Settings panel of the Tiers tab shows the same material as a compact read-only chip with an <strong>Edit in
+Stone Tab</strong> link. Chapter 6 explains what the material changes and what it does not.</p>
+<p><strong>Preview As...</strong> (Advanced interface) A second combo that shows the stone in another material <em>without
+changing the design</em>. While you preview, the picture, exports and tilt videos use the
+preview material, and a persistent amber badge says so in the Stone tab, on the picture,
+in the Design Settings panel and in the Export and Tilt Video dialogs: &quot;Previewing
+&lt;material&gt;: not the design's material&quot;. <strong>Back to Design</strong> ends it. A preview never starts by itself, and
+no other control can leave the view on a material different from the design's: choosing
+a material in the Material combo edits the design (and an undo step), it does not start
+a preview, and while a preview is on the design's own edits are still made to the
+design. While previewing, a <strong>Preview Color</strong> control tries a color on the preview
+material (view only). <strong>Save &amp; Apply</strong> in the material editor and a color taken from the
+Rough Planner are explicit changes of the design's material: each is one undo step and
+ends a running preview. A preview that is running keeps its badge, with <strong>Back to
+design</strong>, on the picture in both interfaces.</p>
+<p><strong>Library designs.</strong> When the picture shows a catalog row you are only
+browsing and the editor's design is not on it, there is no design material to change. The tab then says <strong>Library design:
+shown as &lt;material&gt;</strong> and offers a view-only <strong>Material</strong> and <strong>Color</strong>, remembered as
+your preference for library rows and never saved with the catalog entry. The stone is
+shown at the girdle diameter its design file sets, or at the default 7 mm when the file
+sets none, and the effects below start from the defaults and are marked
+<strong>Not Saved (View Only)</strong>. Open the design for editing (a click on its card does it
+when nothing can be lost) and its own values return.</p>
+<p><strong>Stone Width (mm).</strong> One field, the design's girdle diameter, with undo. The Preform tab's
+<strong>Girdle Diameter</strong> is the very same value, so editing either field changes both, and a
+refresh of the design never overwrites a number you are still typing. Press Enter (or
+leave the field) to apply; the Preform tab's field applies the same way, on Enter or
+when you leave it. You can type arithmetic such as <code>6.5+0.25</code>. A blank field
+means &quot;not set&quot;: the tab then says &quot;Not set in the design: colors are shown for 7 mm&quot;.
+The note under the field says where things stand: &quot;Saved in the design: X mm.&quot;, &quot;Not
+set in the design: ...&quot; or &quot;Not applied yet: press Enter ...&quot; while what you typed
+differs from the design. The width matters because color depth grows with size
+(Chapter 6).</p>
+<p><strong>Material Effects.</strong> Four effects that belong to the individual stone and are saved in
+its design file (a <code>[render_effects]</code> table; Chapter 11):</p>
+<ul>
+<li><strong>Inclusion Haze</strong> — a milky veil from clean to milky. The slider is finer at the clean end.</li>
+<li><strong>Crystal Axis</strong> — <strong>As Material</strong> renders the material's own axis; <strong>Set for This Stone</strong>
+exposes a tilt 0–90° from the table normal and an azimuth 0–360°, presets such as
+<strong>Through the Table</strong> and <strong>In the Table Plane</strong>, and a Second Axis for a two-axis material.
+The section is for a birefringent material and says so for an isotropic one (Chapter 25).</li>
+<li><strong>Frosted Girdle</strong> — draw the girdle ground instead of polished.</li>
+<li><strong>Edge Rounding</strong> — soften the facet edges toward a faint rounded glint.</li>
+</ul>
+<p>A new design starts with all effects off, and opening a design restores its own values,
+so switching designs never carries one stone's effects over to the next. Dragging a slider
+shows the result at once and is written to the design as a single undo step when you
+pause. <strong>Reset This Tab</strong> turns all four off (one undoable edit).</p>
+<div class="fig-grid manual-gallery" style="--fig-cols: repeat(2, minmax(0, 1fr))">
+<figure class="fig">
+  <a href="../assets/images/fig_mat_diamond.jpg"><img src="../assets/images/fig_mat_diamond.jpg" width="900" height="600" loading="lazy" alt="The same stone as diamond."></a>
+  <figcaption>Fig. 2.4 — The same stone as diamond.</figcaption>
+</figure>
+<figure class="fig">
+  <a href="../assets/images/fig_mat_sapphire.jpg"><img src="../assets/images/fig_mat_sapphire.jpg" width="900" height="600" loading="lazy" alt="As sapphire."></a>
+  <figcaption>Fig. 2.5 — As sapphire.</figcaption>
+</figure>
+</div>
+<div class="fig-grid manual-gallery" style="--fig-cols: repeat(2, minmax(0, 1fr))">
+<figure class="fig">
+  <a href="../assets/images/fig_mat_emerald.jpg"><img src="../assets/images/fig_mat_emerald.jpg" width="900" height="600" loading="lazy" alt="As emerald."></a>
+  <figcaption>Fig. 2.6 — As emerald.</figcaption>
+</figure>
+<figure class="fig">
+  <a href="../assets/images/fig_mat_tanzanite.jpg"><img src="../assets/images/fig_mat_tanzanite.jpg" width="900" height="600" loading="lazy" alt="As tanzanite."></a>
+  <figcaption>Fig. 2.7 — As tanzanite.</figcaption>
+</figure>
+</div>
+  </section>
+  <section id="the-lighting--environment-tab">
+    <h2><span class="sec-num">2.7</span> The Lighting &amp; Environment Tab</h2>
+<figure class="fig fig-portrait" style="--fig-max: 452px">
+  <a href="../assets/images/manual_parameters_lighting.png"><img src="../assets/images/manual_parameters_lighting.png" width="720" height="1924" loading="lazy" alt="The Lighting &amp; Environment tab of the Parameters dock."></a>
+  <figcaption>Fig. 2.8 — The Lighting &amp; Environment tab of the Parameters dock.</figcaption>
+</figure>
+<p>One set of values describes the lighting everywhere: the live view, the lighting stored
+for a design, your saved lightings and the lighting a render job freezes. The tab has these
+parts, from the top:</p>
+<ul>
+<li><strong>The rig card</strong> — a picture of the rig, its short name, a one-line blurb, a chip
+(Lit model, Studio or Analysis) and <strong>Change</strong>. Change opens the <strong>gallery of rigs</strong>,
+grouped into LIT MODELS, STUDIO and ANALYSIS (the thirteen rigs listed under <em>Lighting</em>
+above); <strong>Close Lighting Rigs</strong> closes it. A studio rig, a lit model or an HDR map
+replaces the others.</li>
+<li><strong>MAIN LIGHT</strong> — the <strong>dome</strong> seen from above and its two fields, <strong>Light Azimuth in
+Degrees</strong> and <strong>Light Elevation in Degrees</strong> (see <em>Main light</em> above), then <strong>Exposure</strong>.
+You can also move the light by right-dragging, or Shift + left-dragging, in a traced view of the picture.
+While an HDR map is loaded the dome becomes the map's rotation dial: only the azimuth
+works, the caption reads <strong>Map Rotation</strong>, and the field is <strong>Map Rotation in Degrees</strong>
+(0° to 360°; right-dragging, or Shift + left-dragging, in the viewport turns the map
+too). The row <strong>Turns with the Camera</strong> keeps the map fixed relative to the view, so
+orbiting turns the stone under the same surroundings; off keeps the map fixed in the
+world. Switching it keeps the picture as it is. The turn belongs to the map: it is
+saved with a saved lighting, and used by exports, render jobs and tilt videos.</li>
+<li><strong>SURROUNDINGS</strong> — the <strong>Backdrop</strong> segment (As Lit, Black, Gray, White, each with a
+color dot), the <strong>Stone Shadow</strong> and <strong>Tray Reflection</strong> rows (a row that cannot work
+shows a reason chip, for example &quot;not with HDR&quot;, in place of its slider), and the
+<strong>HDR Environment Map</strong> row: &quot;None&quot; or the file name, <strong>Choose...</strong> (which picks a .hdr
+file and loads it in one step) and a clear button once one is loaded. After the Tray
+Reflection row comes the <strong>STONE POSE</strong> group: the rows <strong>Tilt</strong>, <strong>Turn</strong> and <strong>Spin</strong>
+(slider and field each), the buttons <strong>Face the Camera</strong> and <strong>Product Shot</strong>, and <strong>Reset</strong>
+in the group's title row, with a line saying that the stone rests on the tray at its lowest
+point, that the shadow and the reflection follow, and that the design, the Diagram, the
+metrics and the Tilt views stay as designed
+(see <em>Stone Pose</em> above). In the Simple interface the three rows Tilt, Turn and Spin are
+hidden; Reset, <strong>Face the Camera</strong>, <strong>Product Shot</strong> and the Alt + drag in the picture stay.</li>
+<li><strong>The Viewer card</strong> (Advanced interface; folded until opened, unless a value is off its default) —
+<strong>Surface Glare</strong> and <strong>Head Shadow</strong>, each with its reset link. Its summary reads
+&quot;Glare 100 % · head shadow 16°&quot;. Both gray out while an HDR map is loaded. In the Simple
+interface a value of the card that is off its default shows the note &quot;Some advanced
+settings are in use. Switch to Advanced to see them.&quot;</li>
+<li><strong>SAVED LIGHTINGS</strong> — chips with a rig picture and the name, the design's own
+starred. Click a chip to apply it; the &quot;...&quot; menu of a chip (<strong>Saved Lighting
+Options</strong>) holds Rename, Usable for Export and Delete. <strong>Save Current...</strong> in the
+section title opens the name row with the switch <strong>Include the camera pose</strong>.
+Under the chips, <strong>Use This Lighting for This Design</strong> (and <strong>Forget for This
+Design</strong> once one is saved; the group called &quot;Lighting This Design Opens With&quot;;
+Chapter 9). A saved lighting holds the whole look: rig, light direction, exposure,
+glare, backdrop, head shadow, the &quot;Stone Shadow&quot; and &quot;Tray Reflection&quot; settings, the
+HDR map if any, and optionally the camera pose, which then includes the Stone Pose.</li>
+</ul>
+<p>The camera buttons are not in this tab: the picture's View buttons or menu have them
+(Reset Camera, Front, Top, Bottom, Left, Right, Fit, Turn 90°).</p>
+<p>Because the tab sits beside the picture, a traced view can be lit without
+leaving it, and the Optimize tab's note about the studio rig links straight here
+(<strong>Change the Lighting Rig...</strong>).</p>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/viewing-live-render.jpg"><source src="../videos/viewing-live-render.mp4" type="video/mp4"><track kind="subtitles" src="../videos/viewing-live-render.vtt" srclang="en" label="Lesson steps" default><a href="../videos/viewing-live-render.mp4">Download the video (MP4)</a></video></div><figcaption><strong>The Traced Picture and Lighting</strong> · 2:00</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="the-render--output-tab">
+    <h2><span class="sec-num">2.8</span> The Render &amp; Output Tab</h2>
+<p>Open the <strong>Render &amp; Output</strong> tab for the list below. Every setting has a hover note that
+says what it does.</p>
+<figure class="fig fig-portrait" style="--fig-max: 452px">
+  <a href="../assets/images/manual_parameters_render.png"><img src="../assets/images/manual_parameters_render.png" width="720" height="1924" loading="lazy" alt="The Render &amp; Output tab of the Parameters dock."></a>
+  <figcaption>Fig. 2.9 — The Render &amp; Output tab of the Parameters dock.</figcaption>
+</figure>
+<p><strong>Quality presets.</strong> The tab opens with four tiles, <strong>Draft</strong>, <strong>Balanced</strong>, <strong>High</strong> and
+<strong>Custom</strong>, and a status line saying what is set. A preset sets the target samples, the
+resolution and the bounces; changing any detail below switches the tile to Custom, and
+Custom remembers your own values. Below the tiles the settings sit in cards that fold:
+<strong>Live View Details</strong>, <strong>Compute</strong>, <strong>Ray-Traced View</strong>, <strong>Library Thumbnails</strong>, and an
+<strong>EXPORTS START FROM</strong> card that shows where the Export and Tilt Video dialogs begin.
+The tilt performance curve opens from the Tilt Curve button of the picture.</p>
+<p>In <strong>Simple mode</strong> (Chapter 17) the tab shows the presets, Target Samples, Render Resolution, Denoise
+Live View and the output defaults. It hides Library Thumbnails (Preview Image Size and
+Preview Samples), Motion Preview Resolution, the Compute section (Live Compute with Live
+Transfer, Local Compute) and Max Ray Bounces; those are
+the Advanced settings below. A hidden setting keeps its value and still applies. (The two
+Library Thumbnails sliders are also shown in the preview question in either interface.) If one of
+them is not at its default, the tab says &quot;Some advanced settings are in use. Switch to
+Advanced to see them.&quot;</p>
+<p><strong>Live View Details</strong> (the first card, open by default; its summary names the preset)</p>
+<ul>
+<li><strong>Target Samples</strong> — how many samples per pixel the live render converges to, in powers
+of two (8 up to 1024; default 256). More samples mean a cleaner, less grainy image but a
+slower render.</li>
+<li><strong>Render Resolution</strong> — four fixed choices: 640×480, 800×600 (default),
+1280×720, 1920×1080.</li>
+<li><strong>Motion Preview Resolution</strong> (Advanced) — Off (default), Half, or Quarter: while
+you're actively dragging the camera, the app can render at a reduced
+resolution for smoother movement, then snap back to full resolution once
+you stop.</li>
+<li><strong>Max Ray Bounces</strong> (Advanced) — 4, 8, 12 (default), 24, 64, or 128. Higher values
+model more light bounces (useful for strongly dispersive or heavily
+faceted stones) at a rendering-time cost that grows faster on GPU than
+on CPU. The same six choices appear in the Export and Tilt Video dialogs.</li>
+<li><strong>Denoise Live View</strong> — a switch that smooths the grain out of the live picture while
+it builds up. It is the same switch as the Remote Coordinator dialog's &quot;Denoise Merged Image&quot;.</li>
+</ul>
+<p>The Target Samples slider, the Render Resolution box, the Motion Preview Resolution
+and Max Ray Bounces choices and the Denoise switch all change the preset tile to
+<strong>Custom</strong> when you touch them.</p>
+<p><strong>Compute (Advanced card)</strong> — its summary reads &quot;This PC · CPU&quot;, &quot;This PC · CPU + GPU&quot;
+or &quot;... + remote&quot;, and its first row, <strong>This PC</strong>, says what traces the picture.</p>
+<ul>
+<li><strong>Live Compute</strong> — Local Only, Remote Only, or Local + Remote (default,
+once a remote coordinator is configured) — see Chapters 9 and 10. The remote choices are
+offered only when a coordinator is configured, and a grayed choice says why in its hover
+note. Below it, the <strong>Live Transfer</strong> of the remote is shown read-only, with an <strong>Open
+Remote Settings...</strong> link; it is one control per remote, set in the Remote Coordinator
+dialog (Chapter 10).</li>
+<li><strong>Local Compute</strong> — CPU, CPU + GPU (default), or GPU Only. <strong>This choice
+only appears on a build compiled with GPU support</strong>; an ordinary build
+has no such choice and always renders on CPU. Even &quot;GPU Only&quot; quietly
+falls back to CPU for a scene the GPU can't handle (no usable graphics
+adapter, or an HDR environment map too large for the graphics card's
+memory limits), so nothing ever fails to render outright. Concave tools
+(Chapter 16) are traced on the graphics card like any other facet.</li>
+</ul>
+<p><strong>Ray-Traced View (Advanced card)</strong> — <strong>Smoothing</strong> (announced as Anti-Aliasing: Off, 4×,
+8× or 16×) sets how many fixed sample positions each pixel averages, and the <strong>Fire</strong>
+switch separates three color rays with the material's dispersion. A note under them lists
+what the Ray-Traced view leaves out (polarization, double refraction, haze, zoning, edge
+rounding, paths beyond the bounce cap).</p>
+<p><strong>Exports Start From.</strong> The Export and Tilt Video dialogs open with the settings of your last
+run: output size, samples, bounces, color space, compute target and transfer (and, for the
+video, the file-name template). Starting an export or a video remembers the values it used.
+The card shows both sets as two read-only lines, <strong>Still Picture</strong> and <strong>Tilt Video</strong>; the
+controls themselves are in the dialogs, where you can still change them for a single run.
+The links <strong>Open Export Dialog...</strong> (<strong>Export…</strong>) and <strong>Open Tilt Video...</strong> (<strong>Tilt…</strong>) on
+the lines open those dialogs. Resetting the tab puts the defaults back.</p>
+<p><strong>Library Thumbnails (Advanced card)</strong> — <strong>Renderer</strong> (announced as Thumbnail Renderer:
+Path-Traced or Ray-Traced), <strong>Backdrop</strong> (Thumbnail Backdrop: White, Gray or Black; Gray by
+default), <strong>Preview Image Size</strong> (96 to 256 pixels) and <strong>Preview Samples</strong> (32 to 512; shown
+for the Path-Traced renderer only) for the small pictures the catalog draws. The same
+choices appear as <strong>Picture Quality</strong> in the preview question, in either interface (above);
+both places change the same settings.</p>
+<p>The tilt-performance graph is not on this tab; it opens from the <strong>Tilt Curve</strong> button
+(below).</p>
+
+  </section>
+  <section id="reading-the-tilt-performance-graph">
+    <h2><span class="sec-num">2.9</span> Reading the Tilt-Performance Graph</h2>
+<p>Click <strong>Tilt Curve</strong> (in the picture's toolbar, or on the editor's command bar) to open <strong>Tilt Performance Curve Analysis</strong>. This
+answers a real cutting question: how does the stone's performance hold up
+as it tips away from being viewed straight-on?</p>
+<figure class="fig">
+  <a href="../assets/images/fig_tilt_curve.jpg"><img src="../assets/images/fig_tilt_curve.jpg" width="1800" height="1350" loading="lazy" alt="The Tilt Performance dialog with the brilliance curves of a spinel design."></a>
+  <figcaption>Fig. 2.10 — The Tilt Performance dialog with the brilliance curves of a spinel design.</figcaption>
+</figure>
+<p>The sweep covers −90° to +90° of tilt away from &quot;table-up&quot; (looking
+straight down through the table), in 1° steps, for the material currently
+selected. A caption reminds you that between the 181 measured points, the
+curve and any hover readout are straight-line interpolated, not
+freshly ray-traced. The graph always draws the full range, all tilts to ±90°; the
+Tilt Average Range preference (Chapter 17) does not change it.</p>
+<p><strong>The three curves:</strong></p>
+<ul>
+<li><strong>Brilliance % (Light Return)</strong> — the percentage of light returned to
+the eye at that tilt.</li>
+<li><strong>Windowing % (TIR Leakage)</strong> — the percentage of the face reading as
+see-through: light is passing straight through the pavilion instead of
+reflecting back, the classic &quot;fish-eye&quot; look.</li>
+<li><strong>Extinction % (Shadows)</strong> — the percentage of the face reading as dark,
+dead shadow instead of bright.</li>
+</ul>
+<p>Contrast and the zone shares have no tilt curve yet: the zones stay overhead, so a tilted
+reading would not be the viewer's own shadow.</p>
+<p>Choose a <strong>Tilt Axis</strong> — 0° (length), 45°, 90° (width), or 135° — to see
+the sweep along one particular compass direction around the stone, or turn
+on <strong>All</strong> to overlay all four at once. Three badges report the face-up
+(0° tilt) values for whichever axis is selected: Face-Up Brilliance,
+Face-Up Windowing, and Extinction Shadow.</p>
+<p>Computing all four full sweeps takes about a second and a half; the dialog
+shows an explicit &quot;Sweeping...&quot; message rather than a silent spinner while
+it works, and the result is kept so reopening the dialog on the same
+inputs doesn't repeat the wait.</p>
+<p>The sweep follows the stone's frosting: facets a design cuts frosted (Chapter 4,
+&quot;Frosting a Tier&quot;) scatter light, so a frosted design's curves differ from its
+polished ones, while a design without frosting is swept exactly as before.</p>
+<p><strong>Hovering the chart</strong> snaps to the nearest whole degree and shows a small
+floating card with a live mini-render of the stone at exactly that tilt
+and axis, plus the interpolated value of each visible curve at that point.</p>
+<p><strong>The curves always belong to the stone as it is loaded.</strong> Opening the
+dialog sweeps the current design, material and light, and a change to the
+facets while it is open starts a new sweep by itself. When the curves on
+screen no longer describe the stone, a <strong>Stale: Design Changed</strong> badge
+appears with a <strong>Recompute</strong> button that sweeps it again.</p>
+<p>A <strong>Copy 181-Point Data Table</strong> button at the bottom copies the full
+numeric sweep (all four axes) to the clipboard for your own analysis.</p>
+
+  </section>
+  <section id="next-steps">
+    <h2><span class="sec-num">2.10</span> Next Steps</h2>
+<p>Continue to Chapter 3 to load a design into the editor, or Chapter 9 to
+export a still image of what you're viewing here.</p>
+
+  </section>
+  <nav class="manual-pn" aria-label="Chapter navigation"><a class="card pn-prev" href="01-getting-started.html"><p class="pn-kind">← Previous</p><h3>Chapter 1: Getting Started</h3></a><a class="card pn-next" href="03-loading-and-tier-list.html"><p class="pn-kind">Next →</p><h3>Chapter 3: Loading a Design and the Tier List</h3></a></nav>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Pleochroma Gem Design Suite · &copy; 2026 suitable-name · <a href="https://github.com/suitable-name/pleochroma/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/suitable-name/pleochroma">Source on GitHub</a> · <a href="https://crates.io/crates/pleochroma">crates.io</a> · <a href="https://docs.rs/pleochroma">docs.rs</a> · <a href="https://www.youtube.com/@Pleochroma">YouTube</a> · <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a></p>
+    <p><a href="../">Overview</a> · <a href="../physics.html">Physics</a> · <a href="../web.html">Web app</a> · <a href="../mobile.html">Mobile app</a> · <a href="../materials.html">Materials</a> · <a href="../designs.html">Designs</a> · <a href="../comparison.html">Comparison</a> · <a href="../distributed.html">Distributed</a> · <a href="../gallery.html">Figures</a> · <a href="../project.html">Project</a> · <a href="../privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+WEBVTT
+
+00:00:09.933 --> 00:00:12.600
+What Solve does
+An edit only marks the design as not solved. Solve works out the depth of every
+
+00:00:12.600 --> 00:00:15.267
+tier and builds the stone to check that it closes.
+1. Find the Solve button at the left of the command bar. F5 does the same.
+
+00:00:15.267 --> 00:00:21.400
+2. Find the status strip under the tier table: one dot and one line say where
+the design stands.
+
+00:00:21.400 --> 00:00:23.400
+Turn auto-solve off
+The Auto-Solve list can solve for you after every edit. For this lesson switch
+
+00:00:23.400 --> 00:00:25.400
+it off, so you can watch what Solve does.
+1. Open the chevron on the right of the Solve button (the Auto-Solve menu) and
+
+00:00:25.400 --> 00:00:27.400
+choose Auto-Solve Off.
+2. If it already says Off, choose Auto-Solve 1 s and then Auto-Solve Off again.
+
+00:00:27.400 --> 00:00:34.400
+Look for: the Auto-Solve menu marks Off.
+
+00:00:34.400 --> 00:00:37.067
+Edit the design
+Change one angle and watch the design lose its solved state.
+
+00:00:37.067 --> 00:00:39.733
+1. Click the Crown Main row in the tier list.
+2. In the Tier tab, change Angle (deg) to 36 and press Enter.
+
+00:00:39.733 --> 00:00:58.600
+Look for: the status strip reads: Not solved -- click Solve to compute masts and
+validate this design.
+
+00:00:58.600 --> 00:01:01.267
+Press Solve
+Solve the edited design and see whether it still closes.
+
+00:01:01.267 --> 00:01:03.933
+1. Click Solve on the command bar, or press F5.
+Look for: the strip reads Closed solid with a volume, and its state word says
+
+00:01:03.933 --> 00:01:18.233
+Solved.
+
+00:01:18.233 --> 00:01:19.833
+Read the result
+A solved design shows real numbers again, and the strip says what Solve found.
+
+00:01:19.833 --> 00:01:21.433
+1. The dot is green and the line reads Closed solid and the volume, in the app's
+model units cubed.
+
+00:01:21.433 --> 00:01:23.033
+2. The small state word at the right of the strip says Solved. The other words
+are Stale, Solving and Failed.
+
+00:01:23.033 --> 00:01:24.633
+3. The state mark at the right of each tier row is a tick again.
+4. Click the link at the right end of the strip to see every current message in
+
+00:01:24.633 --> 00:01:30.667
+full.
+
+00:01:30.667 --> 00:01:33.333
+Put auto-solve back
+Choose the setting you want to work with.
+
+00:01:33.333 --> 00:01:36.000
+1. Open the chevron on the Solve button. Auto-Solve 300 ms is the usual choice:
+a small design then solves itself shortly after you stop typing.
+
+00:01:36.000 --> 00:01:44.800
+2. Choose Auto-Solve Off if you would rather press Solve yourself.

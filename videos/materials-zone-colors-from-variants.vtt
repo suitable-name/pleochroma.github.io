@@ -1,0 +1,125 @@
+WEBVTT
+
+00:00:10.900 --> 00:00:12.500
+A zone color from a variant
+A zone of a color pattern can take its color from a color variant of the stone's
+
+00:00:12.500 --> 00:00:14.100
+material, instead of a color you pick.
+1. Rubellite is the pink of a tourmaline and Verdelite its green. A variant has
+
+00:00:14.100 --> 00:00:15.700
+a color for each direction of the crystal, which one picked color cannot have.
+2. The zone keeps its own copy of the variant, so changing or deleting the
+
+00:00:15.700 --> 00:00:17.300
+variant later does not change the stone.
+3. This lesson zones a tourmaline like a watermelon: a Verdelite rim around a
+
+00:00:17.300 --> 00:00:30.433
+Rubellite core.
+
+00:00:30.433 --> 00:00:32.433
+Choose Tourmaline
+A tourmaline is a crystal with one special direction, and it has variants named
+
+00:00:32.433 --> 00:00:34.433
+for its colors.
+1. Open the Stone tab of the side panel (View > Stone Properties, or
+
+00:00:34.433 --> 00:00:36.433
+Ctrl+Alt+1).
+2. Set Material to Tourmaline. It applies at once.
+
+00:00:36.433 --> 00:00:42.633
+Look for: The Stone tab shows Tourmaline.
+
+00:00:42.633 --> 00:00:44.633
+Open the Color Pattern window
+The Color Pattern window opens over the editor, so this step and the next two
+
+00:00:44.633 --> 00:00:46.633
+carry everything you need.
+1. In the Stone tab find the Color Pattern card.
+
+00:00:46.633 --> 00:00:48.633
+2. Click Edit... on that card. The Color Pattern window opens.
+Look for: A window called Color Pattern opens with the stone on a stage, a
+
+00:00:48.633 --> 00:00:55.333
+Layers panel at the right and Start From..., Cancel and Done in its frame.
+
+00:00:55.333 --> 00:00:57.500
+Color the zones of the stone from its color variants.
+
+00:00:57.500 --> 00:00:59.500
+Start from the Watermelon template
+A template gives the stone its zones, and the variants then color them.
+
+00:00:59.500 --> 00:01:01.500
+1. Click Start From... in the header of the window. A gallery opens with Typical
+for Tourmaline, Templates and My Presets.
+
+00:01:01.500 --> 00:01:03.500
+2. Under Typical for Tourmaline click Watermelon, and wait for Solving colors...
+to end. It is built from the stone's own colors and variants.
+
+00:01:03.500 --> 00:01:10.867
+Look for: The Layers panel lists a Rim and a Core, top layer first.
+
+00:01:10.867 --> 00:01:12.467
+Take the zone colors from variants
+From variant says where the color of the selected layer comes from: Custom
+
+00:01:12.467 --> 00:01:14.067
+color, a color you pick, or a color variant of the material.
+1. In the Layers panel click the Core card. Open its From variant list.
+
+00:01:14.067 --> 00:01:15.667
+2. Pick Rubellite. The card now reads From Rubellite. If the list has no
+Rubellite, pick any other variant of it.
+
+00:01:15.667 --> 00:01:17.267
+3. Click the Rim card, open From variant and pick Verdelite.
+4. Click Done.
+
+00:01:17.267 --> 00:01:32.933
+Look for: The window closes, and the stone shows a green rim around a pink core.
+
+00:01:34.500 --> 00:01:36.500
+Look at it in Path-Traced
+The zones show where light travels through the stone, so the Path-Traced view is
+
+00:01:36.500 --> 00:01:38.500
+where to look.
+1. Click Path-Traced in the row of view pills above the picture (it reads Path
+
+00:01:38.500 --> 00:01:40.500
+in a narrow window), and give the picture a moment to settle.
+Look for: The picture shows the stone lit with traced light, in the colors you
+
+00:01:40.500 --> 00:01:50.900
+chose.
+
+00:01:50.900 --> 00:01:52.233
+Color tiles, From variant and typical zoning
+The selected layer shows Color tiles, one for each direction of the crystal, and
+
+00:01:52.233 --> 00:01:53.567
+a stone offers typical patterns that use variants.
+1. Click Done in the Color Pattern window if it is still open.
+
+00:01:53.567 --> 00:01:54.900
+2. The Color tiles say how many colors a layer you pick has: one Color tile,
+Along c and Across c for a crystal with two directions, or the three tiles α, β
+
+00:01:54.900 --> 00:01:56.233
+and γ for three. Click a tile to open the color picker, and Use Color keeps the
+color. A layer with a single color on such a crystal shows an amber notice with
+
+00:01:56.233 --> 00:01:57.567
+Convert, which gives it a color for each direction.
+3. In the Stone tab, Typical Zoning for Tourmaline now colors its watermelon
+
+00:01:57.567 --> 00:02:02.300
+patterns with the Rubellite and Verdelite variants, when the material has them.

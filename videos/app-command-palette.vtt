@@ -1,0 +1,44 @@
+WEBVTT
+
+00:00:09.300 --> 00:00:11.300
+A search box for every action
+The palette lists every action of the program in one small window.
+
+00:00:11.300 --> 00:00:13.300
+1. Press Ctrl+K (or Ctrl+Shift+P, or choose Edit, then Command Palette...) to
+open it. The cursor is already in its search box.
+
+00:00:13.300 --> 00:00:15.300
+2. Type a few letters of the action's name. The letters only have to appear in
+order, so sv finds Save and dsolve finds Deep Solve.
+
+00:00:15.300 --> 00:00:29.333
+3. Up and Down move the highlight, Enter runs the command and Esc closes the
+palette.
+
+00:00:29.333 --> 00:00:32.000
+Run a command
+While the palette is open this panel stays visible at the top right of the
+
+00:00:32.000 --> 00:00:34.667
+window, so you can keep reading it.
+1. Press Ctrl+K and type diag.
+
+00:00:34.667 --> 00:00:43.233
+2. Check that the highlighted row reads Diagram View, then press Enter.
+Look for: The Diagram view shows three flat panels, and the palette has closed.
+
+00:00:43.233 --> 00:00:45.233
+Dim rows explain themselves
+A command that cannot run right now is dimmed, with the reason under its name.
+
+00:00:45.233 --> 00:00:47.233
+1. Open the palette and type slice. While the Diagram view shows, Toggle Slice
+Mode is dim and says Not available in the Diagram view.
+
+00:00:47.233 --> 00:00:49.233
+2. Choosing a dim row does not close the palette. It shows a short message
+instead, so you learn why.
+
+00:00:49.233 --> 00:00:57.000
+3. Close the palette with Esc, and press 1 to go back to the Solid view.

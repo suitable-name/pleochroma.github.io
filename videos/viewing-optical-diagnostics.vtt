@@ -1,0 +1,74 @@
+WEBVTT
+
+00:00:11.733 --> 00:00:15.733
+Choose Path-Traced
+Optical Diagnostics belongs to the Path-Traced picture, so start there.
+
+00:00:15.733 --> 00:00:30.300
+1. Click Path-Traced in the mode segment at the top left of the picture; Solid
+together with Path-Traced works too.
+
+00:00:30.300 --> 00:00:33.433
+Path-Traced mode is active for optical diagnostics.
+
+00:00:33.433 --> 00:00:35.433
+Enable Optical Diagnostics
+Open Optical Diagnostics beside the picture and enable the master switch.
+
+00:00:35.433 --> 00:00:37.433
+1. Select Enable Optical Diagnostics. Wait for a matching Draft or Ready map.
+2. Cyan diagonal lines show Windowing: a pavilion exit, possibly after
+
+00:00:37.433 --> 00:00:39.433
+reflection.
+Look for: The separate colored layer follows the current picture. The persistent
+
+00:00:39.433 --> 00:00:46.267
+legend says analytical light paths.
+
+00:00:46.267 --> 00:00:48.267
+Choose an Effect
+Switch from Windowing to Extinction, then try Brilliance and Fire individually.
+
+00:00:48.267 --> 00:00:50.267
+1. Clear Windowing and select Extinction. Magenta crosses mark paths that did
+not qualify as returned.
+
+00:00:50.267 --> 00:00:52.267
+2. Brilliance means an illuminated upward return outside the model observer
+shadow. Fire is dispersion potential in weighted degrees, and can coexist with
+
+00:00:52.267 --> 00:01:04.733
+Brilliance.
+
+00:01:04.733 --> 00:01:07.400
+Orbit and Inspect a Region
+Close the panel, orbit the stone, then reopen the panel and hover a stone
+
+00:01:07.400 --> 00:01:10.067
+region.
+1. The old layer disappears during movement. Wait for the map for the new pose.
+
+00:01:10.067 --> 00:01:30.767
+2. Read the center-ray entry surface, exit surface, reflection count and reason.
+Mixed subpixel surfaces are labeled.
+
+00:01:30.767 --> 00:01:32.367
+Export With Its Legend
+Open Export, choose Picture… in its menu, and explicitly include Optical
+
+00:01:32.367 --> 00:01:33.967
+Diagnostics.
+1. Choose Include Optical Diagnostics (4 Samples/Pixel); the export then adds a
+
+00:01:33.967 --> 00:01:35.567
+companion legend. Set the desired output size and samples, then Start Export.
+2. The PNG uses a separate four-sample diagnostic pass at the output dimensions.
+
+00:01:35.567 --> 00:01:37.167
+Its optical.txt companion records pose, material, lighting, selection, fixed
+Fire scale and limitations.
+
+00:01:37.167 --> 00:01:52.400
+3. Tilt videos have their own opt-in and a model caption. Ordinary exports
+remain clean when the checkbox is clear.

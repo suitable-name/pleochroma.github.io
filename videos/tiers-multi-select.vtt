@@ -1,0 +1,40 @@
+WEBVTT
+
+00:00:10.300 --> 00:00:12.967
+Pick two tiers
+A group of ticked tiers can be changed in one go.
+
+00:00:12.967 --> 00:00:15.633
+1. Open the Tier List Menu above the tier list and click Select to show tick
+boxes, then tick Crown Main and Pavilion Main.
+
+00:00:15.633 --> 00:00:37.233
+2. Or Ctrl+click rows one at a time, or Shift+click to pick a range.
+Look for: a bar above the table says 2 selected.
+
+00:00:37.233 --> 00:00:39.900
+Offset them together
+Offset adds the same number of degrees to every ticked tier.
+
+00:00:39.900 --> 00:00:42.567
+1. In the bar above the table, type 1 in the deg box and click Offset.
+Look for: Crown Main reads 35.50 and Pavilion Main has moved by one degree as
+
+00:00:42.567 --> 00:00:58.100
+well.
+
+00:00:58.100 --> 00:01:02.100
+Delete them together
+Delete in the bar removes every ticked tier.
+
+00:01:02.100 --> 00:01:10.133
+1. Click Delete in the bar above the table.
+Look for: only Table and Girdle are left.
+
+00:01:10.133 --> 00:01:14.133
+More on groups
+A group stays until you clear it.
+
+00:01:14.133 --> 00:01:19.967
+1. Clear in the bar drops the group without touching a tier.
+2. Adopt Sel. (Advanced) adopts the imported meets of the ticked tiers only.

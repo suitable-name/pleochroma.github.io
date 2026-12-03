@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:11.367 --> 00:00:12.500
+Two rays, two curves
+Light in a uniaxial stone splits into two rays. The ordinary ray sees the main
+
+00:00:12.500 --> 00:00:13.633
+refractive-index curve of the material. The extraordinary ray sees another
+index, and its own dispersion.
+
+00:00:13.633 --> 00:00:14.767
+1. Per-Axis Curves: Simple adds the birefringence to the main curve as one
+constant, so both rays disperse alike.
+
+00:00:14.767 --> 00:00:15.933
+2. Curves lets you type the Sellmeier or Cauchy coefficients of the
+extraordinary ray, so each ray has its own fire. A biaxial stone gets an alpha
+
+00:00:15.933 --> 00:00:17.067
+and a gamma curve.
+3. Some built-in materials, such as Sapphire, carry curves of their own. This
+
+00:00:17.067 --> 00:00:18.200
+lesson makes one for a material of your own.
+4. The switch belongs to the Advanced interface. If the pill at the top left of
+
+00:00:18.200 --> 00:00:30.933
+the window reads Simple, click it to switch to Advanced before you open the
+Material Editor.
+
+00:00:30.933 --> 00:00:31.933
+Give the extraordinary ray a curve
+The Material Editor opens over the window, so this step carries everything you
+
+00:00:31.933 --> 00:00:32.933
+need.
+1. Open the Stone tab of the side panel (View > Stone Properties, or
+
+00:00:32.933 --> 00:00:33.933
+Ctrl+Alt+1). Click the … button on the material card (Material Menu), then
+New/Edit Material... to open the Material Editor.
+
+00:00:33.933 --> 00:00:34.933
+2. Pick Sapphire in Load Preset Template. It fills in a uniaxial material.
+3. Type a Material Name that no built-in material uses, for example Tutorial
+
+00:00:34.933 --> 00:00:35.933
+curves.
+4. Under Per-Axis Curves, click Curves. Curve For reads Extraordinary Ray, and
+
+00:00:35.933 --> 00:00:36.933
+its fields start from a Cauchy fit of the numbers above.
+5. Change one coefficient a little, and read the line under the fields: nd, the
+
+00:00:36.933 --> 00:00:37.933
+spread and the Abbe number of that ray.
+6. Click Save.
+
+00:00:37.933 --> 00:00:55.100
+Look for: A toast says Saved custom material with the name you typed.
+
+00:00:55.100 --> 00:00:57.100
+Use it on the design
+Saving only adds the material to the lists. The design keeps its own material
+
+00:00:57.100 --> 00:00:59.100
+until you change it.
+1. In the Stone tab, open the Material drop-down: your material is listed after
+
+00:00:59.100 --> 00:01:01.100
+the built-ins. Pick it.
+2. To change the curve later, open the Material Editor, pick the material and
+
+00:01:01.100 --> 00:01:07.467
+click Curves again.
+
+00:01:07.467 --> 00:01:09.067
+More in the Material Editor
+The same dialog holds two more sections for a material of your own.
+
+00:01:09.067 --> 00:01:10.667
+1. Inclusion Families: up to four families of needles or platelets, each with a
+direction, a density, a color and a width. The Stone tab then shows them as part
+
+00:01:10.667 --> 00:01:12.267
+of the material, and they are edited here, not there.
+2. Play-of-Color: switch it on, choose whether it imitates an opal or a
+
+00:01:12.267 --> 00:01:13.867
+labradorite, and set the pattern, size, color range, purity and coverage. Reseed
+draws a new arrangement and Reset To Defaults goes back to the imitated
+
+00:01:13.867 --> 00:01:18.467
+material's.

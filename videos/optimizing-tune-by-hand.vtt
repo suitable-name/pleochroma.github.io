@@ -1,0 +1,93 @@
+WEBVTT
+
+00:00:10.300 --> 00:00:11.900
+Open the Tune view
+Tune goes through the tiers one at a time, so you can nudge each angle and keep
+
+00:00:11.900 --> 00:00:13.500
+what helps.
+1. Tune is part of the Advanced interface: if the Optimize tab shows no Tune
+
+00:00:13.500 --> 00:00:15.100
+view, click the half of the Simple | Advanced pill in the header that is not
+lit.
+
+00:00:15.100 --> 00:00:16.700
+2. Click Optimize, the third tab at the top of the inspector below the tier
+list.
+
+00:00:16.700 --> 00:00:30.767
+3. At the top of the tab, click Tune. Search is the other view.
+Look for: a list headed Tiers (Tuning Order) with the pavilion main first.
+
+00:00:30.767 --> 00:00:32.767
+Nudge the pavilion
+One small step at a time shows what an angle does.
+
+00:00:32.767 --> 00:00:34.767
+1. Click the Pavilion Main row of the list. A title with the tier's name and
+angle appears over a row of nudge buttons.
+
+00:00:34.767 --> 00:00:36.767
+2. Click +0.1 to make the angle a tenth of a degree steeper.
+Look for: the title reads 40.10 degrees, and the FACE-UP figures in the viewport
+
+00:00:36.767 --> 00:00:53.600
+show what the nudge did.
+
+00:00:53.600 --> 00:00:56.267
+Accept the pavilion
+Accept says you are happy with a tier.
+
+00:00:56.267 --> 00:00:58.933
+1. Click Accept.
+Look for: a dot beside Pavilion Main turns green, and a toast says it was
+
+00:00:58.933 --> 00:01:07.733
+accepted and kept as a trial.
+
+00:01:07.733 --> 00:01:10.400
+Go on to the crown
+Next Tier picks the next tier that is not accepted yet.
+
+00:01:10.400 --> 00:01:13.067
+1. Click Next Tier. The crown main is picked.
+2. Click +0.1 to nudge it.
+
+00:01:13.067 --> 00:01:31.967
+Look for: the title reads 34.60 degrees.
+
+00:01:31.967 --> 00:01:35.967
+Accept the crown
+Every accepted tier is a trial you can come back to.
+
+00:01:35.967 --> 00:01:46.100
+1. Click Accept.
+Look for: a dot beside Crown Main turns green.
+
+00:01:46.100 --> 00:01:47.233
+What else Tune shows
+Tune is the same tools in a smaller loop.
+
+00:01:47.233 --> 00:01:48.400
+1. The VS BASELINE figures over the picture show the change against the Baseline
+after every nudge. Set as Baseline in this view makes the design as it is now
+
+00:01:48.400 --> 00:01:49.533
+the new Baseline.
+2. Accept and Next accepts the picked tier and moves on in one click.
+
+00:01:49.533 --> 00:01:50.667
+3. The History tab's Trials view lists the two accepted tiers as trials with the
+origin Tune.
+
+00:01:50.667 --> 00:01:51.800
+4. The small sweep of the picked tier's angle is folded until you ask for it:
+click Show sweep (or Jump to Best, which opens it). A star marks the best angle,
+
+00:01:51.800 --> 00:01:52.967
+and a click on the chart or Jump to Best sets that angle. Pair With opens Two
+Tiers with the tier filled in. Up and Dn on the picked row reorder the list, and
+
+00:01:52.967 --> 00:02:25.500
+so does Alt+Up and Alt+Down.

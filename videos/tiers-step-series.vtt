@@ -1,0 +1,47 @@
+WEBVTT
+
+00:00:10.400 --> 00:00:13.067
+A ladder of tiers
+A step cut has a row of tiers whose angles climb by a fixed step. Generate Steps
+
+00:00:13.067 --> 00:00:15.733
+writes the whole ladder in one go.
+1. Click Steps / Mirror above the tier table to open the ladder form.
+
+00:00:15.733 --> 00:00:31.100
+2. Its fields are the name, the start angle, the step, the count N, the indices
+and an optional anchor.
+
+00:00:31.100 --> 00:00:33.100
+Generate a crown ladder
+Three crown rungs, 4 degrees apart, all on the main ring.
+
+00:00:33.100 --> 00:00:35.100
+1. Fill in the form: name Step, start 30, step 4, N 3, indices 0:12:96.
+2. Leave anchor empty.
+
+00:00:35.100 --> 00:00:37.100
+3. Leave Keep Linked unticked.
+4. Click Generate.
+
+00:00:37.100 --> 00:01:12.200
+Look for: three new rows, Step1, Step2 and Step3, at 30.00, 34.00 and 38.00.
+
+00:01:12.200 --> 00:01:14.867
+Edit one rung
+After Generate, each rung is an ordinary tier.
+
+00:01:14.867 --> 00:01:17.533
+1. Double-click the ANGLE cell of Step2.
+2. Type 35 and press Enter.
+
+00:01:17.533 --> 00:01:29.200
+Look for: Step2 reads 35.00; Step1 and Step3 did not move.
+
+00:01:29.200 --> 00:01:33.200
+One Undo for the ladder
+The whole ladder went in as one Undo step.
+
+00:01:33.200 --> 00:02:00.267
+1. Press Ctrl+Z twice to take back the edit and then the whole ladder.
+2. Press Ctrl+Y twice to put them back.

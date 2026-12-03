@@ -1,0 +1,104 @@
+WEBVTT
+
+00:00:11.000 --> 00:00:13.000
+Open the History tab
+The History tab lists every change you make to the open design, newest first,
+
+00:00:13.000 --> 00:00:15.000
+with a small picture of the design at that step.
+1. Click History, the last tab at the top of the inspector below the tier table.
+
+00:00:15.000 --> 00:00:17.000
+2. At the top of the tab, check that Steps is picked. Variants is the other
+view.
+
+00:00:17.000 --> 00:00:30.433
+Look for: the tab lists one row, Start.
+
+00:00:30.433 --> 00:00:32.433
+Change the crown
+Make a first change and watch it appear in the list.
+
+00:00:32.433 --> 00:00:34.433
+1. Double-click the ANGLE cell of the Crown Main row in the tier table, or pick
+the row and press F2.
+
+00:00:34.433 --> 00:00:36.433
+2. Type 36 and press Enter.
+Look for: a new row at the top of the History tab, above Start, with a picture
+
+00:00:36.433 --> 00:00:56.933
+and a line saying what the step did.
+
+00:00:56.933 --> 00:00:59.600
+Change the pavilion
+Make a second change.
+
+00:00:59.600 --> 00:01:02.267
+1. Double-click the ANGLE cell of the Pavilion Main row, type 41 and press
+Enter.
+
+00:01:02.267 --> 00:01:23.467
+Look for: two rows above Start. The newest one has the Now mark.
+
+00:01:23.467 --> 00:01:25.467
+Go back one step
+Click a row to go to that step.
+
+00:01:25.467 --> 00:01:27.467
+1. In the History tab, click the row just under the top one: the step after the
+crown change.
+
+00:01:27.467 --> 00:01:29.467
+2. The design changes to what it was at that step. The tier table and the
+viewport follow at once. The top row is now dimmed and reads undone.
+
+00:01:29.467 --> 00:01:35.400
+Look for: Pavilion Main reads 40.00 again, and Crown Main stays at 36.00.
+
+00:01:35.400 --> 00:01:39.400
+Go back to Start
+Any step can be reached from any other, not only the one next to it.
+
+00:01:39.400 --> 00:01:49.300
+1. Click the Start row at the bottom of the list.
+Look for: Crown Main reads 34.50 again.
+
+00:01:49.300 --> 00:01:51.967
+Go forward again
+Steps you went past stay in the list until you make a new change.
+
+00:01:51.967 --> 00:01:54.633
+1. Click the top row, the newest step. It is dimmed because it is ahead of where
+you stand.
+
+00:01:54.633 --> 00:02:01.300
+Look for: Crown Main reads 36.00 and Pavilion Main 41.00.
+
+00:02:01.300 --> 00:02:05.300
+Undo from where you stand
+Undo and Redo keep working after a jump.
+
+00:02:05.300 --> 00:02:13.933
+1. Press Ctrl+Z, or click Undo on the command bar.
+Look for: Pavilion Main is back at 40.00, and the Now mark moved down one row.
+
+00:02:13.933 --> 00:02:15.533
+A new change drops the undone steps
+One rule to know before you rely on the list.
+
+00:02:15.533 --> 00:02:17.133
+1. The design stands at the first change now, and the pavilion change is dimmed
+as undone.
+
+00:02:17.133 --> 00:02:18.733
+2. If you changed the design now, for example another crown angle, the undone
+step would be dropped from the list for good. This is the same rule as after
+
+00:02:18.733 --> 00:02:20.333
+Undo and then editing.
+3. Creating a new design, opening a file or loading a library design starts a
+
+00:02:20.333 --> 00:02:24.633
+new history: the list begins again with Start. The history is not saved with the
+design file.

@@ -1,0 +1,99 @@
+WEBVTT
+
+00:00:10.233 --> 00:00:11.833
+Keep a trial
+A trial is the design as it is now, kept with its figures, so you can try
+
+00:00:11.833 --> 00:00:13.433
+something else and come back to it.
+1. The VS BASELINE card at the left of the picture shows the figures of the
+
+00:00:13.433 --> 00:00:15.033
+design against the Baseline (in the Advanced interface; Simple shows the figures
+alone).
+
+00:00:15.033 --> 00:00:16.633
+2. Click Keep as Trial in the header of that card, or press Ctrl+Shift+K. A
+narrow view folds the card to one line: click the arrow at its right end to open
+
+00:00:16.633 --> 00:00:29.933
+it.
+Look for: a toast says Kept as Trial 1.
+
+00:00:29.933 --> 00:00:32.600
+Change the crown
+Give the next trial something to differ in.
+
+00:00:32.600 --> 00:00:35.267
+1. Double-click the angle of the Crown Main row in the tier list, or pick the
+row and press F2.
+
+00:00:35.267 --> 00:00:53.600
+2. Type 36 and press Enter.
+Look for: the Crown Main row shows 36.00.
+
+00:00:53.600 --> 00:00:57.600
+Keep a second trial
+Keep this version too.
+
+00:00:57.600 --> 00:01:06.467
+1. Click Keep as Trial again, or press Ctrl+Shift+K.
+Look for: a toast says Kept as Trial 2.
+
+00:01:06.467 --> 00:01:09.133
+Open the Trials view
+The trials are listed in the History tab, next to the steps and the variants.
+
+00:01:09.133 --> 00:01:11.800
+1. Click History, the last tab at the top of the inspector below the tier list.
+2. At the top of the tab, click Trials. Steps and Variants are the other views.
+
+00:01:11.800 --> 00:01:19.833
+Look for: a table with a Baseline line and the two trials under it, each with
+five figures.
+
+00:01:19.833 --> 00:01:21.833
+Restore the first trial
+Restore brings a trial's design back.
+
+00:01:21.833 --> 00:01:23.833
+1. Click the row of Trial 1. The stone shows that trial while it is picked; a
+click on the picked row puts the design back.
+
+00:01:23.833 --> 00:01:25.833
+2. Click Restore under the table.
+Look for: a toast says Restored Trial 1, and Crown Main reads 34.50 again in the
+
+00:01:25.833 --> 00:01:36.200
+tier table (scroll the table to the Crown group if it is out of view).
+
+00:01:36.200 --> 00:01:38.867
+Make a trial the Baseline
+A trial can also become the Baseline every figure is read against.
+
+00:01:38.867 --> 00:01:41.533
+1. Click the row of Trial 2, then click Set as Baseline.
+Look for: a toast says Baseline set: Trial 2, and the VS BASELINE card now reads
+
+00:01:41.533 --> 00:02:00.767
+against it.
+
+00:02:00.767 --> 00:02:02.367
+Where else trials come from
+Keeping by hand is not the only way to get one.
+
+00:02:02.367 --> 00:02:03.967
+1. The tools keep trials for you: the design just before an Optimize or a
+Retarget is applied, a candidate applied from Optimize, an angle or a pair used
+
+00:02:03.967 --> 00:02:05.567
+from a sweep, and a tier accepted in Tune. The Origin column says where each
+came from.
+
+00:02:05.567 --> 00:02:07.167
+2. Record Every Change keeps one trial for every change you make, at most one a
+second. Undo and Redo never add one.
+
+00:02:07.167 --> 00:02:10.267
+3. Sort orders the table by a figure, best first. A star keeps a trial when the
+list is full: it holds 50, and the oldest unstarred trial drops first.

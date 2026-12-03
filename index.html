@@ -93,7 +93,7 @@
     <p class="subtitle">Spectral path tracer and faceting-design CAD for cut gemstones</p>
     <p class="cta-row">
       <a class="cta" href="#downloads">Download for Windows, macOS or Linux</a>
-      <a class="cta cta-secondary" href="https://github.com/suitable-name/pleochroma/tree/main/apps/pleochroma-cut/docs/manual">Read the user manual</a>
+      <a class="cta cta-secondary" href="manual/">Read the user manual</a>
     </p>
   </div>
 
@@ -137,7 +137,7 @@
       </a>
       <a class="card" href="editor.html">
         <h3>Studio and CAD</h3>
-        <p>A catalog of designs, a Live Render view you can light and frame, optional optical-effect overlays, and an Edit place that solves, optimizes and retargets cutting instructions.</p>
+        <p>A catalog of designs, a picture of the stone you can light and frame, optional optical-effect overlays, and an editor beside it that solves, optimizes and retargets cutting instructions.</p>
       </a>
       <a class="card" href="editor.html#rough-planner">
         <h3>Rough planner</h3>
@@ -173,7 +173,7 @@
       </a>
       <a class="card" href="editor.html#cutting-mode">
         <h3>Cutting mode and tutorials</h3>
-        <p>The cutting instructions one step per page for the bench, and 96 short tutorials, one for each CAD function, plus video tutorials on YouTube.</p>
+        <p>The cutting instructions one step per page for the bench, and 97 short tutorials, one for each CAD function, plus video tutorials on YouTube.</p>
       </a>
       <a class="card" href="editor.html#the-cutting-sheet">
         <h3>Meet points you can cut to</h3>
@@ -254,8 +254,9 @@
     <h2><span class="sec-num">4</span>The studio</h2>
     <p>
       <code>pleochroma-cut</code> is the desktop application: a catalog of
-      designs on the left and, on the right, the selected design in four places:
-      Live Render, Edit, Cutting Instructions and Files &amp; Downloads. The
+      designs on the left and, on the right, the selected design in three places:
+      Design (the picture of the stone beside the editor and the Stone, Lighting and Render
+      tabs), Cutting Instructions and Files &amp; Downloads. The
       catalog is a local database with no account, searchable by shape, index gear, facet count and
       length/width ratio, and it can also browse a remote coordinator's catalogue.
       The viewport offers a fast solid preview, a lightweight Ray-Traced view,
@@ -279,10 +280,10 @@
       palette that reaches most actions by name.
     </p>
     <figure class="fig">
-      <a href="assets/images/fig_studio_main.png">
-        <img src="assets/images/fig_studio_main.png" width="1800" height="1080" alt="Pleochroma studio main window: the Catalog and the live Solid view of the stone" loading="lazy">
+      <a href="assets/images/fig_studio_main.jpg">
+        <img src="assets/images/fig_studio_main.jpg" width="1800" height="1080" alt="Pleochroma studio main window: the Catalog, the live path-traced view of the stone and the tier editor" loading="lazy">
       </a>
-      <figcaption>Fig. 5 — The studio: the catalog on the left and the live Solid view of the stone on the right.</figcaption>
+      <figcaption>Fig. 5 — The studio: the catalog on the left, the live path-traced view of the stone in the middle and the tier list and inspector on the right.</figcaption>
     </figure>
     <p class="more"><a href="editor.html">More on the studio</a> &middot; <a href="editor.html#render-jobs">Render jobs and the command line</a></p>
   </section>
@@ -299,9 +300,12 @@
       original design and offer only results that keep them. For a design with
       concave tiers they and the angle sweep score the stone with its tools, the
       library previews draw it with them, and the GPU traces up to 128 tool
-      placements, every one a design can hold. Angle
+      placements, every one a design can hold. Design Paths goes beyond angles: it names
+      what looks weak in the pattern of a stone and proposes structural changes that can be
+      cut (tiers added, split or merged, another table), each with pictures and figures, and
+      changes nothing until you apply one. Angle
       sweeps, history and variants, a
-      step-by-step cutting mode for the bench and 96 short tutorials are built
+      step-by-step cutting mode for the bench and 97 short tutorials are built
       around it. Whole tiers or single facets can be frosted: the renders show
       them matte, the tilt curves follow them, the cutting sheet marks them and
       <code>.psdd</code> and <code>.gcs</code> files keep them, while the live
@@ -326,9 +330,9 @@
     </p>
     <figure class="fig">
       <a href="assets/images/fig_cad_edit.jpg">
-        <img src="assets/images/fig_cad_edit.jpg" width="1800" height="1080" alt="Edit tab: solid view with a selected facet, the Tiers list and the Inspector" loading="lazy">
+        <img src="assets/images/fig_cad_edit.jpg" width="1800" height="1080" alt="Design tab: solid view with a selected crown tier, the Tiers list and the Inspector" loading="lazy">
       </a>
-      <figcaption>Fig. 6 — Editing tier angles and constraints in the cutting instructions.</figcaption>
+      <figcaption>Fig. 6 — Editing tier angles and constraints in the Design tab.</figcaption>
     </figure>
     <p class="more"><a href="editor.html#cad-solver">More on the faceting CAD</a> &middot; <a href="editor.html#rough-planner">The Rough planner</a></p>
   </section>
@@ -530,9 +534,9 @@
     <div class="status">
       <span class="status-label">START HERE</span>
       <p>
-        The <a href="https://github.com/suitable-name/pleochroma/tree/main/apps/pleochroma-cut/docs/manual">user manual</a> is the documentation for the
+        The <a href="manual/">user manual</a> is the documentation for the
         desktop application. Begin with
-        <a href="https://github.com/suitable-name/pleochroma/blob/main/apps/pleochroma-cut/docs/manual/01-getting-started.md">Chapter 1, Getting Started</a>,
+        <a href="manual/01-getting-started.html">Chapter 1, Getting Started</a>,
         which walks through the main window; the manual has 29 chapters and
         three appendices. The same manual opens inside the
         program from <strong>Help &rarr; User Manual</strong>, and F1 opens the
@@ -571,18 +575,18 @@
 pleochroma-cut</code></pre>
     </div>
     <p>
-      Then open a design from the catalog, click Live Render, pick a material
+      Then open a design from the catalog, choose Path-Traced on the picture, pick a material
       and a lighting, and the render starts. A first render takes a few clicks
       and no settings. At the first start the program builds the GPU renderers'
       shaders in the background, and a card shows the progress. The
-      <a href="https://github.com/suitable-name/pleochroma/tree/main/apps/pleochroma-cut/docs/manual">user manual</a>
+      <a href="manual/">user manual</a>
       explains every window step by step, and it is also built into the program
       under Help &rarr; User Manual.
     </p>
     <p>
       <strong>Video tutorials:</strong> video tutorials are on the
       <a href="https://www.youtube.com/@Pleochroma">Pleochroma YouTube channel</a>.
-      The program also has 96 short tutorials of its own (Help &rarr;
+      The program also has 97 short tutorials of its own (Help &rarr;
       Tutorials), one for each CAD function.
     </p>
     <p class="more"><a href="editor.html#install-cli">More on installing, building and the command line</a></p>
@@ -622,7 +626,7 @@ pleochroma-cut</code></pre>
       <li>Frosted facets show in the renders and the tilt curves, but the live Checks numbers, the optimizer, Retarget and Compare score every facet as polished.</li>
       <li>Every concave tool placement is sized from the finished flat stone's width, and Deep Solve does not handle designs with concave tiers.</li>
       <li>The Rough planner reads OBJ, STL and PLY meshes up to 64 MiB, repairs small defects, and falls back to a convex outline for very heavy, open or self-crossing meshes; a smooth scan that is too heavy is refused.</li>
-      <li>Remote rendering uses protocol 45: update the app, the CLI, the coordinator, every worker and the Android app together. Render jobs that use the new options are saved as job formats 3 to 8, which older versions refuse.</li>
+      <li>Remote rendering uses protocol 46: update the app, the CLI, the coordinator, every worker and the Android app together. Render jobs that use the new options are saved as job formats 3 to 8, which older versions refuse.</li>
       <li>The <code>.gcs</code> export is experimental: its files have not yet been opened in Gem Cut Studio.</li>
     </ul>
     <p class="more"><a href="project.html#status">The full list, with the limits and their reasons</a></p>

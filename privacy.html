@@ -182,8 +182,15 @@
     </ul>
     <p>
       The app writes diagnostic messages, which can include file paths and the names of files you
-      open, to Android's system log on the device, also in release builds. It writes no log file and
-      sends no logs anywhere.
+      open, to Android's system log on the device, also in release builds. It writes a log file only
+      when you switch the tracer log on in the developer options, and it always keeps a one-line
+      note of the graphics step in progress, which names no design. It sends no logs anywhere on its
+      own.
+    </p>
+    <p>
+      Developer options can write a diagnostic log on your device, and after a crash Android may
+      keep a memory snapshot of the app. Both stay on the device unless you choose to e-mail them;
+      the e-mail is prepared in your mail app and you decide whether to send it.
     </p>
 
     <h3>Files you open, save, share or print</h3>

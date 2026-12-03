@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 7: A New Design from Scratch: A Worked Example — Pleochroma user manual</title>
+<meta name="description" content="A full walkthrough that builds an 8-fold stone tier by tier.">
+<!-- seo:start -->
+<link rel="canonical" href="https://pleochroma.com/manual/07-new-design-worked-example.html">
+<meta name="theme-color" content="#16171a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pleochroma">
+<meta property="og:title" content="Chapter 7: A New Design from Scratch: A Worked Example — Pleochroma user manual">
+<meta property="og:description" content="A full walkthrough that builds an 8-fold stone tier by tier.">
+<meta property="og:url" content="https://pleochroma.com/manual/07-new-design-worked-example.html">
+<meta property="og:image" content="https://pleochroma.com/assets/images/fig_new_design.png">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="manual">
+<header class="masthead">
+  <div class="container">
+    <a href="../" class="brand"><img src="../assets/images/icon.png" width="256" height="256" alt="">Pleochroma</a>
+    <nav>
+      <a href="../">Overview</a>
+      <a href="../physics.html">Physics</a>
+      <a href="../editor.html">Studio &amp; CAD</a>
+      <a href="../web.html">Web app</a>
+      <a href="../mobile.html">Mobile app</a>
+      <a href="../materials.html">Materials</a>
+      <a href="../designs.html">Designs</a>
+      <a href="../comparison.html">Comparison</a>
+      <a href="../distributed.html">Distributed</a>
+      <a href="../gallery.html">Figures</a>
+      <a href="../project.html">Project</a>
+    </nav>
+    <a href="https://github.com/suitable-name/pleochroma" class="gh-link">GitHub</a>
+  </div>
+</header>
+
+<main class="container manual-main">
+  <div class="page-head">
+    <p class="crumbs"><a href="index.html">User manual</a> › Design</p>
+    <span class="tag">Chapter 7</span>
+    <h1>A New Design from Scratch: A Worked Example</h1>
+    <p class="subtitle">A full walkthrough that builds an 8-fold stone tier by tier.</p>
+    <details class="manual-chapters"><summary>All chapters</summary><div class="ch-parts"><div class="ch-part"><p class="ch-part-name">Start here</p><ul><li><a href="01-getting-started.html"><span class="ch-num">1</span>Getting Started</a></li><li><a href="02-catalogue-and-viewing.html"><span class="ch-num">2</span>Browsing the Catalog and Viewing a Design</a></li><li><a href="22-tutorials.html"><span class="ch-num">22</span>Tutorials and the Welcome Tour</a></li><li><a href="17-preferences-and-accessibility.html"><span class="ch-num">17</span>Preferences and Accessibility</a></li><li><a href="19-command-palette-and-keyboard.html"><span class="ch-num">19</span>The Command Palette and the Keyboard</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Design</p><ul><li><a href="03-loading-and-tier-list.html"><span class="ch-num">3</span>Loading a Design and the Tier List</a></li><li><a href="04-editing-tiers.html"><span class="ch-num">4</span>Editing Tiers</a></li><li><a href="07-new-design-worked-example.html" aria-current="page"><span class="ch-num">7</span>A New Design from Scratch: A Worked Example</a></li><li><a href="16-concave-tiers.html"><span class="ch-num">16</span>Concave Tiers</a></li><li><a href="13-solid-inspection-view.html"><span class="ch-num">13</span>The Solid Inspection View</a></li><li><a href="18-history-and-variants.html"><span class="ch-num">18</span>History and Variants</a></li><li><a href="20-cutting-mode.html"><span class="ch-num">20</span>Cutting Mode</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Solve and improve</p><ul><li><a href="05-solving.html"><span class="ch-num">5</span>Solving</a></li><li><a href="08-deep-solve-optimize-adopt.html"><span class="ch-num">8</span>Deep Solve, Optimize, Adopt and Apply</a></li><li><a href="31-design-paths.html"><span class="ch-num">31</span>Design Paths</a></li><li><a href="06-materials-and-refractive-index.html"><span class="ch-num">6</span>Adapting a Design for Another Material</a></li><li><a href="14-retarget-snapshot-compare-tilt-curves.html"><span class="ch-num">14</span>Retarget, Baseline, Compare and Tilt Curves</a></li><li><a href="21-angle-sweeps.html"><span class="ch-num">21</span>Angle Sweeps</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Render and look</p><ul><li><a href="09-rendering-and-export.html"><span class="ch-num">9</span>Rendering and Export</a></li><li><a href="23-render-jobs.html"><span class="ch-num">23</span>Render Jobs</a></li><li><a href="10-remote-worker-setup.html"><span class="ch-num">10</span>Remote Worker Setup</a></li><li><a href="30-the-coordinator-window.html"><span class="ch-num">30</span>The Coordinator Window</a></li><li><a href="25-crystal-axis.html"><span class="ch-num">25</span>Crystal Axis</a></li><li><a href="26-surface-finish.html"><span class="ch-num">26</span>Surface Finish</a></li><li><a href="27-inclusions-and-silk.html"><span class="ch-num">27</span>Inclusions and Silk</a></li><li><a href="28-play-of-color-and-schiller.html"><span class="ch-num">28</span>Play-of-Color and Schiller</a></li><li><a href="29-custom-materials-and-color-patterns.html"><span class="ch-num">29</span>Custom Materials and Color Patterns</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Plan the rough</p><ul><li><a href="15-planning-a-rough.html"><span class="ch-num">15</span>Planning a Rough</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Files and help</p><ul><li><a href="11-saving-and-file-formats.html"><span class="ch-num">11</span>Saving and File Formats</a></li><li><a href="12-troubleshooting-and-limitations.html"><span class="ch-num">12</span>Troubleshooting and Limitations</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Appendices</p><ul><li><a href="appendix-a-glossary.html"><span class="ch-num">A</span>Appendix A: Glossary</a></li><li><a href="appendix-b-keyboard-shortcuts.html"><span class="ch-num">B</span>Appendix B: Keyboard Shortcuts</a></li><li><a href="appendix-c-render-materials.html"><span class="ch-num">C</span>Appendix C: Built-in Render Materials</a></li></ul></div></div></details>
+  </div>
+  <div class="chapter-intro">
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/new-design-walkthrough.jpg"><source src="../videos/new-design-walkthrough.mp4" type="video/mp4"><track kind="subtitles" src="../videos/new-design-walkthrough.vtt" srclang="en" label="Lesson steps" default><a href="../videos/new-design-walkthrough.mp4">Download the video (MP4)</a></video></div><figcaption><strong>New Design Walkthrough</strong> · 4:25</figcaption></figure></div>
+</div>
+
+  </div>
+  <section id="what-you-will-do">
+    <h2><span class="sec-num">7.1</span> What You Will Do</h2>
+<p>This chapter walks through building a simple design from nothing, tier by
+tier, putting Chapters 3-6 together in practice. It builds an 8-fold round
+brilliant-style stone: a girdle, pavilion main facets, crown main facets, and
+a table.</p>
+<p><strong>Shortcut: follow this chapter inside the app.</strong> The empty state (shown
+until a design is created, loaded or opened) has an &quot;Open the Worked Example&quot;
+card that opens an in-app guide panel walking through the same steps below.
+Reopen the guide any time from Help &gt; Guide: New Design Walkthrough, or find it as
+&quot;New design walkthrough&quot; in the tutorial browser (Help &gt; Tutorials..., Chapter 22),
+which also lists the other guided lessons and marks the ones you have finished. The card
+does not build the stone for you: the guide starts at Step 1, where you create
+an <strong>Empty</strong> design yourself, and you add every tier by hand -- or press <strong>Next</strong> on
+a step you have not done, and the guide makes the same entries for you.</p>
+<p>While the guide is open:</p>
+<ul>
+<li>Each step lists its actions as numbered lines, with the exact values to
+type, and outlines the control it is about: the New Design dialog, the
+inspector's Tier tab, the Stone tab of the side panel, the Solve button, the tier
+table, or the Preform tab.</li>
+<li>A step moves on by itself once its goal is reached (the tier exists with the
+right name, angle and indices; the material is applied; the design solves
+to a closed stone; and so on). The status chip reads &quot;Waiting for: ...&quot;
+until then, and &quot;Done&quot; for a moment before the next step. Any route to the
+goal counts: the tier form, an inline edit, Undo/Redo, or auto-solve
+finishing first (the toolbar's quick-add buttons do not count for the
+girdle: quick-add Girdle names the tier &quot;Girdle&quot; and adds no indices). <strong>Next</strong> on a
+step you have not done does it for you (it types the listed values into the same form,
+so <strong>Ctrl+Z</strong> undoes it); the optional yield step, whose girdle diameter is your own
+stone's, shows <strong>Skip Step</strong> instead, which moves on without it. <strong>Back</strong>
+returns to the previous step. The two reading steps -- checking the orbits
+(Step 8) and the closing note -- wait for <strong>Next</strong> (<strong>Finish</strong> on the closing
+note) instead.</li>
+<li>Controls the current step does not need are locked (dimmed, with a tooltip
+saying so), and so are their keyboard shortcuts -- including the tier
+table's per-row actions and the inspector tabs' contents. Selecting rows
+stays possible. Closing the guide with the
+x in its corner unlocks everything.</li>
+<li>The Simple interface leaves <strong>Exact Scale Value</strong> out of the Meets list for a
+new tier. The steps that ask for it (the girdle, the pavilion, the crown and
+the table) therefore show the Advanced controls while they are current, and
+say so in their explanation. The girdle step also names the <strong>Girdle Facet
+Preset</strong>, a shortcut that sets that entry for you.</li>
+<li>On a wide window's Tiers tab the guide sits in its own column beside the tier
+table. Everywhere else -- a narrow window, another tab of the side panel, and the
+other places (Cutting Instructions, Files &amp; Downloads) -- it floats near the
+window's bottom-right corner instead, so it never disappears mid-walkthrough.
+Drag the floating panel by its header to move it anywhere inside the window;
+it stays where you put it.</li>
+<li>The <strong>▾</strong> button in the guide's header collapses it (docked or floating) to a
+small &quot;Guide · Step N of M ▸&quot; pill; the guide keeps running. Click the pill
+to expand it again (a floating pill can also be dragged).</li>
+</ul>
+<p>The steps below are the authoritative, fuller description -- the in-app
+guide's text is a condensed version of them.</p>
+<p><strong>Note on this example.</strong> Every number below (angles, indices, scale values)
+is a constructed, illustrative example consistent with how the tier form and
+constraints actually work. Treat the angle values as a reasonable starting
+point for exploration, not as an authoritative cutting angle table -- refine
+them with Solve and Optimize (Chapters 5 and 8) once the design closes. The
+scale values were chosen so that this stone solves, closes and fits inside the
+blank with a thin girdle and a table of a sensible size; they are worked out in
+Steps 2 to 5. If you
+just want the finished stone, the New Design dialog's &quot;Standard Round
+Brilliant&quot; template creates a verified eight-tier round brilliant in one step,
+and its oval, cushion, emerald and princess neighbours do the same for those
+outlines (see &quot;Starting from a Shape Instead&quot; below).</p>
+
+  </section>
+  <section id="step-1-the-new-design-dialog">
+    <h2><span class="sec-num">7.2</span> Step 1: The New Design Dialog</h2>
+<p>Choose <strong>File</strong>, then <strong>New Design...</strong>, on the command bar (or File -&gt; New Design... at the top of the window, or the
+empty state's <strong>New Design...</strong> card) to open the New Design dialog. Its
+&quot;Start From&quot; section is a template gallery in three sections -- Shapes,
+Round Variants and Teaching Designs, and Blank. For this walkthrough, choose
+the <strong>Empty</strong> card (the single card under &quot;Blank&quot;) and build the tiers by hand
+below, so you see every step; the form then shows the full set of fields
+listed next. Picking a stone such as &quot;Standard Round Brilliant&quot; instead seeds
+its finished tier table immediately and shows a shorter form (material, index
+gear and stone width); see &quot;Starting from a Shape Instead&quot; below.</p>
+<figure class="fig fig-portrait" style="--fig-max: 592px">
+  <a href="../assets/images/fig_new_design.png"><img src="../assets/images/fig_new_design.png" width="1200" height="1506" loading="lazy" alt="The New Design dialog."></a>
+  <figcaption>Fig. 7.1 — The New Design dialog.</figcaption>
+</figure>
+<ul>
+<li><strong>Preform Shape</strong>: Cylinder.</li>
+<li><strong>Half-Width / Length-Width / Depth</strong>: <code>1.50</code> / <code>1.00</code> / <code>1.50</code> -- a
+blank with room around the stone below, so none of the preform's own walls
+clips it. The room under the culet is small (see the end of Step 5).</li>
+<li><strong>Index Gear</strong>: <code>96</code>.</li>
+<li><strong>Symmetry Order</strong>: <code>8</code>.</li>
+<li><strong>Mirror</strong>: on.</li>
+<li><strong>Starting Material</strong>: <code>(none)</code> -- you can change this any time afterward
+in the Stone tab of the side panel (Chapter 6), including to a custom catalog
+material.</li>
+</ul>
+<p>Click <strong>Create</strong> (or press Enter while the form is valid). This replaces the
+editor state with a brand-new, zero-tier design carrying exactly these
+settings. The viewport shows the cylinder preform with a small &quot;New design —
+no tiers yet. Add the girdle first.&quot; hint and a <strong>+ Add Tier</strong> button above it. Every one of these
+choices remains editable afterward through the Design Settings panel
+(gear/symmetry/mirror) or the tier form itself. If a field does not parse, the
+dialog stays open with your values and a message naming the field.</p>
+<h3 id="starting-from-a-shape-instead">Starting from a Shape Instead<a class="anchor" href="#starting-from-a-shape-instead" aria-label="Link to this section">#</a></h3>
+<p>The cards with a picture are ready-made stones. The five under <strong>Shapes</strong> are the
+everyday outlines: the <strong>Standard Round Brilliant</strong> (8-fold), an <strong>Oval
+Brilliant</strong> (2-fold, length to width 1.35), a <strong>Cushion Brilliant</strong> (4-fold), an
+<strong>Emerald Step Cut</strong> (2-fold, three steps on the crown and three on the
+pavilion, length to width 1.4) and a <strong>Princess Cut</strong> (a 4-fold square
+brilliant). <strong>Round Variants and Teaching Designs</strong> keeps the shallow and deep
+round brilliants and the two teaching designs. Each card shows a small solid
+picture of its stone (drawn in the background the first time you open the dialog,
+so the picture tile may be empty for a moment) and a &quot;Designed for ...&quot; line: the
+material and refractive index its facet angles were worked out for. Hover a card
+for its description.</p>
+<p>When a stone is picked, the lower half of the dialog shows three choices instead
+of the Empty form's fields:</p>
+<ul>
+<li><strong>Material</strong> -- the built-in materials, then your custom ones. It starts on the
+stone's own material. A line beneath says whether your choice changes the
+facet angles.</li>
+<li><strong>Index Gear</strong> -- only the gears this stone's facets still land on. Every
+facet position is carried to the new gear the way the Design Settings panel's
+gear remap does it (Chapter 6), and a gear is listed only when that stays
+exactly symmetric, on whole teeth and with no two positions of one tier merging.
+96 is always there; the others are usually 80 and 64 (the emerald step cut also
+allows 72 and 120), and 77 is never offered because it is not a multiple of any
+of these symmetry orders. The Empty form still takes any gear.</li>
+<li><strong>Stone Width (mm)</strong> -- how wide the finished stone is across the girdle. It
+becomes the design's girdle diameter, which scales weights and the cutting
+instructions. The box starts at 6.5; leave it empty to set the width later in
+the Stone tab, or type a number above 0 (at most 200). Create stays dimmed
+while the box holds something that is not a number.</li>
+</ul>
+<p><strong>Create</strong> builds the stone on its own rough, on the gear you chose, at the width
+you typed, and solves it, so the viewport shows a closed stone at once.
+Nothing is locked: the gear, symmetry and mirror can be changed afterwards like
+any other design's. The design starts as the template, so Undo never goes back to
+an empty schedule.</p>
+<p><strong>When the material is not the one the stone was designed for.</strong> If the refractive
+index of the material you picked differs from the design index shown on the card by
+more than 0.02, Create checks whether the pavilion is still safe in the material
+before the stone appears. It does what Retarget does with the &quot;Shift&quot; method
+(Chapter 6). A material with a higher index has a smaller critical angle, so no
+pavilion facet has to get steeper: the template's angles are used as authored, and
+the toast says so. A material with a lower index has a larger critical angle: where
+a pavilion facet would lose its margin, every pavilion angle gets steeper, only as
+far as it needs to stay safe, the crown follows the pavilion, and the masts are
+refitted so the stone still closes. The result
+is kept only if Retarget's validity check passes (the stone closes, keeps its
+girdle, including the thinnest point of the girdle band at its corners, keeps its
+table, and no facet vanishes); the toast then reads &quot;Pavilion angles adapted
+from n ... to n ..., as far as they need to stay safe; the crown follows the
+pavilion.&quot; with the check's figures. If the adapted stone would
+not be valid, Create keeps the template's own angles instead and says so in a
+warning toast, with the reason. You can still run Retarget afterwards (Chapter
+14) to try the Optimize method or a different crown policy. A material within 0.02
+of the design index leaves the angles alone.</p>
+<p>As with any new design, if the open design has unsaved changes, Create first asks
+whether to save or discard them.</p>
+<p>Because the gear has 96 teeth and the design is 8-fold, one representative
+facet position per repeat, evenly spaced, is:</p>
+<div class="code-block">
+  <div class="code-block-head"><span>text</span><button class="copy-btn">Copy</button></div>
+  <pre><code>0, 12, 24, 36, 48, 60, 72, 84</code></pre>
+</div>
+<p>(96 / 8 = 12 teeth apart.) You will reuse this same list of eight indices for
+every symmetric tier in this example.</p>
+
+  </section>
+  <section id="step-2-the-girdle-add-this-first">
+    <h2><span class="sec-num">7.3</span> Step 2: The Girdle (Add This First)</h2>
+<p>The girdle goes in first: its half-width sets the size of the whole stone,
+and it is the anchor of the girdle block. Each of the three blocks (girdle,
+pavilion, crown) needs an anchor of its own. This example gives each block an
+<strong>Exact Scale Value</strong> tier -- this step the girdle's, Steps 3 and 4 the
+pavilion's and the crown's (see Chapter 3's &quot;Anchors and Blocks&quot;). A pavilion
+or a crown can also be started on <strong>Center Point</strong> instead, which needs no
+number (Chapter 4).</p>
+<p><strong>The girdle angle must be exactly 90.0, not 0.0.</strong> This app classifies a
+tier's block from its angle (Chapter 3): 90 degrees is Girdle,
+and the tolerance is very tight, so it has to be typed exactly. A 0.0
+tier is Crown -- its facet normal points straight up, the same as the
+table -- so it would give you a second, smaller table stacked on top of
+the real one instead of a girdle, and the pavilion tiers below would end
+up bounded only by the cylinder preform's own wall rather than by a real
+girdle band.</p>
+<ol>
+<li>Click <strong>+ Add Tier</strong> (the hint over the viewport, or the
+tier table's toolbar), which opens the inspector's Tier tab in Add mode.
+<strong>Angle (deg)</strong>: <code>90.0</code> -- or click <strong>Girdle Facet Preset</strong>, which sets
+the angle to 90 and Meets to Exact Scale Value 1.0 in one click.</li>
+<li><strong>Meets</strong>: <strong>Exact Scale Value</strong>. Type the girdle's half-width, here
+<code>1.0</code>. This is the anchor of the girdle block. At 90 degrees the facet's
+normal points straight out from the center, so this scale value is
+genuinely a half-width, the way it reads: the girdle is 2.0 wide, flat to
+flat. (The Simple interface leaves <strong>Exact Scale Value</strong> out of the Meets
+list for a new tier, so the guide's step shows the Advanced controls. If
+you work without the guide, click the <strong>Girdle Facet Preset</strong>, which sets
+it for you, or switch to Advanced to pick it from the list.)</li>
+<li><strong>Name</strong>: <code>G1</code>.</li>
+<li><strong>Indices</strong>: <code>0, 12, 24, 36, 48, 60, 72, 84</code>.</li>
+<li>Click <strong>Add This Tier</strong>.</li>
+</ol>
+<p>Check the tier code at the start of this row in the tier table (just before the
+angle; Chapter 3) reads
+<strong>G1</strong> for this row before moving on -- that is your confirmation the girdle classified
+the way you intended.</p>
+
+  </section>
+  <section id="step-3-pavilion-main-facets">
+    <h2><span class="sec-num">7.4</span> Step 3: Pavilion Main Facets</h2>
+<p>Eight facets, one per repeat, angled steeply below the girdle.</p>
+<p>A <strong>scale value</strong> is the distance from the center of the blank to the facet's
+plane, measured straight out from the plane -- the facet's mast (Chapter 3). The
+girdle is vertical, so its scale value is its half-width. A sloping facet's
+plane sits at a distance that also depends on its angle, so the pavilion's and
+the crown's numbers below are not 1.0. The solver cannot work them out from
+meets alone: it needs one stated number in each block.</p>
+<ol>
+<li><strong>Angle (deg)</strong>: a starting value such as <code>40.0</code> (a typical pavilion
+main angle at this general RI range -- expect to refine this). Type the
+plain number: the <strong>P</strong> in the name you give in item 3 puts the tier on the
+pavilion side, below the girdle. Check the
+margin mark at the right end of the row (Chapter 6) once this tier exists. With no
+material selected yet, the design's effective RI is still its legacy
+default (1.54), whose critical angle is 40.5 degrees, so <code>40.0</code> sits just
+below it: the mark at the right end of the P1 row reads <strong>window -0.5°</strong> in red. That is expected
+for now; Step 6 picks a real material and fixes it.</li>
+<li><strong>Meets</strong>: <strong>Exact Scale Value</strong>, typing <code>0.56</code>. This is the anchor of
+the pavilion block. At 40.0 degrees it puts the culet, the point at the
+bottom, about 0.73 below the center, and the pavilion's top edge about 0.11
+above the center where it meets the girdle's flat face. (The Simple
+interface leaves <strong>Exact Scale Value</strong> out of the Meets list for a new
+tier, so the guide's step shows the Advanced controls; if you work without
+the guide, switch to Advanced.)</li>
+<li><strong>Name</strong>: <code>P1</code>.</li>
+<li><strong>Indices</strong>: <code>0, 12, 24, 36, 48, 60, 72, 84</code>.</li>
+<li>Click <strong>Add This Tier</strong>.</li>
+</ol>
+
+  </section>
+  <section id="step-4-crown-main-facets">
+    <h2><span class="sec-num">7.5</span> Step 4: Crown Main Facets</h2>
+<p>Eight facets, one per repeat, angled above the girdle.</p>
+<ol>
+<li><strong>Angle (deg)</strong>: a starting value such as <code>34.5</code>.</li>
+<li><strong>Meets</strong>: <strong>Exact Scale Value</strong>, typing <code>0.70</code>. This is the anchor of the
+crown block. At 34.5 degrees the crown's plane meets the girdle's flat
+face about 0.16 above the center. The girdle band is the gap between the
+pavilion's top edge and the crown's lower edge on that face: about 0.054
+thick, which is 2.7 percent of the stone's 2.0 width -- thin, but real. (The
+guide's step shows the Advanced controls for the same reason as Step 3.)</li>
+<li><strong>Name</strong>: <code>C1</code>.</li>
+<li><strong>Indices</strong>: <code>0, 12, 24, 36, 48, 60, 72, 84</code>.</li>
+<li>Click <strong>Add This Tier</strong>.</li>
+</ol>
+<p>The two numbers belong together. With the girdle at <code>1.0</code> as typed in Step 2
+and the angles in degrees, the pavilion's top edge on the girdle face is at
+<code>(sin(40) * 1.0 - 0.56) / cos(40)</code> and the crown's lower edge at
+<code>(0.70 - sin(34.5) * 1.0) / cos(34.5)</code>. If you change one of the two, change
+the other so the crown's edge stays above the pavilion's, or the girdle band
+gets thinner and finally vanishes.</p>
+
+  </section>
+  <section id="step-5-the-table">
+    <h2><span class="sec-num">7.6</span> Step 5: The Table</h2>
+<p>One flat facet at the top, not indexed around the gear.</p>
+<ol>
+<li><strong>Angle (deg)</strong>: <code>0.0</code>.</li>
+<li><strong>Meets</strong>: <strong>Exact Scale Value</strong>, typing <code>0.46</code>. A flat table faces
+straight up, so its scale value is simply its height above the center.
+0.46 makes the table about 57 percent as wide as the stone, with a crown
+about 0.30 high. (As in Steps 3 and 4, the guide's step shows the Advanced
+controls.)</li>
+<li><strong>Name</strong>: <code>T</code>.</li>
+<li><strong>Indices</strong>: leave blank.</li>
+<li>Click <strong>Add This Tier</strong>.</li>
+</ol>
+<p><strong>Why not Unspecified Vertex?</strong> That meet cuts the table until its plane passes
+through some vertex of the facets already there. This crown has only its eight
+main facets, which meet in a single point at the top, so the next vertex below
+that point is the girdle's top edge: the table would sink to the girdle and cut
+the whole crown away. A crown with star or bezel facets has vertices in between,
+and a table can meet one of those; this simple stone does not, so you state its
+height instead.</p>
+<p>The finished stone has these figures (Step 9 shows where to read the table
+percentage, the crown height, the pavilion depth and the total depth): girdle
+2.0 wide and 0.054 thick (2.7 percent of the width), table 57 percent of the
+width, crown 0.30 high (14.9 percent), pavilion 0.84 deep (42.0 percent), total
+depth 1.19 (59.6 percent). The culet sits 0.73 below the center and the table
+0.46 above it. The blank from Step 1 reaches 0.75 above and below the center,
+so no wall of the blank touches the stone, but the culet is only 0.019 above
+the blank's floor. If you refine the pavilion later and make it steeper or
+deeper, the stone will reach the floor and the blank will clip it: make the
+blank deeper first, in the inspector's Preform tab.</p>
+
+  </section>
+  <section id="step-6-pick-a-real-material">
+    <h2><span class="sec-num">7.7</span> Step 6: Pick a Real Material</h2>
+<p>Open the <strong>Stone</strong> tab of the side panel (View menu, or Ctrl+Alt+1; Chapter 6) and
+set <strong>Material</strong> to, say, <code>Diamond</code>. It applies at once, as one undo step. Watch the <strong>Effective RI</strong>/
+<strong>Critical Angle</strong> readouts update, and re-check the pavilion tier's margin
+mark at the new (higher) RI -- diamond's critical angle (~24.4 degrees) is
+much smaller than the legacy 1.54 default's (40.5 degrees), so the mark at the right end
+of the P1 row turns from red to green and reads <strong>+15.6°</strong> (Safe). If you picked a lower-RI
+material instead, you might see it stay at Marginal or Windows; adjust the
+pavilion angle if so, per Chapter 6's retargeting walkthrough.</p>
+
+  </section>
+  <section id="step-7-solve-and-check">
+    <h2><span class="sec-num">7.8</span> Step 7: Solve and Check</h2>
+<ol>
+<li>Click <strong>Solve</strong>.</li>
+<li>Read the status strip (Chapter 5):
+<ul>
+<li><code>Closed solid · volume ...</code> -- you have a valid stone. With the values
+above the line reads about <code>Closed solid · volume 1.7270 (model units³), L/W 1.000, H/W 0.596, C/W 0.149, P/W 0.420.</code> Continue to
+step 8.</li>
+<li><code>Pavilion has no anchor: set one of its tiers to Center Point, or give one a depth or a girdle thickness.</code> (the same for <code>Crown</code>; the girdle's
+sentence is <code>Girdle has no anchor: add a tier with an exact scale value.</code>)
+-- that block still has no anchor, for example because one of the Meets
+entries in Steps 2 to 5 was left on <strong>Named Facet(s)</strong> or <strong>Unspecified
+vertex</strong>. For the crown or pavilion, set one of its tiers to <strong>Center
+Point</strong> (it needs no number) or to <strong>Exact Scale Value</strong> as in the steps
+above (or add one more such tier, for the pavilion a pavilion depth or
+culet-point dimension) and Solve again; for the girdle, set one tier to
+<strong>Exact Scale Value</strong>. The tier table's own <strong>Add Anchor</strong>
+button on one of that block's rows opens the form on Exact Scale Value. The guide leaves the tier form and the
+tier table open on this step, so you can make the fix without leaving it.</li>
+<li><code>Degenerate</code> or <code>Unbounded</code> -- these name the tier(s) most likely
+responsible; check the angle and constraint on the tier you most
+recently added, or on whichever tier the message names -- a facet
+meeting the wrong neighbour, or an angle too shallow to intersect its
+neighbours, is the usual cause.</li>
+</ul>
+</li>
+</ol>
+
+  </section>
+  <section id="step-8-check-the-orbits">
+    <h2><span class="sec-num">7.9</span> Step 8: Check the Orbits</h2>
+<p>For each multi-index tier (girdle, pavilion mains, crown mains), read the
+small line under the tier's index positions in the tier list. A complete orbit
+is not listed, so the line shows no orbit count. If it shows a count such as
+<code>6/8 orbit</code>, an index position is missing or inconsistent --
+compare the tier's Indices field against the intended list, or, in the Advanced
+interface, choose <strong>Complete Orbit</strong> in the row's &quot;...&quot; menu.</p>
+
+  </section>
+  <section id="step-9-optional----yield-and-rendering">
+    <h2><span class="sec-num">7.10</span> Step 9: Optional -- Yield and Rendering</h2>
+<ol>
+<li>On the inspector's Preform tab (Chapter 4), in its Yield section, set
+<strong>Girdle Diameter (mm)</strong> to a real size (e.g. the girdle half-width you
+set in Step 2, doubled and converted to millimeters). Leave <strong>Specific
+Gravity Override</strong> blank: the carat-weight estimate then uses the
+specific gravity of the material you set in the Stone tab in Step 6
+(Diamond). The Girdle Diameter is the same value as the Stone tab's <strong>Stone
+Width</strong>; it sets how deep a colored stone's color looks, so for a colorless
+Diamond it changes nothing you can see, and the Specific Gravity Override never
+changes the render. Press Enter in the field (the yield inputs apply on Enter
+or when you leave the field), then Solve again --
+Volumetric Yield and Est. Carat Weight show values, and the
+same tab's Proportions group shows table %, crown height, pavilion
+depth, total depth, and length-to-width for this stone. (With auto-solve
+on, the solve happens by itself.)</li>
+<li>Choose <strong>Path-Traced</strong> on the picture's view switch to see the stone rendered -- it already shows the Diamond
+you picked in Step 6. Pick a lighting rig in the Lighting tab and check the brilliance/windowing/
+extinction readouts in the figures card. (The in-app guide completes this step when the
+girdle diameter is applied and names the traced picture on its closing step.)</li>
+</ol>
+<figure class="fig">
+  <a href="../assets/images/fig_fvs_sapphire.jpg"><img src="../assets/images/fig_fvs_sapphire.jpg" width="900" height="600" loading="lazy" alt="The finished design rendered in sapphire."></a>
+  <figcaption>Fig. 7.2 — The finished design rendered in sapphire.</figcaption>
+</figure>
+  </section>
+  <section id="step-10-a-note-on-manufacturability">
+    <h2><span class="sec-num">7.11</span> Step 10: A Note on Manufacturability</h2>
+<p>Every index above lands exactly on a real gear tooth by construction (they
+are all multiples of 12 on a 96-tooth gear), so this example should not
+trigger the &quot;index does not land on a gear tooth&quot; manufacturability warning
+described in Chapter 5. If you later change the index gear via the Design
+Settings panel's gear combo, review the remap confirmation's red-highlighted
+rows (Chapter 6) before confirming -- a lossy remap (e.g. 96 to 80 teeth) can
+introduce exactly this kind of off-tooth index.</p>
+
+  </section>
+  <section id="next-steps">
+    <h2><span class="sec-num">7.12</span> Next Steps</h2>
+<p>Continue to Chapter 8 to learn Deep Solve, Optimize, Adopt, and Apply -- the
+tools for verifying and improving a design once it closes.</p>
+
+  </section>
+  <nav class="manual-pn" aria-label="Chapter navigation"><a class="card pn-prev" href="06-materials-and-refractive-index.html"><p class="pn-kind">← Previous</p><h3>Chapter 6: Adapting a Design for Another Material</h3></a><a class="card pn-next" href="08-deep-solve-optimize-adopt.html"><p class="pn-kind">Next →</p><h3>Chapter 8: Deep Solve, Optimize, Adopt and Apply</h3></a></nav>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Pleochroma Gem Design Suite · &copy; 2026 suitable-name · <a href="https://github.com/suitable-name/pleochroma/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/suitable-name/pleochroma">Source on GitHub</a> · <a href="https://crates.io/crates/pleochroma">crates.io</a> · <a href="https://docs.rs/pleochroma">docs.rs</a> · <a href="https://www.youtube.com/@Pleochroma">YouTube</a> · <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a></p>
+    <p><a href="../">Overview</a> · <a href="../physics.html">Physics</a> · <a href="../web.html">Web app</a> · <a href="../mobile.html">Mobile app</a> · <a href="../materials.html">Materials</a> · <a href="../designs.html">Designs</a> · <a href="../comparison.html">Comparison</a> · <a href="../distributed.html">Distributed</a> · <a href="../gallery.html">Figures</a> · <a href="../project.html">Project</a> · <a href="../privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

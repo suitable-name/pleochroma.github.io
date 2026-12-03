@@ -1,0 +1,109 @@
+WEBVTT
+
+00:00:10.267 --> 00:00:11.600
+What the Stone tab can change
+The Stone tab holds four effects that change how the stone looks in a render.
+
+00:00:11.600 --> 00:00:12.933
+They belong to the design, not to the program.
+1. Inclusion Haze is a milky veil inside the stone, from clean to milky.
+
+00:00:12.933 --> 00:00:14.233
+2. Frosted Girdle draws the girdle band ground (matt) instead of polished.
+3. Edge Rounding softens the edges between facets from perfectly sharp toward a
+
+00:00:14.233 --> 00:00:15.567
+faint rounded glint.
+4. Stone Width sets how wide the stone is across the girdle in millimeters. A
+
+00:00:15.567 --> 00:00:16.900
+wider stone looks deeper in color.
+5. Open the Stone tab in the tab row of the side panel (or press Ctrl+Alt+1):
+
+00:00:16.900 --> 00:00:28.600
+the effects are under Material Effects, and Stone Width is under Size.
+
+00:00:28.600 --> 00:00:30.600
+Look at the stone in Path-Traced
+The effects show where light travels through the stone, so the Path-Traced view
+
+00:00:30.600 --> 00:00:32.600
+is where to look.
+1. Click Path-Traced in the row of view pills above the picture (it reads Path
+
+00:00:32.600 --> 00:00:34.600
+in a narrow window), and give the picture a moment to settle.
+Look for: The picture shows the stone lit with traced light, and the pills show
+
+00:00:34.600 --> 00:00:45.900
+Path-Traced as chosen, with Solid chosen as well or on its own.
+
+00:00:45.900 --> 00:00:47.500
+Add inclusion haze
+Tiny inclusions scatter the light inside a stone and give it a milky veil, the
+
+00:00:47.500 --> 00:00:49.100
+way silk does in a sapphire.
+1. Open the Stone tab if it is not open, and find Inclusion Haze under Material
+
+00:00:49.100 --> 00:00:50.700
+Effects.
+2. Drag the Inclusion Haze slider about a third of the way to the right and let
+
+00:00:50.700 --> 00:00:52.300
+go.
+Look for: The value beside the slider changes from Off to a number, and the
+
+00:00:52.300 --> 00:01:13.433
+picture clouds over after a moment.
+
+00:01:13.433 --> 00:01:17.433
+Frost the girdle
+A cut stone's girdle is often left ground instead of polished.
+
+00:01:17.433 --> 00:01:40.000
+1. In the Stone tab, switch Frosted Girdle on.
+Look for: The girdle band of the picture turns matt, and the switch shows on.
+
+00:01:40.000 --> 00:01:42.667
+Round the edges
+A real polished stone has edges that are not perfectly sharp.
+
+00:01:42.667 --> 00:01:45.333
+1. In the Stone tab, drag the Edge Rounding slider a little to the right and let
+go.
+
+00:01:45.333 --> 00:02:02.933
+Look for: The value beside the slider changes from Off to a small number, and
+the edges between facets catch a faint glint.
+
+00:02:02.933 --> 00:02:05.600
+Set the stone width
+The width changes the picture's color, not its shape.
+
+00:02:05.600 --> 00:02:08.267
+1. In the Stone tab, scroll to Size and click the Stone Width (mm) field.
+2. Type a width in millimeters, for example 8, and press Enter. You can type
+
+00:02:08.267 --> 00:02:18.300
+arithmetic too, for example 6.5+0.25.
+Look for: The line under the field says Saved in the design, with your width.
+
+00:02:18.300 --> 00:02:19.900
+One step each, saved with the design
+Every effect you set is its own step in the history.
+
+00:02:19.900 --> 00:02:21.500
+1. Click Undo to take the stone width back, and Undo again for the edge
+rounding, the frosted girdle and the haze. The Stone tab follows each one.
+
+00:02:21.500 --> 00:02:23.100
+2. Save the design: the effects and the width are in the file, and they come
+back when you open it.
+
+00:02:23.100 --> 00:02:24.700
+3. Reset This Tab at the foot of the Stone tab asks you to confirm, then puts
+every effect back to off as one step. It never changes the material or the
+
+00:02:24.700 --> 00:02:27.767
+shape.

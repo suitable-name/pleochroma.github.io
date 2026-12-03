@@ -1,0 +1,134 @@
+WEBVTT
+
+00:00:11.467 --> 00:00:13.467
+Choose the material
+Retarget moves a design from the material it is in to another one, so start by
+
+00:00:13.467 --> 00:00:15.467
+naming one.
+1. Open the Stone tab of the side panel (View > Stone Properties, or
+
+00:00:15.467 --> 00:00:17.467
+Ctrl+Alt+1).
+2. Set Material to Sapphire. It applies at once.
+
+00:00:17.467 --> 00:00:31.333
+Look for: the Stone tab shows Sapphire, with its RI and critical angle
+(Critical) chips beside it.
+
+00:00:31.333 --> 00:00:32.133
+How Shift works
+Shift is a formula: it makes the pavilion just steep enough to stay safe in the
+
+00:00:32.133 --> 00:00:32.933
+new material, and the crown follows.
+1. A pavilion facet is safe while it is steeper than the material's critical
+
+00:00:32.933 --> 00:00:33.733
+angle. What it has over that angle is its margin. Quartz has a lower refractive
+index than sapphire and so a larger critical angle: at 40 degrees the pavilion
+
+00:00:33.733 --> 00:00:34.533
+main is more than 5 degrees over sapphire's critical angle, and a little under
+quartz's.
+
+00:00:34.533 --> 00:00:35.333
+2. Shift makes every pavilion angle steeper by the same amount, just enough that
+each facet has 2 degrees of margin again, or the margin it had before if that
+
+00:00:35.333 --> 00:00:36.133
+was less. It goes no further: more margin than that is a question of brilliance,
+and that is Optimize's work.
+
+00:00:36.133 --> 00:00:36.933
+3. The crown follows the pavilion's stretch: every crown angle is scaled so the
+stone keeps its silhouette and its table size. Crown Handling (Advanced) offers
+
+00:00:36.933 --> 00:00:37.733
+the older rules: a fraction of the shift, or scaling by the critical-angle
+ratio.
+
+00:00:37.733 --> 00:00:38.533
+4. The other way round, into a material with a higher index, the critical angle
+gets smaller and every margin grows. Shift then moves no angle, and Apply
+
+00:00:38.533 --> 00:00:52.933
+changes the material only.
+5. The table and culet keep their angles, and the girdle is not touched at all.
+
+00:00:52.933 --> 00:00:53.633
+Retarget to quartz
+Review the proposal, read its verdict, and apply it.
+
+00:00:53.633 --> 00:00:54.367
+1. Click Retarget... on the command bar.
+2. Set Target Material to Quartz. A card under it shows its n_D and critical
+
+00:00:54.367 --> 00:00:55.100
+angle. Stay on 1. Shift.
+3. Read the table: Block, Tier, Old, New, Margin and Risk (Safe, Marginal or
+
+00:00:55.100 --> 00:00:55.833
+Windows) for each crown and pavilion tier. The pavilion main gets a little over
+2 degrees steeper and ends 2 degrees over quartz's critical angle, which reads
+
+00:00:55.833 --> 00:00:56.567
+Safe. The crown main follows it. The table and culet are grayed out and read Not
+changed.
+
+00:00:56.567 --> 00:00:57.300
+4. Wait until the line under the table no longer says Checking..., and read it:
+Valid, with the girdle and table figures and the stone's depth (for example
+
+00:00:57.300 --> 00:00:58.000
+depth 61 % (was 58 %)), or Not valid, with the reasons. Under it, Optical
+Comparison (Table Up) gives windowing, brilliance and extinction for the current
+
+00:00:58.000 --> 00:00:58.733
+stone, the current stone in Quartz, and the retargeted stone.
+5. Read the notes at the end: one says how far the pavilion moves, and why no
+
+00:00:58.733 --> 00:00:59.467
+further.
+6. Click Apply. This lesson goes on when the design has changed, and the dialog
+
+00:00:59.467 --> 00:01:00.200
+closes itself.
+Look for: the tier table shows new pavilion angles and the Stone tab shows
+
+00:01:00.200 --> 00:01:08.300
+Quartz.
+
+00:01:08.300 --> 00:01:10.967
+Undo the retarget
+One undo takes everything back.
+
+00:01:10.967 --> 00:01:13.633
+1. Press Ctrl+Z, or click Undo on the command bar.
+Look for: the pavilion main is back at its angle and the material is Sapphire
+
+00:01:13.633 --> 00:01:21.133
+again.
+
+00:01:21.133 --> 00:01:22.467
+When a change is Not valid
+A retarget can be refused before it changes anything.
+
+00:01:22.467 --> 00:01:23.800
+1. The verdict says Not valid when the stone would stop being a sound design:
+the facets no longer close, the girdle disappears or gets less than half as
+
+00:01:23.800 --> 00:01:25.133
+thick, the table sits below the top of the girdle, a tier loses facets, facets
+become too small to cut, or a tier that follows a relation cannot follow it any
+
+00:01:25.133 --> 00:01:26.467
+more.
+2. The inline comparison shows the shifted geometry and verdict where it can be
+
+00:01:26.467 --> 00:01:27.800
+drawn, so you can see what goes wrong.
+3. A row held at a limit shows (held) after its new angle: an angle never
+
+00:01:27.800 --> 00:01:31.833
+crosses the horizontal and is kept between 1 and 89.5 degrees.

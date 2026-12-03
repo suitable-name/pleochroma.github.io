@@ -1,0 +1,93 @@
+WEBVTT
+
+00:00:09.700 --> 00:00:11.700
+Turn the axis with your hand
+With the Crystal Axis showing, its handle can be dragged, as well as the sliders
+
+00:00:11.700 --> 00:00:13.700
+in the Stone tab.
+1. The handle is the round marker at the upper end of the axis line, marked
+
+00:00:13.700 --> 00:00:15.700
+Axis. Dragging it turns the axis around the stone's center, from straight up to
+flat.
+
+00:00:15.700 --> 00:00:27.700
+2. The picture follows while you drag, and one drag is one step in the history.
+3. Escape during a drag puts the axis back as it was when you pressed.
+
+00:00:27.700 --> 00:00:30.367
+Choose Sapphire
+The handle belongs to a material that has an axis, so start with the Sapphire.
+
+00:00:30.367 --> 00:00:33.033
+1. Open the Stone tab of the side panel (View > Stone Properties, or
+Ctrl+Alt+1).
+
+00:00:33.033 --> 00:00:40.367
+2. Set Material to Sapphire. It applies at once.
+Look for: The Stone tab shows Sapphire.
+
+00:00:40.367 --> 00:00:42.367
+Show the Crystal Axis
+The handle is part of the line over the stone.
+
+00:00:42.367 --> 00:00:44.367
+1. Click Crystal Axis in the toolbar above the picture. In a narrow view it is
+in the Show menu under the view pills: click Show, then Crystal Axis. If the
+
+00:00:44.367 --> 00:00:46.367
+line is already showing, click it twice.
+Look for: A purple line crosses the stone with a round handle marked Axis at its
+
+00:00:46.367 --> 00:00:56.567
+upper end.
+
+00:00:56.567 --> 00:00:59.233
+Drag the handle
+Press on the handle, move, and let go.
+
+00:00:59.233 --> 00:01:01.900
+1. Press on the round Axis handle, drag it to a new place and let go.
+Look for: The line leans to where you let go, the Stone tab shows Set for This
+
+00:01:01.900 --> 00:01:16.633
+Stone with a new Tilt and Azimuth, and the Axis angle over the picture has
+changed.
+
+00:01:16.633 --> 00:01:19.300
+Escape puts it back
+A turn you did not want can be dropped before you let go.
+
+00:01:19.300 --> 00:01:21.967
+1. Press on the handle again and drag it somewhere else, but do not let go.
+2. Press Escape. Then let go.
+
+00:01:21.967 --> 00:01:36.567
+Look for: The line jumps back to where it was before this drag.
+
+00:01:36.567 --> 00:01:39.233
+Undo the turn
+Every turn is one step in the history, however long the drag was.
+
+00:01:39.233 --> 00:01:41.900
+1. Click Undo, or press Ctrl+Z.
+Look for: The stone looks as the material has it again, and the Stone tab shows
+
+00:01:41.900 --> 00:01:48.500
+As Material selected.
+
+00:01:48.500 --> 00:01:50.500
+Back to the material's axis
+Set for This Stone and As Material are the two ends of the choice.
+
+00:01:50.500 --> 00:01:52.500
+1. In the Stone tab, find Crystal Axis.
+2. Click Set for This Stone to give the stone an axis of its own again, then
+
+00:01:52.500 --> 00:01:54.500
+click As Material to hand it back to the material.
+Look for: As Material is selected, the Tilt and Azimuth sliders are gone and the
+
+00:01:54.500 --> 00:02:13.833
+line lies on the material's own axis.

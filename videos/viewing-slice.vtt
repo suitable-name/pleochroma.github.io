@@ -1,0 +1,99 @@
+WEBVTT
+
+00:00:11.433 --> 00:00:13.033
+Switch Slice on
+Slice starts a new tier by drawing on the stone instead of typing an angle and
+
+00:00:13.033 --> 00:00:14.633
+an index.
+1. Make sure the Solid layer is on in the mode segment above the picture (Solid,
+
+00:00:14.633 --> 00:00:16.233
+or Solid together with a tracer).
+2. Click Slice in the toolbar above the picture (or press S with the stone in
+
+00:00:16.233 --> 00:00:17.833
+focus). In a narrow view it is in the Show menu under the view pills: click
+Show, then Slice.
+
+00:00:17.833 --> 00:00:31.033
+Look for: Slice is lit and the line under the toolbar says what to do.
+
+00:00:31.033 --> 00:00:33.033
+Draw a line
+The line says where the new facet goes and which side is cut away.
+
+00:00:33.033 --> 00:00:35.033
+1. Press on one side of the stone, drag across its upper part and release.
+2. The part to the right of your drag direction is cut away; three faint ticks
+
+00:00:35.033 --> 00:00:37.033
+mark that side.
+Look for: The new tier appears with a green outline and the line under the
+
+00:00:37.033 --> 00:00:50.500
+toolbar gives its angle and index.
+
+00:00:50.500 --> 00:00:53.167
+Flip the side
+If the cut would take the wrong side, you do not have to draw again.
+
+00:00:53.167 --> 00:00:55.833
+1. Click Flip in the strip under the toolbar (or press F).
+2. Click it again to come back to the first side.
+
+00:00:55.833 --> 00:01:04.133
+Look for: The green outline moves to the other side of the stone.
+
+00:01:04.133 --> 00:01:06.133
+Cut it in
+Move the provisional facet inward to choose how far it cuts into the stone.
+
+00:01:06.133 --> 00:01:08.133
+1. Drag the depth handle D, the blue square, inward.
+2. Stop when the line under the toolbar no longer says to drag the depth handle
+
+00:01:08.133 --> 00:01:10.133
+inward first.
+Look for: The line under the toolbar no longer asks for the depth handle, and
+
+00:01:10.133 --> 00:01:23.733
+the green outline now cuts into the stone.
+
+00:01:23.733 --> 00:01:26.400
+Symmetric or single
+The Symmetric pill decides how many facets the new tier has.
+
+00:01:26.400 --> 00:01:29.067
+1. Click Symmetric in the strip under the toolbar to turn it off: the cut
+becomes a single facet.
+
+00:01:29.067 --> 00:01:37.400
+2. Click it again to turn it back on.
+Look for: The Symmetric pill changes between lit and dark.
+
+00:01:37.400 --> 00:01:40.067
+Keep the facet
+Keeping turns the provisional facet into a real tier.
+
+00:01:40.067 --> 00:01:42.733
+1. Click Keep in the strip under the toolbar (or press Enter).
+Look for: A new row appears in the tier list and is selected, and Slice switches
+
+00:01:42.733 --> 00:01:49.500
+off.
+
+00:01:49.500 --> 00:01:53.500
+Undo the new tier
+A kept slice is one step in the history.
+
+00:01:53.500 --> 00:02:02.333
+1. Press Ctrl+Z, or click Undo.
+Look for: The new row is gone from the tier list.
+
+00:02:02.333 --> 00:02:05.500
+Done
+Slice is quick for a first sketch of a facet; the tier form is better for exact
+
+00:02:05.500 --> 00:02:11.300
+numbers.

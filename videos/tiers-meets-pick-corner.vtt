@@ -1,0 +1,59 @@
+WEBVTT
+
+00:00:10.833 --> 00:00:12.833
+Leave the table to the solver
+Picking a corner works on a tier that finds its depth from other facets, so the
+
+00:00:12.833 --> 00:00:14.833
+table stops being an exact scale value first.
+1. Click the Table row.
+
+00:00:14.833 --> 00:00:16.833
+2. Set Meets to Unspecified Vertex (Vertex segment); it applies at once.
+Look for: the Table row's detail line reads meet point, and the Tier tab shows a
+
+00:00:16.833 --> 00:00:32.800
+Meet Point row.
+
+00:00:32.800 --> 00:00:35.467
+Corners to choose from
+A corner is a point of the stone where three facets meet. The table could be cut
+
+00:00:35.467 --> 00:00:38.133
+to any corner of the crown, not only the shallowest.
+1. Meet Point: Chosen by the solver means no corner has been picked.
+
+00:00:38.133 --> 00:00:51.433
+2. Pick in View shows the stone as it is before the table is cut, with a ring on
+each corner the table can meet.
+
+00:00:51.433 --> 00:00:53.433
+Pick the corner
+Clicking a ring cuts the tier to that corner and remembers which corner it is.
+
+00:00:53.433 --> 00:00:55.433
+1. With the Table row selected, click Pick in View in the Meet Point row (or
+press M with the stone in focus).
+
+00:00:55.433 --> 00:00:57.433
+2. Click one of the rings on the stone. Esc leaves pick mode without changing
+anything.
+
+00:00:57.433 --> 00:01:14.600
+Look for: the Meet Point row names the tiers of the corner you clicked, and the
+stone is cut to it.
+
+00:01:14.600 --> 00:01:16.600
+Forget a pick
+A pick is kept until you clear it or change what the tier meets.
+
+00:01:16.600 --> 00:01:18.600
+1. Clear in the Meet Point row forgets the corner; the tier keeps its named
+facets and meets their shallowest point.
+
+00:01:18.600 --> 00:01:20.600
+2. Changing the Meets setting or the Facet Names of the tier forgets the pick
+too.
+
+00:01:20.600 --> 00:01:24.300
+3. Undo (Ctrl+Z) takes a pick or a clear back in one step.

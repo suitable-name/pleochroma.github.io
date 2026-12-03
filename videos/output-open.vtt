@@ -1,0 +1,35 @@
+WEBVTT
+
+00:00:10.367 --> 00:00:13.033
+Save the design first
+There has to be a file to open.
+
+00:00:13.033 --> 00:00:15.700
+1. Choose File > Save in the command bar.
+2. Choose a folder, keep the name offered and click Save.
+
+00:00:15.700 --> 00:00:31.333
+Look for: A toast names the file you saved.
+
+00:00:31.333 --> 00:00:34.000
+Open it
+Open replaces the design in the editor with the one in the file.
+
+00:00:34.000 --> 00:00:36.667
+1. Choose File > Open in the command bar (or press Ctrl+O).
+2. Choose the .psdd file you just saved.
+
+00:00:36.667 --> 00:00:44.833
+Look for: The window title names the file, and the design is as you saved it.
+
+00:00:44.833 --> 00:00:47.500
+More ways to open
+Open is not only for .psdd files.
+
+00:00:47.500 --> 00:00:50.167
+1. File, Open Recent lists the designs you opened or saved lately.
+2. Open also takes a plain .asc file, a GemCAD .gem file or a Gem Cut Studio
+
+00:00:50.167 --> 00:00:54.433
+.gcs file; the design is converted to .asc cutting instructions, and Save writes
+a new .psdd beside it, never over your file.

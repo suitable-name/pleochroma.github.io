@@ -1,0 +1,94 @@
+WEBVTT
+
+00:00:10.733 --> 00:00:13.400
+Set a Baseline
+The Baseline is a copy of the design and its solved depths, to compare against
+
+00:00:13.400 --> 00:00:16.067
+later. A Baseline is set when a design opens, so this step sets a fresh one on
+purpose.
+
+00:00:16.067 --> 00:00:24.733
+1. Open the Baseline menu on the command bar and click Set Baseline.
+Look for: a message says Baseline set.
+
+00:00:24.733 --> 00:00:27.400
+Change the crown
+Give the design something to differ in.
+
+00:00:27.400 --> 00:00:30.067
+1. Double-click the ANGLE cell of the Crown Main row in the tier table, or pick
+the row and press F2.
+
+00:00:30.067 --> 00:00:48.667
+2. Type 36 and press Enter.
+Look for: the Crown Main row shows 36.00.
+
+00:00:48.667 --> 00:00:50.000
+Compare to the Baseline
+The table says which angles moved.
+
+00:00:50.000 --> 00:00:51.333
+1. Click Compare to Baseline, next to Set Baseline. The Compare to Baseline
+window opens over the editor, so everything for this step is here.
+
+00:00:51.333 --> 00:00:52.667
+2. Read the line under the title. Its second line says in words how the stone
+differs optically, or No clear optical difference.
+
+00:00:52.667 --> 00:00:54.000
+3. Read the table: one row per tier with its Before and After angles, a Mast
+column with the signed change of the solved depth, and a Status of Same,
+
+00:00:54.000 --> 00:00:55.333
+Changed, Added or Removed. Crown Main reads Changed, the others Same.
+4. Click Close.
+
+00:00:55.333 --> 00:01:11.567
+Look for: a table of the tiers with Before and After columns.
+
+00:01:11.567 --> 00:01:13.567
+See both stones
+The compare window shows what the stone looks like before and after.
+
+00:01:13.567 --> 00:01:15.567
+1. Click Compare to Baseline again, then Compare Visually... at the bottom of
+the table.
+
+00:01:15.567 --> 00:01:17.567
+2. The compare window opens: a separate window you can move and resize.
+Look for: a window with the Baseline on the left and the design now on the
+
+00:01:17.567 --> 00:01:25.700
+right.
+
+00:01:25.700 --> 00:01:27.867
+Compare the two designs in the separate window.
+
+00:01:27.867 --> 00:01:29.000
+Read the compare window
+Close the compare window and the table when you have looked.
+
+00:01:29.000 --> 00:01:30.133
+1. Side by Side shows the two stones next to each other. Split Slider shows one
+stone with a draggable divider, the before design to its left and the after
+
+00:01:30.133 --> 00:01:31.267
+design to its right. Dragging turns both stones together, the mouse wheel zooms
+both and a double-click resets them.
+
+00:01:31.267 --> 00:01:32.433
+2. Solid is the flat gray view. Traced runs the path tracer at a modest fixed
+quality in each side's own material and starts once you stop turning the stone.
+
+00:01:32.433 --> 00:01:33.567
+3. Under the stones, a small table gives brilliance, windowing, extinction, fire
+and scintillation for both, with the change and the word better, worse or same.
+
+00:01:33.567 --> 00:01:34.700
+The figures are measured table up, in each side's own material, under the
+lighting chosen in the viewport when you opened Compare.
+
+00:01:34.700 --> 00:02:03.967
+4. A Baseline comparison only offers Close. Keep After and Discard belong to the
+Retarget and Optimize comparisons.

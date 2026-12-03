@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 22: Tutorials and the Welcome Tour — Pleochroma user manual</title>
+<meta name="description" content="Short guided lessons inside the program, one for each tool, and the welcome dialog a new user sees first.">
+<!-- seo:start -->
+<link rel="canonical" href="https://pleochroma.com/manual/22-tutorials.html">
+<meta name="theme-color" content="#16171a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pleochroma">
+<meta property="og:title" content="Chapter 22: Tutorials and the Welcome Tour — Pleochroma user manual">
+<meta property="og:description" content="Short guided lessons inside the program, one for each tool, and the welcome dialog a new user sees first.">
+<meta property="og:url" content="https://pleochroma.com/manual/22-tutorials.html">
+<meta property="og:image" content="https://pleochroma.com/assets/images/fig_build_step2.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="manual">
+<header class="masthead">
+  <div class="container">
+    <a href="../" class="brand"><img src="../assets/images/icon.png" width="256" height="256" alt="">Pleochroma</a>
+    <nav>
+      <a href="../">Overview</a>
+      <a href="../physics.html">Physics</a>
+      <a href="../editor.html">Studio &amp; CAD</a>
+      <a href="../web.html">Web app</a>
+      <a href="../mobile.html">Mobile app</a>
+      <a href="../materials.html">Materials</a>
+      <a href="../designs.html">Designs</a>
+      <a href="../comparison.html">Comparison</a>
+      <a href="../distributed.html">Distributed</a>
+      <a href="../gallery.html">Figures</a>
+      <a href="../project.html">Project</a>
+    </nav>
+    <a href="https://github.com/suitable-name/pleochroma" class="gh-link">GitHub</a>
+  </div>
+</header>
+
+<main class="container manual-main">
+  <div class="page-head">
+    <p class="crumbs"><a href="index.html">User manual</a> › Start here</p>
+    <span class="tag">Chapter 22</span>
+    <h1>Tutorials and the Welcome Tour</h1>
+    <p class="subtitle">Short guided lessons inside the program, one for each tool, and the welcome dialog a new user sees first.</p>
+    <details class="manual-chapters"><summary>All chapters</summary><div class="ch-parts"><div class="ch-part"><p class="ch-part-name">Start here</p><ul><li><a href="01-getting-started.html"><span class="ch-num">1</span>Getting Started</a></li><li><a href="02-catalogue-and-viewing.html"><span class="ch-num">2</span>Browsing the Catalog and Viewing a Design</a></li><li><a href="22-tutorials.html" aria-current="page"><span class="ch-num">22</span>Tutorials and the Welcome Tour</a></li><li><a href="17-preferences-and-accessibility.html"><span class="ch-num">17</span>Preferences and Accessibility</a></li><li><a href="19-command-palette-and-keyboard.html"><span class="ch-num">19</span>The Command Palette and the Keyboard</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Design</p><ul><li><a href="03-loading-and-tier-list.html"><span class="ch-num">3</span>Loading a Design and the Tier List</a></li><li><a href="04-editing-tiers.html"><span class="ch-num">4</span>Editing Tiers</a></li><li><a href="07-new-design-worked-example.html"><span class="ch-num">7</span>A New Design from Scratch: A Worked Example</a></li><li><a href="16-concave-tiers.html"><span class="ch-num">16</span>Concave Tiers</a></li><li><a href="13-solid-inspection-view.html"><span class="ch-num">13</span>The Solid Inspection View</a></li><li><a href="18-history-and-variants.html"><span class="ch-num">18</span>History and Variants</a></li><li><a href="20-cutting-mode.html"><span class="ch-num">20</span>Cutting Mode</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Solve and improve</p><ul><li><a href="05-solving.html"><span class="ch-num">5</span>Solving</a></li><li><a href="08-deep-solve-optimize-adopt.html"><span class="ch-num">8</span>Deep Solve, Optimize, Adopt and Apply</a></li><li><a href="31-design-paths.html"><span class="ch-num">31</span>Design Paths</a></li><li><a href="06-materials-and-refractive-index.html"><span class="ch-num">6</span>Adapting a Design for Another Material</a></li><li><a href="14-retarget-snapshot-compare-tilt-curves.html"><span class="ch-num">14</span>Retarget, Baseline, Compare and Tilt Curves</a></li><li><a href="21-angle-sweeps.html"><span class="ch-num">21</span>Angle Sweeps</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Render and look</p><ul><li><a href="09-rendering-and-export.html"><span class="ch-num">9</span>Rendering and Export</a></li><li><a href="23-render-jobs.html"><span class="ch-num">23</span>Render Jobs</a></li><li><a href="10-remote-worker-setup.html"><span class="ch-num">10</span>Remote Worker Setup</a></li><li><a href="30-the-coordinator-window.html"><span class="ch-num">30</span>The Coordinator Window</a></li><li><a href="25-crystal-axis.html"><span class="ch-num">25</span>Crystal Axis</a></li><li><a href="26-surface-finish.html"><span class="ch-num">26</span>Surface Finish</a></li><li><a href="27-inclusions-and-silk.html"><span class="ch-num">27</span>Inclusions and Silk</a></li><li><a href="28-play-of-color-and-schiller.html"><span class="ch-num">28</span>Play-of-Color and Schiller</a></li><li><a href="29-custom-materials-and-color-patterns.html"><span class="ch-num">29</span>Custom Materials and Color Patterns</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Plan the rough</p><ul><li><a href="15-planning-a-rough.html"><span class="ch-num">15</span>Planning a Rough</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Files and help</p><ul><li><a href="11-saving-and-file-formats.html"><span class="ch-num">11</span>Saving and File Formats</a></li><li><a href="12-troubleshooting-and-limitations.html"><span class="ch-num">12</span>Troubleshooting and Limitations</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Appendices</p><ul><li><a href="appendix-a-glossary.html"><span class="ch-num">A</span>Appendix A: Glossary</a></li><li><a href="appendix-b-keyboard-shortcuts.html"><span class="ch-num">B</span>Appendix B: Keyboard Shortcuts</a></li><li><a href="appendix-c-render-materials.html"><span class="ch-num">C</span>Appendix C: Built-in Render Materials</a></li></ul></div></div></details>
+  </div>
+  <div class="chapter-intro">
+<aside class="note">
+<p>Every lesson of this chapter is also a short video, recorded in the program step by step: watch them on the <a href="../videos/">video tutorials</a> page, or beside the section of the manual each one belongs to.</p>
+</aside>
+
+  </div>
+  <section id="what-you-will-do">
+    <h2><span class="sec-num">22.1</span> What You Will Do</h2>
+<p>A <strong>tutorial</strong> is a short guided lesson inside the program. A small panel walks you
+through one tool step by step, outlines the control each step is about, and moves on
+by itself when you have done what the step asks. This chapter covers where the
+tutorials are, how to start one, what the panel does, the welcome tour a new user sees
+first, and where progress is kept.</p>
+<p>Chapter 7 is the long-form version of one tutorial, the New Design Walkthrough. Every
+other tutorial works the same way.</p>
+<figure class="fig fig-portrait" style="--fig-max: 452px">
+  <a href="../assets/images/fig_build_step1.png"><img src="../assets/images/fig_build_step1.png" width="520" height="1050" loading="lazy" alt="The guide panel at the first step of a lesson."></a>
+  <figcaption>Fig. 22.1 — The guide panel at the first step of a lesson.</figcaption>
+</figure>
+  </section>
+  <section id="finding-the-tutorials">
+    <h2><span class="sec-num">22.2</span> Finding the Tutorials</h2>
+<p>There are four ways to open the <strong>tutorial browser</strong>, and they all show the same list:</p>
+<ul>
+<li>Choose <strong>Help → Tutorials...</strong> in the menu bar.</li>
+<li>Press <strong>Ctrl+K</strong> and type <code>tutorials</code> (Chapter 19).</li>
+<li>Click <strong>Browse All Tutorials...</strong> at the bottom of the empty state, the screen shown
+until a design is created, loaded or opened.</li>
+<li>Click <strong>Start from a Library Design</strong> in the same empty state if you would rather
+begin from a design that already exists. It shows the library and puts the cursor in
+its search box. Click a design there to open it (Chapter 3).</li>
+</ul>
+<p>When a tutorial starts, the window shows what its first step is about: the Design place,
+the side panel and the tab the step points at (Tiers, Stone, Lighting or Render). This
+happens once, at
+the start, also when the tutorial first makes or loads its own design. From the
+second step on the page is left alone, and <strong>Show Me Where</strong> takes you to a step's
+controls when they are not on screen. A step that keeps the places locked is never
+moved to another place.</p>
+<p>The browser is a small window over the main window. It shows:</p>
+<ul>
+<li><strong>Sections.</strong> Tutorials are grouped under headings that follow a learning path, such
+as Getting Started, Adding and Editing Tiers, Solving and Checking, Improving a
+Design, Materials and Color, Rendering and Lighting, Saving, Cutting and Exporting
+and The App and Preferences, and, once you have made one, Built from the Library (see
+&quot;Building a Tutorial from a Library Design&quot; below). A section with no tutorial left after a search is not shown.</li>
+<li><strong>A row for each tutorial:</strong> its name, how many steps it has, a one-line summary of
+what it teaches, and a <strong>Start</strong> button.</li>
+<li><strong>A Done mark</strong> on every tutorial you have finished. Its button then reads
+<strong>Restart</strong>, so you can run it again.</li>
+<li><strong>A search box</strong> that already has the cursor. Type a few words; a tutorial stays in
+the list when every word appears in its name, its summary or its section name.
+Capitals do not matter. Press <strong>Enter</strong> to start the first tutorial in the list.</li>
+<li><strong>A line under the list</strong> saying how many tutorials you have finished.</li>
+<li><strong>Reset Progress</strong>, which removes every Done mark. It does not touch your designs,
+and the welcome dialog does not come back. The same action is in
+<strong>Edit → Preferences...</strong> (Chapter 17).</li>
+</ul>
+<p>Close the browser with <strong>Close</strong>, the cross at its top right, <strong>Esc</strong>, or a click
+outside it. The list grows as the program does, so this chapter does not name every
+tutorial.</p>
+
+  </section>
+  <section id="starting-a-tutorial">
+    <h2><span class="sec-num">22.3</span> Starting a Tutorial</h2>
+<p>Click <strong>Start</strong> (or <strong>Restart</strong>). The browser closes and the guide panel opens at the
+first step. What happens before that depends on what the tutorial needs:</p>
+<ul>
+<li><strong>It works on whatever is open, even nothing.</strong> The panel opens at once. The welcome
+tour and the New Design Walkthrough are like this.</li>
+<li><strong>It needs a design to be open.</strong> If none is, its <strong>Start</strong> button is dim and the row
+says &quot;Open or create a design first.&quot; Open or create one, then start it again.</li>
+<li><strong>It starts from a new design.</strong> The program makes the new design for you, with 96
+teeth, 8-fold symmetry and mirror on. If the design you have open has unsaved
+changes, the usual question appears first: save, discard or cancel. <strong>Cancel</strong> stops
+the tutorial from starting and leaves your design as it was.</li>
+<li><strong>It starts from a library design.</strong> The program opens that library design into the
+editor, with the same unsaved-changes question first. A design that has to be
+downloaded from a remote library can take a few seconds. The panel opens once the
+design is there, and gives up quietly if it never arrives.</li>
+</ul>
+<p>Only one tutorial runs at a time. Starting another one replaces the one on screen.</p>
+
+  </section>
+  <section id="building-a-tutorial-from-a-library-design">
+    <h2><span class="sec-num">22.4</span> Building a Tutorial from a Library Design</h2>
+<p>Any design in the library can become a tutorial that shows how to cut it from
+scratch. The program reads the design, writes a lesson for it and starts the lesson.
+The library design itself is not opened and is never changed: you build in a new design.</p>
+<figure class="fig fig-portrait" style="--fig-max: 704px">
+  <a href="../assets/images/fig_build_menu.png"><img src="../assets/images/fig_build_menu.png" width="672" height="416" loading="lazy" alt="The design card menu with Build This Design highlighted."></a>
+  <figcaption>Fig. 22.2 — The design card menu with Build This Design highlighted.</figcaption>
+</figure>
+<p><strong>Starting it.</strong> Select a design in the library, then do one of these:</p>
+<ul>
+<li>Click the <strong>steps button</strong> (a small staircase) in the design header, next to the
+export buttons.</li>
+<li>Right-click the design's card, or click the three dots on it, and choose
+<strong>Build This Design</strong>.</li>
+<li>Press <strong>Ctrl+K</strong> and choose <strong>Build the Selected Library Design</strong>.</li>
+</ul>
+<p>It works for the local library and for a remote one. A toast says the lesson is being
+prepared; a large design can take a few seconds, because the program has to solve it to
+know every depth. The buttons are dim meanwhile, so a second click does nothing. When the
+lesson is ready the guide panel opens at its first step.</p>
+<p>A lesson cannot be made for every design. The toast says why when the design has no tiers,
+when the library entry only has an angle table and no cutting file (every depth would be
+zero), or when the design does not solve.</p>
+<h3 id="the-steps-of-a-lesson">The Steps of a Lesson<a class="anchor" href="#the-steps-of-a-lesson" aria-label="Link to this section">#</a></h3>
+<figure class="fig">
+  <a href="../assets/images/fig_build_step2.jpg"><img src="../assets/images/fig_build_step2.jpg" width="1800" height="1862" loading="lazy" alt="The guide panel at the second step of a lesson, with the tier table beside it."></a>
+  <figcaption>Fig. 22.3 — The guide panel at the second step of a lesson, with the tier table beside it.</figcaption>
+</figure>
+<ol>
+<li><strong>Start a new design.</strong> The step gives the New Design dialog values: the gear, the
+symmetry order and the mirror setting of the original, and a preform shaped like its
+rough. Create the design yourself; the usual question about unsaved changes comes
+first, so your own work is safe. The step finishes when the new design has the
+original's gear, symmetry order and mirror setting. The preform only has to be bigger
+than the finished stone.</li>
+<li><strong>One step for each tier, in cutting order</strong>, which is the order of the cutting sheet:
+the girdle and pavilion tiers first, then the crown, the table last. A step is titled
+with the tier's code on the sheet, followed by the tier's own name when it has one
+(for example &quot;Add P1 Pavilion Main&quot;). Each step lists
+what to type into the tier form, in the order of the form: <strong>Angle</strong>, <strong>Meets</strong>,
+<strong>Name</strong>, <strong>Indices</strong>. Index lists use the shorthand the Indices field accepts when it
+is shorter, with the plain positions beside it. A short note says what the tier is
+for. The step finishes when a tier with that name, an angle within 0.02 degrees, the
+same index positions and the same kind of Meets is in the design.</li>
+<li><strong>Concave tiers</strong> get a step of their own, placed where the cutting sheet puts them. It
+lists the tier's fields and the tool, and finishes when the design has that many concave
+tiers.</li>
+<li><strong>Solve and check.</strong> Solve the design. The step finishes by itself when the result is a
+closed solid.</li>
+<li><strong>Compare with the original.</strong> Click <strong>Compare</strong> on the command bar to list every
+tier as Same or Changed, and <strong>Compare Visually...</strong> to see the original and your stone
+side by side (Chapter 14). Entering this step holds the original as the Baseline, which
+replaces the Baseline the design had, so Compare is ready at once. The step finishes by itself when every tier is cut as in the original and
+every solved depth is within one percent of the original's. <strong>Next</strong> opens the
+comparison for you; if the stone will not match, <strong>Skip Step</strong> then finishes it anyway.</li>
+<li><strong>You rebuilt the design.</strong> A closing step that unlocks everything.</li>
+</ol>
+<h3 id="what-meets-says">What Meets Says<a class="anchor" href="#what-meets-says" aria-label="Link to this section">#</a></h3>
+<p>The first tier of each block (girdle, pavilion, crown) states its depth with <strong>Exact Scale
+Value</strong>, because the solver needs one such tier in every block. These are the steps where
+the cutting sheet sets a size instead of naming a meet: the size of the stone, the depth of
+the pavilion, the width of the girdle.</p>
+<p>Every other tier is cut to a meet point wherever the stone has one. The program looks at the
+stone as it is when the tier is cut. When the tier ends on a corner there, the step asks for
+<strong>Named Facet(s)</strong> and lists the tiers whose facets form that corner, which is the meet the
+cutting sheet prints for the tier. A facet that runs from one meet point to another ends on
+two corners. The step then names the one that the notes of the design's file name, so the
+lesson and the designer's instructions agree; without such a note it names the corner with
+the fewest facets. For a design imported from a <code>.asc</code> file, notes that name facets which
+form no corner the tier ends on are only tried after the corners, because such notes are
+often rough.</p>
+<p>The program tries the lesson before it shows it: it types every tier through the tier form,
+solves the result, and keeps a meet only for a tier that lands within 0.4 percent of its
+original depth. A tier with no point to meet (a table that is not cut to the star points, for
+example, whose depth sets the size of the table), or whose meet does not bring it back to
+its depth, states its depth with Exact Scale Value, and the step says why. You never have to
+guess a depth.</p>
+<p>The Simple interface leaves <strong>Exact Scale Value</strong> out of the Meets list for a new tier. A
+step that asks for it therefore shows the Advanced controls while it is current, the same
+way the other tutorials do, and says so in its explanation. The girdle step also names the
+<strong>Girdle Facet Preset</strong>, which fills in the angle 90 and an exact scale value of 1 in one
+click.</p>
+<p>A tier is typed under its own name when it has one. A tier without a name, or with an
+old-style label such as 1 or A, is typed under its code (P1, G1, C2, T). That is the label
+the tier table and the cutting sheet show for such a tier, so the row reads what you typed,
+and a later step can name it in its Meets list. The same goes for a name the form would
+refuse (a repeated one, or one containing a comma or a slash).</p>
+<h3 id="large-designs">Large Designs<a class="anchor" href="#large-designs" aria-label="Link to this section">#</a></h3>
+<p>A design of more than 40 flat tiers would be a very long lesson. Consecutive tiers of the
+same kind are then grouped into one step with a checklist of up to six tiers, and the first
+step says how many steps the lesson has. The step finishes when all of its tiers are in.</p>
+<h3 id="finished-lessons">Finished Lessons<a class="anchor" href="#finished-lessons" aria-label="Link to this section">#</a></h3>
+<p>A finished lesson shows its Done mark under <strong>Built from the Library</strong>. The mark is saved
+under the library design's own id, so building the same design's lesson again later shows
+it as done. The lesson itself is listed only while the program runs; build it again to run
+it again.</p>
+
+  </section>
+  <section id="the-tutorials-area-by-area">
+    <h2><span class="sec-num">22.5</span> The Tutorials, Area by Area</h2>
+<p>The viewing lessons recognize all six views of the picture: Solid, Path-Traced, Solid + Path-Traced,
+Diagram, Ray-Traced and Solid + Ray-Traced. Keys 1–4 keep their meanings; 5 selects
+Ray-Traced, and Solid + Ray-Traced has no key (keep Solid selected and click Ray-Traced).
+Ray-Traced is an image approximation with fixed AA taps; switching to it changes
+neither the solved geometry nor the metrics model. The lesson's highlighted view
+controls remain the way to follow a step that names a particular mode.</p>
+<p>Besides the long lessons above, the browser has a short tutorial for each tool. They are
+grouped as a learning path: the sections run from the first steps, through building,
+solving and improving a design, to materials, rendering, output, the library, the rough
+planner and the program's own settings, and inside a section the lessons run from basic to
+advanced. Each one
+starts from a design that suits it (an empty design, one of the two teaching
+templates, or the Standard Round Brilliant), locks everything the current step does not need except Undo, and finishes a
+step when the design shows the result. A lesson that starts from a template is cut from
+that template's own rough, the same one the New Design dialog gives it, so the stone in the
+first step is the stone the template makes, with nothing clipped at the bottom. The first
+and last steps of many of them only ask you to read.</p>
+<p>The tutorials that look at a design, get it out of the program, find one in the library or
+set the program up start from the Rich Teaching Design (card 5 of the New Design dialog) or
+from whatever is open, and lock everything except Undo and the controls of the step. Many of
+their steps wait for an action that leaves no trace in the design, such as a facet picked, a
+file written or the glossary opened; the program notices those itself. The solving,
+checking, optimizing and comparing tutorials start from the Standard Round Brilliant or the
+Rich Teaching Design (cards 1 and 5). Several of them use controls that belong to the
+Advanced interface; a step about one of those shows it even while the program is in Simple
+mode.</p>
+<h3 id="getting-started">Getting Started<a class="anchor" href="#getting-started" aria-label="Link to this section">#</a></h3>
+<p>Section <strong>Getting Started</strong> in the browser:</p>
+<ul>
+<li><strong>Welcome Tour</strong> is the two-minute reading tour of the window (see &quot;The Welcome Tour&quot;
+below).</li>
+<li><strong>New Design Walkthrough</strong> builds an 8-fold round brilliant from an empty design
+(Chapter 7).</li>
+<li><strong>The Manual and Context Help</strong> opens the manual and the page for the screen with F1.</li>
+<li><strong>The Glossary</strong> opens the glossary and searches it.</li>
+</ul>
+<h3 id="building-a-design">Building a Design<a class="anchor" href="#building-a-design" aria-label="Link to this section">#</a></h3>
+<p>Section <strong>Adding and Editing Tiers</strong>:</p>
+<ul>
+<li><strong>Add a Tier</strong> teaches the Tier form: Angle, Meets, Name and Indices, by adding a
+girdle, a pavilion and a crown tier.</li>
+<li><strong>Edit a Tier</strong> changes the angle, the name and the Meets of a picked row, then undoes
+the last change. The Meets step leaves the pavilion without an exact scale value, so
+the status strip says the pavilion has no anchor until the Undo step; the lesson says
+so beforehand.</li>
+<li><strong>Quick Add</strong> (the QUICK ADD part of the Add Tier menu) adds a girdle, a table and a culet with one click each.</li>
+<li><strong>Inline Angle and Nudging</strong> edits an angle in the table cell and nudges it with the
+arrow keys and Ctrl plus the mouse wheel.</li>
+<li><strong>Index Shorthands</strong> writes a ring with <code>0:12:96</code>, <code>12 x8</code> and <code>6 x8</code> instead of
+listing every position.</li>
+<li><strong>Facet Chips</strong> adds, removes, detaches, rotates and mirrors single facets of a tier.</li>
+<li><strong>Tier Notes</strong> attaches a short note to a tier and clears it.</li>
+</ul>
+<p>Section <strong>Arranging and Repeating Tiers</strong>:</p>
+<ul>
+<li><strong>Duplicate a Tier</strong> copies a tier right below itself and changes the copy.</li>
+<li><strong>Move a Tier</strong> changes the cutting order by moving a row up the table (the pavilion and
+girdle rows are cut first, then the crown rows, the table last).</li>
+<li><strong>Delete a Tier</strong> removes a tier and brings it back with Undo.</li>
+<li><strong>Multi-Select</strong> ticks several tiers, offsets their angles together and deletes them
+together.</li>
+<li><strong>Generate Steps</strong> writes a ladder of tiers with a fixed angle step.</li>
+<li><strong>Keep Linked</strong> writes a ladder whose rungs follow the first one, then frees a rung.</li>
+<li><strong>Mirror to Other Block</strong> copies a tier to the opposite side of the girdle.</li>
+</ul>
+<p>Section <strong>Meets, Relations and Concave Tiers</strong>:</p>
+<ul>
+<li><strong>Meets: Named Facets</strong> sets a tier to meet named facets or an unspecified vertex, and
+shows a rename following the tiers that meet the renamed one. It starts from the
+Standard Round Brilliant, whose crown and pavilion each keep other tiers with an exact
+scale value, so the stone still solves when one tier leaves its depth to the solver.</li>
+<li><strong>Meets in Millimeters</strong> states a depth, a table width and a girdle thickness in
+millimeters, after giving the stone a girdle diameter.</li>
+<li><strong>Pin to Mast</strong> freezes the depth the solver found as an exact scale value. It also
+starts from the Standard Round Brilliant.</li>
+<li><strong>Adopt Imported Meets</strong> switches the tiers of an imported design from pinned depths to
+the meets their file stated, one at a time and all at once. It needs an open design.</li>
+<li><strong>Tier Relations</strong> makes one tier's angle follow another's, and stops it again.</li>
+<li><strong>Arithmetic in Fields</strong> types sums such as <code>34.5+0.3</code> into the number fields.</li>
+<li><strong>Cheater Offset</strong> records a small azimuth correction on a tier (Advanced).</li>
+<li><strong>Concave Tiers: Cylinder and Cone</strong> cuts a groove and a bevel with the concave form
+(Chapter 16).</li>
+<li><strong>Concave Tiers: Sphere, Disc and Plunge</strong> cuts a dimple and a wheel groove, and switches
+a tool from stroked to plunged.</li>
+</ul>
+<h3 id="solving-checking-and-improving">Solving, Checking and Improving<a class="anchor" href="#solving-checking-and-improving" aria-label="Link to this section">#</a></h3>
+<p>Section <strong>Solving and Checking</strong>:</p>
+<ul>
+<li><strong>Solve</strong> edits a design, sees it marked not solved, presses Solve or F5 and reads the
+result.</li>
+<li><strong>Auto-Solve</strong> turns the Auto-solve list off and on and says what the times mean.</li>
+<li><strong>Reading the Solver Status</strong> reads the status strip after a good solve and a failed
+one, fixes a missing anchor and explains Abandon Solve.</li>
+<li><strong>The Overall Verdict</strong> reads the Good, Check or Problem badge, opens its reasons and
+shows how a lower-index material changes it (Chapter 5).</li>
+<li><strong>The verdict's Fix buttons</strong> adds a missing table and snaps an index to the gear, each
+as one undo step.</li>
+<li><strong>The Preform Tab</strong> reads the stone's proportions, changes the rough's size and solves
+again.</li>
+<li><strong>Yield and Carat Weight</strong> sets the material and the girdle diameter and reads the yield
+and the carat weight.</li>
+</ul>
+<p>Section <strong>Improving a Design</strong>:</p>
+<ul>
+<li><strong>Deep Solve</strong> checks a catalog design's solved stone against the proportions printed
+for it. It needs a design from the library, so its steps mostly read.</li>
+<li><strong>Optimize</strong> chooses an objective, opens the angle ranges, runs a short search, picks a
+candidate and applies it.</li>
+<li><strong>Retarget for a New Material (Shift)</strong> moves a design from sapphire to quartz in Shift
+mode, where the pavilion has to get steeper to stay safe, and undoes it.</li>
+<li><strong>Retarget: Optimize Mode</strong> lets Retarget search for the best crown and pavilion angles
+in a new material, picks an option and applies it.</li>
+<li><strong>Angle Sweep</strong> tries one tier's angle over a range, reads the table and uses one of the
+angles.</li>
+<li><strong>Sweep Two Tiers</strong> sweeps a crown tier against a pavilion tier, reads the heat map and
+its plateau outline, and uses one pair of angles (Chapter 21).</li>
+<li><strong>Keep Trials</strong> keeps the design as a trial after two changes, reads the Trials table
+against the Baseline and restores a trial (Chapter 18).</li>
+<li><strong>Tune by Hand</strong> works through the Tune view of the Optimize tab: picks a tier, nudges
+its angle, reads the strip, accepts the tier and moves on (Chapter 8).</li>
+<li><strong>Explore Paths</strong> reads the pattern of the lesson design in the Paths view, runs a Quick
+search, previews a path and reads its card and detail page, then applies it and undoes it
+(Chapter 31). The browser version does not offer it, like the other Optimize lessons.</li>
+</ul>
+<p>Section <strong>History, Variants and Comparing</strong>:</p>
+<ul>
+<li><strong>History Panel and Jumping</strong> reads the list of changes, goes back to a step and comes
+forward again.</li>
+<li><strong>Variants</strong> saves two named copies of the design in your library, opens one, undoes the
+open and compares two designs. The variants it saves stay in your library until you
+delete them; the last step says how.</li>
+<li><strong>Baseline and Compare</strong> sets the Baseline, changes the design, and reads the comparison
+table and the compare window.</li>
+<li><strong>Edit as Text</strong> changes one angle in the cutting instructions as text, compares the text
+with the Baseline and applies it.</li>
+</ul>
+<h3 id="materials-the-viewport-and-rendering">Materials, the Viewport and Rendering<a class="anchor" href="#materials-the-viewport-and-rendering" aria-label="Link to this section">#</a></h3>
+<p>Section <strong>Materials and Color</strong>:</p>
+<ul>
+<li><strong>Custom Materials</strong> defines a material with the Material Editor's two sliders.</li>
+<li><strong>Materials from Coefficients</strong> types a Sellmeier or Cauchy curve and reads its
+readout and warnings.</li>
+<li><strong>Stone Effects</strong> adds haze, a frosted girdle, rounded edges and a stone width to the
+picture, and shows each one in the Path-Traced view.</li>
+<li><strong>Make a Watermelon Tourmaline</strong> gives a custom material a Watermelon Color Pattern in
+the Color Pattern Editor (<strong>Start From...</strong>, then Watermelon), picks its colors with
+<strong>From variant</strong> and saves it with <strong>Save to Material</strong> (Chapter 29).</li>
+<li><strong>Look at Ametrine</strong> picks the built-in Ametrine and shows its amethyst and citrine
+halves in the Path-Traced view.</li>
+<li><strong>Orient a Sapphire</strong> sets a sapphire's Crystal Axis in the Stone tab with <strong>Set for This
+Stone</strong> and <strong>Through the Table</strong>, shows it with the <strong>Crystal Axis</strong> pill and reads the
+Doubling figure (Chapter 25).</li>
+<li><strong>Tourmaline With the Axis in the Table</strong> tries <strong>In the Table Plane</strong> and <strong>Along the
+Width</strong> on a tourmaline and looks at the color change in the Path-Traced view.</li>
+<li><strong>Best Blue Tanzanite</strong> sets the Second Axis of a tanzanite and chooses <strong>Best Blue
+Face-Up</strong> and <strong>Violet Face-Up</strong>.</li>
+<li><strong>Set a Stone's Crystal Axis</strong> drags the axis handle on the stone, cancels a drag with
+Escape, undoes it and goes back to <strong>As Material</strong>.</li>
+<li><strong>Polish Quality and Haze</strong> sets a tier's surface grade, looks at the haze it gives and
+reads the Show Surface Finish pill (Chapter 26).</li>
+<li><strong>Scratch Direction</strong> chooses the faceting machine in Preferences, sets the direction of
+the polishing scratches and sees them follow the machine (Chapter 26).</li>
+<li><strong>Silk in a Sapphire</strong> gives a sapphire its silk, changes its Density and Silk Turn and
+reads the silk direction on the stone (Chapter 27).</li>
+<li><strong>Opal Play-of-Color</strong> chooses a Pattern for an opal, changes its Color Range and
+Coverage and reseeds the flashes (Chapter 28).</li>
+<li><strong>Labradorite Flash</strong> turns on a labradorite's schiller, turns it with the stone and
+reads the flash (Chapter 28).</li>
+<li><strong>Ordinary and Extraordinary Curves</strong> gives a custom material its own curves for the
+two rays and saves it (Chapter 29).</li>
+</ul>
+<p>Section <strong>Working in the Viewport</strong>:</p>
+<ul>
+<li><strong>Picking Facets in the Solid View</strong> reads a facet's tier, angle and index under the
+pointer and selects its tier by clicking, in the Solid, Path-Traced and Diagram views.</li>
+<li><strong>The Diagram View</strong> reads the crown, pavilion and profile panels, picks a facet, drags a
+handle on the flat diagram and enlarges one panel.</li>
+<li><strong>The Cut slider</strong> shows the stone as the rough, after a step, and finished.</li>
+<li><strong>Drag Handles</strong> changes a tier by dragging the angle, depth and index handles on the
+stone, undoes one drag in one step, and turns the Snap pill off and on.</li>
+<li><strong>Slice: Cut a Facet with the Mouse</strong> draws a line across the stone, flips it, cuts it in
+with the depth handle, keeps it as a new tier and undoes it.</li>
+</ul>
+<p>Section <strong>Rendering and Lighting</strong>:</p>
+<ul>
+<li><strong>The Traced Picture and Lighting</strong> opens the path-traced view of the picture, turns the
+stone, and chooses a lighting rig on the Lighting tab.</li>
+<li><strong>Lighting for This Design</strong> saves the lighting a design should open with, and forgets it.</li>
+<li><strong>Optical Diagnostics at a Viewing Angle</strong> inspects leakage, extinction, light return and
+dispersion potential without changing the picture.</li>
+<li><strong>Render Jobs</strong> saves a picture as a render job from the export dialog and finds it in the
+Render Jobs window.</li>
+<li><strong>Start, Pause and Resume the Queue</strong> starts the queue, pauses it early, puts the job back
+in line and exports the jobs as a script.</li>
+</ul>
+<h3 id="output-the-library-and-the-rough-planner">Output, the Library and the Rough Planner<a class="anchor" href="#output-the-library-and-the-rough-planner" aria-label="Link to this section">#</a></h3>
+<p>Section <strong>Saving, Cutting and Exporting</strong>:</p>
+<ul>
+<li><strong>Save a Design</strong> changes a tier, saves the whole design, and explains Save As, the
+backup and the autosave.</li>
+<li><strong>Open a Design</strong> saves, opens the file again, and lists what else Open accepts.</li>
+<li><strong>Cutting Mode</strong> walks the cutting steps one page at a time and marks one done.</li>
+<li><strong>Export the Cutting Instructions (.asc)</strong>, <strong>Export for Gem Cut Studio (.gcs)</strong>,
+<strong>The Cutting Sheet</strong> and <strong>Export the Diagram (PNG)</strong> each write one file and say what
+is, and is not, in it.</li>
+</ul>
+<p>Section <strong>The Library</strong>:</p>
+<ul>
+<li><strong>Import Designs into the Library</strong> writes an <code>.asc</code> file and imports it.</li>
+<li><strong>Search the Library</strong> types in the search box, clears it and selects a design.</li>
+<li><strong>Filter and Sort the Library</strong> changes the Shape drop-down, a range filter and the sort
+order, then puts everything back.</li>
+<li><strong>Load a Design into the Editor</strong> opens a design with a click on its card in the Catalog list,
+which opens it when nothing would be lost. When the design on screen has unsaved changes the
+card is shown view-only, with Back to the open design and Edit This Design on the line above
+the tier list. The next step says which file of the entry the design is built from, and
+the last one what loading does not do.</li>
+</ul>
+<p>Section <strong>Planning from the Rough</strong>:</p>
+<ul>
+<li><strong>The Rough Planner</strong> opens the planner, models a rough and runs a plan.</li>
+<li><strong>Model the Rough Shape</strong> chooses a rough shape tile, looks at it from every side, cuts it in
+the 3D view and takes a cut back.</li>
+<li><strong>Read the Planner Results</strong> picks a layout, a design and a Cut Plan, reads the numbers on
+a layout's detail and finds its designs in the library.</li>
+<li><strong>Save and Share Plans</strong> stars layouts and saves them as a plan, opens the plan again and exports it as
+a file.</li>
+<li><strong>From Plan to Editor</strong> opens a planned stone in the editor with the piece of rough it
+comes from.</li>
+<li><strong>Override a Stone's Orientation</strong> sets the rough's Crystal Axis in the planner (step 2), reads the
+rule line, overrides one stone with a Reason, locks it, plans again and opens a stone in
+the editor with its axis (Chapter 25).</li>
+</ul>
+<h3 id="the-app-and-preferences">The App and Preferences<a class="anchor" href="#the-app-and-preferences" aria-label="Link to this section">#</a></h3>
+<p>Section <strong>The App and Preferences</strong>:</p>
+<ul>
+<li><strong>Simple or Advanced</strong> switches the interface and back (Chapter 17).</li>
+<li><strong>Interface Scale</strong>, <strong>High Contrast</strong> and <strong>Larger Handles</strong> each change one setting in
+the Preferences dialog.</li>
+<li><strong>The Command Palette</strong> runs Diagram View from Ctrl+K and shows how a dim row explains
+itself.</li>
+<li><strong>Keyboard Shortcuts</strong> switches the view with the number keys, folds and unfolds the side
+panel with Ctrl+E, and opens the list of every key.</li>
+</ul>
+<p>Tutorials about a dialog (Preferences, the Material Editor, the Rough Planner, the
+glossary, cutting mode) cannot show their panel while the dialog is open, because the
+dialog covers the window. The step that sends you there lists everything you need to do in
+it; the panel comes back when you close the dialog, and the next step is read then.</p>
+<p>A step about an advanced control (cutting mode, the Gem Cut Studio export, Preferences, the
+Simple | Advanced switch) shows it even while the program is in Simple mode, so the step
+can point at it. The Simple layout is back as soon as the step is over or the tutorial is
+closed.</p>
+<p>Dialogs open beside the guide panel rather than over it, so the step text stays in view
+while you work in them; the New Design dialog can also be dragged by its title. If the
+window is too narrow to leave room (under about 420 pixels beside the panel), the dialog
+covers the panel and the step that opens it lists everything you need to do in it. A step that waits for something the design does not show, such as
+a search finishing or a compare window opening, finishes when the program notices it.</p>
+
+  </section>
+  <section id="the-guide-panel">
+    <h2><span class="sec-num">22.6</span> The Guide Panel</h2>
+<p>The panel is the same for every tutorial and works as Chapter 7 describes: it sits in
+its own column beside the tier table on a wide Design place with the Tiers tab open and floats near the
+bottom-right corner everywhere else. Each step shows:</p>
+<ul>
+<li>a <strong>title</strong> and one sentence of context;</li>
+<li><strong>numbered actions</strong>, one short line each, with the exact values to type;</li>
+<li>a <strong>Look for</strong> line saying what you should see once the step is done;</li>
+<li>sometimes a small italic note explaining why;</li>
+<li>a status chip: <strong>Waiting for:</strong> and the thing it needs, then <strong>Done</strong> for a moment
+before the next step opens.</li>
+</ul>
+<p><strong>Next</strong> on a step you have not done yet does the step for you. The program makes the
+same entries you would (it types the values the step lists into the Tier form and
+presses Add Tier, picks the material and applies it, presses Solve, opens the tab or the
+view the step names) and then judges the step the usual way: <strong>Done</strong>, then the next
+step. The edit is one Undo step like your own, so <strong>Ctrl+Z</strong> takes it back, and a value
+the form refuses is refused with the same message under its field. If the step is still
+not done after that, the button changes to <strong>Skip Step</strong>. Steps the program cannot do
+for you, such as ticking rows, a drag in the viewport, or choosing a file, show
+<strong>Skip Step</strong> from the start. A step you have already done shows <strong>Done</strong> and moves
+on by itself, and a reading step always waits for <strong>Next</strong>.</p>
+<p><strong>Back</strong> returns to the previous step and checks it again: if you still have what it
+asked for, it shows <strong>Done</strong> and waits for you to click <strong>Next</strong>, so you can read it
+again without it moving on by itself. Back does not undo anything. <strong>Skip Step</strong> moves on
+without doing the current one, and the cross in the corner closes the tutorial and
+unlocks everything. The small arrow button in the panel's header collapses it to a pill;
+the tutorial keeps running.</p>
+<p>A step is judged from the design, not from the buttons you pressed. Whichever way you
+reach the goal counts: the tier form, an inline edit in the table, Undo and Redo, or
+auto-solve finishing first. A step whose result leaves no trace in the design, such as a
+file exported, the glossary opened or the Cut slider moved, is judged from the action
+itself: the program notes it once it has happened. A step that only asks you to read, or
+to look at something, waits for <strong>Next</strong> instead.</p>
+<p>While a step is open, the controls it does not need are dimmed and their keyboard
+shortcuts do nothing, with a tooltip saying why. That leaves the step's own action as
+the only thing to click. Selecting rows and looking around stay possible, and so does
+the command palette, though a command whose controls are locked says so in its row.</p>
+<h3 id="what-counts-as-finished">What Counts as Finished<a class="anchor" href="#what-counts-as-finished" aria-label="Link to this section">#</a></h3>
+<p>Reaching the last step and clicking <strong>Finish</strong> counts. Closing the panel part-way does
+not. A finished tutorial is saved with your other settings and shows its Done mark in
+the browser from then on. Starting it again, to the end, changes nothing further.</p>
+
+  </section>
+  <section id="the-welcome-tour">
+    <h2><span class="sec-num">22.7</span> The Welcome Tour</h2>
+<p>The first time you start the program, a <strong>Welcome to Pleochroma Cut</strong> dialog asks how
+you would like to begin. It waits until the program has finished starting and any
+restore question has been answered. It has three buttons:</p>
+<ul>
+<li><strong>Take the 2-Minute Tour</strong> starts the welcome tour.</li>
+<li><strong>Start with a Template</strong> opens the New Design dialog, where the template cards are.</li>
+<li><strong>Not Now</strong> closes the dialog and does nothing else.</li>
+</ul>
+<p>Esc means <strong>Not Now</strong> and Enter means <strong>Take the 2-Minute Tour</strong>. Any of the three
+answers counts as having seen the welcome, so the dialog does not return by itself.</p>
+<p>The welcome tour is a tutorial of eight reading steps. It locks nothing and needs no
+design. Each step has a few lines and <strong>Next</strong>; some outline the part of the window
+they are about.</p>
+<ol>
+<li><strong>Welcome to Pleochroma Cut.</strong> What the program is for.</li>
+<li><strong>The library.</strong> The list on the left, its search box and how a click opens a design.</li>
+<li><strong>The command bar.</strong> Undo and Redo, Solve, and the File menu with New Design...,
+Open, Load Selected, Save and the exports. The Solve button is outlined.</li>
+<li><strong>The tier table.</strong> A design is a list of tiers; each row is one. The table is
+outlined.</li>
+<li><strong>The inspector.</strong> The panel that edits the selected tier. Its Tier tab is outlined.</li>
+<li><strong>The picture.</strong> Turning the stone, the Solid, Path-Traced, Solid + Path-Traced and Diagram
+buttons, and the 1, 2, 3 and 4 keys.</li>
+<li><strong>Simple and Advanced.</strong> The one switch in the top bar that sets how many controls
+the whole program shows (Chapter 17).</li>
+<li><strong>Help and the command palette.</strong> Help → Tutorials..., Help → User Manual and
+Ctrl+K.</li>
+</ol>
+<p>The library, the picture and the Simple/Advanced switch are described in words, not
+outlined. Finishing the tour marks it Done in the browser.</p>
+<h3 id="showing-the-welcome-again">Showing the Welcome Again<a class="anchor" href="#showing-the-welcome-again" aria-label="Link to this section">#</a></h3>
+<p>Use either of these:</p>
+<ul>
+<li><strong>Edit → Preferences...</strong>, under Tutorials, <strong>Show the Welcome Tour Again</strong>. The
+dialog opens as soon as you close Preferences. If you quit before answering it, it
+opens again the next time the program starts.</li>
+<li><strong>Ctrl+K</strong>, then <strong>Welcome Tour</strong>. The dialog opens at once.</li>
+</ul>
+<p>The welcome tour is also in the browser, under Getting Started, so you can start it
+without the dialog.</p>
+<div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/welcome-tour.jpg"><source src="../videos/welcome-tour.mp4" type="video/mp4"><track kind="subtitles" src="../videos/welcome-tour.vtt" srclang="en" label="Lesson steps" default><a href="../videos/welcome-tour.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Welcome Tour</strong> · 2:18</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="where-progress-is-kept">
+    <h2><span class="sec-num">22.8</span> Where Progress Is Kept</h2>
+<p>Which tutorials you have finished, and whether the welcome has been seen, live in the
+program's settings file, the same file as the UI scale and the Simple/Advanced choice
+(Chapter 1 says where your settings live). They belong to you, not to a design: opening
+another design or starting a new one does not change them. <strong>Reset Progress</strong> (in the
+browser) and <strong>Reset Tutorial Progress</strong> (in Preferences) clear the Done marks.</p>
+
+  </section>
+  <section id="limitations">
+    <h2><span class="sec-num">22.9</span> Limitations</h2>
+<ul>
+<li><strong>Outlines.</strong> A step can outline the New Design dialog, the inspector's Tier and
+Preform tabs, the Solve button, the tier table, the picture
+and its view switch, Snap, Slice and Cut controls, the Design place's tab, the side
+panel's four tabs (the walkthrough's material step outlines the Stone tab), the Cut Mode button,
+the File menu (Export .asc, the other exports, Save and Open), the library's search box, filters and Import button, and the Simple | Advanced
+switch. The solving lessons also outline the Auto-solve list, the verdict badge, the
+Deep Solve, Retarget, Set Baseline and Compare buttons, and the Optimize and History tabs.
+A step about anything else, such as a menu or a dialog, names the control in its text
+instead.</li>
+<li><strong>One tutorial at a time.</strong> There is no queue and no way to pause one and come back
+to the same step later. Closing the panel forgets where you were.</li>
+<li><strong>Locks follow the step.</strong> A tutorial that locks controls does so only while its
+panel is open. If you need a locked control, close the tutorial.</li>
+<li><strong>A step that never finishes.</strong> If a step cannot be done in your situation, for
+example because the design you opened already has the tier it asks you to add, use
+<strong>Skip Step</strong>. It appears in place of <strong>Next</strong> on a step the program cannot do for you,
+and after <strong>Next</strong> has tried and the step is still open.</li>
+<li><strong>Next does not guess.</strong> It types only the values the step lists. A step that leaves a
+value to you (the girdle diameter of your own stone, a file to open, a facet to drag)
+shows <strong>Skip Step</strong> instead.</li>
+</ul>
+
+  </section>
+  <nav class="manual-pn" aria-label="Chapter navigation"><a class="card pn-prev" href="21-angle-sweeps.html"><p class="pn-kind">← Previous</p><h3>Chapter 21: Angle Sweeps</h3></a><a class="card pn-next" href="23-render-jobs.html"><p class="pn-kind">Next →</p><h3>Chapter 23: Render Jobs</h3></a></nav>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Pleochroma Gem Design Suite · &copy; 2026 suitable-name · <a href="https://github.com/suitable-name/pleochroma/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/suitable-name/pleochroma">Source on GitHub</a> · <a href="https://crates.io/crates/pleochroma">crates.io</a> · <a href="https://docs.rs/pleochroma">docs.rs</a> · <a href="https://www.youtube.com/@Pleochroma">YouTube</a> · <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a></p>
+    <p><a href="../">Overview</a> · <a href="../physics.html">Physics</a> · <a href="../web.html">Web app</a> · <a href="../mobile.html">Mobile app</a> · <a href="../materials.html">Materials</a> · <a href="../designs.html">Designs</a> · <a href="../comparison.html">Comparison</a> · <a href="../distributed.html">Distributed</a> · <a href="../gallery.html">Figures</a> · <a href="../project.html">Project</a> · <a href="../privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

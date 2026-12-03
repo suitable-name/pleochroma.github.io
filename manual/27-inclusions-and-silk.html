@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 27: Inclusions and Silk — Pleochroma user manual</title>
+<meta name="description" content="Needles and plates inside a stone: presets, density, sheen and the cat&#x27;s-eye.">
+<!-- seo:start -->
+<link rel="canonical" href="https://pleochroma.com/manual/27-inclusions-and-silk.html">
+<meta name="theme-color" content="#16171a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Pleochroma">
+<meta property="og:title" content="Chapter 27: Inclusions and Silk — Pleochroma user manual">
+<meta property="og:description" content="Needles and plates inside a stone: presets, density, sheen and the cat&#x27;s-eye.">
+<meta property="og:url" content="https://pleochroma.com/manual/27-inclusions-and-silk.html">
+<meta property="og:image" content="https://pleochroma.com/assets/images/manual_physics_stone_inclusions.png">
+<meta name="twitter:card" content="summary_large_image">
+<!-- seo:end -->
+<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="manual">
+<header class="masthead">
+  <div class="container">
+    <a href="../" class="brand"><img src="../assets/images/icon.png" width="256" height="256" alt="">Pleochroma</a>
+    <nav>
+      <a href="../">Overview</a>
+      <a href="../physics.html">Physics</a>
+      <a href="../editor.html">Studio &amp; CAD</a>
+      <a href="../web.html">Web app</a>
+      <a href="../mobile.html">Mobile app</a>
+      <a href="../materials.html">Materials</a>
+      <a href="../designs.html">Designs</a>
+      <a href="../comparison.html">Comparison</a>
+      <a href="../distributed.html">Distributed</a>
+      <a href="../gallery.html">Figures</a>
+      <a href="../project.html">Project</a>
+    </nav>
+    <a href="https://github.com/suitable-name/pleochroma" class="gh-link">GitHub</a>
+  </div>
+</header>
+
+<main class="container manual-main">
+  <div class="page-head">
+    <p class="crumbs"><a href="index.html">User manual</a> › Render and look</p>
+    <span class="tag">Chapter 27</span>
+    <h1>Inclusions and Silk</h1>
+    <p class="subtitle">Needles and plates inside a stone: presets, density, sheen and the cat&#x27;s-eye.</p>
+    <details class="manual-chapters"><summary>All chapters</summary><div class="ch-parts"><div class="ch-part"><p class="ch-part-name">Start here</p><ul><li><a href="01-getting-started.html"><span class="ch-num">1</span>Getting Started</a></li><li><a href="02-catalogue-and-viewing.html"><span class="ch-num">2</span>Browsing the Catalog and Viewing a Design</a></li><li><a href="22-tutorials.html"><span class="ch-num">22</span>Tutorials and the Welcome Tour</a></li><li><a href="17-preferences-and-accessibility.html"><span class="ch-num">17</span>Preferences and Accessibility</a></li><li><a href="19-command-palette-and-keyboard.html"><span class="ch-num">19</span>The Command Palette and the Keyboard</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Design</p><ul><li><a href="03-loading-and-tier-list.html"><span class="ch-num">3</span>Loading a Design and the Tier List</a></li><li><a href="04-editing-tiers.html"><span class="ch-num">4</span>Editing Tiers</a></li><li><a href="07-new-design-worked-example.html"><span class="ch-num">7</span>A New Design from Scratch: A Worked Example</a></li><li><a href="16-concave-tiers.html"><span class="ch-num">16</span>Concave Tiers</a></li><li><a href="13-solid-inspection-view.html"><span class="ch-num">13</span>The Solid Inspection View</a></li><li><a href="18-history-and-variants.html"><span class="ch-num">18</span>History and Variants</a></li><li><a href="20-cutting-mode.html"><span class="ch-num">20</span>Cutting Mode</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Solve and improve</p><ul><li><a href="05-solving.html"><span class="ch-num">5</span>Solving</a></li><li><a href="08-deep-solve-optimize-adopt.html"><span class="ch-num">8</span>Deep Solve, Optimize, Adopt and Apply</a></li><li><a href="31-design-paths.html"><span class="ch-num">31</span>Design Paths</a></li><li><a href="06-materials-and-refractive-index.html"><span class="ch-num">6</span>Adapting a Design for Another Material</a></li><li><a href="14-retarget-snapshot-compare-tilt-curves.html"><span class="ch-num">14</span>Retarget, Baseline, Compare and Tilt Curves</a></li><li><a href="21-angle-sweeps.html"><span class="ch-num">21</span>Angle Sweeps</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Render and look</p><ul><li><a href="09-rendering-and-export.html"><span class="ch-num">9</span>Rendering and Export</a></li><li><a href="23-render-jobs.html"><span class="ch-num">23</span>Render Jobs</a></li><li><a href="10-remote-worker-setup.html"><span class="ch-num">10</span>Remote Worker Setup</a></li><li><a href="30-the-coordinator-window.html"><span class="ch-num">30</span>The Coordinator Window</a></li><li><a href="25-crystal-axis.html"><span class="ch-num">25</span>Crystal Axis</a></li><li><a href="26-surface-finish.html"><span class="ch-num">26</span>Surface Finish</a></li><li><a href="27-inclusions-and-silk.html" aria-current="page"><span class="ch-num">27</span>Inclusions and Silk</a></li><li><a href="28-play-of-color-and-schiller.html"><span class="ch-num">28</span>Play-of-Color and Schiller</a></li><li><a href="29-custom-materials-and-color-patterns.html"><span class="ch-num">29</span>Custom Materials and Color Patterns</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Plan the rough</p><ul><li><a href="15-planning-a-rough.html"><span class="ch-num">15</span>Planning a Rough</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Files and help</p><ul><li><a href="11-saving-and-file-formats.html"><span class="ch-num">11</span>Saving and File Formats</a></li><li><a href="12-troubleshooting-and-limitations.html"><span class="ch-num">12</span>Troubleshooting and Limitations</a></li></ul></div><div class="ch-part"><p class="ch-part-name">Appendices</p><ul><li><a href="appendix-a-glossary.html"><span class="ch-num">A</span>Appendix A: Glossary</a></li><li><a href="appendix-b-keyboard-shortcuts.html"><span class="ch-num">B</span>Appendix B: Keyboard Shortcuts</a></li><li><a href="appendix-c-render-materials.html"><span class="ch-num">C</span>Appendix C: Built-in Render Materials</a></li></ul></div></div></details>
+  </div>
+  <div class="chapter-intro">
+<p>Everything in this chapter is part of every build of the program. A design that picks no inclusion preset renders, scores and saves exactly as it did before. The older <strong>Inclusion Haze</strong> slider of the Stone tab (Chapter 2) stays as it is: an even milky veil. This chapter is about inclusions that have a direction.</p>
+
+  </div>
+  <section id="what-you-will-do">
+    <h2><span class="sec-num">27.1</span> What You Will Do</h2>
+<p>Many gems hold fine needles or plates that all point the same way. Rutile needles in sapphire, tubes in tourmaline, fibres in a cat's-eye, plates in moonstone: they scatter light differently depending on which way the light travels relative to them. That is what gives a sapphire its velvety body, a moonstone its sheen and a cabochon its star or eye. This chapter shows how to:</p>
+<ul>
+<li>read what a needle or a plate does to light, and why a faceted stone shows a sheen where a cabochon shows a star;</li>
+<li>pick an inclusion preset for a stone in the Stone tab, and tune its amount, color, spread and turn;</li>
+<li>see which way the inclusions run;</li>
+<li>build your own inclusion families for a custom material.</li>
+</ul>
+<p>Chapter 25 explains the Crystal Axis, which the inclusions follow. Chapter 28 covers the other effect that comes from the inside of a stone, the flashes of color of opal and labradorite.</p>
+
+  </section>
+  <section id="the-idea">
+    <h2><span class="sec-num">27.2</span> The Idea</h2>
+<h3 id="needles-and-plates">Needles and Plates<a class="anchor" href="#needles-and-plates" aria-label="Link to this section">#</a></h3>
+<p>Two kinds of inclusion are modeled:</p>
+<ul>
+<li><strong>Needles</strong> are long, thin and parallel. A needle scatters light that crosses it and ignores light that travels along it, so a stone full of parallel needles is clear when you look along them and hazy when you look across them. The scattered light does not leave in all directions: it leaves on a <strong>cone</strong> around the needle's axis. That cone is the physical source of the star in a star sapphire and the eye in a cat's-eye.</li>
+<li><strong>Plates</strong> are thin flat flakes, all facing the same way. Each plate acts as a tiny mirror, so the stone flashes when a plate faces the light and the eye at once. Moonstone's adularescence is of this kind.</li>
+</ul>
+<p>A third kind, <strong>Random Needles</strong>, points in every direction. It gives a rutilated quartz its look: the same scattering strength whichever way you look.</p>
+<h3 id="why-blue-or-gray">Why Blue or Gray<a class="anchor" href="#why-blue-or-gray" aria-label="Link to this section">#</a></h3>
+<p>Fine inclusions scatter short wavelengths more than long ones, so very fine silk looks bluish-white. Coarse inclusions scatter every wavelength alike and look gray or white. The <strong>Silk Color</strong> setting chooses between them (see below).</p>
+<h3 id="faceted-stones-and-cabochons-honestly">Faceted Stones and Cabochons, Honestly<a class="anchor" href="#faceted-stones-and-cabochons-honestly" aria-label="Link to this section">#</a></h3>
+<p>This matters for what you will see.</p>
+<ul>
+<li><strong>A faceted stone</strong> shows silk as a soft sheen that turns with the stone and follows the Crystal Axis, a velvety, lower-contrast body, and bright streaks where a cone of scattered light reaches the eye through a facet. A faceted star sapphire shows fragments of the star, a broken star that moves from facet to facet as you turn the stone. That is what real faceted silky corundum shows, and it is what the program draws.</li>
+<li><strong>A true star or eye needs a curved dome.</strong> The star is the place on a dome where the scattering cones meet the mirror condition for the eye. The program builds stones out of flat facets and subtractive tools and has no convex dome shape. A cabochon made of many small facets approximates one and shows a segmented star.</li>
+<li><strong>Cubic materials</strong> (star garnet, star spinel) have no crystal frame in which to say where the needles run, so they offer no inclusion presets. The presets are for materials with a crystal axis, plus Rutilated Quartz.</li>
+</ul>
+
+  </section>
+  <section id="the-presets">
+    <h2><span class="sec-num">27.3</span> The Presets</h2>
+<p>Each built-in material that has presets offers them in the Stone tab. The directions are in the crystal; the amounts are aesthetic starting points, since no table of typical amounts exists.</p>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Material</th>
+<th>Presets</th>
+<th>What they are</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sapphire, Ruby</td>
+<td><strong>Fine Silk</strong></td>
+<td>Three needle sets in the basal plane, 60 degrees apart, fine and bluish. A velvety body.</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Rutile Silk</strong></td>
+<td>The same directions, coarser and stronger.</td>
+</tr>
+<tr>
+<td></td>
+<td><strong>Star Silk</strong></td>
+<td>The same directions with a narrow cone: sharp streaks, the broken star of a faceted star sapphire.</td>
+</tr>
+<tr>
+<td>Chrysoberyl (Yellow), Alexandrite</td>
+<td><strong>Cat's-Eye Silk</strong></td>
+<td>One needle set along the crystal's c direction. Needs the <strong>Second Axis</strong> (see below).</td>
+</tr>
+<tr>
+<td>Tourmaline</td>
+<td><strong>Growth Tubes</strong></td>
+<td>One coarse needle set along the Crystal Axis.</td>
+</tr>
+<tr>
+<td>Emerald, Aquamarine, Morganite</td>
+<td><strong>Rain</strong></td>
+<td>One needle set along the Crystal Axis: the growth tubes called rain.</td>
+</tr>
+<tr>
+<td>Quartz</td>
+<td><strong>Rutilated</strong></td>
+<td>Random needles.</td>
+</tr>
+<tr>
+<td>Moonstone</td>
+<td><strong>Adularescence</strong></td>
+<td>One broad set of plates.</td>
+</tr>
+<tr>
+<td>Every other material</td>
+<td>none</td>
+<td>Only the even Inclusion Haze.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Rutile needles in corundum lie in the basal plane, parallel to the three a directions that are 60 degrees apart, which is where the six-rayed star comes from. A four-rayed star means only two of the three sets formed. The chrysoberyl needles lie usually along the crystallographic c direction and only occasionally along a. In the optical frame of a biaxial crystal the crystallographic c direction of chrysoberyl is the direction of the smallest index (the alpha direction), not the Crystal Axis of the program, which is the direction of the largest index. That is why the Cat's-Eye preset follows the Second Axis and not the Crystal Axis alone.</p>
+<p>The strengths are anchored on the plain haze values the program already uses for the same materials, so a preset at the usual density is a comparable amount of scattering.</p>
+
+  </section>
+  <section id="in-the-stone-tab">
+    <h2><span class="sec-num">27.4</span> In the Stone Tab</h2>
+<p>Open the <strong>Stone</strong> tab of the side panel (Chapter 2). The <strong>Inclusions</strong> group is under <strong>Edge Rounding</strong>. It shows the presets of the stone's material as buttons, <strong>None</strong> first. <strong>None</strong> is the plain stone. The settings below show once a preset is on, and each change is one undoable edit that is saved in the design:</p>
+<ul>
+<li><strong>Density</strong>: how many inclusions the stone holds, from 0 to 1. About 0.35 is the usual amount.</li>
+<li><strong>Set Silk Turn</strong> and <strong>Silk Turn</strong>: see below.</li>
+<li><strong>Sheen</strong>: how widely the light spreads off the inclusions. <strong>Preset's Own</strong> keeps the preset's width, <strong>Soft</strong> makes the cone wider (a diffuse glow), <strong>Sharp</strong> narrower (sharp streaks).</li>
+<li><strong>Silk Color</strong>: <strong>Preset's Own</strong>, <strong>Gray</strong> (white scattered light), <strong>Slightly Blue</strong> or <strong>Blue</strong> (the bluish look of fine silk). <strong>Fine Silk</strong> is blue by default.</li>
+<li><strong>Show Silk Directions</strong>: see below.</li>
+</ul>
+<p>A preset that needs a Second Axis you have not set is dimmed, and its tooltip says &quot;Not available yet: this preset needs a Second Axis. Set the Crystal Axis for this stone and set its Second Axis first.&quot; An amber note under the group explains why when a preset is not available. With the view on <strong>Ray-Traced</strong>, the group adds &quot;Ray-Traced ignores Inclusions. Switch to Path-Traced to see them.&quot;</p>
+<p>A custom material has no presets. If it has inclusion families of its own (next section) they are listed under the group's header as part of the material, and edited in the Material Editor.</p>
+<h3 id="silk-turn">Silk Turn<a class="anchor" href="#silk-turn" aria-label="Link to this section">#</a></h3>
+<p>Needles that lie in the basal plane of a corundum have an in-plane direction too: which of the three a directions is the first. The <strong>Silk Turn</strong> is a turn, from 0 to 180 degrees, of the whole set of inclusions about the Crystal Axis. For a uniaxial material (Sapphire, Ruby, Tourmaline, the beryls, Quartz) it is the same stored turn as the Second Axis of Chapter 25, used only for the inclusions: the optics of a uniaxial stone ignore it, so setting it does not change doubling or color. For a two-axis material (Chrysoberyl, Alexandrite) the inclusions follow the real Second Axis.</p>
+<p><strong>Set Silk Turn</strong> is off by default and then the inclusions follow the stone's Second Axis, if it has one. Switch it on to give the turn by hand with the slider. With the inclusions off, a Second Axis on a uniaxial stone changes nothing at all.</p>
+<h3 id="cats-eye-needs-a-second-axis">Cat's-Eye Needs a Second Axis<a class="anchor" href="#cats-eye-needs-a-second-axis" aria-label="Link to this section">#</a></h3>
+<p>The needles of <strong>Cat's-Eye Silk</strong> run along the chrysoberyl's alpha direction, and that direction is only fixed once the Second Axis of the stone is. Without it the program would have to guess one of the two directions perpendicular to the Crystal Axis, and the eye would point somewhere arbitrary. So the preset is offered only when the stone's <strong>Crystal Axis</strong> and <strong>Second Axis</strong> are both set (Chapter 25), by a design setting, a color-named preset or a material default. Set them, then pick the preset.</p>
+<h3 id="show-silk-directions">Show Silk Directions<a class="anchor" href="#show-silk-directions" aria-label="Link to this section">#</a></h3>
+<p><strong>Show Silk Directions</strong> draws amber lines over the stone along the needles (or the normals of the plates), so you can see which way they run. It uses the same overlay as the Crystal Axis and switches that overlay on for the session. It is a view aid: it is not saved.</p>
+<figure class="fig fig-portrait" style="--fig-max: 452px">
+  <a href="../assets/images/manual_physics_stone_inclusions.png"><img src="../assets/images/manual_physics_stone_inclusions.png" width="720" height="1924" loading="lazy" alt="Inclusion presets in the Stone tab."></a>
+  <figcaption>Fig. 27.1 — Inclusion presets in the Stone tab.</figcaption>
+</figure><div class="manual-videos">
+  <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/materials-silk-sapphire.jpg"><source src="../videos/materials-silk-sapphire.mp4" type="video/mp4"><track kind="subtitles" src="../videos/materials-silk-sapphire.vtt" srclang="en" label="Lesson steps" default><a href="../videos/materials-silk-sapphire.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Silk in a Sapphire</strong> · 3:15</figcaption></figure></div>
+</div>
+
+  </section>
+  <section id="inclusion-families-for-a-custom-material">
+    <h2><span class="sec-num">27.5</span> Inclusion Families for a Custom Material</h2>
+<p>A custom material can carry up to four inclusion <strong>families</strong> of its own. Open the Material Editor (Chapter 29); the dialog has an <strong>Inclusion Families</strong> section. <strong>Add Family</strong> adds one; <strong>Remove</strong> takes one away. Each family has:</p>
+<ul>
+<li><strong>Kind</strong>: <strong>Needles</strong>, <strong>Plates</strong> or <strong>Random Needles</strong>.</li>
+<li><strong>Needle Axis</strong> (or <strong>Plate Normal</strong>): <strong>Along the Crystal Axis</strong>, <strong>In the Basal Plane</strong>, <strong>Along the Alpha Axis</strong> or <strong>Tilted</strong>. The basal plane and the tilted direction show a <strong>Turn</strong> in degrees, and the tilted one also a <strong>Tilt</strong>, the angle from the crystal axis. Random Needles have no direction.</li>
+<li><strong>Density</strong>: how strongly the family scatters. The design's Density slider scales it further.</li>
+<li><strong>Color</strong>: <strong>Gray</strong>, <strong>Slightly Blue</strong>, <strong>Blue</strong> or <strong>Strong Blue</strong>.</li>
+<li><strong>Cone Width</strong> (<strong>Gloss Width</strong> for plates): a small value gives a sharp streak, a large one a soft glow.</li>
+<li><strong>Forwardness</strong> for needles: how far the scattered light is thrown forward along the cone.</li>
+</ul>
+<p>Under the list a note says what the families do for the material's character, and warns when a direction is not available for it (the alpha direction needs a biaxial material). The families are saved with the material, in your catalog and in the <code>[material.custom]</code> table of any design that uses it. They are expressed in the material's own crystal frame, so they follow the stone's Crystal Axis when a design sets one.</p>
+
+  </section>
+  <section id="where-the-inclusions-show-and-where-they-do-not">
+    <h2><span class="sec-num">27.6</span> Where the Inclusions Show and Where They Do Not</h2>
+<ul>
+<li><strong>Path-Traced, Solid + Path-Traced, exports, render jobs, remote workers, the web viewer and the command-line tool</strong> draw the inclusions. The graphics card draws them too.</li>
+<li><strong>Ray-Traced</strong> ignores them.</li>
+<li><strong>The figures ignore them.</strong> Brilliance, Fire, Scintillation, the Verdict, Compare, Optimize and the tilt curves are computed as if the stone were clear. When an inclusion preset is on, the Checks tooltip, the Verdict and the Compare header add &quot;Figures ignore Inclusions.&quot; (naming together everything that is on, for example &quot;Figures ignore Inclusions and Surface Finish.&quot;).</li>
+<li><strong>Zoned stones</strong> show inclusions too.</li>
+</ul>
+
+  </section>
+  <section id="files">
+    <h2><span class="sec-num">27.7</span> Files</h2>
+<p>A design's inclusion choice is saved in an optional <code>[render_effects.inclusions]</code> table: <code>preset</code>, <code>density</code>, <code>turn_deg</code> (only when a Silk Turn is set), <code>sheen</code> and <code>color</code> (only when not the preset's own). A custom material's families are stored with the material and, as the <code>inclusions</code> text key, in <code>[material.custom]</code>. All of it is written only when used, so a design without it is byte for byte what an older build wrote (Chapter 11).</p>
+
+  </section>
+  <section id="limitations">
+    <h2><span class="sec-num">27.8</span> Limitations</h2>
+<ul>
+<li>The presets cover materials with a crystal axis and Rutilated Quartz. Cubic materials have none.</li>
+<li>A faceted stone shows sheen and the fragments of a star. A true star or eye needs a dome shape, which the program does not have.</li>
+<li>The amounts are chosen to look right, not measured; adjust <strong>Density</strong> to a stone you know.</li>
+<li><strong>Cat's-Eye Silk</strong> needs the Second Axis.</li>
+<li>The even <strong>Inclusion Haze</strong> is a separate setting and adds to the inclusions; with a preset on, the haze takes the preset's own forward-scattering strength instead of the fixed one.</li>
+<li>Optimize, the sweeps and the tilt curves do not count the silk.</li>
+</ul>
+
+  </section>
+  <section id="troubleshooting">
+    <h2><span class="sec-num">27.9</span> Troubleshooting</h2>
+<div class="table-scroll"><table class="fit">
+<thead>
+<tr>
+<th>Symptom</th>
+<th>Cause</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The <strong>Inclusions</strong> group says &quot;This material has no inclusion presets.&quot;</td>
+<td>The material is isotropic or has no entry.</td>
+<td>Pick another material, or add families to a custom material.</td>
+</tr>
+<tr>
+<td><strong>Cat's-Eye Silk</strong> is dimmed</td>
+<td>The stone's Crystal Axis or Second Axis is not set.</td>
+<td>Set both in the <strong>Crystal Axis</strong> section (Chapter 25).</td>
+</tr>
+<tr>
+<td>The preset shows no change</td>
+<td>The view is Ray-Traced, or Density is near 0.</td>
+<td>Switch to Path-Traced; raise the Density.</td>
+</tr>
+<tr>
+<td>The silk looks gray, not blue</td>
+<td><strong>Silk Color</strong> is Gray, or the preset is coarse.</td>
+<td>Pick <strong>Blue</strong>.</td>
+</tr>
+<tr>
+<td>A sapphire shows no six rays</td>
+<td>A faceted stone shows broken fragments, not a smooth star.</td>
+<td>See &quot;Faceted Stones and Cabochons, Honestly&quot;.</td>
+</tr>
+</tbody>
+</table></div>
+
+  </section>
+  <section id="next-steps">
+    <h2><span class="sec-num">27.10</span> Next Steps</h2>
+<p>Chapter 25 covers the Crystal Axis and the Second Axis, Chapter 26 the surface finish, Chapter 28 play-of-color and schiller, Chapter 29 the Material Editor, and Chapter 22 the tutorials: Silk in a Sapphire.</p>
+
+  </section>
+  <nav class="manual-pn" aria-label="Chapter navigation"><a class="card pn-prev" href="26-surface-finish.html"><p class="pn-kind">← Previous</p><h3>Chapter 26: Surface Finish</h3></a><a class="card pn-next" href="28-play-of-color-and-schiller.html"><p class="pn-kind">Next →</p><h3>Chapter 28: Play-of-Color and Schiller</h3></a></nav>
+</main>
+
+<footer>
+  <div class="container">
+    <p>Pleochroma Gem Design Suite · &copy; 2026 suitable-name · <a href="https://github.com/suitable-name/pleochroma/blob/main/LICENSE">MIT License</a> · <a href="https://github.com/suitable-name/pleochroma">Source on GitHub</a> · <a href="https://crates.io/crates/pleochroma">crates.io</a> · <a href="https://docs.rs/pleochroma">docs.rs</a> · <a href="https://www.youtube.com/@Pleochroma">YouTube</a> · <a href="https://apps.microsoft.com/store/detail/9PF7KR401SNC">Microsoft Store</a></p>
+    <p><a href="../">Overview</a> · <a href="../physics.html">Physics</a> · <a href="../web.html">Web app</a> · <a href="../mobile.html">Mobile app</a> · <a href="../materials.html">Materials</a> · <a href="../designs.html">Designs</a> · <a href="../comparison.html">Comparison</a> · <a href="../distributed.html">Distributed</a> · <a href="../gallery.html">Figures</a> · <a href="../project.html">Project</a> · <a href="../privacy.html">Privacy</a></p>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+WEBVTT
+
+00:00:10.300 --> 00:00:12.967
+Set a Baseline
+The text comparison needs something to compare with. A design that has never
+
+00:00:12.967 --> 00:00:15.633
+been saved has no file, so use the Baseline.
+1. Open the Baseline menu on the command bar and click Set Baseline.
+
+00:00:15.633 --> 00:00:24.267
+Look for: a message says Baseline set.
+
+00:00:24.267 --> 00:00:25.133
+Edit the instructions as text
+While the dialog is open this panel stays visible at the top right of the
+
+00:00:25.133 --> 00:00:26.033
+window, so you can keep reading it.
+1. Choose Edit > Edit as Text... (or press Ctrl+K and type text).
+
+00:00:26.033 --> 00:00:26.933
+2. The box holds the design's cutting instructions as .asc text, the same text
+Export Edited .asc writes. Each tier is one line that starts with a, then its
+
+00:00:26.933 --> 00:00:27.800
+angle and its depth, with its name after n. A space in a name is written as an
+underscore.
+
+00:00:27.800 --> 00:00:28.700
+3. Find the line that contains Crown_Main. Change its angle, the first number
+after the a, from 34.5 to 36.
+
+00:00:28.700 --> 00:00:29.600
+4. Wait a moment. One sentence under the box says whether the text can be used,
+and lists what Apply would change.
+
+00:00:29.600 --> 00:00:30.467
+5. Click Compare With..., then Baseline. The box is laid against the Baseline
+line by line. Your changed line is marked added, the old one removed, and long
+
+00:00:30.467 --> 00:00:31.367
+runs of unchanged lines are folded into one row.
+6. Click Back to the Text, then click Apply. The dialog closes.
+
+00:00:31.367 --> 00:00:55.700
+Look for: Crown Main reads 36.00 in the tier table.
+
+00:00:55.700 --> 00:00:59.700
+Undo the text edit
+The whole text edit is one step.
+
+00:00:59.700 --> 00:01:11.367
+1. Press Ctrl+Z, or click Undo on the command bar.
+Look for: Crown Main reads 34.50 again.
+
+00:01:11.367 --> 00:01:12.700
+The saved file and what the text leaves out
+Two more things the dialog does.
+
+00:01:12.700 --> 00:01:14.033
+1. Compare With... > Saved File on Disk lays the text against the .psdd file the
+design was last opened from or saved to. A design that was never saved says it
+
+00:01:14.033 --> 00:01:15.367
+has nothing to compare with, and a design from a plain .asc compares with that
+file's text.
+
+00:01:15.367 --> 00:01:16.700
+2. A line under the intro, starting Not in this text, names what an .asc file
+cannot hold for this design: tier notes, cheater offsets, depth and width
+
+00:01:16.700 --> 00:01:18.033
+targets, tier relations, concave tiers, and always the preform, the material and
+the girdle size.
+
+00:01:18.033 --> 00:01:25.967
+3. If the design does not solve, the dialog says so instead of showing depths
+that are not real. Fix the design first.
