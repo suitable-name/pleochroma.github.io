@@ -3,20 +3,146 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chapter 29: Custom Materials and Color Patterns — Pleochroma user manual</title>
+<title>Custom Materials and Color Patterns — Pleochroma manual</title>
 <meta name="description" content="The Material Editor, dispersion, per-ray curves, color variants and zoned color patterns.">
 <!-- seo:start -->
 <link rel="canonical" href="https://pleochroma.com/manual/29-custom-materials-and-color-patterns.html">
 <meta name="theme-color" content="#16171a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pleochroma">
-<meta property="og:title" content="Chapter 29: Custom Materials and Color Patterns — Pleochroma user manual">
+<meta property="og:title" content="Custom Materials and Color Patterns — Pleochroma manual">
 <meta property="og:description" content="The Material Editor, dispersion, per-ray curves, color variants and zoned color patterns.">
 <meta property="og:url" content="https://pleochroma.com/manual/29-custom-materials-and-color-patterns.html">
 <meta property="og:image" content="https://pleochroma.com/assets/images/fig_material_editor.png">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://pleochroma.com/manual/29-custom-materials-and-color-patterns.html#article",
+   "headline": "Custom Materials and Color Patterns",
+   "description": "The Material Editor, dispersion, per-ray curves, color variants and zoned color patterns.",
+   "url": "https://pleochroma.com/manual/29-custom-materials-and-color-patterns.html",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Pleochroma user manual",
+    "url": "https://pleochroma.com/manual/"
+   },
+   "about": {
+    "@type": "SoftwareApplication",
+    "@id": "https://pleochroma.com/#software",
+    "name": "Pleochroma"
+   },
+   "image": "https://pleochroma.com/assets/images/fig_material_editor.png"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Pleochroma",
+     "item": "https://pleochroma.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "User manual",
+     "item": "https://pleochroma.com/manual/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Chapter 29: Custom Materials and Color Patterns",
+     "item": "https://pleochroma.com/manual/29-custom-materials-and-color-patterns.html"
+    }
+   ]
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://pleochroma.com/videos/#viewing-custom-material",
+   "name": "Custom Materials",
+   "description": "Materials and Color: Custom Materials. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.",
+   "thumbnailUrl": "https://pleochroma.com/videos/viewing-custom-material.jpg",
+   "contentUrl": "https://pleochroma.com/videos/viewing-custom-material.mp4",
+   "uploadDate": "2026-12-03T14:13:42+01:00",
+   "duration": "PT1M21S",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://pleochroma.com/videos/#viewing-material-coefficients",
+   "name": "Materials from Coefficients",
+   "description": "Materials and Color: Materials from Coefficients. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.",
+   "thumbnailUrl": "https://pleochroma.com/videos/viewing-material-coefficients.jpg",
+   "contentUrl": "https://pleochroma.com/videos/viewing-material-coefficients.mp4",
+   "uploadDate": "2026-12-03T14:13:43+01:00",
+   "duration": "PT1M6S",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://pleochroma.com/videos/#materials-axis-curves",
+   "name": "Ordinary and Extraordinary Curves",
+   "description": "Materials and Color: Ordinary and Extraordinary Curves. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.",
+   "thumbnailUrl": "https://pleochroma.com/videos/materials-axis-curves.jpg",
+   "contentUrl": "https://pleochroma.com/videos/materials-axis-curves.mp4",
+   "uploadDate": "2026-12-03T14:13:53+01:00",
+   "duration": "PT1M20S",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://pleochroma.com/videos/#materials-color-variants",
+   "name": "Color Variants",
+   "description": "Materials and Color: Color Variants. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.",
+   "thumbnailUrl": "https://pleochroma.com/videos/materials-color-variants.jpg",
+   "contentUrl": "https://pleochroma.com/videos/materials-color-variants.mp4",
+   "uploadDate": "2026-12-03T14:13:44+01:00",
+   "duration": "PT3M7S",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://pleochroma.com/videos/#viewing-color-pattern",
+   "name": "Make a Watermelon Tourmaline",
+   "description": "Materials and Color: Make a Watermelon Tourmaline. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.",
+   "thumbnailUrl": "https://pleochroma.com/videos/viewing-color-pattern.jpg",
+   "contentUrl": "https://pleochroma.com/videos/viewing-color-pattern.mp4",
+   "uploadDate": "2026-12-03T14:13:44+01:00",
+   "duration": "PT1M48S",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://pleochroma.com/videos/#materials-zone-colors-from-variants",
+   "name": "Zone Colors From Variants",
+   "description": "Materials and Color: Zone Colors From Variants. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.",
+   "thumbnailUrl": "https://pleochroma.com/videos/materials-zone-colors-from-variants.jpg",
+   "contentUrl": "https://pleochroma.com/videos/materials-zone-colors-from-variants.mp4",
+   "uploadDate": "2026-12-03T14:13:45+01:00",
+   "duration": "PT2M4S",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://pleochroma.com/videos/#viewing-ametrine",
+   "name": "Look at Ametrine",
+   "description": "Materials and Color: Look at Ametrine. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.",
+   "thumbnailUrl": "https://pleochroma.com/videos/viewing-ametrine.jpg",
+   "contentUrl": "https://pleochroma.com/videos/viewing-ametrine.mp4",
+   "uploadDate": "2026-12-03T14:13:45+01:00",
+   "duration": "PT1M10S",
+   "inLanguage": "en"
+  }
+ ]
+}
+</script>
 <!-- seo:end -->
-<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/images/icon-192.png">
 <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body class="manual">

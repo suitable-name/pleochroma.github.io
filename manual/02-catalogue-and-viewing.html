@@ -3,20 +3,102 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Chapter 2: Browsing the Catalog and Viewing a Design — Pleochroma user manual</title>
+<title>Browsing the Catalog and Viewing a Design — Pleochroma</title>
 <meta name="description" content="Searching and filtering the library, the 3D viewport, lighting and the tilt-performance graph.">
 <!-- seo:start -->
 <link rel="canonical" href="https://pleochroma.com/manual/02-catalogue-and-viewing.html">
 <meta name="theme-color" content="#16171a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Pleochroma">
-<meta property="og:title" content="Chapter 2: Browsing the Catalog and Viewing a Design — Pleochroma user manual">
+<meta property="og:title" content="Browsing the Catalog and Viewing a Design — Pleochroma">
 <meta property="og:description" content="Searching and filtering the library, the 3D viewport, lighting and the tilt-performance graph.">
 <meta property="og:url" content="https://pleochroma.com/manual/02-catalogue-and-viewing.html">
 <meta property="og:image" content="https://pleochroma.com/assets/images/fig_solid_view.png">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "TechArticle",
+   "@id": "https://pleochroma.com/manual/02-catalogue-and-viewing.html#article",
+   "headline": "Browsing the Catalog and Viewing a Design",
+   "description": "Searching and filtering the library, the 3D viewport, lighting and the tilt-performance graph.",
+   "url": "https://pleochroma.com/manual/02-catalogue-and-viewing.html",
+   "inLanguage": "en",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Pleochroma user manual",
+    "url": "https://pleochroma.com/manual/"
+   },
+   "about": {
+    "@type": "SoftwareApplication",
+    "@id": "https://pleochroma.com/#software",
+    "name": "Pleochroma"
+   },
+   "image": "https://pleochroma.com/assets/images/fig_solid_view.png"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Pleochroma",
+     "item": "https://pleochroma.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "User manual",
+     "item": "https://pleochroma.com/manual/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Chapter 2: Browsing the Catalog and Viewing a Design",
+     "item": "https://pleochroma.com/manual/02-catalogue-and-viewing.html"
+    }
+   ]
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://pleochroma.com/videos/#library-search",
+   "name": "Search the Library",
+   "description": "The Library: Search the Library. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.",
+   "thumbnailUrl": "https://pleochroma.com/videos/library-search.jpg",
+   "contentUrl": "https://pleochroma.com/videos/library-search.mp4",
+   "uploadDate": "2026-12-03T14:14:01+01:00",
+   "duration": "PT1M15S",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://pleochroma.com/videos/#library-filters",
+   "name": "Filter and Sort the Library",
+   "description": "The Library: Filter and Sort the Library. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.",
+   "thumbnailUrl": "https://pleochroma.com/videos/library-filters.jpg",
+   "contentUrl": "https://pleochroma.com/videos/library-filters.mp4",
+   "uploadDate": "2026-12-03T14:14:02+01:00",
+   "duration": "PT1M17S",
+   "inLanguage": "en"
+  },
+  {
+   "@type": "VideoObject",
+   "@id": "https://pleochroma.com/videos/#viewing-live-render",
+   "name": "The Traced Picture and Lighting",
+   "description": "Rendering and Lighting: The Traced Picture and Lighting. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.",
+   "thumbnailUrl": "https://pleochroma.com/videos/viewing-live-render.jpg",
+   "contentUrl": "https://pleochroma.com/videos/viewing-live-render.mp4",
+   "uploadDate": "2026-12-03T14:13:56+01:00",
+   "duration": "PT2M0S",
+   "inLanguage": "en"
+  }
+ ]
+}
+</script>
 <!-- seo:end -->
-<link rel="icon" type="image/png" href="../assets/images/icon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/images/icon-192.png">
 <link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body class="manual">
@@ -174,6 +256,16 @@ While a preview or tilt-curve batch runs, its progress line reads &quot;Complete
 followed by the time left (&quot;about 6 min left&quot;); it says &quot;estimating...&quot; until a few
 seconds of finished designs give a trustworthy rate, and it counts local and remote
 work together.</p>
+<p>The batch dialog also shows what each side is doing. When this computer's graphics card
+traces the pictures, the first row reads &quot;Local GPU: 3 in flight · 94% busy&quot;: how many
+pictures the card is working on right now, and the share of the last moments in which the
+card had work queued instead of waiting for the next picture to be prepared. The thin bar
+under the progress bar shows the same share (&quot;GPU busy 94%&quot;). A share well below 100 %
+means the processor cannot prepare pictures as fast as the card traces them. When the
+pictures are traced on the processor (no usable graphics card, or the Solid and Ray-Traced
+drafts) the row reads &quot;Local: 3 / 8 lane(s) busy&quot; and the bar &quot;Local lanes 3 / 8&quot;. With a
+remote in use, a &quot;Remote:&quot; row counts the pictures out on it. Under <strong>Remote Only</strong> the
+local row and bar are not shown.</p>
 <p>A batch of previews or tilt curves (several designs at once, from the library
 menu or the filter panel) also renders on a configured remote coordinator when
 Live Compute includes it, and keeps several pictures in flight on the remote
