@@ -35,31 +35,31 @@ works too.
 2. Click Apply Preform. While changes wait, the button shows an asterisk.
 Look for: Half-Width reads 1.8 and the Apply Preform button no longer has an
 
-00:00:45.600 --> 00:00:56.833
+00:00:45.600 --> 00:00:55.667
 asterisk.
 
-00:00:56.833 --> 00:00:59.500
+00:00:55.667 --> 00:00:58.333
 Solve and read again
 The proportions describe the finished stone, so they come from a solve.
 
-00:00:59.500 --> 00:01:02.167
+00:00:58.333 --> 00:01:01.000
 1. Click Solve, or wait for auto-solve.
 2. Read the Proportions group again.
 
-00:01:02.167 --> 00:01:09.433
+00:01:01.000 --> 00:01:08.267
 Look for: the proportions show numbers again after the solve.
 
-00:01:09.433 --> 00:01:11.433
+00:01:08.267 --> 00:01:10.267
 Block, Cylinder and the Simple interface
 A few more things the tab offers.
 
-00:01:11.433 --> 00:01:13.433
+00:01:10.267 --> 00:01:12.267
 1. The rough's shape is Block or Cylinder. Both ranges are the same, because
 both have to enclose the same stone.
 
-00:01:13.433 --> 00:01:15.433
+00:01:12.267 --> 00:01:14.267
 2. The Simple interface keeps the shape, Half-Width, Length / Width, Depth, the
-proportions and the Girdle Diameter. The Girdle Y-Offset and the Specific
+proportions and the Girdle Width. The Girdle Y-Offset and the Specific Gravity
 
-00:01:15.433 --> 00:01:19.100
-Gravity Override are Advanced; they keep their values.
+00:01:14.267 --> 00:01:17.933
+Override are Advanced; they keep their values.

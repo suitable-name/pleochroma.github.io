@@ -59,33 +59,33 @@ A rougher polish spreads the halo wider.
 1. With Crown Main still selected, open the Surface Finish list again and choose
 Prepolish.
 
-00:01:14.367 --> 00:01:28.067
+00:01:14.367 --> 00:01:24.633
 Look for: The halo around the crown facets is wider and the summary reads
 Prepolish.
 
-00:01:28.067 --> 00:01:30.067
+00:01:24.633 --> 00:01:26.633
 Add haze inside
 Haze is another kind of softness, and it comes from inside the stone.
 
-00:01:30.067 --> 00:01:32.067
+00:01:26.633 --> 00:01:28.633
 1. Open the Stone tab of the side panel (View > Stone Properties, or
 Ctrl+Alt+1).
 
-00:01:32.067 --> 00:01:34.067
+00:01:28.633 --> 00:01:30.633
 2. Drag Inclusion Haze a little to the right.
 Look for: The whole stone turns a little milky, not only the crown. The facets
 
-00:01:34.067 --> 00:01:55.867
+00:01:30.633 --> 00:01:52.400
 keep their own halo.
 
-00:01:55.867 --> 00:01:58.533
+00:01:52.400 --> 00:01:55.067
 Back to a perfect polish
 Ideal is the grade of a tier that states no finish.
 
-00:01:58.533 --> 00:02:01.200
+00:01:55.067 --> 00:01:57.733
 1. Click the Crown Main row, then open the Surface Finish list in the inspector
 and choose Ideal.
 
-00:02:01.200 --> 00:02:15.100
+00:01:57.733 --> 00:02:11.667
 Look for: The halo around the crown goes away, and the summary under the list is
 empty.

@@ -36,44 +36,44 @@ With auto-solve off, an edit only marks the design as not solved.
 1. Click the Crown Main row in the tier list.
 2. In the Tier tab, change Angle (deg) to 36 and press Enter.
 
-00:00:40.033 --> 00:00:58.900
+00:00:40.033 --> 00:00:56.267
 Look for: the status strip reads Not solved and stays that way until you press
 Solve.
 
-00:00:58.900 --> 00:01:01.567
+00:00:56.267 --> 00:00:58.933
 Choose 300 ms
 Now let the design solve itself.
 
-00:01:01.567 --> 00:01:04.233
+00:00:58.933 --> 00:01:01.600
 1. Open the Auto-Solve menu (the chevron on the Solve button) and choose
 Auto-Solve 300 ms.
 
-00:01:04.233 --> 00:01:19.467
+00:01:01.600 --> 00:01:16.833
 Look for: the Auto-Solve menu marks 300 ms.
 
-00:01:19.467 --> 00:01:22.133
+00:01:16.833 --> 00:01:19.500
 Edit and watch it solve itself
 Put the angle back and do not press Solve.
 
-00:01:22.133 --> 00:01:24.800
+00:01:19.500 --> 00:01:22.167
 1. Click the Crown Main row, change Angle (deg) to 34.5 and press Enter.
 2. Wait a moment without pressing anything.
 
-00:01:24.800 --> 00:01:43.833
+00:01:22.167 --> 00:01:38.633
 Look for: the strip goes from Not solved to Closed solid on its own.
 
-00:01:43.833 --> 00:01:45.833
+00:01:38.633 --> 00:01:40.633
 When auto-solve gives up
 A slow design is not solved after every edit.
 
-00:01:45.833 --> 00:01:47.833
+00:01:40.633 --> 00:01:42.633
 1. Once a design's own solves take longer than the time you chose, auto-solve
 switches itself off for that design.
 
-00:01:47.833 --> 00:01:49.833
+00:01:42.633 --> 00:01:44.633
 2. On a slow design the strip says so, for example: Auto-solve off for this
 design: last solve took 5.9s. This small design solves in a moment, so you will
 
-00:01:49.833 --> 00:02:02.400
+00:01:44.633 --> 00:01:57.167
 not see that line here.
 3. Solve still works by hand; only the automatic trigger stops.

@@ -68,8 +68,8 @@
    "description": "Improving a Design: Explore Paths. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.",
    "thumbnailUrl": "https://pleochroma.com/videos/optimizing-explore-paths.jpg",
    "contentUrl": "https://pleochroma.com/videos/optimizing-explore-paths.mp4",
-   "uploadDate": "2026-12-03T14:13:40+01:00",
-   "duration": "PT2M8S",
+   "uploadDate": "2026-12-05T18:53:50+01:00",
+   "duration": "PT2M2S",
    "inLanguage": "en"
   }
  ]
@@ -111,7 +111,7 @@
   <div class="chapter-intro">
 <div class="manual-videos">
   <p class="manual-videos-head">Video tutorial · <a href="../videos/">all videos</a></p>
-  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/optimizing-explore-paths.jpg"><source src="../videos/optimizing-explore-paths.mp4" type="video/mp4"><track kind="subtitles" src="../videos/optimizing-explore-paths.vtt" srclang="en" label="Lesson steps" default><a href="../videos/optimizing-explore-paths.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Explore Paths</strong> · 2:08</figcaption></figure></div>
+  <div class="video-grid"><figure class="video-card"><div class="video-frame"><video controls playsinline preload="none" width="1920" height="1080" poster="../videos/optimizing-explore-paths.jpg"><source src="../videos/optimizing-explore-paths.mp4" type="video/mp4"><track kind="subtitles" src="../videos/optimizing-explore-paths.vtt" srclang="en" label="Lesson steps" default><a href="../videos/optimizing-explore-paths.mp4">Download the video (MP4)</a></video></div><figcaption><strong>Explore Paths</strong> · 2:02</figcaption></figure></div>
 </div>
 
   </div>
@@ -176,7 +176,7 @@
 </ul>
 <p>While a guided lesson locks the Advanced tools (Chapter 22), Paths is locked too, and the pattern note in the Checks list shows without its button. A run is refused while Solve, Deep Solve, Optimize or another Paths run is active.</p>
 <figure class="fig">
-  <a href="../assets/images/manual_paths_1_idle.png"><img src="../assets/images/manual_paths_1_idle.png" width="1256" height="1120" loading="lazy" alt="The Paths view of the Optimize tab before the first look."></a>
+  <a href="../assets/images/manual_paths_1_idle.png"><img src="../assets/images/manual_paths_1_idle.png" width="1246" height="1120" loading="lazy" alt="The Paths view of the Optimize tab before the first look."></a>
   <figcaption>Fig. 31.1 — The Paths view of the Optimize tab before the first look.</figcaption>
 </figure>
   </section>
@@ -208,7 +208,7 @@
 </ul>
 <p>When nothing is found, the list says &quot;No weakness found. Explore anyway to see what else this design could be.&quot;</p>
 <figure class="fig">
-  <a href="../assets/images/manual_paths_2_sensed.png"><img src="../assets/images/manual_paths_2_sensed.png" width="1256" height="1120" loading="lazy" alt="After Look at This Design: what the app sees in the stone."></a>
+  <a href="../assets/images/manual_paths_2_sensed.png"><img src="../assets/images/manual_paths_2_sensed.png" width="1246" height="1120" loading="lazy" alt="After Look at This Design: what the app sees in the stone."></a>
   <figcaption>Fig. 31.2 — After Look at This Design: what the app sees in the stone.</figcaption>
 </figure>
   </section>
@@ -291,18 +291,33 @@
     <h2><span class="sec-num">31.6</span> How Far to Look</h2>
 <p><strong>HOW FAR TO LOOK</strong> has three tiles:</p>
 <ul>
-<li><strong>Quick</strong>: a short run. It tries the most promising move types and does not refine what it finds.</li>
-<li><strong>Standard</strong> (the default): most move types, and each promising design is refined a little, as Optimize would.</li>
-<li><strong>Thorough</strong>: every move type with more tries and more refinement.</li>
+<li><strong>Quick</strong>: a short run. It tries the most promising move types, one move per path, and does not refine what it finds.</li>
+<li><strong>Standard</strong> (the default): paths of up to three moves. Each promising design is refined a little, as Optimize would, and the best designs of a step are carried on and tried again.</li>
+<li><strong>Thorough</strong>: paths of up to five moves, with more tries and more refinement.</li>
 </ul>
-<p>Each tile says how many designs it tries, and under the tiles the estimate reads, for example, &quot;About 240 designs tried, about 2 minutes on this computer.&quot; Before this computer has measured a run, the line says &quot;The time is shown once a run has measured this computer.&quot; after the count. The time comes from the speed of your last run on this machine, as the Optimize estimate does.</p>
+<p>Each tile says how many designs it tries, and under the tiles the estimate reads, for example, &quot;About 1250 designs tried, about 5 minutes on this computer.&quot; Before this computer has measured a run, the line says &quot;The time is shown once a run has measured this computer.&quot; after the count. The time comes from the speed of your last run on this machine, as the Optimize estimate does.</p>
 <p><strong>Rate Tilt Over</strong> (Advanced) has two choices: <strong>±30°</strong> (the default) and <strong>±90° (all tilts)</strong>. Paths rates the tilt part of each path over the range you choose. Its hint: &quot;±30° rates the stone as it is worn and looked at. ±90° also counts the views from the side and from below, as Optimize does, and takes longer.&quot; The estimate follows the choice. In the Simple interface the row is hidden; when it stands at ±90° the tab says that a hidden option is in use. Paths names the figure it rates &quot;Rated tilt, to ±30°&quot; (or &quot;to ±90°&quot;), and never calls it &quot;Tilt average&quot;, which is the figure of your own Tilt Average Range preference (Chapter 17); see &quot;The Detail Page&quot;.</p>
-<p>The Advanced interface also has a folded run card: the number of paths to show (3 to 10), seeds per move, refine steps and a seed. The same design, settings and seed give the same paths.</p>
+<p>The Advanced interface also has a folded run card: the number of paths to show (3 to 10), seeds per move, refine steps, <strong>Steps</strong> and a seed. <strong>Steps</strong> (1 to 5) is how many moves a path may chain; its tooltip reads &quot;How many moves a path may chain, 1 to 5. Each step builds on the one before.&quot; Steps is part of the estimate under the tiles: more steps, longer time. The other numbers of the card are not. The same design, settings and seed give the same paths.</p>
+
+  </section>
+  <section id="paths-of-several-steps">
+    <h2><span class="sec-num">31.7</span> Paths of Several Steps</h2>
+<p>A path of Standard or Thorough size may chain several moves, each one built on the design the step before it left. Each step is a design you can cut, and the rules below keep a long chain honest:</p>
+<ul>
+<li><strong>Every step is scored against your design</strong>, not against the step before. A path is never good only because it improved on its own earlier step.</li>
+<li><strong>A dip is allowed on the way.</strong> A step may score lower than the one before while more steps remain, within a small allowance, if a later step makes up for it. A path never ends in a dip below your design.</li>
+<li><strong>Every step after the first must add a clear gain.</strong> If it does not, the shorter path is shown instead.</li>
+<li><strong>The cut checks of every step hold against your design too</strong>, so a chain cannot drift. A girdle thinned a little at each step, for example, is caught by the step that crosses the limit.</li>
+<li><strong>At most two paths start with the same kind of move</strong>, so the gallery does not fill with variations of one idea.</li>
+<li><strong>Explore Further still starts a new run</strong> from a path, as deep as its run size says (see below).</li>
+</ul>
+<p>The allowance and the size of the clear gain are start values that may change, so this chapter gives no numbers for them.</p>
 
   </section>
   <section id="running-and-stopping">
-    <h2><span class="sec-num">31.7</span> Running and Stopping</h2>
+    <h2><span class="sec-num">31.8</span> Running and Stopping</h2>
 <p>Click <strong>Explore Paths</strong>. The run goes through these stages, shown in the run line: &quot;Looking at your design&quot;, &quot;Trying moves: 86 of 240&quot;, &quot;Refining 7 of 24: Culet facets&quot;, &quot;Scoring 5 of 24&quot; (or &quot;Scoring on Render Server: 5 of 24&quot;), &quot;Choosing paths&quot;. The totals are the run's own numbers.</p>
+<p>A run of several steps puts a prefix before every stage but &quot;Choosing paths&quot;: &quot;Step 2 of 3: Trying moves: 86 of 576&quot;. The bar starts again for each design and each stage.</p>
 <ul>
 <li>While a run is active, &quot;What May Change&quot; and &quot;How Far to Look&quot; fold to one line each, so the run controls stand right under &quot;What the App Sees&quot;.</li>
 <li>When the gallery is open in the main window, <strong>its header</strong> carries the run line, the bar and <strong>Cancel</strong>, and the inspector shows only the disabled <strong>Explore Paths</strong> button and the line &quot;Exploring. Progress and Cancel are above the cards.&quot; When the gallery is closed or popped out, the inspector shows the bar, the stage text and <strong>Cancel</strong> itself.</li>
@@ -313,7 +328,7 @@
 
   </section>
   <section id="the-gallery">
-    <h2><span class="sec-num">31.8</span> The Gallery</h2>
+    <h2><span class="sec-num">31.9</span> The Gallery</h2>
 <p>When a run has finished, the gallery shows one card for each path, after a first tile, <strong>Your design now</strong>, which has the same layout without actions. The gallery opens by itself when a run starts, in every window size. <strong>Close</strong> closes it, and the link <strong>Gallery</strong> in the Paths view opens it again. Where it sits depends on the window:</p>
 <ul>
 <li><strong>A narrow window:</strong> the gallery covers the picture and the side panel, in one column. <strong>Close</strong> returns to the usual layout.</li>
@@ -322,10 +337,10 @@
 </ul>
 <p>Its header has the title <strong>Design Paths</strong> (with the breadcrumb when you explore further), <strong>Pop Out</strong> and <strong>Close</strong>, and a summary line such as &quot;8 paths · Standard run · figures under the grading tray&quot;. Eight is a ceiling, not a target: a run that finds three good paths shows three.</p>
 <h3 id="a-card">A Card<a class="anchor" href="#a-card" aria-label="Link to this section">#</a></h3>
-<p>A card has, from the top: the title (the kind of change, for example &quot;Culet facets&quot;), the line <strong>Addresses</strong> (the weakness it is about, for example &quot;viewer's reflection in the center&quot;), two pictures, one sentence, the cutting status, the badges, the figure chips and the actions.</p>
+<p>A card has, from the top: the title (the kind of change, for example &quot;Culet facets&quot;; for a path of several steps the moves joined, for example &quot;Culet facets, then smaller table&quot;), the line <strong>Addresses</strong> (the weakness it is about, for example &quot;viewer's reflection in the center&quot;), two pictures, one sentence, the cutting status, the badges, the figure chips and the actions.</p>
 <ul>
 <li><strong>The pictures</strong> show the design face-up and tilted 10°, toward the direction in which the path differs most from your design. Hover the tilted picture and it shows your own design at the same pose, labeled &quot;Your design, rocked 10°&quot;. A picture that is still a quick drawing carries a small tag, &quot;Tracing…&quot; while this computer draws the traced one, or &quot;Render Server&quot; while the server does. The pictures use your current lighting, taken when the run started, so every card compares fairly. The footer says so: &quot;Pictures use your current light. Figures are rated under the grading tray.&quot; If the lighting changes, <strong>Refresh Pictures</strong> draws them again; the figures are not touched.</li>
-<li><strong>The sentence</strong> says what changes, the main effect and the largest cost, built from parts, for example: &quot;Adds 10 culet facets at 38.5°: the center now flashes when the stone is rocked; brilliance −1 point.&quot; When nothing else changes beyond the noise, it says &quot;nothing else changes much&quot;.</li>
+<li><strong>The sentence</strong> says what changes, the main effect and the largest cost, built from parts, for example: &quot;Adds 10 culet facets at 38.5°: the center now flashes when the stone is rocked; brilliance −1 point.&quot; When nothing else changes beyond the noise, it says &quot;nothing else changes much&quot;. For a path of several steps it starts with the steps instead: &quot;3 steps: culet facets, smaller table, deeper pavilion: ...&quot;, then the effect and the cost of the whole path.</li>
 <li><strong>The cutting status</strong> is a line in words (&quot;Cuts to meet points; the girdle stays level.&quot;), with <strong>More</strong> at its right end in the Advanced interface.</li>
 <li><strong>Badges</strong>, always from what the checked design really is:
 <ul>
@@ -335,7 +350,8 @@
 <li><strong>Girdle level</strong> or <strong>Girdle not level</strong>.</li>
 <li><strong>Outline changed</strong>: the girdle tiers or their depths differ from your design.</li>
 <li><strong>+12 facets</strong>, <strong>−5 facets</strong>, <strong>+1 tier</strong>: the counts against your design.</li>
-<li><strong>Smallest facet 0.4 mm</strong>: when a girdle diameter is set; amber when the smallest facet is close to the polishing limit.</li>
+<li><strong>N steps</strong> (for example <strong>3 steps</strong>): a path of more than one step.</li>
+<li><strong>Smallest facet 0.4 mm</strong>: when a girdle width is set (<strong>Girdle Width (mm)</strong> on the Preform tab); amber when the smallest facet is close to the polishing limit.</li>
 </ul>
 </li>
 <li><strong>Chips</strong>, at most four, each a figure the path was chosen by, with its change against your design: the target figure, table-up brilliance, the rated tilt brilliance (&quot;Rated tilt, to ±30°&quot;) and the largest cost. A better change is green, a worse one red, and &quot;same&quot; gray (inside the noise).</li>
@@ -348,10 +364,13 @@
 </figure>
   </section>
   <section id="the-detail-page">
-    <h2><span class="sec-num">31.9</span> The Detail Page</h2>
+    <h2><span class="sec-num">31.10</span> The Detail Page</h2>
 <p>In the Advanced interface <strong>More</strong> opens a page for one path, inside the gallery. The head stays at the top: <strong>‹ All Paths</strong> (back to the grid at the same scroll position), the title, a counter such as &quot;2 of 8&quot;, and <strong>‹</strong> and <strong>›</strong> to step to the previous or next path (Up and Down in the Paths view do the same). In a large gallery the head also holds the card's pictures, the sentence, the badges and the actions; in a small one only the title and the actions stay in the head, and the sentence, the badges and the pictures are the first block of the page.</p>
-<p>The body has four sections that fold:</p>
+<p>The body has up to five sections that fold. For a path of two or more steps the first is <strong>Steps</strong>; the others are always there.</p>
 <ol>
+<li>
+<p><strong>Steps</strong>: one row per step, with its number, its move, and the chips of what that step changed against the step before (the first step against your design). Every row but the last has <strong>Apply up to Here</strong>; the last row reads &quot;This path&quot;. The section's note reads &quot;Each step is a design you can cut. A step may look worse before a later one makes up for it.&quot;</p>
+</li>
 <li>
 <p><strong>Figures</strong>: your design, the path and the change for every figure, in groups:</p>
 <ul>
@@ -379,12 +398,13 @@
 </figure>
   </section>
   <section id="preview-compare-apply-and-undo">
-    <h2><span class="sec-num">31.10</span> Preview, Compare, Apply and Undo</h2>
+    <h2><span class="sec-num">31.11</span> Preview, Compare, Apply and Undo</h2>
 <p>Each card has three buttons:</p>
 <ul>
 <li><strong>Preview</strong> shows the path as a ghost in the picture of the Edit view. It is a toggle; one path is previewed at a time, and the button then reads <strong>Previewing</strong>. Where the gallery hides the picture (a narrow or a normal-width window), Preview shows the picture alone under a bar, &quot;Previewing: Culet facets&quot;, with <strong>Back to Paths</strong> and <strong>Apply</strong>. Back to Paths returns to the gallery at its scroll position, and the preview stays on: the card is filled and tagged In the view. <strong>Close</strong> ends the preview in every layout, and so does pressing <strong>Previewing</strong>. Leaving the Edit view (to Live Render or another tab) also ends it.</li>
 <li><strong>Compare…</strong> opens the Compare window (Chapter 14) with your design and the path. It is view-only there; Apply stays on the card.</li>
 <li><strong>Apply</strong> changes the design. The design as it was is kept first as the trial <strong>Before Design Paths</strong>, the path is applied as <strong>one undo step</strong> (the Steps list reads Apply Design Path &quot;Culet facets&quot;), and the new design is kept as the trial <strong>Design Path</strong> (Chapter 18). One <strong>Undo</strong> puts your design back whole. Apply is refused with a note if the design changed since the run; run Paths again.</li>
+<li><strong>Apply up to Here</strong> (in the Steps section of the detail page) applies the design after that step instead of the whole path. It is one undo step, with the same trials as Apply, and the Steps list names the chain up to there. The last row is the whole path and uses Apply.</li>
 </ul>
 <p>After Apply, treat the design as after any edit: <strong>Solve</strong> again and read the Checks.</p>
 <figure class="fig">
@@ -393,7 +413,7 @@
 </figure>
   </section>
   <section id="save-as-variant-keep-as-trial-explore-further-and-dismiss">
-    <h2><span class="sec-num">31.11</span> Save as Variant, Keep as Trial, Explore Further and Dismiss</h2>
+    <h2><span class="sec-num">31.12</span> Save as Variant, Keep as Trial, Explore Further and Dismiss</h2>
 <p>The <strong>···</strong> menu of a card holds:</p>
 <ul>
 <li><strong>Save as Variant…</strong> keeps the path as a named variant in your library (Chapter 18), without applying it. A path leaves the session only this way, or by being applied and saved. Nothing is written to your library otherwise.</li>
@@ -404,8 +424,8 @@
 
   </section>
   <section id="what-was-tried">
-    <h2><span class="sec-num">31.12</span> What Was Tried</h2>
-<p>The last item of the gallery says in one line what the run did and why other designs were dropped: &quot;11 move types, 214 designs tried: 31 could not be cut to meet points, 9 too sensitive to cutting error, 166 worse than your design, 8 shown.&quot; The parts always add up. A design <strong>too sensitive to cutting error</strong> lost most of its gain when its angles were moved by a few tenths of a degree, so it would not survive a real cut.</p>
+    <h2><span class="sec-num">31.13</span> What Was Tried</h2>
+<p>The last item of the gallery says in one line what the run did and why other designs were dropped: &quot;11 move types, 214 designs tried: 31 could not be cut to meet points, 9 too sensitive to cutting error, 4 same as an earlier design, 162 worse than your design, 8 shown.&quot; The parts always add up. &quot;Same as an earlier design&quot; appears only above zero, in a run of several steps: a design that an earlier step had already reached is not tried again. A design <strong>too sensitive to cutting error</strong> lost most of its gain when its angles were moved by a few tenths of a degree, so it would not survive a real cut.</p>
 <p>In the Advanced interface a fold lists each move type with its count, and the move types that were not tried with the reason (&quot;Girdle facets: not tried, Keep the Outline is on&quot;).</p>
 <p>A short or empty result says so in a box above the cards:</p>
 <ul>
@@ -416,13 +436,13 @@
 
   </section>
   <section id="scoring-on-a-render-server">
-    <h2><span class="sec-num">31.13</span> Scoring on a Render Server</h2>
+    <h2><span class="sec-num">31.14</span> Scoring on a Render Server</h2>
 <p>When a render server is set and connected (Chapter 10), the final scoring of the finalists (the figures by region and the tilt profile of a design that is already solved) runs on it, and the traced card pictures are drawn by it too. The searching and solving, which is where most of the time goes, stays on this computer. There is no setting for this.</p>
 <p>The final scoring of one run happens in one place, entirely on the server or entirely on this computer, because figures from two computers can differ in the last digit and the choice of paths must not depend on which request was faster. If the server does not answer (after one retry), the whole final stage is scored again on this computer. The sentence &quot;Render Server did not answer. Scored on this computer.&quot; stands above the bar until the run ends, and the count starts again at 0. The Advanced footer shows <strong>Scored on Render Server</strong> when the server scored the run. A server on an older release is refused at the handshake, as for every remote render (Chapter 10), so Paths scores here.</p>
 
   </section>
   <section id="the-pop-out-window">
-    <h2><span class="sec-num">31.14</span> The Pop-Out Window</h2>
+    <h2><span class="sec-num">31.15</span> The Pop-Out Window</h2>
 <p><strong>Pop Out</strong> moves the gallery into a window of its own, titled <strong>Design Paths</strong>, and the picture is shown again in the main window. <strong>Dock</strong>, or closing the window, brings the gallery back. The window can be as narrow as one column. The selection, the preview and the run are the same in both places; a preview started in the window shows in the main picture, labeled &quot;Preview: Culet facets&quot;. The window keeps its own run line, so the inspector never shows a second one.</p>
 <figure class="fig">
   <a href="../assets/images/manual_paths_6_popout.jpg"><img src="../assets/images/manual_paths_6_popout.jpg" width="1800" height="1244" loading="lazy" alt="The gallery in its own window."></a>
@@ -430,7 +450,7 @@
 </figure>
   </section>
   <section id="simple-and-advanced">
-    <h2><span class="sec-num">31.15</span> Simple and Advanced</h2>
+    <h2><span class="sec-num">31.16</span> Simple and Advanced</h2>
 <div class="table-scroll"><table class="fit">
 <thead>
 <tr>
@@ -479,7 +499,7 @@
 </figure>
   </section>
   <section id="what-paths-does-not-do">
-    <h2><span class="sec-num">31.16</span> What Paths Does Not Do</h2>
+    <h2><span class="sec-num">31.17</span> What Paths Does Not Do</h2>
 <ul>
 <li><strong>It never changes your design until you click Apply.</strong> Previews, compare and the detail page are views.</li>
 <li><strong>It keeps the outline</strong> unless <strong>Keep the Outline</strong> is off.</li>
@@ -493,7 +513,7 @@
 
   </section>
   <section id="next-steps">
-    <h2><span class="sec-num">31.17</span> Next Steps</h2>
+    <h2><span class="sec-num">31.18</span> Next Steps</h2>
 <p>The guided way to try Paths is the lesson <strong>Explore Paths</strong> in the Optimizing section of the tutorials (Chapter 22). Chapter 8 for Optimize and the <strong>Lively</strong> aim, which uses the same pattern figures inside the search; Chapter 4 for the manual commands that add culet facets and break facets and split and merge tiers; Chapter 14 for Compare, whose table shows the pattern rows; Chapter 18 for Trials and variants; Chapter 9 for the Optical Diagnostics layers.</p>
 
   </section>

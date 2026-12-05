@@ -35,13 +35,13 @@ A rung can leave the ladder and become an ordinary tier again.
 1. Click the Step3 row.
 2. In the Tier tab, click Remove Relation.
 
-00:01:09.100 --> 00:01:20.667
+00:01:09.100 --> 00:01:19.300
 Look for: Step3 loses its link icon and keeps 40.00.
 
-00:01:20.667 --> 00:01:24.667
+00:01:19.300 --> 00:01:23.300
 Relations you write yourself
 A linked ladder is made of ordinary relations, so you can write your own too.
 
-00:01:24.667 --> 00:01:40.433
+00:01:23.300 --> 00:01:36.400
 1. Start the Angle field of a tier with =, for example =Step1+2.
 2. The Tier relations lesson shows how.

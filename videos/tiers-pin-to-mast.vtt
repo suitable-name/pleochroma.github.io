@@ -12,28 +12,28 @@ the lower girdle.
 2. Set Meets to Named Facet(s) (Facets segment).
 3. Facet Names: Lower Girdle, then press Enter.
 
-00:00:16.233 --> 00:00:32.100
+00:00:16.233 --> 00:00:28.000
 Look for: the Upper Girdle row's detail line reads meets Lower Girdle.
 
-00:00:32.100 --> 00:00:34.100
+00:00:28.000 --> 00:00:30.000
 Pin the solved depth
 Pin takes the depth the solver found and writes it back as an exact scale value.
 
-00:00:34.100 --> 00:00:36.100
+00:00:30.000 --> 00:00:32.000
 1. Wait until the status strip says the stone is solved.
 2. Open the … menu (Actions for Tier N) at the end of the Upper Girdle row and
 
-00:00:36.100 --> 00:00:38.100
+00:00:32.000 --> 00:00:34.000
 click Pin.
 Look for: the row's detail line shows a pinned scale value, and its menu no
 
-00:00:38.100 --> 00:00:50.833
+00:00:34.000 --> 00:00:46.733
 longer offers Pin.
 
-00:00:50.833 --> 00:00:54.833
+00:00:46.733 --> 00:00:50.733
 Pin and Adopt
 Pin turns a meet into a number. Adopt turns an imported number back into a meet.
 
-00:00:54.833 --> 00:01:02.567
+00:00:50.733 --> 00:00:58.467
 1. Press Ctrl+Z to undo the pin and meet the lower girdle again.
 2. Use Adopt on an imported design to switch to the meets its file stated.

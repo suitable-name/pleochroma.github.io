@@ -20,79 +20,79 @@ The panel on the left lists the designs you have imported.
 editor at once when nothing would be lost.
 3. File > Load Selected on the command bar opens the selected design on demand,
 
-00:00:22.333 --> 00:00:31.867
+00:00:22.333 --> 00:00:31.900
 and asks first when the design on screen has unsaved changes.
 
-00:00:31.867 --> 00:00:34.533
+00:00:31.900 --> 00:00:34.567
 The command bar
 The row of buttons above the viewport holds the actions you use most.
 
-00:00:34.533 --> 00:00:37.200
+00:00:34.567 --> 00:00:37.233
 1. Undo and Redo step through your changes. Solve works out the depth of every
 tier.
 
-00:00:37.200 --> 00:00:52.000
+00:00:37.233 --> 00:00:52.033
 2. The File menu at the right holds New Design..., Open, Load Selected, Save and
 the exports.
 
-00:00:52.000 --> 00:00:54.667
+00:00:52.033 --> 00:00:54.700
 The tier table
 A design is a list of tiers. Each row is one tier of facets.
 
-00:00:54.667 --> 00:00:57.333
+00:00:54.700 --> 00:00:57.367
 1. Click a row to select it.
 2. Read across a row: its name, angle, index positions and what it meets.
 
-00:00:57.333 --> 00:01:15.100
+00:00:57.367 --> 00:01:15.133
 3. Use + Add Tier above the table to add a tier, and the … menu on a row to
 move, copy or delete it.
 
-00:01:15.100 --> 00:01:17.767
+00:01:15.133 --> 00:01:17.800
 The inspector
 The panel beside the table edits the tier you selected.
 
-00:01:17.767 --> 00:01:20.433
+00:01:17.800 --> 00:01:20.467
 1. The Tier tab changes one tier's angle, indices and name.
 2. The other tabs hold the rough (Preform), Optimize and the History of your
 
-00:01:20.433 --> 00:01:26.267
+00:01:20.467 --> 00:01:26.300
 edits.
 3. The cutting order is on the Cutting Instructions tab of the design header.
 
-00:01:26.267 --> 00:01:27.867
+00:01:26.300 --> 00:01:27.900
 The viewport
 The picture in the middle shows the stone as you build it.
 
-00:01:27.867 --> 00:01:29.467
+00:01:27.900 --> 00:01:29.500
 1. Drag in the viewport to turn the stone.
 2. The buttons choose Solid, Path-Traced, Ray-Traced or Diagram. Keep Solid
 
-00:01:29.467 --> 00:01:31.067
+00:01:29.500 --> 00:01:31.100
 selected with either tracer to see facet edges over the picture.
 3. Press 1 to 5 to switch the view from the keyboard: Solid, Path-Traced, Solid
 
-00:01:31.067 --> 00:01:32.667
+00:01:31.100 --> 00:01:32.700
 with Path-Traced, Diagram and Ray-Traced.
 4. The side panel beside the picture has four tabs: Tiers for the design, and
 
-00:01:32.667 --> 00:01:52.967
+00:01:32.700 --> 00:01:53.000
 Stone, Lighting and Render for how the picture looks.
 
-00:01:52.967 --> 00:01:56.967
+00:01:53.000 --> 00:01:57.000
 Simple and Advanced
 One switch decides how many controls the whole app shows.
 
-00:01:56.967 --> 00:02:02.500
+00:01:57.000 --> 00:02:02.533
 1. Find the Simple | Advanced switch in the top bar, next to the logo.
 2. Simple shows what most designs need. Advanced shows everything.
 
-00:02:02.500 --> 00:02:05.167
+00:02:02.533 --> 00:02:05.200
 Help and the command palette
 Everything you need to learn more is a click or a keystroke away.
 
-00:02:05.167 --> 00:02:07.833
+00:02:05.200 --> 00:02:07.867
 1. Help > Tutorials... lists short guided lessons, one for each tool.
 2. Help > User Manual opens the full manual inside the app.
 
-00:02:07.833 --> 00:02:16.200
+00:02:07.867 --> 00:02:16.233
 3. Press Ctrl+K to search every command by name and run it.

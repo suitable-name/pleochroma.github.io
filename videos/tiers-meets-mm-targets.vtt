@@ -2,71 +2,75 @@ WEBVTT
 
 00:00:12.267 --> 00:00:14.267
 Give the stone a size
-Millimeter targets are converted through the girdle diameter, so the design
+Millimeter targets are converted through the girdle width, so the design needs
 
 00:00:14.267 --> 00:00:16.267
-needs one first.
+one first.
 1. Open the Preform tab in the inspector.
 
 00:00:16.267 --> 00:00:18.267
-2. Girdle Diameter (mm): 6.5, then press Enter (the value applies when you press
+2. Girdle Width (mm): 6.5, then press Enter (the value applies when you press
 Enter or leave the field).
 
-00:00:18.267 --> 00:00:28.833
+00:00:18.267 --> 00:00:29.567
 Look for: the Preform tab shows the yield figures after the next solve.
 
-00:00:28.833 --> 00:00:30.833
+00:00:29.567 --> 00:00:31.567
 Cut to a depth
 Cut to depth (mm) states how deep a facet's plane sits, measured along the mast
 
-00:00:30.833 --> 00:00:32.833
+00:00:31.567 --> 00:00:33.567
 in millimeters.
 1. Open the Tier tab and click the Pavilion Main row.
 
-00:00:32.833 --> 00:00:34.833
+00:00:33.567 --> 00:00:35.567
 2. Set Meets to Cut to depth (mm) (Depth segment).
 3. Value (mm): 2.2, then press Enter.
 
-00:00:34.833 --> 00:00:55.533
+00:00:35.567 --> 00:00:52.467
 Look for: the Pavilion Main row's detail line reads 2.2 mm depth.
 
-00:00:55.533 --> 00:00:57.533
+00:00:52.467 --> 00:00:54.467
 Set the table width
 Table width (mm) searches the tier's depth until the finished table is that
 
-00:00:57.533 --> 00:00:59.533
+00:00:54.467 --> 00:00:56.467
 wide.
 1. Click the Table row.
 
-00:00:59.533 --> 00:01:01.533
+00:00:56.467 --> 00:00:58.467
 2. Set Meets to Table width (mm) (Table segment).
 3. Value (mm): 3.2, then press Enter.
 
-00:01:01.533 --> 00:01:22.933
+00:00:58.467 --> 00:01:17.000
 Look for: the Table row's detail line reads table 3.2 mm.
 
-00:01:22.933 --> 00:01:24.933
+00:01:17.000 --> 00:01:19.000
 Set the girdle thickness
 Girdle thickness (mm) searches the tier's depth until the girdle is that thick
 
-00:01:24.933 --> 00:01:26.933
+00:01:19.000 --> 00:01:21.000
 at its girdle line.
 1. Click the Girdle row.
 
-00:01:26.933 --> 00:01:28.933
+00:01:21.000 --> 00:01:23.000
 2. Set Meets to Girdle thickness (mm) (Girdle segment).
 3. Value (mm): 0.3, then press Enter.
 
-00:01:28.933 --> 00:01:49.633
+00:01:23.000 --> 00:01:39.933
 Look for: the Girdle row's detail line reads girdle 0.3 mm.
 
-00:01:49.633 --> 00:01:52.300
+00:01:39.933 --> 00:01:41.933
 When a target cannot be met
 A search needs a width it can reach. A table wider than the stone, for instance,
 
-00:01:52.300 --> 00:01:54.967
+00:01:41.933 --> 00:01:43.933
 has no answer.
 1. If the status strip says a target could not be bracketed, widen or remove it.
 
-00:01:54.967 --> 00:02:06.567
-2. Pick Scale (Exact Scale Value) or Facets again in Meets to remove a target.
+00:01:43.933 --> 00:01:45.933
+2. If it says a girdle thickness is out of reach, put the thickness on the
+girdle row.
+
+00:01:45.933 --> 00:01:56.900
+3. Pick Scale (Exact Scale Value) or Facets again in Meets to remove a target.

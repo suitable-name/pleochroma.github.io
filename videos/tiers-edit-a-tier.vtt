@@ -8,59 +8,59 @@ Picking a row loads its tier into the Tier tab. A change applies to that same
 row when you press Enter or leave the field; there is no Save button.
 1. Click the Pavilion Main row in the tier list.
 
-00:00:15.567 --> 00:00:27.533
+00:00:15.567 --> 00:00:24.733
 2. In the Tier tab, change Angle (deg) to 41 and press Enter.
 Look for: the Pavilion Main row shows 41.00 as its angle.
 
-00:00:27.533 --> 00:00:30.167
+00:00:24.733 --> 00:00:27.400
 Rename it
 The name is what other tiers use to meet this one, so choose one you can type.
 
-00:00:30.167 --> 00:00:32.833
+00:00:27.400 --> 00:00:30.067
 1. With the row still selected, change Name to P1 and press Enter.
 Look for: the Name field reads P1, and the row's detail line no longer says
 
-00:00:32.833 --> 00:00:47.767
+00:00:30.067 --> 00:00:43.700
 Pavilion Main.
 
-00:00:47.767 --> 00:00:49.767
+00:00:43.700 --> 00:00:45.700
 Change what it meets
 Meets decides how the depth is found. The teaching design pins every depth by
 
-00:00:49.767 --> 00:00:51.767
+00:00:45.700 --> 00:00:47.700
 hand; a named facet lets the solver find it.
 1. Set Meets to Named Facet(s) (Facets segment).
 
-00:00:51.767 --> 00:00:53.767
+00:00:47.700 --> 00:00:49.700
 2. Facet Names: Girdle, then press Enter.
 Look for: the detail line under P1's indices reads meets Girdle, and the status
 
-00:00:53.767 --> 00:01:07.633
+00:00:49.700 --> 00:01:01.000
 strip says: Pavilion has no anchor: set one of its tiers to Center Point, or
 give one a depth or a girdle thickness.
 
-00:01:07.633 --> 00:01:10.300
+00:01:01.000 --> 00:01:03.667
 Take it back with Undo
 Every edit can be undone, so trying a change costs nothing.
 
-00:01:10.300 --> 00:01:12.967
+00:01:03.667 --> 00:01:06.333
 1. Press Ctrl+Z, or click Undo on the command bar.
 Look for: the detail line under P1's indices shows its pinned scale value again,
 
-00:01:12.967 --> 00:01:19.400
+00:01:06.333 --> 00:01:12.767
 and the status strip no longer says the pavilion has no anchor.
 
-00:01:19.400 --> 00:01:21.400
+00:01:12.767 --> 00:01:14.767
 Edit, Add and Undo
 Editing a field changes the row you picked. + Add Tier starts a new row, which
 
-00:01:21.400 --> 00:01:23.400
+00:01:14.767 --> 00:01:16.767
 only appears when you click Add This Tier.
 1. Click + Add Tier to start a new tier; the form then offers Add This Tier.
 
-00:01:23.400 --> 00:01:25.400
+00:01:16.767 --> 00:01:18.767
 2. If you pick another row while the form holds a change, the change is applied
 first. The form asks only when the design cannot take the value, or when a new
 
-00:01:25.400 --> 00:01:31.033
+00:01:18.767 --> 00:01:24.400
 tier has not been added yet.

@@ -63,18 +63,18 @@ A turn you did not want can be dropped before you let go.
 1. Press on the handle again and drag it somewhere else, but do not let go.
 2. Press Escape. Then let go.
 
-00:01:21.967 --> 00:01:36.567
+00:01:21.967 --> 00:01:36.600
 Look for: The line jumps back to where it was before this drag.
 
-00:01:36.567 --> 00:01:39.233
+00:01:36.600 --> 00:01:39.267
 Undo the turn
 Every turn is one step in the history, however long the drag was.
 
-00:01:39.233 --> 00:01:41.900
+00:01:39.267 --> 00:01:41.933
 1. Click Undo, or press Ctrl+Z.
 Look for: The stone looks as the material has it again, and the Stone tab shows
 
-00:01:41.900 --> 00:01:48.500
+00:01:41.933 --> 00:01:48.500
 As Material selected.
 
 00:01:48.500 --> 00:01:50.500

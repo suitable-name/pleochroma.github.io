@@ -214,7 +214,7 @@ before trying again.</p>
   <section id="setting-up-the-remote-coordinator">
     <h2><span class="sec-num">10.5</span> Setting Up the Remote Coordinator</h2>
 <figure class="fig fig-portrait" style="--fig-max: 592px">
-  <a href="../assets/images/fig_remote_coordinator.png"><img src="../assets/images/fig_remote_coordinator.png" width="840" height="1036" loading="lazy" alt="The Remote Coordinator dialog with an endpoint entered."></a>
+  <a href="../assets/images/fig_remote_coordinator.png"><img src="../assets/images/fig_remote_coordinator.png" width="840" height="1030" loading="lazy" alt="The Remote Coordinator dialog with an endpoint entered."></a>
   <figcaption>Fig. 10.2 — The Remote Coordinator dialog with an endpoint entered.</figcaption>
 </figure>
 <p><strong>The quick way: a pairing link.</strong> If the coordinator has a window, this needs no
@@ -377,20 +377,19 @@ just now, goes to your own computer without counting as a failure. With
 <p><strong>Batched previews.</strong> Against a single worker (not a coordinator), Generate
 Previews does not send one picture per request. Each lane keeps one connection
 open for the whole run and sends the pictures in <strong>requests of several at once</strong>
-(both views of a design together). A worker with a graphics card tells the app,
-when the connection opens, how many pictures it accepts outstanding at once on
-that connection (its batch credits). The app keeps that many pictures out and
+(both views of a design together). The worker tells the app, when the
+connection opens, how many pictures it accepts outstanding at once on that
+connection (its batch credits). The app keeps that many pictures out and
 sends the next request the moment pictures come back, without waiting for the
 rest of the current request, so the worker's graphics card always has work queued
 instead of idling between pictures. The worker returns each finished picture as
 soon as it is done (the same picture your own computer would have made), and the
 app saves it as it arrives. <strong>Pictures per Preview Request</strong> in the same panel
 sets the request size (1 to 32, default 10); a request never holds more pictures
-than the worker has credits free, and carries whole designs. A worker that grants
-credits gets <strong>1 lane</strong> unless you have set the lane count yourself, because one
-connection already keeps its card busy; a worker with a graphics card that grants
-none gets 2 lanes and keeps two requests in flight per lane, and a CPU worker or a
-coordinator keeps the default of 4. A coordinator does not take batches: against
+than the worker has credits free, and carries whole designs. A worker with a
+graphics card gets <strong>1 lane</strong> unless you have set the lane count yourself, because
+one connection already keeps its card busy; a CPU worker or a coordinator keeps
+the default of 4. A coordinator does not take batches: against
 one, previews are sent one picture at a time. Tilt-curve and RI range batches are
 not batched.</p>
 

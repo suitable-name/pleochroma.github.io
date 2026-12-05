@@ -35,55 +35,55 @@ Break the design on purpose to see the commonest failure.
 1. Click the Girdle row in the tier list.
 2. In the Tier tab, set Meets to Unspecified Vertex (Vertex segment); it applies
 
-00:00:41.233 --> 00:01:02.933
+00:00:41.233 --> 00:00:59.000
 at once.
 Look for: the Girdle row no longer shows an exact scale value.
 
-00:01:02.933 --> 00:01:05.600
+00:00:59.000 --> 00:01:01.667
 Solve the broken design
 Press Solve and read what a failure says.
 
-00:01:05.600 --> 00:01:08.267
+00:01:01.667 --> 00:01:04.333
 1. Click Solve on the command bar, or press F5.
 Look for: the dot is red, the state word says Failed and the line reads: Girdle
 
-00:01:08.267 --> 00:01:24.167
+00:01:04.333 --> 00:01:20.233
 has no anchor: add a tier with an exact scale value.
 
-00:01:24.167 --> 00:01:26.167
+00:01:20.233 --> 00:01:22.233
 Fix it and solve again
 Give the girdle its anchor back.
 
-00:01:26.167 --> 00:01:28.167
+00:01:22.233 --> 00:01:24.233
 1. Click the Girdle row, set Meets back to Exact Scale Value (Scale segment) and
 type 1 in the box beside it.
 
-00:01:28.167 --> 00:01:30.167
+00:01:24.233 --> 00:01:26.233
 2. Press Enter. Pressing Ctrl+Z to undo the edit works too.
 3. Click Solve.
 
-00:01:30.167 --> 00:01:46.433
+00:01:26.233 --> 00:01:38.567
 Look for: the strip reads Closed solid again.
 
-00:01:46.433 --> 00:01:47.767
+00:01:38.567 --> 00:01:39.900
 Abandon, chips and warnings
 Three more things the strip tells you.
 
-00:01:47.767 --> 00:01:49.100
+00:01:39.900 --> 00:01:41.233
 1. Above 16 tiers Solve runs in the background. The Solve button turns into
 Abandon Solve, and the strip's activity chip counts the seconds. Abandon Solve
 
-00:01:49.100 --> 00:01:50.433
+00:01:41.233 --> 00:01:42.567
 stops waiting and ignores the result; the strip goes back to Stale.
 2. Every task longer than about a fifth of a second (Deep Solve, Optimize, a
 
-00:01:50.433 --> 00:01:51.767
+00:01:42.567 --> 00:01:43.900
 sweep) shows as a small chip with its running time, and a cancel button where it
 can really be stopped.
 
-00:01:51.767 --> 00:01:53.100
+00:01:43.900 --> 00:01:45.233
 3. Manufacturability warnings, such as a facet that does not reach the stone's
 surface or an index between two gear teeth, show in the strip and in the full
 
-00:01:53.100 --> 00:01:55.867
+00:01:45.233 --> 00:01:48.000
 list of messages. They never block Solve.

@@ -12,10 +12,10 @@ Results need a plan, so this lesson starts by making one.
 11 and 9.6.
 3. Set Designs (Up To) to 1, then click Plan or press Ctrl+Enter.
 
-00:00:16.633 --> 00:00:23.333
+00:00:16.633 --> 00:00:23.400
 Look for: Up to ten result cards appear in the column on the right.
 
-00:00:23.333 --> 00:00:38.100
+00:00:23.400 --> 00:00:38.100
 Model the rough and plan a layout.
 
 00:00:38.100 --> 00:00:40.100
@@ -65,24 +65,24 @@ A saved plan can leave the program as a file.
 .psrd, and click Save.
 Look for: A line under the Layouts and Saved Plans tabs says the plan was
 
-00:01:16.333 --> 00:01:24.600
+00:01:16.333 --> 00:01:24.633
 exported.
 
-00:01:24.600 --> 00:01:26.200
+00:01:24.633 --> 00:01:26.233
 Read the Status Chips
 A plan is checked against your library each time it is opened.
 
-00:01:26.200 --> 00:01:27.800
+00:01:26.233 --> 00:01:27.833
 1. A deleted chip means the design is gone from the library. Its name stops
 being a link and its stones are drawn as plain gray boxes.
 
-00:01:27.800 --> 00:01:29.400
+00:01:27.833 --> 00:01:29.433
 2. A changed chip means the design is still there but its shape no longer
 matches the one the plan was made with. It is drawn with its current shape.
 
-00:01:29.400 --> 00:01:31.000
+00:01:29.433 --> 00:01:31.033
 3. A by title chip means the design's number is gone but one design has the same
 title and shape, so the planner uses that one. This is how a file from another
 
-00:01:31.000 --> 00:01:35.267
+00:01:31.033 --> 00:01:35.267
 library finds its designs.

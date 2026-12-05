@@ -26,23 +26,20 @@ Look for: the tab shows Preform, Proportions and Yield, with Yield at the
 00:00:35.967 --> 00:00:43.800
 bottom.
 
-00:00:43.800 --> 00:00:45.400
+00:00:43.800 --> 00:00:45.800
 Give the stone a size
 The design is drawn in model units. A real size in millimeters turns them into a
 
-00:00:45.400 --> 00:00:47.000
+00:00:45.800 --> 00:00:47.800
 weight.
-1. In the Yield group, set Stone width (Girdle Diameter, mm) to 8 and press
+1. In the Yield group, set Girdle width (mm) to 8 and press Enter.
 
-00:00:47.000 --> 00:00:48.600
-Enter.
+00:00:47.800 --> 00:00:49.800
 2. Yield values apply when you press Enter or leave the field; there is no Apply
-
-00:00:48.600 --> 00:00:50.200
 button for them.
-Look for: the Yield group shows the 8 mm width, and the Stone tab's Stone width
 
-00:00:50.200 --> 00:01:00.867
+00:00:49.800 --> 00:01:00.867
+Look for: the Yield group shows the 8 mm width, and the Stone tab's Girdle width
 reads the same.
 
 00:01:00.867 --> 00:01:03.533
@@ -53,18 +50,18 @@ The results are blank until the next solve.
 1. Click Solve, or wait for auto-solve.
 2. Read Volumetric Yield, Est. Carat Weight and Specific Gravity Used in the
 
-00:01:06.200 --> 00:01:34.533
+00:01:06.200 --> 00:01:20.767
 Yield group.
 Look for: the three lines show numbers instead of a dash.
 
-00:01:34.533 --> 00:01:37.200
+00:01:20.767 --> 00:01:23.433
 Where yield is used
 The yield is not only a number to read.
 
-00:01:37.200 --> 00:01:39.867
+00:01:23.433 --> 00:01:26.067
 1. The Optimize tab's Keep Weight objective favors angles that waste less of the
 rough.
 
-00:01:39.867 --> 00:01:44.233
+00:01:26.067 --> 00:01:30.433
 2. The angle sweep table has a Yield % column.
 3. The Rough Planner uses the carat estimate to fit stones into a rough.

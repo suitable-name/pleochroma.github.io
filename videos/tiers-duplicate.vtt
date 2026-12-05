@@ -19,13 +19,13 @@ A copy is only useful once it differs from the original.
 1. Double-click the ANGLE cell of Crown Main (2).
 2. Type 30 and press Enter.
 
-00:00:34.467 --> 00:00:45.633
+00:00:34.467 --> 00:00:46.367
 Look for: Crown Main (2) reads 30.00; Crown Main still reads 34.50.
 
-00:00:45.633 --> 00:00:49.633
+00:00:46.367 --> 00:00:50.367
 Take a copy back
 A duplicate is one Undo step.
 
-00:00:49.633 --> 00:01:07.000
+00:00:50.367 --> 00:01:09.200
 1. Press Ctrl+Z twice to take back the angle and then the copy.
 2. Press Ctrl+Y twice to put them back.

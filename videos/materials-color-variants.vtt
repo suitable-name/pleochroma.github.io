@@ -98,48 +98,48 @@ one swatch for each direction show the solved colors.
 like, and wait for Matching... to end.
 4. Click Apply Color.
 
-00:01:19.300 --> 00:01:48.233
+00:01:19.300 --> 00:01:48.167
 Look for: The Custom tile is on and the editor has closed. Choose Color... opens
 it again, with a swatch for the color of each direction.
 
-00:01:48.233 --> 00:01:49.833
+00:01:48.167 --> 00:01:49.767
 Save it as a variant
 A Custom Color can be kept under a name and picked again for any design of the
 
-00:01:49.833 --> 00:01:51.433
+00:01:49.767 --> 00:01:51.367
 same material.
 1. Click Choose Color..., under the COLOR tiles, to open the editor again.
 
-00:01:51.433 --> 00:01:53.033
+00:01:51.367 --> 00:01:52.967
 2. Move a slider a little, so the colors are matched again, and wait for
 Matching... to end. Save as Variant... stays dimmed until they are.
 
-00:01:53.033 --> 00:01:54.633
+00:01:52.967 --> 00:01:54.567
 3. Click Save as Variant... and a name row opens with a suggested name. Type a
 name of your own, for example Sunset Sapphire, and click Save.
 
-00:01:54.633 --> 00:02:31.833
+00:01:54.567 --> 00:02:31.800
 Look for: A COLOR tile shows your name, and the design uses that variant.
 
-00:02:31.833 --> 00:02:33.167
+00:02:31.800 --> 00:02:33.133
 Find it in Color Variants
 The Material Editor lists every color variant of a material, the built-in ones
 
-00:02:33.167 --> 00:02:34.500
+00:02:33.133 --> 00:02:34.467
 and your own.
 1. Read this step, then click New/Edit Material... in the Stone tab. The
 
-00:02:34.500 --> 00:02:35.833
+00:02:34.467 --> 00:02:35.800
 Material Editor opens over the window.
 2. Scroll to Color Variants. Its Material list starts on the material of this
 
-00:02:35.833 --> 00:02:37.167
+00:02:35.800 --> 00:02:37.133
 stone. Your variant sits after the built-in ones and says Saved by you.
 3. Built-in variants are read-only, and the estimated ones carry an Estimated
 
-00:02:37.167 --> 00:02:38.500
+00:02:37.133 --> 00:02:38.433
 tag. Duplicate makes a copy of any variant that you can rename and delete.
 Rename and Delete work on your own, and Delete asks again first.
 
-00:02:38.500 --> 00:03:05.133
+00:02:38.433 --> 00:03:05.067
 4. Close the Material Editor with Cancel when you are done.

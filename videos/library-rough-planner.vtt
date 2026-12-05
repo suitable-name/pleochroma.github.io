@@ -8,67 +8,67 @@ The planner is a window of its own, so you can keep working in the library
 beside it.
 1. Choose Library, then Plan Rough... in the menu bar.
 
-00:00:15.800 --> 00:00:23.167
+00:00:15.800 --> 00:00:23.233
 Look for: A window opens with the rough and the plan on the left, a 3D view in
 the middle and the results on the right.
 
-00:00:23.167 --> 00:00:25.333
+00:00:23.233 --> 00:00:25.367
 Model the rough and plan a layout.
 
-00:00:25.333 --> 00:00:26.933
+00:00:25.367 --> 00:00:26.967
 Model the rough
 The ROUGH section describes the piece you hold.
 
-00:00:26.933 --> 00:00:28.533
+00:00:26.967 --> 00:00:28.567
 1. Choose Block, Cylinder, Pebble or Mesh (OBJ), then type its size in
 millimeters (Rough X, Y and Z for a block).
 
-00:00:28.533 --> 00:00:30.133
+00:00:28.567 --> 00:00:30.167
 2. The live readout under the material shows the model's volume and weight in
 carats. Type your scale's weight over the Carat field to see a weight check, and
 
-00:00:30.133 --> 00:00:31.733
+00:00:30.167 --> 00:00:31.767
 Fit to Weight scales the model to it.
 3. Take flat cuts off the shape with +Edge, +Corner and +Face, or by clicking an
 
-00:00:31.733 --> 00:01:03.667
+00:00:31.767 --> 00:01:03.700
 edge, a corner or a face in the 3D view.
 
-00:01:03.667 --> 00:01:05.000
+00:01:03.700 --> 00:01:05.033
 Plan
 The PLAN section says how many different designs and how many stones a layout
 
-00:01:05.000 --> 00:01:06.333
+00:01:05.033 --> 00:01:06.367
 may hold, and which designs to use.
 1. Set Designs (Up To) to 1 to get the best layouts of a single design for this
 
-00:01:06.333 --> 00:01:07.667
+00:01:06.367 --> 00:01:07.700
 rough. Leave Stones (Up To) at 0 to let the planner fit as many stones as yield
 the most weight, or set the most stones you want to cut.
 
-00:01:07.667 --> 00:01:09.000
+00:01:07.700 --> 00:01:09.033
 2. Leave Candidate Designs on Current Filter, which uses the designs the library
 shows now. Narrow the library with a short search first so the first run is
 
-00:01:09.000 --> 00:01:10.333
+00:01:09.033 --> 00:01:10.367
 quick.
 3. Click Plan, or press Ctrl+Enter.
 
-00:01:10.333 --> 00:01:17.533
+00:01:10.367 --> 00:01:17.767
 Look for: The stage line and a percentage show the progress, then up to ten
 result cards appear on the right.
 
-00:01:17.533 --> 00:01:19.533
+00:01:17.767 --> 00:01:19.767
 Read the results
 Each card is one layout, ranked by the weight of finished stone.
 
-00:01:19.533 --> 00:01:21.533
+00:01:19.767 --> 00:01:21.767
 1. Show in Library filters the library to the designs of the results.
 2. Save Starred... and Save All... keep plans; the Saved Plans tab in the right
 
-00:01:21.533 --> 00:01:23.533
+00:01:21.767 --> 00:01:23.767
 column reopens them, and a plan can be shared as a file.
 3. A design that keeps winning but that you do not want to cut can be excluded
 
-00:01:23.533 --> 00:01:27.300
+00:01:23.767 --> 00:01:27.567
 with Exclude from Planner, in the ... menu of its row.

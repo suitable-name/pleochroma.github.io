@@ -35,47 +35,47 @@ Change one angle and watch the design lose its solved state.
 1. Click the Crown Main row in the tier list.
 2. In the Tier tab, change Angle (deg) to 36 and press Enter.
 
-00:00:39.733 --> 00:00:58.600
+00:00:39.733 --> 00:00:55.967
 Look for: the status strip reads: Not solved -- click Solve to compute masts and
 validate this design.
 
-00:00:58.600 --> 00:01:01.267
+00:00:55.967 --> 00:00:58.633
 Press Solve
 Solve the edited design and see whether it still closes.
 
-00:01:01.267 --> 00:01:03.933
+00:00:58.633 --> 00:01:01.300
 1. Click Solve on the command bar, or press F5.
 Look for: the strip reads Closed solid with a volume, and its state word says
 
-00:01:03.933 --> 00:01:18.233
+00:01:01.300 --> 00:01:15.600
 Solved.
 
-00:01:18.233 --> 00:01:19.833
+00:01:15.600 --> 00:01:17.200
 Read the result
 A solved design shows real numbers again, and the strip says what Solve found.
 
-00:01:19.833 --> 00:01:21.433
+00:01:17.200 --> 00:01:18.800
 1. The dot is green and the line reads Closed solid and the volume, in the app's
 model units cubed.
 
-00:01:21.433 --> 00:01:23.033
+00:01:18.800 --> 00:01:20.400
 2. The small state word at the right of the strip says Solved. The other words
 are Stale, Solving and Failed.
 
-00:01:23.033 --> 00:01:24.633
+00:01:20.400 --> 00:01:22.000
 3. The state mark at the right of each tier row is a tick again.
 4. Click the link at the right end of the strip to see every current message in
 
-00:01:24.633 --> 00:01:30.667
+00:01:22.000 --> 00:01:28.033
 full.
 
-00:01:30.667 --> 00:01:33.333
+00:01:28.033 --> 00:01:30.700
 Put auto-solve back
 Choose the setting you want to work with.
 
-00:01:33.333 --> 00:01:36.000
+00:01:30.700 --> 00:01:33.367
 1. Open the chevron on the Solve button. Auto-Solve 300 ms is the usual choice:
 a small design then solves itself shortly after you stop typing.
 
-00:01:36.000 --> 00:01:44.800
+00:01:33.367 --> 00:01:42.167
 2. Choose Auto-Solve Off if you would rather press Solve yourself.

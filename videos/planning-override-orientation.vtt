@@ -35,11 +35,11 @@ The axis is part of the rough, so you set it in the ROUGH column of the planner.
 Rough Z (mm). Set Material to Sapphire.
 3. Scroll to CRYSTAL AXIS and click Set.
 
-00:00:28.033 --> 00:00:34.833
+00:00:28.033 --> 00:00:34.867
 Look for: Tilt and Turn fields appear, and a sentence under them says how the
 axis lies in the rough.
 
-00:00:34.833 --> 00:00:54.533
+00:00:34.867 --> 00:00:54.533
 Model the rough and plan a layout.
 
 00:00:54.533 --> 00:00:56.133
@@ -58,59 +58,59 @@ clear that direction is.
 or type Tilt and Turn. Tilt is measured from the rough's Y axis, and Turn is the
 direction it leans toward, around the Y axis.
 
-00:01:00.933 --> 00:01:08.000
+00:01:00.933 --> 00:01:08.033
 Look for: The Tilt and Turn fields show the new angles, and the axis line is
 drawn in the 3D view.
 
-00:01:08.000 --> 00:01:09.600
+00:01:08.033 --> 00:01:09.633
 Read the rule line
 With the axis set, an ORIENTATION RULE section appears under it.
 
-00:01:09.600 --> 00:01:11.200
+00:01:09.633 --> 00:01:11.233
 1. The line at the top says which rule the plan uses and where it comes from, in
 the form Stones are oriented to the crystal axis: the rule, then the material's
 
-00:01:11.200 --> 00:01:12.800
+00:01:11.233 --> 00:01:12.833
 default in brackets.
 2. Material Default uses the rule the material starts with, Ignore the Axis
 
-00:01:12.800 --> 00:01:14.400
+00:01:12.833 --> 00:01:14.433
 plans for the most weight, and Set lets you choose the rule yourself: its kind,
 Preferred or Required, the Tolerance (deg) and a Reason.
 
-00:01:14.400 --> 00:01:19.100
+00:01:14.433 --> 00:01:19.133
 3. A design can have a rule of its own: select its row in the results, and the
 rule of that design shows under the stones.
 
-00:01:19.100 --> 00:01:21.767
+00:01:19.133 --> 00:01:21.800
 Plan the rough
 Plan cuts stones from the rough under the rule.
 
-00:01:21.767 --> 00:01:24.433
+00:01:21.800 --> 00:01:24.467
 1. Set Designs (Up To) to 1, choose Current Filter, and click Plan, or press
 Ctrl+Enter.
 
-00:01:24.433 --> 00:01:43.767
+00:01:24.467 --> 00:01:43.800
 Look for: Result cards appear in the column on the right, and under them the
 STONES AND THE CRYSTAL AXIS section lists the stones of the selected result.
 
-00:01:43.767 --> 00:01:45.367
+00:01:43.800 --> 00:01:45.400
 Override one stone
 A stone can sit differently from the rule when you have a reason.
 
-00:01:45.367 --> 00:01:46.967
+00:01:45.400 --> 00:01:47.000
 1. Click the card of a result, then a design row, to show its stones.
 2. In a stone's row, click another Pose number if the row offers them. Each pose
 
-00:01:46.967 --> 00:01:48.567
+00:01:47.000 --> 00:01:48.600
 turns the stone a half turn about one of its own axes: the piece and the weight
 stay, only the angle of the crystal axis changes.
 
-00:01:48.567 --> 00:01:50.167
+00:01:48.600 --> 00:01:50.200
 3. Type a Reason in the stone's Reason field, for example avoids the crack, and
 press Enter.
 
-00:01:50.167 --> 00:01:59.433
+00:01:50.200 --> 00:01:59.433
 Look for: The row shows the new angle of the axis to the table, and the Reason
 stays in its field.
 
@@ -126,21 +126,21 @@ A locked stone is kept while the rest of the rough is planned again.
 layouts, click Replace.
 Look for: The new layouts keep the locked stone, and a note says it is cut
 
-00:02:05.433 --> 00:02:14.267
+00:02:05.433 --> 00:02:14.300
 first.
 
-00:02:14.267 --> 00:02:16.267
+00:02:14.300 --> 00:02:16.300
 Open it in the editor
 The stone goes to the editor with the axis it was planned with.
 
-00:02:16.267 --> 00:02:18.267
+00:02:16.300 --> 00:02:18.300
 1. Click Open in Editor on the design row of the stone.
 2. If the design in the editor has unsaved changes you are asked to save,
 
-00:02:18.267 --> 00:02:20.267
+00:02:18.300 --> 00:02:20.300
 discard or cancel first.
 Look for: The main window shows the design. In the Stone tab, Crystal Axis shows
 
-00:02:20.267 --> 00:02:26.933
+00:02:20.300 --> 00:02:26.967
 Set for This Stone with the angles of the plan, and the axis shows over the
 stone.

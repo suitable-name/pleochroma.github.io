@@ -8,103 +8,103 @@ The Rough Planner is a window of its own, and this lesson works in it.
 1. Choose Library, then Plan Rough... in the menu bar.
 Look for: A window opens with the rough on the left, a 3D view in the middle and
 
-00:00:16.033 --> 00:00:23.400
+00:00:16.033 --> 00:00:23.433
 the results on the right.
 
-00:00:23.400 --> 00:00:25.533
+00:00:23.433 --> 00:00:25.600
 Model the rough and plan a layout.
 
-00:00:25.533 --> 00:00:27.133
+00:00:25.600 --> 00:00:27.200
 Choose a Shape
 The ROUGH section starts with four choices of shape.
 
-00:00:27.133 --> 00:00:28.733
+00:00:27.200 --> 00:00:28.800
 1. Click Cylinder. Diameter (mm) and Length (mm) take the place of the three box
 sizes, and an Axis choice appears.
 
-00:00:28.733 --> 00:00:30.333
+00:00:28.800 --> 00:00:30.400
 2. Type 12 in Diameter (mm) and 20 in Length (mm), pressing Enter after each.
 Axis Y, the default, is the direction the rod runs along.
 
-00:00:30.333 --> 00:00:31.933
+00:00:30.400 --> 00:00:32.000
 3. Pebble is the ellipsoid inscribed in the Rough X, Y and Z box, so it holds
 about half the volume of a Block of the same size.
 
-00:00:31.933 --> 00:00:43.167
+00:00:32.000 --> 00:00:43.200
 Look for: The readout under the material shows the model's volume and its weight
 in carats.
 
-00:00:43.167 --> 00:00:44.767
+00:00:43.200 --> 00:00:44.800
 Look from Every Side
 The 3D view shows the rough you are modeling, and it is yours to turn.
 
-00:00:44.767 --> 00:00:46.367
+00:00:44.800 --> 00:00:46.400
 1. Drag the picture with the left mouse button to orbit the rough, and roll the
 mouse wheel to zoom.
 
-00:00:46.367 --> 00:00:47.967
+00:00:46.400 --> 00:00:48.000
 2. Click Front, Top and Side above the picture to snap the camera to those
 views.
 
-00:00:47.967 --> 00:00:49.567
+00:00:48.000 --> 00:00:49.600
 3. Click Reset, or double-click empty space in the picture, to go back to the
 starting view.
 
-00:00:49.567 --> 00:01:01.200
+00:00:49.600 --> 00:01:01.233
 Look for: The picture turns and zooms, and each view button snaps the camera at
 once.
 
-00:01:01.200 --> 00:01:02.800
+00:01:01.233 --> 00:01:02.833
 Cut in the Picture
 Flat cuts can be made in the 3D view itself, without the buttons.
 
-00:01:02.800 --> 00:01:04.400
+00:01:02.833 --> 00:01:04.433
 1. Click Face from View. The hint line under the picture reads Face from view:
 click rough face (Esc to cancel).
 
-00:01:04.400 --> 00:01:06.000
+00:01:04.433 --> 00:01:06.033
 2. Move the pointer over the rough. When the hint reads Click to cut this face
 flat, click.
 
-00:01:06.000 --> 00:01:07.600
+00:01:06.033 --> 00:01:07.633
 3. On a block, an edge or a corner within a few pixels of the pointer can be
 clicked without Face from View.
 
-00:01:07.600 --> 00:01:18.567
+00:01:07.633 --> 00:01:18.600
 Look for: A numbered cut row appears under SHAPE, with how much it removes, and
 the cut face is tinted in the picture.
 
-00:01:18.567 --> 00:01:20.567
+00:01:18.600 --> 00:01:20.600
 Take the Cut Back
 Every finished edit of the model is one undo step.
 
-00:01:20.567 --> 00:01:22.567
+00:01:20.600 --> 00:01:22.600
 1. Click Undo above the cut list, or press Ctrl+Z while no text box has the
 keyboard.
 
-00:01:22.567 --> 00:01:24.567
+00:01:22.600 --> 00:01:24.600
 2. Click Redo, or press Ctrl+Y, to bring the cut back.
 Look for: The cut row disappears and the picture shows the rough without that
 
-00:01:24.567 --> 00:01:31.900
+00:01:24.600 --> 00:01:31.933
 cut.
 
-00:01:31.900 --> 00:01:33.500
+00:01:31.933 --> 00:01:33.533
 Roughs from a Scan
 A rough with a notch or a hollow can be imported as a mesh.
 
-00:01:33.500 --> 00:01:35.100
+00:01:33.533 --> 00:01:35.133
 1. Choose the unit of the file's numbers in Mesh File Units first, then click
 Mesh (OBJ/STL/PLY) and pick a Wavefront .obj, an .stl or a .ply file.
 
-00:01:35.100 --> 00:01:36.700
+00:01:35.133 --> 00:01:36.733
 2. A closed mesh is used as it is: stones keep out of the notches, and the
 weight and the yield use the mesh's own volume.
 
-00:01:36.700 --> 00:01:38.300
+00:01:36.733 --> 00:01:38.333
 3. A mesh that is open, crosses itself or has too many triangles falls back to
 its convex outline, and the status line says why.
 
-00:01:38.300 --> 00:01:42.600
+00:01:38.333 --> 00:01:42.667
 4. Add Inclusion... keeps stones clear of a flaw you know inside a mesh rough,
 and Fit to Weight scales the whole mesh to a weighed carat.

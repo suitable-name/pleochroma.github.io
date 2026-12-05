@@ -27,28 +27,28 @@ need.
 Subfolders first, then click Choose Folder...
 Look for: A toast and the status line at the top report what was imported, and
 
-00:00:37.300 --> 00:00:44.500
+00:00:37.300 --> 00:00:44.567
 the new design is selected in the Catalog list.
 
-00:00:44.500 --> 00:00:45.833
+00:00:44.567 --> 00:00:45.900
 Previews
 After an import the program asks whether to draw pictures of the new designs.
 
-00:00:45.833 --> 00:00:47.167
+00:00:45.900 --> 00:00:47.233
 1. Full Render makes front and top thumbnails with the selected thumbnail
 renderer. Path-Traced favors optical accuracy; Ray-Traced makes faster,
 
-00:00:47.167 --> 00:00:48.500
+00:00:47.233 --> 00:00:48.567
 approximate previews.
 2. Quick (Solid) draws a flat-shaded picture of each in moments.
 
-00:00:48.500 --> 00:00:49.833
+00:00:48.567 --> 00:00:49.900
 3. Quick (Ray-Traced) makes a local draft preview without changing the saved
 thumbnail-renderer choice.
 
-00:00:49.833 --> 00:00:51.167
+00:00:49.900 --> 00:00:51.233
 4. Skip draws nothing; you can make previews later from the Library menu or a
 design's right-click menu.
 
-00:00:51.167 --> 00:00:54.033
+00:00:51.233 --> 00:00:54.100
 5. Tick Remember My Choice to stop being asked.

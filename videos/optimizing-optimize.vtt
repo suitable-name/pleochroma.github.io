@@ -34,92 +34,92 @@ The tiles under Aim For set four weights. The choices only differ in which
 weight counts most.
 1. Under Aim For, click Low Windowing.
 
-00:00:49.667 --> 00:00:59.200
+00:00:49.667 --> 00:00:56.767
 2. Read the line under the tiles: it says what the choice favors.
 Look for: the Low Windowing tile is lit.
 
-00:00:59.200 --> 00:01:00.367
+00:00:56.767 --> 00:00:57.933
 Look at what may change
 Say which tiers the search may move, and by how much.
 
-00:01:00.367 --> 00:01:01.500
+00:00:57.933 --> 00:00:59.067
 1. Under What May Change, see that Vary Anchored Tiers is ticked. It starts
 ticked on a design where every tier is pinned, like this one: the search then
 
-00:01:01.500 --> 00:01:02.633
+00:00:59.067 --> 00:01:00.200
 turns each tier about the edge where it meets the girdle, so the girdle outline
 stays.
 
-00:01:02.633 --> 00:01:03.767
+00:01:00.200 --> 00:01:01.333
 2. Click Edit..., at the right of the line that says how many tiers can change.
 Each tier the search may move can change by 5 degrees either way, never past 0.5
 
-00:01:03.767 --> 00:01:04.933
+00:01:01.333 --> 00:01:02.500
 or 89.5 degrees. Type your own MIN and MAX to narrow or widen a range, or press
 Reset Ranges.
 
-00:01:04.933 --> 00:01:06.067
+00:01:02.500 --> 00:01:03.633
 3. Keep the Design's Look (Angles Only), the first tick, stays off here, so the
 search may reshape the stone; in Simple mode it is on.
 
-00:01:06.067 --> 00:01:24.333
+00:01:03.633 --> 00:01:15.167
 Look for: a table of the tiers with MIN and MAX boxes.
 
-00:01:24.333 --> 00:01:26.333
+00:01:15.167 --> 00:01:17.167
 Run a short search
 A small budget keeps this run to a few seconds.
 
-00:01:26.333 --> 00:01:28.333
+00:01:17.167 --> 00:01:19.167
 1. Click the Run line to open it, then set Budget to 100 and Candidates to 2.
 2. Read the Estimated time line above the button, then click Optimize in the
 
-00:01:28.333 --> 00:01:30.333
+00:01:19.167 --> 00:01:21.167
 tab. A bar shows how far the search has got, and a Cancel button stops it and
 keeps the best result so far.
 
-00:01:30.333 --> 00:01:58.267
+00:01:21.167 --> 00:01:33.633
 Look for: Results under the Optimize button: the starting stone and the
 candidates.
 
-00:01:58.267 --> 00:01:59.433
+00:01:33.633 --> 00:01:34.767
 Read and pick a candidate
 The list shows what the search found next to the stone you started with.
 
-00:01:59.433 --> 00:02:00.567
+00:01:34.767 --> 00:01:35.933
 1. The first row, Start, is the stone as it is now. The rows under it are the
 candidates, numbered from 1, best first.
 
-00:02:00.567 --> 00:02:01.700
+00:01:35.933 --> 00:01:37.067
 2. Score, Wind., Bril., Ext. and Yield compare each with Start: a figure is
 green when it beats Start and red when it is worse.
 
-00:02:01.700 --> 00:02:02.833
+00:01:37.067 --> 00:01:38.200
 3. Click a candidate row (Up and Down move through the list too). Under the list
 you see its before and after figures and the tiers it would change, with FROM
 
-00:02:02.833 --> 00:02:04.000
+00:01:38.200 --> 00:01:39.333
 and TO angles.
 4. Picking a row turns Preview on: the viewport shows the candidate before you
 
-00:02:04.000 --> 00:02:05.133
+00:01:39.333 --> 00:01:40.500
 apply it.
 Look for: the picked row is highlighted and the tiers it would change are listed
 
-00:02:05.133 --> 00:02:21.667
+00:01:40.500 --> 00:01:57.033
 under the list.
 
-00:02:21.667 --> 00:02:25.667
+00:01:57.033 --> 00:02:01.033
 Apply a candidate
 A result is only a report until you apply it.
 
-00:02:25.667 --> 00:02:41.667
+00:02:01.033 --> 00:02:17.000
 1. Click Apply This Candidate.
 Look for: the tier table shows the new angles.
 
-00:02:41.667 --> 00:02:45.667
+00:02:17.000 --> 00:02:21.000
 Check the result
 Treat the design like after any other edit.
 
-00:02:45.667 --> 00:02:56.567
+00:02:21.000 --> 00:02:31.900
 1. Click Solve and look at the verdict badge and the manufacturability warnings.
 2. Press Ctrl+Z to put the whole design back in one step.

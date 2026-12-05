@@ -32,53 +32,53 @@ A dimple is pressed straight in, so leave Stroke on One Way.
 7. Stroke: One Way (plunge).
 8. Click Add Concave Tier.
 
-00:00:36.933 --> 00:01:27.767
+00:00:36.933 --> 00:01:09.700
 Look for: a Dimple row in the table, and the Tool Angle field grayed out while
 Sphere is chosen.
 
-00:01:27.767 --> 00:01:29.100
+00:01:09.700 --> 00:01:11.033
 Add a disc
 A disc is stroked across the stone, so set Stroke to Back and Forth this time.
 
-00:01:29.100 --> 00:01:30.433
+00:01:11.033 --> 00:01:12.367
 1. Open the Add Tier menu above the tier list and click Concave Tier.
 2. Name: Wheel
 
-00:01:30.433 --> 00:01:31.767
+00:01:12.367 --> 00:01:13.700
 3. Angle (deg): -38
 4. Indices: 12, 36, 60, 84
 
-00:01:31.767 --> 00:01:33.100
+00:01:13.700 --> 00:01:15.033
 5. Tool: click the Disc tile
 6. Tool Angle: 90
 
-00:01:33.100 --> 00:01:34.433
+00:01:15.033 --> 00:01:16.367
 7. D/W: 2
 8. Stroke: Back and Forth.
 
-00:01:34.433 --> 00:02:32.133
+00:01:16.367 --> 00:01:49.633
 9. Click Add Concave Tier.
 Look for: a Wheel row in the table.
 
-00:02:32.133 --> 00:02:34.800
+00:01:49.633 --> 00:01:52.300
 Switch a tool to plunge
 Changing the motion of a tier you already added is a Save, not a new tier.
 
-00:02:34.800 --> 00:02:37.467
+00:01:52.300 --> 00:01:54.967
 1. Click the Wheel row.
 2. Set Stroke to One Way.
 
-00:02:37.467 --> 00:03:53.200
+00:01:54.967 --> 00:02:50.333
 3. Click Save Concave Tier.
 Look for: the tool line of Wheel reads plunge when you hover its Tool badge.
 
-00:03:53.200 --> 00:03:55.867
+00:02:50.333 --> 00:02:53.000
 What the tool line says
 The cutting sheet prints each concave tier as two lines in one band.
 
-00:03:55.867 --> 00:03:58.533
+00:02:53.000 --> 00:02:55.667
 1. The second line holds the tool code, theta, X / Y / Z, D/W, the tool angle
 (for a cone or disc) and the motion.
 
-00:03:58.533 --> 00:04:05.833
+00:02:55.667 --> 00:03:02.933
 2. Open Cutting Mode to see the same two lines while you cut.

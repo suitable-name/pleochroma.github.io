@@ -1,22 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-  <url><loc>https://pleochroma.com/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/editor.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://pleochroma.com/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/editor.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://pleochroma.com/physics.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://pleochroma.com/crystal-axis.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://pleochroma.com/render-effects.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://pleochroma.com/web.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/mobile.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/materials.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://pleochroma.com/mobile.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/materials.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://pleochroma.com/designs.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://pleochroma.com/design-pentalume-sapphire.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/comparison.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/distributed.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/gallery.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/project.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://pleochroma.com/comparison.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/distributed.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/gallery.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/project.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://pleochroma.com/privacy.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/videos/</loc><lastmod>2026-12-04</lastmod>
+  <url><loc>https://pleochroma.com/manual/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/videos/</loc><lastmod>2026-12-05</lastmod>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/welcome-tour.jpg</video:thumbnail_loc>
       <video:title>Welcome Tour</video:title>
@@ -29,7 +29,7 @@
       <video:title>New Design Walkthrough</video:title>
       <video:description>Getting Started: New Design Walkthrough. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/new-design-walkthrough.mp4</video:content_loc>
-      <video:duration>265</video:duration>
+      <video:duration>230</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/app-help-viewer.jpg</video:thumbnail_loc>
@@ -50,21 +50,21 @@
       <video:title>Add a Tier</video:title>
       <video:description>Adding and Editing Tiers: Add a Tier. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/tiers-add-a-tier.mp4</video:content_loc>
-      <video:duration>150</video:duration>
+      <video:duration>122</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/tiers-edit-a-tier.jpg</video:thumbnail_loc>
       <video:title>Edit a Tier</video:title>
       <video:description>Adding and Editing Tiers: Edit a Tier. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/tiers-edit-a-tier.mp4</video:content_loc>
-      <video:duration>93</video:duration>
+      <video:duration>86</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/tiers-quick-add.jpg</video:thumbnail_loc>
       <video:title>Quick Add</video:title>
       <video:description>Adding and Editing Tiers: Quick Add. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/tiers-quick-add.mp4</video:content_loc>
-      <video:duration>112</video:duration>
+      <video:duration>100</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/tiers-inline-angle.jpg</video:thumbnail_loc>
@@ -78,28 +78,28 @@
       <video:title>Index Shorthands</video:title>
       <video:description>Adding and Editing Tiers: Index Shorthands. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/tiers-index-shorthands.mp4</video:content_loc>
-      <video:duration>155</video:duration>
+      <video:duration>126</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/tiers-facet-chips.jpg</video:thumbnail_loc>
       <video:title>Facet Chips</video:title>
       <video:description>Adding and Editing Tiers: Facet Chips. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/tiers-facet-chips.mp4</video:content_loc>
-      <video:duration>109</video:duration>
+      <video:duration>100</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/tiers-tier-notes.jpg</video:thumbnail_loc>
       <video:title>Tier Notes</video:title>
       <video:description>Adding and Editing Tiers: Tier Notes. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/tiers-tier-notes.mp4</video:content_loc>
-      <video:duration>135</video:duration>
+      <video:duration>99</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/tiers-duplicate.jpg</video:thumbnail_loc>
       <video:title>Duplicate a Tier</video:title>
       <video:description>Arranging and Repeating Tiers: Duplicate a Tier. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/tiers-duplicate.mp4</video:content_loc>
-      <video:duration>69</video:duration>
+      <video:duration>71</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/tiers-move.jpg</video:thumbnail_loc>
@@ -134,7 +134,7 @@
       <video:title>Keep Linked</video:title>
       <video:description>Arranging and Repeating Tiers: Keep Linked. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/tiers-linked-series.mp4</video:content_loc>
-      <video:duration>102</video:duration>
+      <video:duration>98</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/tiers-mirror-to-other-block.jpg</video:thumbnail_loc>
@@ -148,91 +148,91 @@
       <video:title>Meets: Named Facets</video:title>
       <video:description>Meets, Relations and Concave Tiers: Meets: Named Facets. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/tiers-meets-named-facets.mp4</video:content_loc>
-      <video:duration>126</video:duration>
+      <video:duration>117</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/tiers-meets-pick-corner.jpg</video:thumbnail_loc>
       <video:title>Meets: Pick the Corner</video:title>
       <video:description>Meets, Relations and Concave Tiers: Meets: Pick the Corner. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/tiers-meets-pick-corner.mp4</video:content_loc>
-      <video:duration>86</video:duration>
+      <video:duration>81</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/tiers-meets-mm-targets.jpg</video:thumbnail_loc>
       <video:title>Meets in Millimeters</video:title>
       <video:description>Meets, Relations and Concave Tiers: Meets in Millimeters. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/tiers-meets-mm-targets.mp4</video:content_loc>
-      <video:duration>129</video:duration>
+      <video:duration>119</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/tiers-pin-to-mast.jpg</video:thumbnail_loc>
       <video:title>Pin to Mast</video:title>
       <video:description>Meets, Relations and Concave Tiers: Pin to Mast. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/tiers-pin-to-mast.mp4</video:content_loc>
-      <video:duration>65</video:duration>
+      <video:duration>60</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/tiers-adopt-imported-meets.jpg</video:thumbnail_loc>
       <video:title>Adopt Imported Meets</video:title>
       <video:description>Meets, Relations and Concave Tiers: Adopt Imported Meets. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/tiers-adopt-imported-meets.mp4</video:content_loc>
-      <video:duration>87</video:duration>
+      <video:duration>88</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/tiers-relations.jpg</video:thumbnail_loc>
       <video:title>Tier Relations</video:title>
       <video:description>Meets, Relations and Concave Tiers: Tier Relations. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/tiers-relations.mp4</video:content_loc>
-      <video:duration>112</video:duration>
+      <video:duration>108</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/tiers-arithmetic.jpg</video:thumbnail_loc>
       <video:title>Arithmetic in Fields</video:title>
       <video:description>Meets, Relations and Concave Tiers: Arithmetic in Fields. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/tiers-arithmetic.mp4</video:content_loc>
-      <video:duration>88</video:duration>
+      <video:duration>81</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/tiers-cheater-offset.jpg</video:thumbnail_loc>
       <video:title>Cheater Offset</video:title>
       <video:description>Meets, Relations and Concave Tiers: Cheater Offset. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/tiers-cheater-offset.mp4</video:content_loc>
-      <video:duration>96</video:duration>
+      <video:duration>83</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/tiers-concave-cylinder-cone.jpg</video:thumbnail_loc>
       <video:title>Concave Tiers: Cylinder and Cone</video:title>
       <video:description>Meets, Relations and Concave Tiers: Concave Tiers: Cylinder and Cone. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/tiers-concave-cylinder-cone.mp4</video:content_loc>
-      <video:duration>187</video:duration>
+      <video:duration>145</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/tiers-concave-sphere-disc.jpg</video:thumbnail_loc>
       <video:title>Concave Tiers: Sphere, Disc and Plunge</video:title>
       <video:description>Meets, Relations and Concave Tiers: Concave Tiers: Sphere, Disc and Plunge. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/tiers-concave-sphere-disc.mp4</video:content_loc>
-      <video:duration>248</video:duration>
+      <video:duration>185</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/solving-solve.jpg</video:thumbnail_loc>
       <video:title>Solve</video:title>
       <video:description>Solving and Checking: Solve. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/solving-solve.mp4</video:content_loc>
-      <video:duration>107</video:duration>
+      <video:duration>104</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/solving-auto-solve.jpg</video:thumbnail_loc>
       <video:title>Auto-Solve</video:title>
       <video:description>Solving and Checking: Auto-Solve. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/solving-auto-solve.mp4</video:content_loc>
-      <video:duration>124</video:duration>
+      <video:duration>119</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/solving-status.jpg</video:thumbnail_loc>
       <video:title>Reading the Solver Status</video:title>
       <video:description>Solving and Checking: Reading the Solver Status. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/solving-status.mp4</video:content_loc>
-      <video:duration>118</video:duration>
+      <video:duration>110</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/solving-verdict.jpg</video:thumbnail_loc>
@@ -246,21 +246,21 @@
       <video:title>The verdict's Fix buttons</video:title>
       <video:description>Solving and Checking: The verdict's Fix buttons. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/solving-verdict-fixes.mp4</video:content_loc>
-      <video:duration>138</video:duration>
+      <video:duration>136</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/solving-preform.jpg</video:thumbnail_loc>
       <video:title>The Preform Tab</video:title>
       <video:description>Solving and Checking: The Preform Tab. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/solving-preform.mp4</video:content_loc>
-      <video:duration>81</video:duration>
+      <video:duration>80</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/solving-yield-carat.jpg</video:thumbnail_loc>
       <video:title>Yield and Carat Weight</video:title>
       <video:description>Solving and Checking: Yield and Carat Weight. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/solving-yield-carat.mp4</video:content_loc>
-      <video:duration>106</video:duration>
+      <video:duration>92</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/optimizing-deep-solve.jpg</video:thumbnail_loc>
@@ -274,7 +274,7 @@
       <video:title>Optimize</video:title>
       <video:description>Improving a Design: Optimize. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/optimizing-optimize.mp4</video:content_loc>
-      <video:duration>179</video:duration>
+      <video:duration>154</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/optimizing-retarget-shift.jpg</video:thumbnail_loc>
@@ -316,14 +316,14 @@
       <video:title>Tune by Hand</video:title>
       <video:description>Improving a Design: Tune by Hand. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/optimizing-tune-by-hand.mp4</video:content_loc>
-      <video:duration>148</video:duration>
+      <video:duration>138</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/optimizing-explore-paths.jpg</video:thumbnail_loc>
       <video:title>Explore Paths</video:title>
       <video:description>Improving a Design: Explore Paths. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/optimizing-explore-paths.mp4</video:content_loc>
-      <video:duration>128</video:duration>
+      <video:duration>122</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/solving-history.jpg</video:thumbnail_loc>
@@ -435,21 +435,21 @@
       <video:title>Polish Quality and Haze</video:title>
       <video:description>Materials and Color: Polish Quality and Haze. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/materials-polish-quality.mp4</video:content_loc>
-      <video:duration>137</video:duration>
+      <video:duration>134</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/materials-scratch-direction.jpg</video:thumbnail_loc>
       <video:title>Scratch Direction</video:title>
       <video:description>Materials and Color: Scratch Direction. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/materials-scratch-direction.mp4</video:content_loc>
-      <video:duration>139</video:duration>
+      <video:duration>132</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/materials-silk-sapphire.jpg</video:thumbnail_loc>
       <video:title>Silk in a Sapphire</video:title>
       <video:description>Materials and Color: Silk in a Sapphire. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/materials-silk-sapphire.mp4</video:content_loc>
-      <video:duration>195</video:duration>
+      <video:duration>196</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/materials-opal-play-of-color.jpg</video:thumbnail_loc>
@@ -540,14 +540,14 @@
       <video:title>Start, Pause and Resume the Queue</video:title>
       <video:description>Rendering and Lighting: Start, Pause and Resume the Queue. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/output-render-jobs-queue.mp4</video:content_loc>
-      <video:duration>124</video:duration>
+      <video:duration>126</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/output-save.jpg</video:thumbnail_loc>
       <video:title>Save a Design</video:title>
       <video:description>Saving, Cutting and Exporting: Save a Design. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/output-save.mp4</video:content_loc>
-      <video:duration>62</video:duration>
+      <video:duration>60</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/output-open.jpg</video:thumbnail_loc>
@@ -624,7 +624,7 @@
       <video:title>The Rough Planner</video:title>
       <video:description>Planning from the Rough: The Rough Planner. A step-by-step tutorial recorded in Pleochroma Cut, without sound, with the text of each step as captions.</video:description>
       <video:content_loc>https://pleochroma.com/videos/library-rough-planner.mp4</video:content_loc>
-      <video:duration>89</video:duration>
+      <video:duration>90</video:duration>
     </video:video>
     <video:video>
       <video:thumbnail_loc>https://pleochroma.com/videos/library-planner-model-rough.jpg</video:thumbnail_loc>
@@ -697,37 +697,37 @@
       <video:duration>85</video:duration>
     </video:video>
   </url>
-  <url><loc>https://pleochroma.com/manual/01-getting-started.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/02-catalogue-and-viewing.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/03-loading-and-tier-list.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/04-editing-tiers.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/05-solving.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/06-materials-and-refractive-index.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/07-new-design-worked-example.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/08-deep-solve-optimize-adopt.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/09-rendering-and-export.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/10-remote-worker-setup.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/11-saving-and-file-formats.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/12-troubleshooting-and-limitations.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/13-solid-inspection-view.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/14-retarget-snapshot-compare-tilt-curves.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/15-planning-a-rough.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/16-concave-tiers.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/17-preferences-and-accessibility.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/18-history-and-variants.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/19-command-palette-and-keyboard.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/20-cutting-mode.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/21-angle-sweeps.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/22-tutorials.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/23-render-jobs.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/25-crystal-axis.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/26-surface-finish.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/27-inclusions-and-silk.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/28-play-of-color-and-schiller.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/29-custom-materials-and-color-patterns.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/01-getting-started.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/02-catalogue-and-viewing.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/03-loading-and-tier-list.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/04-editing-tiers.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/05-solving.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/06-materials-and-refractive-index.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/07-new-design-worked-example.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/08-deep-solve-optimize-adopt.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/09-rendering-and-export.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/10-remote-worker-setup.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/11-saving-and-file-formats.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/12-troubleshooting-and-limitations.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/13-solid-inspection-view.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/14-retarget-snapshot-compare-tilt-curves.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/15-planning-a-rough.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/16-concave-tiers.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/17-preferences-and-accessibility.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/18-history-and-variants.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/19-command-palette-and-keyboard.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/20-cutting-mode.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/21-angle-sweeps.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/22-tutorials.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/23-render-jobs.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/25-crystal-axis.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/26-surface-finish.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/27-inclusions-and-silk.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/28-play-of-color-and-schiller.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/29-custom-materials-and-color-patterns.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://pleochroma.com/manual/30-the-coordinator-window.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/31-design-paths.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://pleochroma.com/manual/appendix-a-glossary.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/31-design-paths.html</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://pleochroma.com/manual/appendix-a-glossary.html</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://pleochroma.com/manual/appendix-b-keyboard-shortcuts.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://pleochroma.com/manual/appendix-c-render-materials.html</loc><lastmod>2026-12-04</lastmod></url>
 </urlset>

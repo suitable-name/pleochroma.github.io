@@ -14,14 +14,14 @@ They belong to the design, not to the program.
 
 00:00:14.233 --> 00:00:15.567
 faint rounded glint.
-4. Stone Width sets how wide the stone is across the girdle in millimeters. A
+4. Girdle Width sets how wide the stone is across the girdle in millimeters. A
 
 00:00:15.567 --> 00:00:16.900
 wider stone looks deeper in color.
 5. Open the Stone tab in the tab row of the side panel (or press Ctrl+Alt+1):
 
 00:00:16.900 --> 00:00:28.600
-the effects are under Material Effects, and Stone Width is under Size.
+the effects are under Material Effects, and Girdle Width is under Size.
 
 00:00:28.600 --> 00:00:30.600
 Look at the stone in Path-Traced
@@ -78,11 +78,11 @@ Look for: The value beside the slider changes from Off to a small number, and
 the edges between facets catch a faint glint.
 
 00:02:02.933 --> 00:02:05.600
-Set the stone width
+Set the girdle width
 The width changes the picture's color, not its shape.
 
 00:02:05.600 --> 00:02:08.267
-1. In the Stone tab, scroll to Size and click the Stone Width (mm) field.
+1. In the Stone tab, scroll to Size and click the Girdle Width (mm) field.
 2. Type a width in millimeters, for example 8, and press Enter. You can type
 
 00:02:08.267 --> 00:02:18.300
@@ -94,7 +94,7 @@ One step each, saved with the design
 Every effect you set is its own step in the history.
 
 00:02:19.900 --> 00:02:21.500
-1. Click Undo to take the stone width back, and Undo again for the edge
+1. Click Undo to take the girdle width back, and Undo again for the edge
 rounding, the frosted girdle and the haze. The Stone tab follows each one.
 
 00:02:21.500 --> 00:02:23.100
