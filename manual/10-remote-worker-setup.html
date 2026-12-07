@@ -132,7 +132,7 @@ still running protocol 44, is <strong>refused</strong> when the app connects, fo
 whether beam tracing is on or not. After you update the app, update every worker (and every
 coordinator that workers join) to the same release and restart them, then use <strong>Test
 Connection</strong> to check each one.</p>
-<p>Every worker must be on protocol 47. The app sends the estimator with the scene
+<p>Every worker must be on protocol 48. The app sends the estimator with the scene
 (Chapter 9, &quot;Exit Collection&quot;), and a worker renders with the estimator the app sends, never
 with one of its own, so a picture shared between this computer and the workers is drawn with
 one estimator.</p>
@@ -141,7 +141,7 @@ built without it answers every beam-tile request with &quot;unsupported request&
 keeps the connection; a standard coordinator does not forward beam tiles. A beam build of
 the app then draws those tiles on this computer or on another worker, as it does for a lost
 worker (Chapter 9), and with Remote Only the export fails.
-A beam build and a standard build of one version still pair at the handshake (protocol 47).</p>
+A beam build and a standard build of one version still pair at the handshake (protocol 48).</p>
 <p>Adaptive sampling is an optional build feature too (<code>adaptive-sampling</code>, which a <code>beam</code> build
 includes). A worker or coordinator built without it answers every adaptive live-pass request
 with &quot;unsupported request&quot; (code 5) and keeps the connection; a standard coordinator does not
@@ -152,7 +152,7 @@ protocol of every build, so an adaptive build and a standard build of one versio
   </section>
   <section id="why-use-a-remote-worker">
     <h2><span class="sec-num">10.3</span> Why Use a Remote Worker</h2>
-<p>Both Path-Traced and Ray-Traced images can be sent to protocol-47 peers. Ray-Traced
+<p>Both Path-Traced and Ray-Traced images can be sent to protocol-48 peers. Ray-Traced
 work carries its engine, AA count and Fire option with the resolved scene; tap ranges
 travel as sample ranges and are never merged with Path-Traced samples. Display-only
 Ray-Traced pictures are tone-mapped without the spectral denoiser. Older peers are
@@ -302,7 +302,7 @@ finished 8-bit frames cannot be combined with your own samples.</li>
     <h2><span class="sec-num">10.7</span> Testing the Connection</h2>
 <p>Click <strong>Test Connection</strong>. While it runs, the button shows &quot;Testing...&quot;.
 On success you'll see something like &quot;Compatible -- coordinator (3
-workers) (protocol v47)&quot; (or &quot;CPU, 16 threads&quot; / a GPU description for a
+workers) (protocol v48)&quot; (or &quot;CPU, 16 threads&quot; / a GPU description for a
 coordinator that renders on its own with <code>--render</code> and has no workers
 joined yet, or &quot;library only (no render capacity)&quot; if the remote only
 serves the design library — a coordinator with no joined workers and no
@@ -388,10 +388,10 @@ app saves it as it arrives. <strong>Pictures per Preview Request</strong> in the
 sets the request size (1 to 32, default 10); a request never holds more pictures
 than the worker has credits free, and carries whole designs. A worker with a
 graphics card gets <strong>1 lane</strong> unless you have set the lane count yourself, because
-one connection already keeps its card busy; a CPU worker or a coordinator keeps
-the default of 4. A coordinator does not take batches: against
-one, previews are sent one picture at a time. Tilt-curve and RI range batches are
-not batched.</p>
+one connection already keeps its card busy; a CPU worker keeps the default of 4. A
+coordinator takes batches too and spreads the pictures over its render computers; it gets
+1 lane, like a worker with a graphics card, unless you set the count. Tilt-curve and RI
+range batches are not batched.</p>
 
   </section>
   <section id="denoise-and-sample-budget">
